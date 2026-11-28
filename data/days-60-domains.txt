@@ -453,7 +453,6 @@
 22245112245542224554254598.xyz
 22245112245542224554254599.xyz
 2300000000020349.webredirect.org
-2312059939299112.webredirect.org
 2345762334.lol
 235124125235.duckdns.org
 239929292920101993.webredirect.org
@@ -1894,7 +1893,6 @@ bilgi-cepte.online
 bilgi-ilan-tr.online
 bilgi-ilan.online
 bilgi-sepeti.online
-bilgikamu.org
 bilgilendir-sepet.online
 bilgilendir.sbs
 bilgilendirme-sepeti.online
@@ -9643,7 +9641,6 @@ www-cepte-acc-tvb.myonlineportal.ch
 www-cepte-ass-tb.my-homeip.de
 www-cepte-ayricalik-tvb.myonlineportal.ch
 www-cepte-birey-async.myonlineportal.ch
-www-cepte-de-tb.myonlineportal.ch
 www-cepte-down-tb.myonlineportal.ch
 www-cepte-entry-tvb.myonlineportal.ch
 www-cepte-iste-tvb.myonlineportal.ch
