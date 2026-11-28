@@ -3148,6 +3148,7 @@ basvurularinitamamlar.sbs
 basvurularinla.logwayaceite.cfd
 basvurulariyapinkacirmayin2026.cfd
 basvurulariyapinkacirmayinekim.cfd
+basvurum.cepteteb-online.com
 basvurumerkezim2026.cfd
 basvurumevler.com
 basvurunceptesimdi156412.sbs
@@ -4295,8 +4296,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -9982,7 +9983,6 @@ kacrmafirsti1001.duckdns.org
 kadersiz.shop
 kadlkburdaartknapcagzburda37.art
 kadslfgasdkfg.blogspot.com
-kafamaskacagim.sbs
 kaguzyfas.world
 kahramanlar.sonsuz.sayilmaz.dkslfls.click
 kahramanlar.sonsuz.sayilmaz.oworpqwpsad.click
