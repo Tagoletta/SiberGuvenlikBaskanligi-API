@@ -2868,7 +2868,6 @@ bn-sansimburada.online
 bn-sansliarabam.online
 bn-sanslicekilis.online
 bnadmvec.giize.com
-bnafd246.duckdns.org
 bnarabacekilisi.online
 bnbn-cark.duckdns.org
 bnbnhura.top
@@ -3416,8 +3415,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -6608,7 +6607,6 @@ hizli-gecsektityklemek.web.app
 hizli-yapgecisin-yk.web.app
 hizlialisverislerim.com
 hizlianlikserilkampanyalarimburada.xyz
-hizlibaslangic.abrdns.com
 hizlibasvuru.my-homeip.de
 hizlibasvuru.online
 hizlibasvurukanalikonut.cfd
