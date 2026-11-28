@@ -840,6 +840,7 @@
 4444400123.duckdns.org
 44444321.sbs
 453546545434.sbs
+4582754752578545.duckdns.org
 463712341432.sbs
 468416515654451232.duckdns.org
 4742532456254625562.duckdns.org
@@ -2871,7 +2872,6 @@ bnadmvec.giize.com
 bnarabacekilisi.online
 bnbn-cark.duckdns.org
 bnbnhura.top
-bnbrdanrvdaldm.click
 bnbrdansnabkcm.beer
 bnc010tr.duckdns.org
 bncehbaderve.giize.com
@@ -4073,7 +4073,6 @@ drnelektronik.com
 drstoller.co
 drstoller.com
 ds.hxdgcx.online
-dsafasdadag4.xyz
 dsafgasdg.art
 dsafsdafasd.duckdns.org
 dsfdsfdsfkkke.com
@@ -6650,6 +6649,7 @@ hizliotoavs.com
 hizliotokirala.com
 hizliotokirala.net
 hizliotokiralama.net
+hizlirnvdu.duckdns.org
 hizliservis-35bca7801b37.herokuapp.com
 hizlisgecisnayolsyukleyn.art
 hizlituvturkaracmuayne.web.app
@@ -8896,6 +8896,7 @@ mhrlsmlrsm.com
 mhrndvuczmmh.cfd
 mhrndvuilebsladi.cfd
 mhrndvumhsglk.cfd
+mhrnvdusgklabsla.cfd
 mhrrs-randevular.com
 mhrs-gecelrburas.sbs
 mhrs-giris-islem-link.vercel.app
@@ -10354,7 +10355,6 @@ phone.evsahibibasvuru.com
 photo.evsahibibasvuru.com
 phpmyadmin.evsahibibasvuru.com
 pilokihigugugu-reteyete.lol
-piloko-hulukuerede.lol
 pilouyguredesa.lol
 pilschip.com
 pinbozum.com
@@ -12536,7 +12536,6 @@ teb-cepte-emekliye.my-homeip.de
 teb-com-tr-emekli-firsatlari.my-homeip.de
 teb-com-tr-emekli-promosyon.myonlineportal.de
 teb-com-tr-emekli-sayfasi.my-homeip.de
-teb-com-tr-emekliyeozel.my-homeip.de
 teb-com-tr-internet-emeklilik.my-homeip.de
 teb-com-tr-internet-subesi.my-homeip.de
 teb-com-tr-mobil-onayli.myonlineportal.ch
