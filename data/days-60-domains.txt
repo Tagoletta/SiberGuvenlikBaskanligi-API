@@ -245,7 +245,6 @@
 101-sadece-bugune-ozel-online-alisveris-tr.mobilde.lol
 101-sadece-bugune-ozel-online-indirim-alisveris-sepeti-tr.bilgishop.online
 101-sadece-online-ozel-sepete-ekle.online-mobil-cep-tr.com
-1010010000020045.webredirect.org
 10100kampanya.duckdns.org
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
@@ -343,7 +342,6 @@
 125125125.duckdns.org
 1256121.xyz
 125954373405.cloud
-1267125.xyz
 1271772882038.duckdns.org
 127199292020199.servehttp.com
 127919552784050.webredirect.org
@@ -609,7 +607,6 @@
 48921492132.sbs
 489658656165.sbs
 4945176468564184486.duckdns.org
-49492914912.com
 49864516513.duckdns.org
 4axiomeltharvonicquantumengineering.cyou
 4axiontheravexultronicengineering.cyou
@@ -976,7 +973,6 @@ a1o1halftaninflrsatlari.duckdns.org
 a1o1indirim.com.tr
 a1o1kasmkampanyalar.shop
 a1o1sarkuterifirsatlarinizburadaa.com
-a1o1sarkuterifirsatlarinizburadaa.site
 a1o1z.top
 a4v690i84d0ak10tzweg.live
 a5m4k.com
@@ -1138,8 +1134,6 @@ akrafrontdesk.com
 akrahoteltr.sbs
 akszvm-gaedphsd-hredsggdsp.sbs
 aktaring.online
-aktfburd.shop
-aktfburda.sbs
 aktflercdnbers.giize.com
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
@@ -1280,7 +1274,6 @@ anayasa.ai
 anayasamahkemesi.pro
 andalamandddna.25772787687678.sbs
 andalamandddna.453546545434.sbs
-anesthesiaschool.com
 animocabuilders.xyz
 animocacouncil.xyz
 anindaonayli.com
@@ -3018,8 +3011,6 @@ egirisportal.com
 egm.govern.my.id
 egmgovem.web.id
 egmgovemn.my.id
-egmgovn.my.id
-egmgovn.web.id
 egmgovre.biz.id
 egmgovre.my.id
 egmgovren.my.id
@@ -3199,7 +3190,6 @@ esmaersevincbutik.com
 esnewsot.com
 esora.top
 esorgudava.com
-esorguhazine.com
 esorgulagib.com
 esorgumaliye.com
 esorgutr.org
@@ -4352,6 +4342,8 @@ hemenarabakiralama.com
 hemenarabakiralama.net
 hemenarabanikirala.com
 hemenarabanikirala.online
+hemenfilokirala.net
+hemenfilokiralama.net
 hemenfirsatlarikacirmadanhizlicadavran.info
 hemenfirsatlarikacirmadanhizlicadavran.site
 hemenhizlikalirizbizantepekibi.duckdns.org
@@ -4362,6 +4354,9 @@ hemenkiralikavs.com
 hemenkontrolsagla.abrdns.com
 hemenltakns.at
 hemenmarket.online
+hemenotokirala.net
+hemenotokiralama.net
+hemenotomobilkiralama.com
 hemensiparis.online
 hemngvmhc.net
 hemngvnc.net
@@ -4713,12 +4708,15 @@ hizli-gecis-bayi.lol
 hizli-gecisetkitkyatirm.web.app
 hizli-gecsektityklemek.web.app
 hizlianlikserilkampanyalarimburada.xyz
+hizliarabakirala.net
+hizliarabakiralama.net
 hizlibasvuru.my-homeip.de
 hizlibasvuru.online
 hizlicahalledin.biz
 hizlicicekci.org
 hizlicozum.icu
 hizlifilokirala.net
+hizlifilokiralama.net
 hizlifirsatim.com
 hizligecis-hgsbkysleyklemes.netlify.app
 hizligecis-hgsbkysleyklemescan.netlify.app
@@ -5031,7 +5029,6 @@ indirim-sepeti-tr.hizligiris-tr.online
 indirim.ninja
 indirimde-biz-tr.online
 indirimfirsatlariturkiye.pages.dev
-indirimindirdim.gt.tc
 indirimindirimyz.duckdns.org
 indirimkapinda.online
 indirimkuponu.online
@@ -5213,7 +5210,6 @@ istanbulbasvuru.lol
 istanbulbasvurubelgimkart.xyz
 istanbulbasvurukart.lol
 istanbulbasvurutr.lol
-istanbulbelggm.xyz
 istanbulbelgimbasvur.lol
 istanbulbelgimbasvur.xyz
 istanbulhizli.duckdns.org
@@ -5691,7 +5687,11 @@ koenig-usa.com
 kofinans.pro
 kojacuxubuse.shorts.gy
 kolay-merkez-hekim.lol
+kolayarabakiralama.net
+kolayarackirala.net
+kolayarackiralama.net
 kolayotokirala.com
+kolayotokiralama.net
 kolpsfkokl1.click
 kongjiang2.dev
 kongjiang5.dev
@@ -6737,7 +6737,6 @@ nltakmkasm.net
 nltalnalsn.net
 nltalnkamsa.net
 nltankana.net
-nltkamkas.net
 nltkamtnas.net
 nltkanasnart.net
 nltkkamats.net
@@ -7881,7 +7880,6 @@ sahibinden.sizin-sepetiniz.com.tr
 sahibinden.sizin-sepetinizde.com.tr
 sahibinden.ulak.pp.ua
 sahibindenarap.com
-sahibindencom.ileservishizmetleri.com
 sahibindendestekkasko.com
 sahibindenekstra.com
 sahibindengets.ileservishizmetleri.com
@@ -8108,6 +8106,8 @@ siestaday.cfd
 signalpane.cfd
 silacicek.com
 silverbullet.icu
+simdiarabakiralama.com
+simdiarackiralama.com
 simgecicekcilik.com
 simpstti.net
 sinegolimisayu.giize.com
@@ -9885,7 +9885,6 @@ yatirim-fonu.com
 yatirim-fonu.live
 yawrohta3ti.shareyourhtml.com
 ycka.my
-ydkdmnasdasdsadasds.duckdns.org
 ydmla.live
 ydmuzmanli.site
 ydmydm.online
