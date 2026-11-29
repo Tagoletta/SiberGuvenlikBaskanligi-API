@@ -4102,6 +4102,7 @@ guvenle-ode.sbs
 guvenli-alisveris-hizmet.online
 guvenli-alisveris-tr.online
 guvenli-basvuru.online
+guvenli-teslim.com
 guvenlial.online
 guvenlialisveris-odeme.info
 guvenlialisveris-odeme.online
@@ -4244,7 +4245,6 @@ halkmarketi.sbs
 halkolanmalko.club
 halkooperatif.app
 halksglkrhbr.cfd
-halkyatirim-tr.info
 hamhamhamhamhamh.online
 haoekang.com
 haoekang.net
@@ -4693,6 +4693,7 @@ hizlianlikserilkampanyalarimburada.xyz
 hizliarabakirala.net
 hizliarabakiralama.com
 hizliarabakiralama.net
+hizliarabanikirala.online
 hizlibasvuru.my-homeip.de
 hizlibasvuru.online
 hizlicahalledin.biz
@@ -5659,7 +5660,6 @@ kocholdng-turkishairlines.live
 kocotomonlineodeme.com
 kocyaninda.com
 kodoacnaktnase.mywire.org
-koefes.cc.cd
 koeln-gastro.co
 koeln-gastro.com
 koenig-usa.com
@@ -8746,7 +8746,6 @@ tkg-tapvzsurandevunz.site
 tkg-tpuransevdnuz.com.tr
 tkg-tpuransevdnuz.online
 tkglobalstoree.com
-tkgm.ink
 tkgm.quest
 tkkoop-online.app
 tkkoopalisveris.app
@@ -9414,7 +9413,6 @@ web-haberler-sayaclar.sbs
 web-online-alisveris.sbs
 web-online-kampanya.sbs
 web-online-siparis.sbs
-web-siparis-olusturma.sbs
 web-siparis-online.sbs
 web-tr-islemler-get-alisveris.online
 web-tr-islemler-getalisveris.online
@@ -9609,7 +9607,6 @@ www-cepte-tool-tb.myonlineportal.ch
 www-cepte-tvb-notes.my-homeip.de
 www-cepte-tyb-youny.myonlineportal.ch
 www-cepte-tym-tb.myonlineportal.ch
-www-cepte-vsync-ac.myonlineportal.ch
 www-cepte-vsync-tb.myonlineportal.ch
 www-cepte-web-tb.myonlineportal.ch
 www-ceptede-tb-ayricalik.myonlineportal.ch
