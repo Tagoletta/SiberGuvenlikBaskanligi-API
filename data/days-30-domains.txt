@@ -640,7 +640,6 @@ aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
 aktuelsite.click
 akyatirim-tr.cfd
-akyquiz.site
 al0lharcaharcabirmez.duckdns.org
 aladlladin-lambasi.click
 albedorb.space
@@ -666,10 +665,8 @@ alisveris-sepetinde-10.sbs
 alisveris-sepetinde-15.sbs
 alisveris-sepetinde-20.sbs
 alisveris-sepetinde-25.sbs
-alisverisepet-islem-10.sbs
 alisverisfirsati.com
 alisverisfirsatlari.com
-alisverisinsepet-20.sbs
 alisverislersepet-10.sbs
 alisverisonlinex.duckdns.org
 alisverslersepet-1.sbs
@@ -863,7 +860,6 @@ avis-otokiralama.my-homeip.com
 aviskurumsal.org
 avisotokocturkey.com
 Avisotokocturkiye.com
-avisrezervasyonbirimi.com
 avisskiralama.com
 avmalisveris.com
 avmsiparisolustur.com
@@ -987,7 +983,6 @@ basvurularinakasimdabaslat.cloud
 basvurum.cepteteb-online.com
 basvurunceptesimdi156412.sbs
 basvurusayfan1453.sbs
-basvurutokievler.com
 basvvrkmpyaprmsyn645.info
 basvvrkmpyaprmsyn645.pro
 basvvurrkmnpyaprmsyn3189.pro
@@ -1714,7 +1709,6 @@ erdimalotobakm.site
 erenfirardasefirtuvturk.duckdns.org
 erkenerisimbilgilendirmesim.store
 erma.quest
-ernh8h3ss5ln3hlde.eth64.de
 errkmpny44353.online
 erstaset.giize.com
 esaotkncefiles.giize.com
@@ -2126,7 +2120,6 @@ gp.bit728.eu.cc
 grantibbva-turkey.com
 gratis.cmogaming.com
 gratis.poloniacruz.com
-gratis.ruffson.com
 gratis.stevenhickson.com
 gratistebugun.com
 greenandverified.site
@@ -2160,7 +2153,6 @@ guvendeticaretnet.store
 guvenilirhizmetler.com
 guvenle-ode.sbs
 guvenli-alisveris-hizmet.online
-guvenli-alisveris-tr.online
 guvenli-teslim.com
 guvenlial.online
 guvenligiris.mobil-teb.online
@@ -2405,7 +2397,6 @@ hzlmyndsvzen.net
 hzlmyndsvzen.site
 hzlrnd.cfd
 hzlsaglkrhbr.cfd
-hzlszsndnsmlk.info
 hzmdosya.com
 hzmorganizeislers.click
 hzmportal.com
@@ -2461,7 +2452,6 @@ ileribakismerkezi.com
 ileridegerpusulasi.com
 ilerifikirmerkezi.com
 ilerigelisimrotasi.com
-ileservishzmetleri.sbs
 iletisimdestek.org
 ilkeevimtoki.cfd
 im.dev
@@ -2590,7 +2580,6 @@ iskurdestekmerkezi.duckdns.org
 islammemisbnp.store
 islemlerin-sepet-20.sbs
 islemlerin-sepet-25.sbs
-islemlerinmobil-17.sbs
 islemsepetleri-45.sbs
 islemtalepmobil.online
 islmkntaln.net
@@ -2629,7 +2618,6 @@ iweibu.dev
 iwowelyj.online
 iyegjb.cc
 iyibuket.com
-iyikivardiniyikivarsin.com
 izeltasssiparsnnoktasi3548.duckdns.org
 j-newstr2.vip
 j-newstr3.vip
@@ -2927,7 +2915,6 @@ kramazprcarandevu.web.app
 krediaktarimdeniz.com
 krediaktarimhalk.com
 kredts-mpay.online
-kremlinpalacehotel.com
 krevforgevex.top
 kriptoetkinlik.online
 kriptotakvim.online
@@ -3288,9 +3275,6 @@ mobilguvenle.sbs
 mobilim-cepte-teb.my-homeip.de
 mobilite.online
 mobilonay-teb.my-homeip.de
-mobilsepetlerservisintr.online
-mobilsepetllerservisim.online
-mobilsepetllerservislerim.online
 mobilservisleri-42.sbs
 mobilsube.teb.com.se
 mobiltebcepte.my-homeip.de
@@ -3490,6 +3474,7 @@ onetrxgood.online
 onidepiceru.world
 onliine-sbm.org
 online-alisveris-tr.alisverisburada.top
+online-alisveris-tr.cebindevar.top
 online-cep-teb-giris.my-homeip.de
 online-sozlesme.odeme-birim-10.sbs
 online.dokamacto.xyz
@@ -3797,7 +3782,6 @@ qqnbilekatkat.duckdns.org
 qqtcnbaidu.com
 quantlentup.com
 quantstormix.world
-quantsystemai.academy
 quantumtr.online
 qubervantelligence.cyou
 quia-voluptatibus-magnam.top
@@ -3930,7 +3914,6 @@ ruvon.cyou
 ruwusizab.com
 ryuzbuindirim.duckdns.org
 s-aglkrhbrlr.cfd
-s-getguvenlisigortaodemeleriniz.duckdns.org
 s-guvenlikaskosigortaodemenoktaniz.duckdns.org
 s-param-guvende.s-onayi-tr.sbs
 s-sozlesmen.alisverslersepet-1.sbs
@@ -4112,11 +4095,6 @@ server.vietnam852.com
 service.saveai.vip
 service.system
 servis-hizmet.online
-servisepetin-10.sbs
-servisepetin-20.sbs
-servisinguvenli-68.sbs
-servisinguvenli-75.sbs
-servisinguvenli-80.sbs
 sessseehlheeh2r896hlvlhd3se.freeddns.org
 setup-assistant.com
 setuppdfsoft.com
@@ -4514,8 +4492,6 @@ tkkoop-online.app
 tkoop.com.tr
 tkoopjet.sbs
 tkoopt.duckdns.org
-tkrbkupasionline.com
-tkrbonline.com
 tkshop.la
 tldye.vip
 tms.szbboys.co
@@ -4732,8 +4708,6 @@ urebanned.top
 urganltd.com
 uroker.casa
 urosefif.world
-urundetay-sepet-10.sbs
-urundetay-sepet-25.sbs
 urundetay-sepet-30.sbs
 urundetay-sepet-35.sbs
 urunlerdekampanyalar.duckdns.org
@@ -5218,10 +5192,6 @@ zinciretkinlik.online
 zipfiloarackiralama.com
 zir-bank-turkiye.top
 ziraat-bank-giris.online
-ziraat-bankas.com
-ziraat-bankas.info
-ziraat-bankas.live
-ziraat-bankas.pro
 ziraatbank.abrdns.com
 ziraatbank.mobile-login.org
 ziraatbank.onrender.com
