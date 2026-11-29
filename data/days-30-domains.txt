@@ -18,7 +18,9 @@
 101-cebinde-alisveris-extra-tr.bilgicepte.online
 101-cep-alisveris-mobil-tr.indirim-cepte.blog
 101-extra-alisveris-indirim-mobil-online-tr.alisveris.me
+101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
+101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-tr.bilcep.online
 101-extra-bugune-ozel-mobil-indirimler-alisveris.genelsepet.online
@@ -35,6 +37,7 @@
 101-extra-mobil-sadece-bugune-ozel-online-mobil-sepet-tr.bizz7778.site
 101-extra-online-alisveris-sadece-bugun-indirim.cepselci.site
 101-extra-online-bugune-ozel-mobil-indirim-sepeti-tr.trend-burada-tr.online
+101-extra-online-mobil-alisveris-indirimi-tr.boy040563.site
 101-extra-online-ozel-alisveris-indirim-tr.alisveris.top
 101-extra-online-ozel-firsatlar-mobil-sepet-tr.bilgi-ver.online
 101-extra-ozel-sadece-bugune-ozel-sepette-indirim-tr.extradacep.online
@@ -46,6 +49,7 @@
 101-extra-sadece-bugune-ozel-alisveris-tr-mobil.hemenal.site
 101-extra-sadece-bugune-ozel-indirim-sepeti-cepte-tr.b70004.site
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
+101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-trend-alisveris-sepeti-tr.bilgimsepette.online
 101-extra-sadece-bugune-ozel-sepette-indirim-var-tr.shopmobilde.online
@@ -57,6 +61,9 @@
 101-kampaanya.duckdns.org
 101-kasimfirsatslar.org
 101-kasimfirsatslr2.org
+101-mobil-alisveris-online-tr.kasim-ozel.online
+101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me
+101-mobil-alisvers-online-ozel-tr.sponsorda.online
 101-mobil-bugune-ozel-alisveris-sepeti-indirim-mobilde-tr.sepetimde.online
 101-mobil-extra-bugune-ozel-indirim-alisveris-sepeti-tr.zz771718.site
 101-mobil-extra-sadece-bugune-ozel-alisveris-indirim-sepeti-cep.bilgi-ceptevar.site
@@ -1928,6 +1935,7 @@ fedserv.thenewsip.site
 feelsprizz.net
 feints.cfd
 feiyang.my
+fenvatru.cfd
 fep0bupuhag2-o0kk.workers.dev
 ferstaeat23.giize.com
 ff-system.jscxcl.com
@@ -2515,7 +2523,6 @@ i5r4z.com
 iac-ab.waitesguide.co
 ialscasoclxc.kocyapimarket.net
 iascmaklscmasc.ciceklerinizburada.online
-iayps.com
 ibrahimtatlisesplak.duckdns.org
 icagllmbt.space
 icbcgiris.com
