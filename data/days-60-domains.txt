@@ -243,7 +243,6 @@
 101-sadece-bugune-ozel-extra-mobil-indirim-sepeti-tr.onlinesiparis.online
 101-sadece-bugune-ozel-indirim-kampanyasi-sepette-extra-tr.cepte-bilgisel.online
 101-sadece-bugune-ozel-online-alisveris-tr.mobilde.lol
-101-sadece-bugune-ozel-online-indirim-alisveris-sepeti-tr.bilgishop.online
 101-sadece-online-ozel-sepete-ekle.online-mobil-cep-tr.com
 10100kampanya.duckdns.org
 1010140ileheemen.webredirect.org
@@ -277,7 +276,6 @@
 110firsatlari.duckdns.org
 1111111110.sbs
 11111111111100993.webredirect.org
-111111111111111332.webredirect.org
 111111111111uu11.xyz
 11112222244494.webredirect.org
 111hizligiris.duckdns.org
@@ -972,7 +970,6 @@ a1o1haftanlnfrstlari.duckdns.org
 a1o1halftaninflrsatlari.duckdns.org
 a1o1indirim.com.tr
 a1o1kasmkampanyalar.shop
-a1o1sarkuterifirsatlarinizburadaa.com
 a1o1z.top
 a4v690i84d0ak10tzweg.live
 a5m4k.com
@@ -1034,7 +1031,6 @@ admin.catcoinglobal.top
 admin.dfxsj.com
 admin.diyanetisleribakanligi.vercel.app
 admin.hbwney.com
-adobe-document-file-project-view.blogspot.com
 ads-claude-beta.com
 ads-edge.com
 ads-team-openai.com
@@ -1656,12 +1652,15 @@ avskiralikaraclar.com
 avskiralla.com
 avskurumsalotomotiv.com
 avsotokirala.net
+avsotokirala.online
+avsotokiralama.online
 avsotomobilkirala.com
 avsotomotivkirala.com
 avsotomotivturkiye.com
 avsotorentacar.com
 avsrentacarfilo.com
 avsrentacarfilo.net
+avsrentacars.online
 avsrentkurumsal.com
 avsskiirala.com
 avsturkiyefilo.com
@@ -4397,7 +4396,6 @@ heyhru.com
 hfgjjkrewjk.com
 hflx64mniw165hv3s1.com
 hfnvmfvkjmv38292.click
-hftanin101firsati.duckdns.org
 hftaninyldiz.shop
 hftaninyldzi.online
 hftbrdasmd.click
@@ -5432,7 +5430,6 @@ kamuborcbilgisi.org
 kamudavasorgu.net
 kamudavasorgu.org
 kamuhazine.com
-kamumali.org
 kamusorgulama.com
 kamve.cyou
 kapamyanalar1o1.duckdns.org
@@ -6761,7 +6758,6 @@ nomenfex.com
 nomenpro.com
 nopanel-246624.top
 nopanel-366213.top
-nopanel-37472.top
 nopanel-463125.top
 nopanel-466335.top
 nopanel-92562.top
@@ -6840,7 +6836,6 @@ obrgee.duckdns.org
 odeme-birim-10.sbs
 odeme-ilan-tr.online
 odeme-ilantr.online
-odeme-onay-1281.com
 odeme-onay-1292.com
 odeme-onay-1293.com
 odeme-onayli-tr.online
@@ -7122,7 +7117,6 @@ pazarama.islemkanali.com
 pazarama.kargohizi.com
 pazarama.kargoilesiparis.com
 pazarama.kargomhizlikapimda.com
-pazarama.odeme-onay-1281.com
 pazarama.odeme-onay-1282.com
 pazarama.odeme-onay-1283.com
 pazarama.odeme-onay-1284.com
@@ -7331,6 +7325,7 @@ pttavm.ile-siparisver.com.tr
 pttavm.ile-siparisver.org.tr
 pttavm.ileguvende.site
 pttavm.islem-siparisver.com
+pttavm.kargomhizlikapimda.com
 pttavm.mobil-odemesepeti777.com
 pttavm.odeme-onay-1282.com
 pttavm.odeme-onay-1286.com
@@ -8555,7 +8550,6 @@ tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
 tarim-kredi.com
 tarim-tr.info
-tarimbirlikmarket.com
 tarimkapinda.com
 tarimkoop.app
 tarimkoop.com
@@ -9635,7 +9629,6 @@ www-cepte-off-tvb.myonlineportal.ch
 www-cepte-off-tvby.myonlineportal.ch
 www-cepte-on-tb.my-homeip.de
 www-cepte-on-tb.myonlineportal.ch
-www-cepte-right-tb.myonlineportal.ch
 www-cepte-tb-result.myonlineportal.ch
 www-cepte-tool-tb.myonlineportal.ch
 www-cepte-tvb-notes.my-homeip.de

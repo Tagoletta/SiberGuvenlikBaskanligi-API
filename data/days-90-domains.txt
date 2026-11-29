@@ -1647,7 +1647,6 @@ aktuelfirsatgunu.duckdns.org
 aktuelfirsati.duckdns.org
 aktuelindirimgunleri.duckdns.org
 aktuelindrm-101.com
-aktuelindrmcebd.duckdns.org
 aktuelkmp-101.com
 aktuelsinirlisayiak.sbs
 aktuelsinirlisayiaks.cfd
@@ -2180,7 +2179,6 @@ asdsadwqedd.duckdns.org
 asedaslilosokuhu.lol
 aselcicekcilik.com
 aselsan-platform.shop
-aselsan-soft-com.pages.dev
 aselsan-tr.top
 aselsan.live
 aselsan.top
@@ -2381,7 +2379,9 @@ avskocrental.net
 avskurumsalkirala.com
 avskurumsalotomotiv.com
 avsotokirala.net
+avsotokirala.online
 avsotokiralama.net
+avsotokiralama.online
 avsotokockiralama.com
 avsotomobilkirala.com
 avsotomotivkirala.com
@@ -2389,6 +2389,7 @@ avsotomotivturkiye.com
 avsotorentacar.com
 avsrentacarfilo.com
 avsrentacarfilo.net
+avsrentacars.online
 avsrentkurumsal.com
 avssfilokiralama.com
 avsskiirala.com
@@ -3351,7 +3352,6 @@ cepte-t-e-b-com-tr.my-homeip.de
 cepte-teb-com-tr.my-homeip.de
 cepte-teb-com.my-homeip.de
 cepte-teb-den.my-homeip.de
-cepte-teb-emekliye.my-homeip.de
 cepte-teb-mobil-giris.interinterlink.com
 cepte-teb-mobile.my-homeip.de
 cepte-teb-mobilim.my-homeip.de
@@ -3426,8 +3426,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5011,7 +5011,6 @@ fdsfdsfsfsf.shop
 fdsjfksdjfsdf.com
 fdsjkjsdfsd.shop
 fdsmfndsfnsd.shop
-fdvcxdfgsd.sbs
 fearevolve.com
 fedserv.thenewsip.site
 feedback.feedx-ray.top
@@ -6119,7 +6118,6 @@ hastanebulo.win
 hastanelerinizbilgi.com
 hastanelersizinle.shop
 hastanerandevun.com
-hastnene.com
 hastnmkemell.lol
 hastnmkemnle.lol
 hastnneneler.com
@@ -6934,7 +6932,6 @@ idaridosyamerkezi.org
 idaridosyasorgu.org
 idaridosyasorgulama.org
 idaridosyatakip.com
-idarihukuk.org
 idarikamu.org
 idarimahkeme.org
 idarisorgulama.org
@@ -7684,7 +7681,6 @@ kaplumbaga-satinal.myshopify.com
 kaplumbagaci.com
 kapmasanisansandalyen.sbs
 kapmasanivesandalyeni.sbs
-kapotrtaotcar.duckdns.org
 kapriva.online
 kapsandalyenimasani.sbs
 karaca-defas.homes
@@ -7801,7 +7797,6 @@ kernelmonitor.cc
 kerosand.net
 keshen.top
 kessler-m88.workers.dev
-kfkgo.xyz
 kfkwrfdd.xyz
 kfqkfwq91241.duckdns.org
 kgm-gom.cfd
@@ -7810,15 +7805,8 @@ kgm-gov.onl
 kgm.bsygy.help
 kgm.fkdmv.top
 kgm.gkfpe.cc
-kgm.kfkgo.xyz
 kgm.ljsaa.cc
-kgm.mtnxjas.cc
-kgm.mtnyhc.xyz
-kgm.nwqly.top
 kgm.piyka.help
-kgm.tsbic.help
-kgm.tyame.top
-kgm.ubyul.help
 kgm.ueqgr.xyz
 kgm.ukyaj.cc
 kgm.xkvip.xyz
@@ -8374,7 +8362,6 @@ livingrouteing.xyz
 livoranx.com
 lizlwlanth.sharedmsform.com
 ljot1cem6jhzfu53yb9aj3h.app
-ljsaa.cc
 lkklaooapaaa.shop
 lkntansr.net
 llllllllllll111111.com
@@ -8387,7 +8374,6 @@ lnaktnaksnta.net
 lndirim-cepte-flrsatlar-sizinle.duckdns.org
 lndirimayieylultt.com
 lndirimieyluldehemen.com
-lndiriminboylesi-sende.com
 lndirimintakipcisiyiz.com
 lndirimler-enlylrerden.com
 lndirimtakipcilerindentt.com
@@ -8632,7 +8618,6 @@ maltaadalari.duckdns.org
 mamatarifleri.kedi-baklicisi.shop
 manage.evsahibibasvuru.com
 managedkafka.heyhru-server.cloud.goog
-manager-button.myonlineportal.ch
 manager-guzel-certificateid97597739.florenceconcerts.it
 manager-guzel-idcheck92400138tr.icrecostruzioni.it
 manager-idcheck2865922-turservices.meilleur-baton.com
@@ -8986,7 +8971,6 @@ mhrsrtrandevu.com
 mhrss-aps.online
 mhrssgovtr.lat
 mhrssgovtr.lol
-mhrssizden.duckdns.org
 mhrsxzcvzxc.com
 mhrxfrg.sbs
 mhsaaah.cfd
@@ -9276,8 +9260,6 @@ msws-updates.ddns.me
 msxf.info
 msxfweb.net
 mtagununderkneyll.giize.com
-mtnxjas.cc
-mtnyhc.xyz
 muayene.randsjvjad.store
 muayene.rndhvskjdkzsns.store
 muayene.taprnsdhvsdlsc.store
@@ -9818,7 +9800,6 @@ nvrsndebsvr.click
 nvviisssrandevularim.online
 nvvillerrnndevusu.net
 nweenwew234.cc
-nwqly.top
 nwylw.com
 nynolocig.online
 nysndigital.com
@@ -10600,6 +10581,7 @@ pttavm.ile-siparisver.com.tr
 pttavm.ile-siparisver.org.tr
 pttavm.ileguvende.site
 pttavm.islem-siparisver.com
+pttavm.kargomhizlikapimda.com
 pttavm.mobil-odemesepeti777.com
 pttavm.odeme-onay-1282.com
 pttavm.odeme-onay-1286.com
@@ -12454,7 +12436,6 @@ tarimmarketim.vercel.app
 tarkopmrk.webhop.net
 tarlamagirmek.com
 tarmdaonlmark.dnsdojo.com
-tarmenr34da.duckdns.org
 tarmikopmar.istmein.de
 tarmikopmarr.from-co.net
 tarmkoop-onlinemarket.blogdns.com
@@ -13056,7 +13037,6 @@ tryapikredimobile.vercel.app
 tryapikredimobilegiris.vercel.app
 tryhappycards.ru
 trzlraalislemmenu.duckdns.org
-tsbic.help
 tt.8s.lv
 tt89.xyz
 ttagnlerndyzbizz.giize.com
@@ -13194,7 +13174,6 @@ tvtrkmynexx.duckdns.org
 tvtrkogren.org
 tvtrkrndv.duckdns.org
 tvtrkrnvdmlrm.com
-tvtrkrvdal.org
 tvtrkslerdenrvd.duckdns.org
 tvturandevusu.cfd
 tvutrkdsnrskc.com
@@ -13208,7 +13187,6 @@ twitter-giris.netlify.app
 twitter-giris.vercel.app
 twitter.evsahibibasvuru.com
 twnic.top
-tyame.top
 tymub.com
 tyunvkfmc.com
 u.97rich.vip
@@ -13225,7 +13203,6 @@ ubakafrank8.workers.dev
 uberfilo.com
 ubudturkiye.ubud-spa.fr
 ubuntulivepatch.com
-ubyul.help
 ucarim-mesela.sbs
 ucocasi.site
 ucretsiz-umre-firsatlarimiz.sbs
@@ -14054,7 +14031,6 @@ wwwptt-gov-tr.express-online.website
 wwwptt-tr.tracking-online.website
 wwwtr.cfd
 wwwtrumore.com
-wwwturkeygovtr.polypartssidecar.eu
 wwww-ayricaliklar-kapisi-com.my-homeip.de
 wwwww0.sbs
 x14hidgz0ez.s3.ap-south-1.amazonaws.com
