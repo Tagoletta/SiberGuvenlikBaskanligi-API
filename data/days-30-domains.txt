@@ -52,6 +52,7 @@
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-trend-alisveris-sepeti-tr.bilgimsepette.online
+101-extra-sadece-bugune-ozel-online-cepte-tr.trendboxtr.online
 101-extra-sadece-bugune-ozel-sepette-indirim-var-tr.shopmobilde.online
 101-extra-sadece-online-bugune-ozel-alisveris-sepeti-tr.bizimsepet-tr.site
 101-extra-sadece-online-ozel-alisveris-indirim-bilgi-tr.cebindeki.online
@@ -1786,7 +1787,6 @@ facebook-login-id-illinois.ph
 facebook-login-im-zulu.ph
 facebook-login-in-osaka.com.ph
 facebook-login-in-ve.com.ph
-facebook-login-indonesa-intl.com.ph
 facebook-login-intl-instant.com.ph
 facebook-login-jakarta-sa.net.ph
 facebook-login-madrid-uk.ph
@@ -3477,7 +3477,6 @@ okpay.saveai.vip
 okuneva.sbs
 olivinemeerkat.autos
 olycywumuhu.online
-onay-mobilden111.com
 onay-sizlerin.biz.tr
 onay-sizlerin.com
 onay-sizlerin.net
@@ -4081,7 +4080,6 @@ seibuilders.xyz
 seicareers.site
 seihires.xyz
 seitalents.xyz
-sekerbankfinance.com
 sekeryatirimportfoy.com
 sekolonozus3-erij.workers.dev
 selectumresortshotels.net
@@ -4341,10 +4339,7 @@ superstorywave.top
 supfilo.com
 surfingforprofit.com
 surgebuilders.ink
-svdksvldksnkz.xyz
 svdlryrklrdenbrdsa.duckdns.org
-svglmymnlymbnsd.shop
-svglmymnlymbnsd.xyz
 svvvdddkkkllddsaa.duckdns.org
 swathely.space
 swiftexecutor.online
