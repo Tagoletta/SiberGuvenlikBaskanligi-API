@@ -5874,7 +5874,6 @@ guvenle-ode.sbs
 guvenli-alisveris-hizmet.online
 guvenli-alisveris-tr.online
 guvenli-basvuru.online
-guvenli-odeme.com
 guvenlial.online
 guvenlialisveris-odeme.info
 guvenlialisveris-odeme.online
@@ -8908,7 +8907,6 @@ mhrdnve.cfd
 mhremhmsdfksdfkasfa.duckdns.org
 mhrfivems.lol
 mhrhssrs.duckdns.org
-mhrlsmlrsm.com
 mhrndvuczmmh.cfd
 mhrndvuilebsladi.cfd
 mhrndvumhsglk.cfd
@@ -9091,7 +9089,6 @@ microsoft-update-catalog.servehttp.com
 microsoft-updates-check-windows.serveftp.com
 microsoft-updates-windows.servehttp.com
 microsoft-ws-updates.serveftp.com
-microsoft365-secure.login6.com
 microsoft365sub.digital
 microsoft365support.org
 microsoftforms.securemailencryptit.com
@@ -9896,7 +9893,6 @@ onay-sizlerin.com
 onay-sizlerin.net
 onay-sizlerin.org.tr
 onay-sizlerin.tr
-onayda-sepet-7180.com
 onayda-sepet-7181.com
 onayda-sepet-7182.com
 onayda-sepet-7183.com
@@ -10264,7 +10260,6 @@ pazarama.elektronik-urunler-sepetimiz.com
 pazarama.esimbooking.com
 pazarama.eylulfirsatlari.com
 pazarama.firsatli-siparis.com
-pazarama.guvenli-odeme.com
 pazarama.guvenlianindaodeme.com
 pazarama.guvenlipazar.com
 pazarama.guvenliservisler.com
@@ -10278,7 +10273,6 @@ pazarama.ikinciel-ilan.com
 pazarama.ikinciel-sat.com
 pazarama.ikinciel-sepet.com
 pazarama.ilan-ikinciel.com
-pazarama.ilan-sepetlerimiz-alisveris.com
 pazarama.ile-e-islemlerde.com.tr
 pazarama.ile-islemlerdeyim.com.tr
 pazarama.ile-sepet.com.tr
@@ -10303,7 +10297,6 @@ pazarama.odeme-onay-1289.com
 pazarama.odeme-onay-1290.com
 pazarama.odeme-onay-1293.com
 pazarama.odemeguvende.com
-pazarama.onayda-sepet-7180.com
 pazarama.onayda-sepet-7181.com
 pazarama.onayda-sepet-7183.com
 pazarama.onayda-sepet-7185.com
@@ -10323,7 +10316,6 @@ pazarama.siparis-kapinda.com
 pazarama.siparishizi.com
 pazarama.siparisimhizli.com
 pazarama.siparisislemleri.com
-pazarama.siparislerkapida.com
 pazarama.siparislerkapimda.com
 pazarama.sizin-sepetleriniz.com.tr
 pazarama.urundetayi.com
@@ -11766,7 +11758,6 @@ siparisislemlerim.com
 siparislerim-onayli-127438.com
 siparislerim-onayli-127447.com
 siparislerimonline.com
-siparislerkapida.com
 siparisonayla.online
 siparisteslimati.com
 siparscomtryuadepo6481.duckdns.org
@@ -12304,7 +12295,6 @@ surveys.evsahibibasvuru.com
 susi.bonto.run
 sutgeldsendegelartkherksburdabas34.click
 suwaccqi.com
-suwens.shop
 svdkbrdanskllerden.duckdns.org
 svdksvldksnkz.xyz
 svdlryrklrdenbrdsa.duckdns.org
@@ -12931,6 +12921,7 @@ tr-webislemler-tr-getislemler.online
 tr-webislemlerim-getalisveris.online
 tr-webislemlerin-getalisveris.online
 tr-webislemlerin-tr-get-alisveris.online
+tr.cepteteb-online.com
 tr01.consequuntur-fugit-sequi.top
 tr1.possimus-deserunt-at.top
 tracearamex.ink
