@@ -4302,8 +4302,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -15689,7 +15689,6 @@ saveai.douwen.me
 saveai.one
 saveai.vip
 sayatatata.click
-saydimsenikalbime.duckdns.org
 sayinlaroil-tr.com
 sayinlaroil.com
 sazan.city
@@ -16961,7 +16960,6 @@ sybase.top
 syjyjyhof.world
 sylvarion.vip
 sylvexo.com
-syn.domainclx.biz
 synatra-nexus.com
 sync-account-invite.com
 sync-account.com
@@ -19554,6 +19552,7 @@ yolcuarackiralama.com.tr
 yolcufilom.com
 yolculuk.obilet-mobil.uk
 yolculuk.obilet-tr.uk
+yolcum360.com
 yolcuotokirala.com.tr
 yolfilokirala.com.tr
 yolgecisbakiyuklme.web.app

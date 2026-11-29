@@ -5932,7 +5932,6 @@ haberler12531.sbs
 haberler125323.sbs
 haberler125421.sbs
 haberler125423.sbs
-haberler1256236.shop
 haberler12564.sbs
 haberler12628.sbs
 haberler12644.sbs
@@ -10622,7 +10621,6 @@ qnb-emekli-promosyon.my-homeip.com
 qnb-kampanya-lp.vercel.app
 qnb-kampanya-standardi.vercel.app
 qnbfinansbank-cekilis.com.ph
-qnbfinansbank-internetsube-com-tr.ph
 qnbfinansbank-subeweb.vg
 qnbfinansbankonline.com
 qnbfinmansbank.vg
@@ -11766,7 +11764,6 @@ smartviewdevices.com
 smdialrndvual.cfd
 smdihgsykleme.cfd
 smdiodehgshdiode.cfd
-smdizmnimihgs.cfd
 smdsndehmnbsvr.click
 snake.it.com
 snbrdanalcnbselyer.lat
@@ -14212,6 +14209,7 @@ yoksis.yok-edu-tr.cc.cd
 yoksis.yok.gov.tr.deuedu.ccwu.cc
 yolarabakiralama.com
 yolcufilom.com
+yolcum360.com
 yolink.cloud
 yoluyok.duckdns.org
 yomeneskters.duckdns.org
