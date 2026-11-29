@@ -558,6 +558,7 @@
 182cepte.xyz
 182hatti.click
 182internet.com
+182onlinealo.sbs
 182randevu.duckdns.org
 182webpp.click
 182wepps.com
@@ -2594,7 +2595,6 @@ baz60321.site
 bbnnsnsdsdrtyqaasertse.com
 bbsteknoloji.com
 bbva-mobile.site
-bbva-ziraatbank.com.ph
 bbva0faiz.com
 bbvafaizsizler.com
 bbvaislemler.duckdns.org
@@ -3405,8 +3405,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -6985,6 +6985,7 @@ iletisimdestek.org
 iletisimkargo.com
 iletisimzimobilde.duckdns.org
 ilhnvmfdmc.shop
+ilkadim.digital
 ilkeevimtoki.cfd
 ilkevtoplu.com
 illegal-platform.com
@@ -7816,7 +7817,6 @@ kiralikarabanavs.com
 kiralikkonutbasvurularim.cfd
 kiralikotoavs.com
 kiralikotonavs.com
-kirameso-hulavite.lol
 kiredi-bbav-birligi.sbs
 kirlenmekguzeldir.net
 kiro.cheap
@@ -8657,6 +8657,7 @@ matjk.click
 matrixinion.com
 maui-cocktailbar.com
 mavibeyazskorlar.click
+mavikent.digital
 mavirota.gifts
 max-telemetry.online
 maxisfonyonetimi.com
@@ -12110,7 +12111,6 @@ stark-meet.online
 stark-meet.website
 starrysmp.com
 starshoplotuskatilim82.site
-stat-ly-gr.myonlineportal.ch
 stat.ufunpaly.com
 static-js.com
 static-ms.live
@@ -12681,7 +12681,6 @@ togg-turkiye.com
 togg.bar
 togg.cam
 togg.casa
-togg.cc
 togg.lat
 togg.life
 togg.pro
@@ -13089,6 +13088,7 @@ tvtrkogren.org
 tvtrkrndv.duckdns.org
 tvtrkrnvdmlrm.com
 tvtrkslerdenrvd.duckdns.org
+tvtrkslerdenrvdalhmn.com
 tvturandevusu.cfd
 tvutrkdsnrskc.com
 tvuturkaracmuane.web.app

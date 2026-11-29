@@ -373,6 +373,7 @@
 182al.xyz
 182cepte.xyz
 182internet.com
+182onlinealo.sbs
 182x182.xyz
 185125125.click
 185256852858596.duckdns.org
@@ -4955,6 +4956,7 @@ iletisimdestek.org
 iletisimkargo.com
 iletisimzimobilde.duckdns.org
 ilhnvmfdmc.shop
+ilkadim.digital
 ilkeevimtoki.cfd
 ilkevtoplu.com
 ilovecutecatics.com
@@ -6160,6 +6162,7 @@ matchsphere.icu
 matrixinion.com
 maui-cocktailbar.com
 mavibeyazskorlar.click
+mavikent.digital
 mavirota.gifts
 max-telemetry.online
 maxisfonyonetimi.com
@@ -9068,6 +9071,7 @@ tvmfjndj.shop
 tvtrkkkrdnvvvuu.duckdns.org
 tvtrkogren.org
 tvtrkslerdenrvd.duckdns.org
+tvtrkslerdenrvdalhmn.com
 tvturandevusu.cfd
 tvvtrrk.org
 tvvtrzzrrrserndvs.space
@@ -9271,7 +9275,6 @@ venum-tr.com.tr
 venumsturkey.com
 venumturkiye.com
 verceldomain.com
-vercelserver.com
 vercianto.com.tr
 vergidairesi.org
 veriearth.space
@@ -9412,7 +9415,6 @@ web-haberler-sayaclar.sbs
 web-online-alisveris.sbs
 web-online-kampanya.sbs
 web-online-siparis.sbs
-web-siparis-online.sbs
 web-tr-islemler-get-alisveris.online
 web-tr-islemler-getalisveris.online
 web-tr-islemlerim-getalisveris.online
