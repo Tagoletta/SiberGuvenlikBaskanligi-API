@@ -2439,7 +2439,6 @@ ile-sepet-islemleri.com.tr
 ile-sepet-islemleri.info.tr
 ile-sepet-islemleri.net
 ile-sepet-islemleri.net.tr
-ile-siparisver.com.tr
 ile-siparisver.net.tr
 ileguvende.site
 ileribakismerkezi.com
@@ -3726,7 +3725,6 @@ pttavm.ilan-detay107.com
 pttavm.ile-sepet-islemleri.net.tr
 pttavm.ile-sepete-islemler.info.tr
 pttavm.ile-sepete-islemler.org.tr
-pttavm.ile-siparisver.com.tr
 pttavm.ile-siparisver.org.tr
 pttavm.ileguvende.site
 pttavm.kargomhizlikapimda.com
