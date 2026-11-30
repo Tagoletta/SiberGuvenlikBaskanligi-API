@@ -4306,8 +4306,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -5011,7 +5011,6 @@ dijital-aldinaldin-siparisver.sbs
 dijital-indirimler.sbs
 dijital-internetkampanya.duckdns.org
 dijital-islemler.sbs
-dijital-islemleriniz.sbs
 dijital-kampanyaindirimler.sbs
 dijital-kampanyalarindirim.sbs
 dijital-kapinda.sbs
@@ -8132,7 +8131,6 @@ hediyen-burada.online
 hediyenburada.online
 heemenisn-sonuc.net
 hefeelfeguystr.duckdns.org
-hefelfeguystr.duckdns.org
 hegeseodemesi.vercel.app
 hegwgsaagl.giize.com
 heilongyk.top
@@ -19283,7 +19281,6 @@ xoilacxe.co
 xrcarrefrsfirsatlari.click
 xrcarrefrsfirsatlari.lat
 xrcarrefrsfirsatlari.xyz
-xrd.domainclx.biz
 xs-domain45.cfd
 xsadcasyiwaiwai.top
 xshaon123.sbs
