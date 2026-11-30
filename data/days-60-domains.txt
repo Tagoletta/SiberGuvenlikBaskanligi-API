@@ -137,7 +137,6 @@
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-shops.shops-trendtr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
-101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-tr.eticaret-mobil.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti.sepetteindirim.online
 101-extra-sadece-bugune-ozel-mobil-indirim-vakti-tr.bilgisel-cepte.online
@@ -918,7 +917,6 @@ a101market.netlify.app
 a101marketing.duckdns.org
 a101onlines.com
 a101perekende.duckdns.org
-a101reklam.com
 a101stanleyfirsatlaraktifekimayinda.duckdns.org
 a1nsmdnsdkn.click
 a1o1alsvrs.duckdns.org
@@ -5562,7 +5560,6 @@ kmpysrnfrstlar1238.online
 kmsorgulamahizmetleri.com
 kmsorgulamahizmetlerii.web.app
 kmsorgulamahizmetlerim.com
-kmsorgulamaiislemleri1.web.app
 kmsorgulamammaiaiz.web.app
 kmsorgulamammizz34.web.app
 kmsorgulamaonlinee.web.app
@@ -9471,7 +9468,6 @@ www-browsertb-ayrica.myonlineportal.ch
 www-browserweb-tbcpt-start.myonlineportal.ch
 www-budgettb-ayrica-cepte.myonlineportal.ch
 www-cebte-taraf-tb.myonlineportal.ch
-www-cep-on-btb.myonlineportal.ch
 www-cep-on-tb.myonlineportal.ch
 www-cepl-tvb-dolu.myonlineportal.ch
 www-cept-b-on.myonlineportal.ch
