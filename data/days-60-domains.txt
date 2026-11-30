@@ -28,6 +28,7 @@
 1002000302003040.webredirect.org
 10020003020077.webredirect.org
 100sc1xc2s1d.duckdns.org
+101-29kasimdaonir.org
 101-alisveris-extra-cebinde-tr.sepetindevar.online
 101-bugune-ozel-mobil-alisveris-extra-indirimleri-tr.shopmax-tr.online
 101-cebinde-alisveris-extra-tr.bilgicepte.online
@@ -765,6 +766,7 @@
 7171717171.duckdns.org
 717182728.duckdns.org
 719271927382.click
+73001652845.cloud
 7456565892854851453.duckdns.org
 74589snfrprmsyn.info
 746846513.sbs
@@ -2300,6 +2302,7 @@ cepoffices.com
 ceps-tr.lol
 cepsatis-tr.online
 cepsel-viptr.online
+cepsvar.online
 ceptb.my-homeip.de
 cepte-bilgisel.online
 cepte-eylul.com.tr
@@ -3585,6 +3588,7 @@ flareru.live
 flashbasvurugiris11653343.sbs
 flashbasvurugiris12352343.sbs
 flashbasvurugiris451203.sbs
+flashbasvurugiris543453.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
 flashbasvurularincepte1546322.sbs
@@ -5067,6 +5071,7 @@ inpersonevents.lvborses.com
 insightjs.com
 insightjs.org
 insights.herbital.online
+instagram-clone-kappa-peach.vercel.app
 instagram-clone-sigma-seven.vercel.app
 instagram-e-mail-confirm-info-desk.ph
 instagram-facebook-update-login.ph
@@ -7282,6 +7287,7 @@ prsmynnkmpya12391.info
 prsmynnkmpya12391.pro
 psk1zim.abrdns.com
 psrtekances.giize.com
+ptt-avm-alisveris-islemleri.info
 ptt-avm-sepet-alisveris.com
 ptt-avm.alisveris-sepet-guvende-15.sbs
 ptt-avm.alisverisinsepet-19.sbs
@@ -9773,6 +9779,7 @@ xll8sdhqewwhse.eth64.de
 xn--asfo322km-xpb.shop
 xn--bsvrurmalyeonlineekap-sgdm.site
 xn--dhsssrascrod-d5b.shop
+xn--hsvlbjkedvshjoklejisasvlnkdlo-tqfl.xyz
 xn--inatboxapksonsrm-wzbb.com.tr
 xn--inatboxykle-0hb.com.tr
 xn--kmsorguznf-6uba.com
