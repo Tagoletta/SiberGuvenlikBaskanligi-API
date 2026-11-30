@@ -1888,7 +1888,6 @@ aiask0912.com
 aicmlxlcmmlclxmc.kocyapimarket.net
 aidat-iades-web-grs-e-devlet-gov-tr.com.ph
 aidatcepdestekmobilkapisi-gov-tr.com.ph
-aidatiademerkezi.my-homeip.de
 aidatiadeonline.my-homeip.de
 aidatmerkezislem.my-homeip.de
 aidatsorgulama0081.org
@@ -4309,8 +4308,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -7654,8 +7653,6 @@ guvenfiloavs.net
 guvenilir-checker.online
 guvenilir-site.info
 guvenilirhizmetler.com
-guvenilirsorgupaneli.fun
-guvenilirsorgupaneli.xyz
 guvenle-ode.sbs
 guvenli-alisveris-hizmet.online
 guvenli-alisveris-tr.online
