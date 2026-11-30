@@ -835,7 +835,6 @@
 312221222145558999893.duckdns.org
 312221222145558999898.duckdns.org
 312221222145558999899.duckdns.org
-312222545548789988994.duckdns.org
 312222545548789988995.duckdns.org
 312222545548789988996.duckdns.org
 312222545548789988997.duckdns.org
@@ -13476,7 +13475,6 @@ onlineislevtuv.com
 onlinekampanyasi.duckdns.org
 onlinekoopmarket.app
 onlinemagazafisleri.com
-onlinemarketafisi.com
 onlinemarketlerinavantajia101de.duckdns.org
 onlinemetareklamlar.cfd
 onlineodememaliye.com
@@ -19716,7 +19714,6 @@ zeno-place.ink
 zenolaro.com
 zenshield.space
 zenvo.lol
-zerdesa-turyederte.lol
 zerdesede-yuhgurete.lol
 zeredere-uluhugu.lol
 zerendtm.com
