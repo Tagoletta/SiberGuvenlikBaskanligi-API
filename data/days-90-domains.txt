@@ -1719,7 +1719,6 @@ alisverisepetin-13.sbs
 alisverisepetislem-15.sbs
 alisverisfirsati.com
 alisverisfirsatlari.com
-alisverishizmetin-10.sbs
 alisverishizmetin-20.sbs
 alisverishizmetin-25.sbs
 alisverishizmetin-30.sbs
@@ -3411,8 +3410,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4219,7 +4218,6 @@ ecrincicek.com
 ed-vhlkrnd.cfd
 edavaavukat.com
 edavabilgi.org
-edavacbs.org
 edavadosyalarim.org
 edavadosyam.org
 edavahukuk.com
@@ -4228,7 +4226,6 @@ edavakontrol.com
 edavakurum.com
 edavamasak.com
 edetaysorgu.com
-edevlet-ai.com
 edevlet.buzz
 edevlet.netlify.app
 edevlet.tcvatandas.org
@@ -4244,7 +4241,6 @@ editor.evsahibibasvuru.com
 edocusign.cepoffices.com
 edogrulama.online
 edosyabdk.com
-edosyacbs.org
 edosyaceza.com
 edosyadava.com
 edosyainfaz.org
@@ -4463,7 +4459,6 @@ emaliyebildirim.org
 emaliyebilgi.com
 emaliyebtk.com
 emaliyecbs.com
-emaliyecbs.org
 emaliyedava.com
 emaliyedosya.com
 emaliyegovtr.com
@@ -4619,7 +4614,6 @@ etckdava.org
 etckinfaz.org
 etckuyap.org
 etebligatasliye.com
-etebligatbildirim.org
 etebligatceza.com
 etebligatdava.com
 etebligatdosya.com
@@ -6352,7 +6346,6 @@ hisbuket.duckdns.org
 hizdiziler.fils.ler.sizler.bizler.ywapilsewekasd.click
 hizl-gecisekt-yklebakieac.web.app
 hizl-gecisleriniz-kolay.web.app
-hizladirsiparislerinden27agus.cloud
 hizlcayklemesgla-hgc.netlify.app
 hizlcayklemesgla-hge.netlify.app
 hizlcayklemesgla-hgf.netlify.app
@@ -7075,9 +7068,7 @@ inetcities.net
 infazcbs.org
 infazceza.com
 infazdava.com
-infazdava.org
 infazdavam.org
-infazevrak.org
 infazhukuk.org
 infaztakip.com
 infaztakip.org
@@ -8153,7 +8144,6 @@ kunumalima.duckdns.org
 kuripestay.net
 kurtoclar.com
 kurumadalet.net
-kurumhukuk.org
 kurumkamu.org
 kurummahkeme.org
 kurumportal.org
@@ -10470,10 +10460,7 @@ ptt-avm.alisverisinsepet-19.sbs
 ptt-avm.islemlerinmobil-13.sbs
 ptt-avm.servisinguvenli-15.sbs.com
 ptt-gov-tr.account-ac.online
-ptt-gov-tr.ru
-ptt-gov.life
 ptt-govv.cc
-ptt-govz.life
 ptt-kargotakip.space
 ptt-postgov.sbs
 ptt-trgov.eu.cc
@@ -11982,7 +11969,6 @@ sorgupanelimm.click
 sorgupanelimvarbe.click
 sorgupanelinegirmeyenpic.click
 sorgupanelinizyoksagel.click
-sorgutc.org
 sorkancusna.mywire.org
 sorunsuzsiparis.online
 soscu.online
@@ -14089,7 +14075,6 @@ yapuikredisubesigiris.com.ph
 yapuresi-lodanome.lol
 yaralarapatchgibizehirliduman.lol
 yardimetmeyiseviyoruz.com
-yardimevim.net
 yardimevim.org
 yardimlardandirizbiz.online
 yardimyanimda.com
