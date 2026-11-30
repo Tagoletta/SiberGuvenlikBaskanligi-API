@@ -1776,7 +1776,6 @@ facebook-login-facebook-win-reward-fast.ph
 facebook-login-help-jakarta.com.ph
 facebook-login-id-illinois.ph
 facebook-login-im-zulu.ph
-facebook-login-in-osaka.com.ph
 facebook-login-intl-instant.com.ph
 facebook-login-it-hk.com.ph
 facebook-login-jakarta-sa.net.ph
@@ -3196,11 +3195,9 @@ mhrsgovvtrr.online
 mhrsmskd.cfd
 mhrsmsmsmsmsmsms.xyz
 mhrsprodevu.lol
-mhrsrandevual.com
 mhrsrandevualonline.com
 mhrsrandevualtr.sbs
 mhrsrandevuburada.com
-mhrsrandevulari.com
 mhrsrandevum-enabiz.online
 mhrsrandevuolustur.lol
 mhrsrandevuonline.vip
