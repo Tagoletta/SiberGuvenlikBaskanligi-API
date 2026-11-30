@@ -10964,7 +10964,6 @@ leanna.ydns.eu
 learnedcomics.com
 lebraku-lyt-g.myonlineportal.ch
 ledadwasdaa.duckdns.org
-ledferesaxxaw.duckdns.org
 legal-amd.com
 legal-creditkarma.com
 legal-dropbox.com
@@ -17644,7 +17643,6 @@ toonie-bot.com
 top-sec.oss-cn-beijing.aliyuncs.com
 toplu-konut.com
 toplubloklar.vercelserver.com
-toplukonut-toki.gravitycl.app
 toplukonut.gravitycl.app
 toplukonut0054975248.vercel.app
 toplukonut12.verceljs.com
