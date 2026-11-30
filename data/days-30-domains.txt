@@ -1733,7 +1733,6 @@ esube.cepteteb-online.com
 esubereferansinfo.com
 etabportaltkga.sbs
 etkinlikci.online
-etkinlikmerkezi.online
 etkinlikrehber.online
 etkinliksaati.online
 etkinliksponsoru.online
@@ -1750,7 +1749,6 @@ evdeherkesbunuistiyor.sbs
 eventrsvp-217-60-102-48.sslip.io
 eventrsvp.app
 evernixas.com
-evim-basvurular.com
 evlerbasvurularbenim.com
 evlerimbasvurubenim.com
 evolutionapi.click
@@ -2682,7 +2680,6 @@ jointuring.xyz
 joinwebflow.xyz
 jokerfilokiralama.com
 jopabel.live
-jotulyri.site
 joysnest.gifts
 jp.bit728.eu.cc
 jrzcz.xyz
@@ -2823,7 +2820,6 @@ km.8r03l.com
 kmcdetay-10992bc8ddf2.herokuapp.com
 kmdesorgu.web.app
 kmkolay.xyz
-kmnpyaabasvurprmsynn92342.info
 kmnpyfrstlarrbsvr139154.online
 kmogren.xyz
 kmpnyaabsvrr9321.info
@@ -3348,7 +3344,6 @@ nadirva.space
 nakilotokiralama.com
 namedivo.com
 nameleza.com
-namiflo.com
 namixio.com
 namixpo.com
 naralix.com
@@ -4611,10 +4606,7 @@ trendyooll.shop
 trhisseborsalari.com
 trip3.top
 trmali.net
-trmaliceza.net
 trmalimasak.org
-trmalisorgu.net
-trmaliyeceza.net
 trmaliyesorgu.net
 trmobilyapigirisonlinetr.vercel.app
 trmskelr.store

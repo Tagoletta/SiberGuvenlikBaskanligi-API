@@ -835,7 +835,6 @@
 312221222145558999893.duckdns.org
 312221222145558999898.duckdns.org
 312221222145558999899.duckdns.org
-312222545548789988993.duckdns.org
 312222545548789988994.duckdns.org
 312222545548789988995.duckdns.org
 312222545548789988996.duckdns.org
@@ -1488,7 +1487,6 @@ a-101-extra-sadece-online-bugune-ozel-indirimler-tr.store-sepette-tr.online
 a-101-extra-sadece-online-bugune-ozel-mobil-siparis-ver-tr.online-bireysel-mobil-tr.sbs
 a-101-extra-sadece-online-indirim-tr.online-shop-bireysel-tr.homes
 a-101-extra-sadece-online-indirimler-sepet.shop-ozel.online
-a-101-extra-sadece-online-mobilde-firsatlar.mobil-web.online
 a-101-extra-sadece-online-ozel-mobil-indirim-tr.online-bireysel-mobil-tr.sbs
 a-101-extra-sadece-online-ozel-siparis-tr.bireysel-mobil-shop.sbs
 a-101-extra-sponsor-bugune-ozel-tr.online-sepet-sponsor-tr.lol
@@ -2006,7 +2004,6 @@ al0rvdal182.org
 al1-82-rvdn.com
 alacatibeachsresort.com
 aladlladin-lambasi.click
-alarm-taslagi.garden
 alashsec.hopto.me
 albairaqllc.com
 albairaqllc.net
@@ -4306,8 +4303,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -14305,7 +14302,6 @@ portfoyyf.com
 porttalimhemen.lol
 porty-lyb.myonlineportal.ch
 porugo.com
-positive-amber-bpwtfu3p.edgeone.dev
 postaneguvenlialisveris.online
 poteknolojis.com
 potirentcar.org
@@ -14756,7 +14752,6 @@ rafa13kcadjkcjkads123x123x12x.sbs
 rafa14caksdcaskckj1k31k23x123x123x12.cfd
 rafa14dcsjkadjkskjx123x12312.cfd
 rafa15acdsjkjcakxk12k3x123123c12.cfd
-rafa2lcdsajcjksakjx123x12.cfd
 rafa3cajkcdaskx1x3213x.cfd
 rafa4dkjacjkdcakdx23.cfd
 rafa6cadkjasjkdax13x1x312.cfd
@@ -16252,7 +16247,6 @@ sitmarx.site
 sizbenimnerdengeldigimi.gleeze.com
 sizdegelinbizimlepastayiyiyin.blogspot.com
 sizdenbize.abrdns.com
-size-ozel.ink
 sizehas.abrdns.com
 sizeozel-basvuru.abrdns.com
 sizeozel-ekran.abrdns.com
