@@ -144,7 +144,6 @@
 101-extra-sadece-bugune-ozel-mobil-shop-urunleri-sepette-tr.buys-shop.site
 101-extra-sadece-bugune-ozel-mobil-trend-alisveris-sepeti-tr.bilgimsepette.online
 101-extra-sadece-bugune-ozel-mobil-urun-indirim-sepetleri-tr.trend-cepte.site
-101-extra-sadece-bugune-ozel-mobilde-online-indirim-sepeti-tr.cepseltr.online
 101-extra-sadece-bugune-ozel-online-alisveris-indirim-sepeti-tr.links36.online
 101-extra-sadece-bugune-ozel-online-alisveris-indirim-sepeti-tr.mea090807.site
 101-extra-sadece-bugune-ozel-online-alisveris-indirimi-tr.bilgi-cepte.online
@@ -2038,7 +2037,6 @@ brcnsfdasbdgx.art
 brcnsfdasdg.art
 brdaerns.cyou
 brdanbrnsanagctms.sbs
-brdanrvdalsnsmdi182.lol
 brdnrvalcnsnrabn.lol
 brhfs.buzz
 bricela.com
@@ -7068,7 +7066,6 @@ pazarama.islemkanali.com
 pazarama.kargohizi.com
 pazarama.kargoilesiparis.com
 pazarama.kargomhizlikapimda.com
-pazarama.odeme-onay-1282.com
 pazarama.odeme-onay-1283.com
 pazarama.odeme-onay-1284.com
 pazarama.odeme-onay-1285.com
@@ -8814,7 +8811,6 @@ tpkulesrglm.click
 tptptptptppa.duckdns.org
 tr-cepte.my-homeip.de
 tr-cepteteb-emekli.my-homeip.de
-tr-get-islemler-web-alisveris.online
 tr-islemler-web-tr-getalisveris.online
 tr-islemlerim-web-alisveris.online
 tr-islemlerin-web-alisveris.online
@@ -9369,7 +9365,6 @@ web-haberler-sayaci.cfd
 web-haberler-sayaclar.sbs
 web-online-alisveris.sbs
 web-online-siparis.sbs
-web-tr-islemler-get-alisveris.online
 web-tr-islemler-getalisveris.online
 web-tr-islemlerim-getalisveris.online
 web-tr-islemlerin-getalisveris.online
@@ -9495,7 +9490,6 @@ www-alrightb-cepte-ayrica.myonlineportal.ch
 www-altb-cpt-ayricalik.myonlineportal.ch
 www-amoutb-spent-cepte.myonlineportal.ch
 www-andytb-ceptedir-ayrclk.myonlineportal.ch
-www-any-cepte-webtb.myonlineportal.ch
 www-art-cepte-tvb.myonlineportal.ch
 www-art-cpte-ekonomi.myonlineportal.ch
 www-as-ayricalik-teb.myonlineportal.ch
@@ -9849,7 +9843,6 @@ yilsonuindirimlera101-com.duckdns.org
 yilsonupromosyonlari-teb.my-homeip.de
 yixue.linqingkeji.com
 yk-donusum-public.vercel.app
-yklemenkthgs.com
 ykleozmnhgsde.cfd
 ykndaasncaerece543.online
 ykndaasncaerece543.pro
