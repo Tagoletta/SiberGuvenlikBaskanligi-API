@@ -4269,8 +4269,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -7038,7 +7038,6 @@ gecisleretiketbakieykl.web.app
 gecisnoktasiyuklme.web.app
 gecisrehberogrenhsg.web.app
 geciss-bakymizzs.art
-gecisyuklemebayisi.web.app
 gecisyuklemniziyapin.art
 gecisyuklmesihizli.web.app
 gecmezdemehepsigecer.com
