@@ -3365,8 +3365,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -3868,7 +3868,6 @@ dijitalbasvuru-kredi.sbs
 dijitalbasvuru-simdikampanya.duckdns.org
 dijitalbuguneozel-kampanyasi.sbs
 dijitalfast-hizal.duckdns.org
-dijitalfast-hizlikampanya.duckdns.org
 dijitalgeliridarebaskanligi.com
 dijitalhizligiris-ziraatbireyselmobil.sbs
 dijitalislemenuzlraalgirs.duckdns.org
@@ -5084,7 +5083,6 @@ flemrktmhm.click
 flncbxmnss.shop
 flnd-my-iphone.lat
 flrsatkasimlarl.com
-flrsatlarkapinakadargeldi-sendeal.com
 flrsatlarkaplda.com
 flrsatsokhepberaber.lol
 fluxlent.online
