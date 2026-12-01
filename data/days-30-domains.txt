@@ -1268,7 +1268,6 @@ cep.my-homeip.de
 cepfirsati.cyou
 cepkanyon.com
 cepmobil-com.my-homeip.de
-cepmobili-teb.my-homeip.de
 ceps-tr.lol
 cepsvar.online
 ceptb.my-homeip.de
@@ -1729,7 +1728,6 @@ euyapkurum.com
 euyaptr.com
 euzlasmahukuk.com
 euzlasmatr.com
-ev-basvuru-toplu.com
 evdeherkesbunuistiyor.sbs
 eventrsvp-217-60-102-48.sslip.io
 eventrsvp.app
