@@ -4290,8 +4290,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -8020,7 +8020,6 @@ havale-gonderici.com
 havale-gonderim.com
 havale-ode.com
 havale-odemem.com
-havalem-fast.com
 havasfilo.com
 havaxistis.online
 havenistanbul.net
