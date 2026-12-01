@@ -3369,8 +3369,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5602,7 +5602,6 @@ goldencarfilo.com
 goldienove.com
 goldpartyminetgy1694.duckdns.org
 gomesnetrelers.duckdns.org
-gomestlerkst.duckdns.org
 gonewiththetide.surf
 gonlinedigitalmislemenutr.work.gd
 googelmeet.online
