@@ -7740,7 +7740,6 @@ sahibinden.secure-ilan.com
 sahibinden.secured-ilan.com
 sahibinden.sepetim-onayli-147426.com
 sahibinden.sepetimdeonline.shop
-sahibinden.sepetinizde.com.tr
 sahibinden.servisepetin-30.sbs
 sahibinden.servisinguvenli-58.sbs
 sahibinden.servislermobil-12.sbs
@@ -7883,7 +7882,6 @@ sepetimonaycom.surf
 sepetimonline724.duckdns.org
 sepetindeonline.shop
 sepetindevar-tr.online
-sepetinizde.com.tr
 sepetinize-ekle.com.tr
 sepetlikmagaza.duckdns.org
 sepetteal.online
