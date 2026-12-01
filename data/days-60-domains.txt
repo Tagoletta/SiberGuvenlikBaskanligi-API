@@ -7141,7 +7141,6 @@ ptt.mobilservisler-75.sbs
 ptt.mobilservisleri-42.sbs
 ptt.mobilservisleri-44.sbs
 pttavm-bireysel-siparis.com
-pttavm-hemen-siparis.com
 pttavm-siparisim.ile-guvenlice-web-tr.com
 pttavm.com.siparis-olustur.com
 pttavm.guvenlisite.online
