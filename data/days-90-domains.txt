@@ -3369,8 +3369,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -14201,7 +14201,6 @@ ziraatkatilim.ai
 ziraatkatilimdestek.com
 ziraatkredibasvuru.netlify.app
 ziraattli.sbs
-ziralmobilislemlerl.duckdns.org
 ziralmobilonlineislemlerimtr.duckdns.org
 ziratkampanyadan.sbs
 ziratkampanyasi.sbs
