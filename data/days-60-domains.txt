@@ -25,7 +25,6 @@
 1001firsatlarkacmaz.duckdns.org
 1001gunduzfirstlari.giize.com
 1001kampanyakcmz.duckdns.org
-1002000302003040.webredirect.org
 10020003020077.webredirect.org
 100sc1xc2s1d.duckdns.org
 101-29kasimdaonir.org
@@ -245,7 +244,6 @@
 101hizlialisverishizmeti.duckdns.org
 101hizlikapinda.com
 101homenst.duckdns.org
-101kapndasmdi.duckdns.org
 101kariyerim.com
 101ligiris.xyz
 101onlinetakipkampanyasi.sbs

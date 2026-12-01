@@ -4269,8 +4269,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -9587,7 +9587,6 @@ istanbulcancan.xyz
 istanbulcancanbaba.xyz
 istanbulelmbelgim.xyz
 istanbulelmbelgimkart.xyz
-istanbulfestivali2026.com
 istanbulhizli.duckdns.org
 istanbulhovardasi.sbs
 istanbulkartbasvuru.lol
