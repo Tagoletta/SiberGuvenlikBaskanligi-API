@@ -3365,8 +3365,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9068,7 +9068,6 @@ msahibinden.com.tr
 msbenefit.com
 msdsad.duckdns.org
 msedge-api-cdp-microsoft.serveftp.com
-mserehele.duckdns.org
 msfile.online
 mshrhizlislemler.online
 mskoanctras.theworkpc.com
@@ -13851,7 +13850,6 @@ yangon.it.com
 yanmandar.com
 yapamadiklarimizyaptiklariizi.duckdns.org
 yapayzekayatirimplatformu.digital
-yapi-kredibasvuru.online
 yapibasvuru.sbs
 yapidijital.cyou
 yapidijital.help
