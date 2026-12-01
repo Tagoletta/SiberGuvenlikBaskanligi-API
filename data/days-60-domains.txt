@@ -119,7 +119,6 @@
 101-extra-sadece-bugune-ozel-alisveris-indirimi-online-tr.e-mails-tr.com
 101-extra-sadece-bugune-ozel-alisveris-indirimleri-cepte-tr.hemenalio.online
 101-extra-sadece-bugune-ozel-alisveris-indirimleri-cepte-tr.spons-tr.online
-101-extra-sadece-bugune-ozel-alisveris-indirimleri-mobilde-tr.cepte-sepeti.online
 101-extra-sadece-bugune-ozel-alisveris-mobil-cep-indirimi-tr.storex-tr.online
 101-extra-sadece-bugune-ozel-alisveris-online-urun-bilgileri-tr.indirimsel-tr.online
 101-extra-sadece-bugune-ozel-alisveris-sepeti-indirim-tr.cepsatis-tr.online
@@ -548,7 +547,6 @@
 404-found.xyz
 412prmsnynkbmp.online
 415591276923.cloud
-42942949256.com
 429472ae25.nxcli.io
 4312211422245222224552245590.xyz
 4312211422245222224552245591.xyz
@@ -650,7 +648,6 @@
 5621905756129.cloud
 564923597550182.cloud
 56535434111.sbs
-571255.xyz
 58475kmpnyaprmsyn.info
 58475kmpnyaprmsyn.pro
 5896328bsrrprsmynnkmpny.click
