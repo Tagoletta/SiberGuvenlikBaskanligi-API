@@ -4290,8 +4290,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -7134,7 +7134,6 @@ geoveral.space
 gerceklesen-degisim.ink
 gerdenleawkelr.duckdns.org
 gere6677.site
-geriislemmerkezi.site
 gerlace.com
 ges.1001gacor.org
 gesende.duckdns.org
@@ -17010,7 +17009,6 @@ taikotalent.xyz
 taiyazilim.com
 takaleot.com
 takip-merkezi.vercel.app
-takip-mesafesi.ink
 takipidari.org
 takipkamu.org
 takipmali.org
