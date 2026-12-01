@@ -4260,8 +4260,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -11406,7 +11406,6 @@ magazaindirimi.com
 magentafloor.com
 magento.ink
 magicbrandhub.top
-mahkemebirim.org
 mahkemeceza.com
 mahkemeceza.org
 mahkemedava.org
@@ -19663,7 +19662,6 @@ zraatbank.netlify.app
 zratatsatsa.cfd
 zrattttasa.nicepage.io
 zrattttasaa.nicepage.io
-zrrrtazt.nicepage.io
 zrt.quest
 zrtmorbilek.cfd
 zrtytrak.nicepage.io
