@@ -4257,8 +4257,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -6771,7 +6771,6 @@ garanti-basvuru-bireysel-com.webredirect.org
 garanti-basvuru-bonus-islemlerim.mayddns.com
 garanti-basvuru-bonus.mayddns.com
 garanti-bb-va.my-homeip.de
-garanti-bireysel-basvurular-com.webredirect.org
 garanti-bonus-cepte-com.duckdns.org
 garanti-bonus-islemler-com.duckdns.org
 garanti-bonus-islemler-com.duia.ro
@@ -16895,7 +16894,6 @@ talpa-basvuru.vercel.app
 talvona.cyou
 tam-mutabakat.garden
 tamamlanan-beklenim.ink
-tamamlayan-dahafazla.ink
 tambiroe34232.duckdns.org
 tamponculokmandeneme.duckdns.org
 tanitim-cekilis.online
