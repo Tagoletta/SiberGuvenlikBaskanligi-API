@@ -3369,8 +3369,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -6857,7 +6857,6 @@ ilan-getonayi.online
 ilan-getsiparis.online
 ilan-hizmetim.online
 ilan-hizmetin.online
-ilan-ikinciel.com
 ilan-islem.online
 ilan-islemi.online
 ilan-mobil.com
@@ -10069,7 +10068,6 @@ pazarama.ikinciel-alisverisler.com
 pazarama.ikinciel-ilan.com
 pazarama.ikinciel-sat.com
 pazarama.ikinciel-sepet.com
-pazarama.ilan-ikinciel.com
 pazarama.ile-islemlerdeyim.com.tr
 pazarama.ile-sepet.com.tr
 pazarama.ile-siparisiniz.com.tr
