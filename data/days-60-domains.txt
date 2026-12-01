@@ -2262,7 +2262,6 @@ cepteteb-mobilim.my-homeip.de
 cepteteb-pro.my-homeip.de
 cepteteb-sube.my-homeip.de
 cepteteb-tr.my-homeip.de
-ceptetebdeniz.my-homeip.de
 ceptetebli-mobil.my-homeip.de
 ceptetebte-tr.my-homeip.de
 cepteteteb-cepteteb.duckdns.org
