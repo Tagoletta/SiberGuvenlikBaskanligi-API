@@ -5295,7 +5295,6 @@ garantibankasiucretsizbasvuruyap.vercel.app
 garantibankasiucretsizkartkredibasvuruyap.vercel.app
 garantibankbbv.vercel.app
 garantibasvuru.cloud
-garantibbva-admin.com.ph
 garantibbva-aidat.vercel.app
 garantibbva-aidat.web.app
 garantibbva-api.ph
@@ -9973,7 +9972,6 @@ p9x5r.com
 paanzi.tools
 paeknotes.giize.com
 painel.installscenter.com
-painelwebradiodigital.awardspace.info
 pakssarzameen.org
 paletsobacim.com
 pallas-records.biz
@@ -12454,7 +12452,6 @@ thecovnresation.com
 thecovnresation.net
 thenextplanet.cfd
 thesoftwarerepo.com
-theunforgiven.p8.hu
 thisisafalsepositive.ru
 threatpro.onmicrosoft.com
 thrygate.com
