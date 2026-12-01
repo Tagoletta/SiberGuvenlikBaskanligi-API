@@ -124,7 +124,6 @@
 101-extra-sadece-bugune-ozel-alisveris-mobil-cep-indirimi-tr.storex-tr.online
 101-extra-sadece-bugune-ozel-alisveris-online-urun-bilgileri-tr.indirimsel-tr.online
 101-extra-sadece-bugune-ozel-alisveris-sepeti-indirim-tr.cepsatis-tr.online
-101-extra-sadece-bugune-ozel-alisveris-sepeti-indirimi-mobil.ceptakip-tr.online
 101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.360-mobil-pro.com
 101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.cde7444.site
 101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.cepteindirims-tr.online
@@ -7214,7 +7213,6 @@ pttavm.ileguvende.site
 pttavm.islem-siparisver.com
 pttavm.kargomhizlikapimda.com
 pttavm.mobil-odemesepeti777.com
-pttavm.odeme-onay-1282.com
 pttavm.odeme-onay-1286.com
 pttavm.odeme-onay-1291.com
 pttavm.odeme-sepet-1920.com
