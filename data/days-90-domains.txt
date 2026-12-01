@@ -6293,7 +6293,6 @@ hizlgecisbayniz.art
 hizlgecisiniziyukleyn.art
 hizlgecisistembakiyesi.web.app
 hizlgecisnyuklemesi.art
-hizlgecsyuklme.art
 hizli-bakiye-bayi.lol
 hizli-garanti-kredi.cloud
 hizli-gcsetiketbaksieyklry.web.app
@@ -9491,7 +9490,6 @@ nviirandevubilgilendirme9.blogspot.com
 nviirandevubilgilendirme95.blogspot.com
 nviirandevubilgilendirmecan.blogspot.com
 nviirandevubilgilendirmetr.blogspot.com
-nviirnndevullarii.net
 nviraandevubilgilendirme.blogspot.com
 nviraandevubilgilendirme10.blogspot.com
 nviraandevubilgilendirme73.blogspot.com
