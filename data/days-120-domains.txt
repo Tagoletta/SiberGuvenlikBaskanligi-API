@@ -3804,7 +3804,6 @@ bumarkettefiyatlarhepuygun.sbs
 bumarkettehergunindirimvar.xyz
 bumarketteindirimlerdurdurulamaz.xyz
 bumjuhukulufere.lol
-bumuhufudese-sederese.lol
 bumuhugudeferesede.lol
 bumuhugufe-rererpoli.lol
 bumuhuguferede-desedede.lol
@@ -4261,8 +4260,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -15423,7 +15422,6 @@ sahibinden.tr-alisveris-e-islemler.online
 sahibinden.tr-alisveris-islemler.online
 sahibinden.tr-getilan-alisveris.online
 sahibinden.ulak.pp.ua
-sahibinden63.com
 sahibindenarap.com
 sahibindencom.ileservishizmetleri.com
 sahibindendestekkasko.com
