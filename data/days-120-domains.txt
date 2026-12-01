@@ -4260,8 +4260,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -15047,7 +15047,6 @@ s0kmarkmetler.com
 s0kmarkretler.com
 s0kmarkretlero.com
 s0kmarletrey.com
-s0kmarlketitim.com
 s0kmarlketlr.com
 s0kmarlketr.com
 s0kmlarket.shop
