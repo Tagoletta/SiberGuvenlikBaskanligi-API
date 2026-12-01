@@ -9210,7 +9210,6 @@ web-dijitalkampanya.sbs
 web-haber.cyou
 web-haberler-sayaci.cfd
 web-haberler-sayaclar.sbs
-web-online-alisveris.sbs
 web-tr-islemler-getalisveris.online
 web-tr-islemlerim-getalisveris.online
 web-tr-islemlerin-getalisveris.online
