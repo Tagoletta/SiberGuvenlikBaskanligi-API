@@ -4258,8 +4258,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -4849,7 +4849,6 @@ desteksosyal.net
 destekyardim.com
 destekyardim.net
 destekyardimlari.net
-destekyatirimmenkuldegerler.com
 destination-continent-academy-remind.trycloudflare.com
 detailsarrival.com
 detaybakiye.lol
