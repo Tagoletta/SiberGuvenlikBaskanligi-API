@@ -4560,7 +4560,6 @@ trendyol-khaki-one.vercel.app
 trendyol-poc.ommateum.ninja
 trendyol.e-hizmetler-35.sbs
 trendyol.luxe
-trendyol.one
 trendyol.sizin-sepette.com.tr
 trendyoleda.com
 trendyolexpress.cc
