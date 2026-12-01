@@ -3466,7 +3466,6 @@ bireyselcep-mobilde.online
 bireyselekranlarformlar.duckdns.org
 bireyselformekrani.duckdns.org
 bireyselonlineservisler.com
-bireyselsiparis.com
 bireyselsiparisin.online
 bireyselsube-akbankasi.ph
 bireyselsube-enpara.ph
@@ -4283,8 +4282,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -16800,7 +16799,6 @@ subemdunya.com
 subesimobil.my-homeip.de
 subesizmobilekranlari.duckdns.org
 submit-customer.shop
-submit-screen.shop
 submitpages.shop
 subplatewallet.com
 subserterons.duckdns.org
@@ -17274,7 +17272,6 @@ teknosa.live
 teknosakz-a5c3f6g4s7r9y5f4hk3d1a94g3hn15a9tgx1v2ju8sq8r2.com
 teknosakz.com
 teknsoa.shop
-tekoas.com
 tekrardanbasvurozamanas.sbs
 tekrartekrarbasvurdana.sbs
 tekrixly.com
