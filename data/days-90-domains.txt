@@ -3371,8 +3371,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8543,7 +8543,6 @@ marviko.vu
 masak-gov.com
 masakbilgi.com
 masakbilgi.net
-masakbilgi.org
 masakcezaportal.com
 masakdosya.org
 masakegm.com
