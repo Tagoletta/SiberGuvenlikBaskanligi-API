@@ -4280,8 +4280,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -8150,7 +8150,6 @@ hemenkontrolsagla.abrdns.com
 hemenltakns.at
 hemenmagaza-tr.online
 hemenmarket.online
-hemennotknaslnta.net
 hemenogren.abrdns.com
 hemenotokirala.net
 hemenotokiralama.net
