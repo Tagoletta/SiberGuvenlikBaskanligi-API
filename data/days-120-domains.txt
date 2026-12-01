@@ -15224,7 +15224,6 @@ sahibinden-get.mobilservisler-76.sbs
 sahibinden-get.mobilservisler-77.sbs
 sahibinden-get.mobilservisler-78.sbs
 sahibinden-get.mobilservisler-82.sbs
-sahibinden-get.mobilservisler-89.sbs
 sahibinden-get.mobilservisleri-43.sbs
 sahibinden-get.mobilservisleriniz-11.sbs
 sahibinden-get.mobilservisleriniz-14.sbs
@@ -15320,7 +15319,6 @@ sahibinden-param-guvende.tr-siparisget.online
 sahibinden-param-guvende.tr-siparisgets.online
 sahibinden-param-guvende.tr-urun-detayi.online
 sahibinden-param-guvende.urunguvende.online
-sahibinden-param-guvende.urunodeme-tr.online
 sahibinden-param.guvende.s-ode.com
 sahibinden-paramguvende-ilanitemid12218373.gt.tc
 sahibinden-paramguvende-tr.ct.ws
