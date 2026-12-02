@@ -1534,7 +1534,6 @@ a-10-1mlarketl.shop
 a-101-bireysel-sadece-bugune-ozel-tr.sponsor-extra-mobil-tr.click
 a-101-bireysel-sepete-ekle-tr.mobilde-siparis-tr.blog
 a-101-bugune-ozel-firsatlar.mobile-ozel-tr.lat
-a-101-bugune-ozel-indirim-sepeti-mobil-cep.pay-tr.online
 a-101-bugune-ozel-indirimler-burada.internet-sponsor-mobil-tr-cep.online
 a-101-bugune-ozel-online-mobil-indirimler-tr.sepet-indirimleri.online
 a-101-bugune-ozel-online-sepet-indirimleri-mobilde-indirim.gunu-tr.online
@@ -1610,7 +1609,6 @@ a-101-mobil-sadece-online-ozel-sepette-indirim-var-tr.magaza.online
 a-101-mobile-ozel-indirimler-online-tr-de.mobil-ozel-tr.online
 a-101-online-sadece-bugune-ozel.mobil-stores-tr.com
 a-101-online-sepette-bugune-ozel-indirim-tr.siparis-online-ozel-tr.site
-a-101-sadece-bugune-ozel-extra-indirimleri-tr.ozel-shop.site
 a-101-sadece-bugune-ozel-extra-sepette-indirim-mobil.avantaj-tr.online
 a-101-sadece-bugune-ozel-extra-tr.bireysel-shop-tr.click
 a-101-sadece-bugune-ozel-indi.mobil-ozel.site
@@ -2669,6 +2667,7 @@ aradiklarinesyalarburada.sbs
 arafandana.34578567565856.sbs
 arafandana.4531354345.sbs
 arafandana.5765436434456.sbs
+arafandana.64560546456045.sbs
 arafandana.678345367986.sbs
 arafandana.89458645615.sbs
 aralikayiifrisatlariii.kmnpyfrstlarrbsvr139154.online
@@ -11018,7 +11017,6 @@ kofteciyusuff.online
 kofteciyusufum.com
 kojacuxubuse.shorts.gy
 kokfiloarackiralama.com
-kolay-kredi-basvuru.cloud
 kolay-merkez-hekim.lol
 kolayarabakirala.net
 kolayarabakiralama.net
