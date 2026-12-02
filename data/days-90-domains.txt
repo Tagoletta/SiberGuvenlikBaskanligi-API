@@ -3193,7 +3193,6 @@ cebr-ly-fonsi.myonlineportal.ch
 cebteb-emekli-kampanya.my-homeip.de
 cebteteb-ayricalik.my-homeip.de
 cebteteb-bireysel-emekli.my-homeip.de
-cebteteb-com.my-homeip.de
 cebteteb-emeklimize.my-homeip.de
 cebteteb-online-com.my-homeip.de
 cebtetebde-ayricaliklar.my-homeip.de
@@ -6542,7 +6541,6 @@ hmbveznedar.com
 hmbveznedar.online
 hmbveznedar.org
 hmenlanlat.net
-hmlknat.net
 hmmnnasertyy.com
 hmnbasvrkrdgrnt.lol
 hmnbhcdbsd.art
