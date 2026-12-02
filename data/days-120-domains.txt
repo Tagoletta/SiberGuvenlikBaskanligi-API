@@ -3592,7 +3592,6 @@ bilgikurum.org
 bilgilendir-sepet.online
 bilgilendir.sbs
 bilgilendiriyorum.abrdns.com
-bilgilendirme-merkezi.sbs
 bilgilendirme-sepeti.online
 bilgilendirme-shop.online
 bilgilendirmelerimiz.abrdns.com
