@@ -4240,8 +4240,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -8683,7 +8683,6 @@ hlksglkbilgi.cfd
 hlksglkrhber.cfd
 hlldrymbrdansnz.duckdns.org
 hlmnket.net
-hlnkaemntlanas.net
 hlnkamsta.net
 hlnktans.net
 hlsknta.net
@@ -13061,7 +13060,6 @@ obilet-mobil.com.tr
 obilet-mobil.online
 obilet-mobil.tr
 obilet-mobil.uk
-obilet-tr.uk
 obrgee.duckdns.org
 ocam-pc.com.cn
 ocr.opusaccel.top
