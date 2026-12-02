@@ -4232,8 +4232,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -6736,7 +6736,6 @@ garanti-basvuru-bonus-islemlerim.mayddns.com
 garanti-basvuru-bonus.mayddns.com
 garanti-bb-va.my-homeip.de
 garanti-bonus-cepte-com.duckdns.org
-garanti-bonus-islemler-com.duckdns.org
 garanti-bonus-islemler-com.duia.ro
 garanti-bonus-islemler-com.mayddns.com
 garanti-borc-cozumu.cloud
@@ -12707,7 +12706,6 @@ nlykmama.net
 nmdmnf89-1bb2cd94c746.herokuapp.com
 nmhdrsaaace.click
 nmnsny.sbs
-nmwcspraseves.sbs
 nn5474555.site
 nngresearch.com
 nngresearch.net
