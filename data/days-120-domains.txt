@@ -1618,7 +1618,6 @@ a-101-sadece-bugune-ozel-online-indirimli-siparis-tr.al-tr.online
 a-101-sadece-bugune-ozel-sepet-indirimi-mobil-shop-tr.pay-mobil.online
 a-101-sadece-bugune-tr-ozel.mobildetr-online.site
 a-101-sadece-internete-ozel-indirimler-mobil-shop-tr.indirimli-sepet-mobilde-tr.online
-a-101-sadece-online-bugune-ozel-sepet-indirimleri-tr.shop
 a-101-sadece-online-bugune-ozel-sepet-indirimleri-tr.shop-bilgi-tr.online
 a-101-sadece-online-ozel-extra-indirim-tr.cepte-shop.online
 a-101-sadece-online-ozel-extra-mobil-indirim-tr.bilgilendirme-tr.online
@@ -2075,6 +2074,7 @@ akbankonline-giris.ph
 akbankplayablevercel.vercel.app
 akbankumre.org
 akbnkpk.cfd
+akdenizli.online
 akdenora.online
 akeepleiadfavus.top
 akillicepmarket.com
@@ -3085,6 +3085,7 @@ avsfilomkirala.com
 avsfilomkiralama.com
 avsfilomkurumsal.net
 avsfilomkurumsal.org
+avsfilonkirala.com
 avsfilonrentcara.com
 avsfilonukirala.com
 avsfilorent.com
@@ -3577,6 +3578,7 @@ bildirimcepte.com
 bileto.com.tr
 biletsitenizallma.site
 bilge-shop.online
+bilgenta.online
 bilgi-cepte.online
 bilgi-ilan-tr.online
 bilgi-ilan.online
@@ -8069,7 +8071,6 @@ haber8.carbro.surf
 haber9.blowrpt.surf
 haber99.insect.sbs
 haberemekliye.grippex.cfd
-haberincepte4567891.shop
 haberler.sizde.com.akbadonerd.click
 haberler.sizde.com.solanamolana.click
 haberler019315.sbs
@@ -10172,6 +10173,7 @@ iztaoawqw.blogspot.com
 iztoaofsa.blogspot.com
 iztqopos.blogspot.com
 iztsdwws.blogspot.com
+j-gelecek.vip
 j-newstr2.vip
 j-newstr3.vip
 j-newstr4.vip
@@ -12355,6 +12357,8 @@ metax51c23x132.cfd
 metaxrkox23z.sbs
 meteorclients.com
 metfelrandv.web.app
+metfilesgunlr.duckdns.org
+metgunfiles.duckdns.org
 metiscouncil.xyz
 metometa3169.shop
 metorekotekox312z.sbs
@@ -13939,6 +13943,7 @@ online-alisveris-tr-mobil.duckdns.org
 online-alisveris-tr.alisverisburada.top
 online-alisveris-tr.cebindevar.top
 online-basvurular.com
+online-basvurular.online
 online-bilgisi.online
 online-cebteteb.my-homeip.de
 online-cep-teb-giris.my-homeip.de
@@ -14883,7 +14888,6 @@ prjocoseness.xyz
 prmbrdgrntprm.cfd
 prmosynnkmpnyakrediibasvr.pro
 prmsnynkbmp412.online
-prmsnynnkmponyaaaafrslarrr.pro
 prmspshlsgpame.mywire.org
 prmsynaskmnpasday12.kmpnyaabsvrr9321.pro
 prmsynkmpn53.online

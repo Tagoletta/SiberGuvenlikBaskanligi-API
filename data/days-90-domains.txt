@@ -1746,6 +1746,7 @@ akbankinvestprogram-click.pages.dev
 akbankkampanya.vercel.app
 akbankplayablevercel.vercel.app
 akbankumre.org
+akdenizli.online
 akdenora.online
 akeepleiadfavus.top
 akillicepmarket.com
@@ -2512,6 +2513,7 @@ avsfilomkirala.com
 avsfilomkiralama.com
 avsfilomkurumsal.net
 avsfilomkurumsal.org
+avsfilonkirala.com
 avsfilonrentcara.com
 avsfilonukirala.com
 avsfilorent.com
@@ -2820,7 +2822,6 @@ bellacarkiralama.com
 bellebox.gifts
 bellislem.22web.org
 belsilsorgupaneli1.click
-belsis.buzz
 belsis.live
 belsis.lol
 belsis.sbs
@@ -2884,6 +2885,7 @@ bildirimcepte.com
 bileto.com.tr
 biletsitenizallma.site
 bilge-shop.online
+bilgenta.online
 bilgi-cepte.online
 bilgi-ilan-tr.online
 bilgi-ilan.online
@@ -3464,7 +3466,6 @@ cebtetebde-ayricaliklar.my-homeip.de
 cedarfenatlas.info
 ceeompatible.info
 cehte-som.lol
-cekememezlikvar.sbs
 cekilis--sans.online
 cekilis-reklam.online
 cekilis-sponsorlu.online
@@ -3605,8 +3606,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4468,7 +4469,6 @@ edosyaceza.com
 edosyadava.com
 edosyainfaz.org
 edosyakurum.com
-edosyasorgu.com
 edosyasorgulama.com
 edosyasorguyap.com
 edosyatalimat.com
@@ -7722,6 +7722,7 @@ izlts-online.dnsup.net
 izootpqw.blogspot.com
 izotoasfds.blogspot.com
 iztaoawqw.blogspot.com
+j-gelecek.vip
 j-newstr2.vip
 j-newstr3.vip
 j-newstr4.vip
@@ -8056,7 +8057,6 @@ kecifang.net
 kecs66415.site
 ked2l10tklevhcukbe.live
 kedicik.org
-kediciksorgupaneli.online
 keensalmon.com
 keeperfillds.com
 keepislem.22web.org
@@ -9176,6 +9176,8 @@ metareklamonline.sbs
 metax51c23x132.cfd
 metaxrkox23z.sbs
 metfelrandv.web.app
+metfilesgunlr.duckdns.org
+metgunfiles.duckdns.org
 metiscouncil.xyz
 metorekotekox312z.sbs
 metricsdashboard.cc
@@ -10279,6 +10281,7 @@ online-alisveris-tr-mobil.duckdns.org
 online-alisveris-tr.alisverisburada.top
 online-alisveris-tr.cebindevar.top
 online-basvurular.com
+online-basvurular.online
 online-bilgisi.online
 online-cebteteb.my-homeip.de
 online-cep-teb-giris.my-homeip.de
@@ -10544,7 +10547,6 @@ panelabi.top
 panelabi.xyz
 panelabi1.xyz
 panelabi2.top
-panelsorgu.buzz
 panelsorgu.online
 panelsorgu1.world
 panmusic.love
@@ -12280,7 +12282,6 @@ sizleristedilerbizlerdeyapmisbulunduk.sbs
 sizleristerbizleryapmakmecburiyeti.sbs
 sizleristersinizdebizleryapmazmiiyiz.sbs
 sizlerleburadayiz.duckdns.org
-sizvarsakbizvarizbizsetisaglariz.sbs
 sjdhshshahshahdhh3131sbdbsb.sbs
 sk.4n6wgt.info
 sk.7yp9nc.info
@@ -12505,7 +12506,6 @@ sorgupaneli.info
 sorgupaneli.life
 sorgupaneli.my
 sorgupaneli.rest
-sorgupaneli.world
 sorgupaneli1.click
 sorgupaneli1.world
 sorgupaneli1.xyz

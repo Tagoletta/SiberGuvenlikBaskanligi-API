@@ -385,7 +385,6 @@
 503-host.icu
 503-host.xyz
 512260176054572.cloud
-512512351213hizlcsmler-aracm360ptavm.online
 512512351213hizlcsmler-aracm360ptavm.space
 5125125125.duckdns.org
 512551213hizlcsmler-aracm360ptavm.online
@@ -787,6 +786,7 @@ akbankdirect.online
 akbankinvestprogram-click.pages.dev
 akbankkampanya.vercel.app
 akbankplayablevercel.vercel.app
+akdenizli.online
 akdenora.online
 akeepleiadfavus.top
 akillisecimler.org
@@ -1094,6 +1094,7 @@ avsfilokurumsalrentacar.com
 avsfilomkirala.com
 avsfilomkurumsal.net
 avsfilomkurumsal.org
+avsfilonkirala.com
 avsfilonukirala.com
 avsfilorentacar.net
 avsfilorentacarkurumsal.com
@@ -1252,6 +1253,7 @@ bi6x89.info
 bianmindao.com
 bildirimcepte.com
 biletsitenizallma.site
+bilgenta.online
 bilgilendir.sbs
 bilgilendirmelerimiz.abrdns.com
 bilgilendirmeportali1.web.app
@@ -1289,7 +1291,6 @@ bisse.live
 bit2talents.xyz
 bizdenhepinize.abrdns.com
 bizdenicerik.abrdns.com
-bizdenolsun.abrdns.com
 bizdenolur.abrdns.com
 bizdensinizkanks.blogspot.com
 bizdensize.abrdns.com
@@ -1315,7 +1316,6 @@ bluecaronline.com
 bmap.top
 bmw.bestipip.com
 bnbn-cark.duckdns.org
-bnbrdansnabkcm.beer
 bndansrnabdadnerodayz.blog
 bnghb5656.click
 bnlsmrndlas.com
@@ -1813,7 +1813,6 @@ djr7.com
 dmca-claim.info
 dnow.top
 dns-premium.click
-dnskdscc1o1.cfd
 dnyakdrsylerleugrsyz.blog
 dnztr.cfd
 docardebiary.blog
@@ -2681,7 +2680,6 @@ hiringamazonsp.com
 hiringamzss.com
 hizdiziler.fils.ler.sizler.bizler.ywapilsewekasd.click
 hizlcayklemesgla-hgc.netlify.app
-hizlcayklemesgla-hge.netlify.app
 hizlcayklemesgla-hgf.netlify.app
 hizlcayklemesgla-hgr.netlify.app
 hizliarabakirala.net
@@ -3041,6 +3039,7 @@ iy4a89vx86y43nl.icu
 iyegjb.cc
 iyibuket.com
 izeltasssiparsnnoktasi3548.duckdns.org
+j-gelecek.vip
 j-newstr2.vip
 j-newstr3.vip
 j-newstr4.vip
@@ -3679,6 +3678,8 @@ mestruni.digital
 mesuttgulerr573.workers.dev
 metabingundyiz.cfd
 metfelrandv.web.app
+metfilesgunlr.duckdns.org
+metgunfiles.duckdns.org
 metiscouncil.xyz
 metsfilegunleri.cfd
 mevsad.sbs
@@ -3805,7 +3806,6 @@ mobildeniz.yeniyilaozel.cfd
 mobile-cepteb.online
 mobilehalkdankmagaza.duckdns.org
 mobilguvenle.sbs
-mobilim-cepte-teb.my-homeip.de
 mobilite.online
 mobilonay-teb.my-homeip.de
 mobilservisleri-42.sbs
@@ -4059,6 +4059,7 @@ online-alisveris-sepeti-tr.utlrashop.top
 online-alisveris-tr.alisverisburada.top
 online-alisveris-tr.cebindevar.top
 online-basvurular.com
+online-basvurular.online
 online-cebteteb.my-homeip.de
 online-cep-teb-giris.my-homeip.de
 online-cepteb.myvnc.com
