@@ -2728,7 +2728,6 @@ bireyselcep-mobilde.online
 bireyselekranlarformlar.duckdns.org
 bireyselformekrani.duckdns.org
 bireyselonlineservisler.com
-bireyselsiparisin.online
 bireyselsube-akbankasi.ph
 bireyselsube-enpara.ph
 bireyselsudeniz.com
@@ -3355,8 +3354,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
