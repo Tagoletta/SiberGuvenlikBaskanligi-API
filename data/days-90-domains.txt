@@ -3261,7 +3261,6 @@ cepte-lndirim-gunleri.com
 cepte-lndirimlerin.com
 cepte-shop-tr.online
 cepte-t-e-b-com-tr.my-homeip.de
-cepte-teb-com-tr.my-homeip.de
 cepte-teb-com.my-homeip.de
 cepte-teb-den.my-homeip.de
 cepte-teb-mobil-giris.interinterlink.com
@@ -3335,8 +3334,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -13044,7 +13043,6 @@ viggie.ai
 vihhy.buzz
 vihylece.online
 vilialobos.lol
-viogarxnti.ice.fo
 vip-etkinlik.online
 vip-shop-tr.online
 vip311.cc
