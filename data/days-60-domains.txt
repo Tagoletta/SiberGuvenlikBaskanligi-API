@@ -607,7 +607,6 @@
 512695872123.cloud
 51291271766.cloud
 51299657326612.cloud
-51515151222.duckdns.org
 516867200712.cloud
 5169426237609.cloud
 524125213.sbs
@@ -7583,7 +7582,6 @@ sahibinden-get.mobilservisler-77.sbs
 sahibinden-get.mobilservisler-78.sbs
 sahibinden-get.mobilservisler-82.sbs
 sahibinden-get.mobilservisleri-43.sbs
-sahibinden-get.servisepetin-10.sbs
 sahibinden-get.servisepetin-15.sbs
 sahibinden-get.servisepetin-20.sbs
 sahibinden-get.urundetay-sepet-10.sbs
@@ -7982,7 +7980,6 @@ sndebrdanal.duckdns.org
 sndebrdnalhmn.duckdns.org
 sndeglbrdanbkst.com
 sndermbasvr.duckdns.org
-sndesbvrhmn.click
 sndkkfrslarrkmpnyaabasvrr25413698.info
 sndmncbhsj.shop
 snfirslatarkmpya12543.info
