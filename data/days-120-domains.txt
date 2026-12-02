@@ -17514,7 +17514,6 @@ trendyol-bridge.duckdns.org
 trendyol-ekargo-4000.netlify.app
 trendyol-khaki-one.vercel.app
 trendyol-poc.ommateum.ninja
-trendyol-siparistamamla.com
 trendyol-siparistamamla.com.tr
 trendyol-siparistamamla.online
 trendyol.e-hizmetler-35.sbs
