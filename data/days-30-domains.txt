@@ -1748,9 +1748,7 @@ facebook-login-id-illinois.ph
 facebook-login-im-zulu.ph
 facebook-login-intl-instant.com.ph
 facebook-login-it-hk.com.ph
-facebook-login-jakarta-sa.net.ph
 facebook-login-madrid-uk.ph
-facebook-login-paris41.com.ph
 facebook-login-urgent-reset.ph
 facebook-login10deal.com.ph
 facebook-loginassistant.com.ph
