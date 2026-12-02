@@ -4250,8 +4250,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -17079,7 +17079,6 @@ teb.com.de
 teb.eu.com
 tebarrak.cfd
 tebbasvuruonay.my-homeip.de
-tebbasvurusayfa.my-homeip.de
 tebbireyselsube2018.com.ph
 tebbise.duckdns.org
 tebbmb.cfd
