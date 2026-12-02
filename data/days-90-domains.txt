@@ -3335,8 +3335,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5909,7 +5909,6 @@ halkonay.sbs
 halkonay.tech
 halkooperatif.app
 halkrafaelo.online
-halkrafaelo.space
 halksglkrhbr.cfd
 halkyatirim-tr.info
 hamhamhamhamhamh.online
@@ -10938,7 +10937,6 @@ sahibinden-param-guvende.ilan-getsiparis.online
 sahibinden-param-guvende.ilan-islem.online
 sahibinden-param-guvende.ilan-satisi.online
 sahibinden-param-guvende.ilan-siparis-servisi.online
-sahibinden-param-guvende.ilan-siparis.online
 sahibinden-param-guvende.ilan-siparisim.online
 sahibinden-param-guvende.ilanguvenli.online
 sahibinden-param-guvende.ilanonay.online
