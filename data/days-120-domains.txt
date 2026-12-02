@@ -4030,7 +4030,6 @@ cdn9.sendibt1.com
 cdnflare.xyz
 cdnjsdelivr.beer
 cdns3.51quickfox.cn
-ce953a0eb08246617b7f849486c4b26a7af37e9d2e8f0e13b3ae1bf0da8a70a.xyz
 cebinde-giris.online
 cebinde-temmuz.org.tr
 cebinde-temmuz.tv.tr
@@ -4248,8 +4247,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -16279,7 +16278,6 @@ solktanmarlektler.shop
 sollink.cloud
 sollrdannnds.duckdns.org
 solska.etler.sizler.icin.hasdawww.click
-solthere.net
 somelitersofblood.pw
 somkerler.com
 somlarletler.com
