@@ -4773,7 +4773,6 @@ www-cepte-mobile.my-homeip.de
 www-cepteteb.my-homeip.de
 www-ceptetebmobil-com-tr.my-homeip.de
 www-codtbde-extend-list.myonlineportal.ch
-www-cpte-mark-tbde.myonlineportal.ch
 www-cpte-porty.myonlineportal.ch
 www-customtb-extend-ayrica.myonlineportal.ch
 www-daimitb-cevirweb-ayrica.myonlineportal.ch
