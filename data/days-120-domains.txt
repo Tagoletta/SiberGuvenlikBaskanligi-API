@@ -27,7 +27,6 @@
 0tuvturkorg.duckdns.org
 1-0-1-kampanya.duckdns.org
 1-82m-rhsrvdnbrdn.org
-1-82rvdnlrdanbndansn.com
 1.482319.xyz
 1.517413.xyz
 1.604446.xyz
@@ -4253,8 +4252,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -13750,7 +13749,6 @@ paribuaraba-kazandim.link
 paribuaraba-kazanma.com
 paribuaraba-kazanma.info
 paribuaraba-kazanma.link
-paribuaraba-sansi.info
 paribuaraba-sansi.link
 paribuaraba-yakala.com
 paribuaraba-yakala.info
