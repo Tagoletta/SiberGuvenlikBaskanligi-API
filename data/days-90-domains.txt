@@ -1788,7 +1788,6 @@ aktuelsite.click
 akyatirim-tr.cfd
 akyatirim.info
 akyquiz.site
-al-g.myonlineportal.ch
 al01harcaharcabirmez.duckdns.org
 al0lharcaharcabirmez.duckdns.org
 aladlladin-lambasi.click
@@ -2199,6 +2198,7 @@ aradigindanbilefazlasi.xyz
 aradiginherseyibirarada.sbs
 aradiklarinesyalarburada.sbs
 arafandana.34578567565856.sbs
+arafandana.4234324322.sbs
 arafandana.4531354345.sbs
 arafandana.5765436434456.sbs
 arafandana.64560546456045.sbs
@@ -3530,7 +3530,6 @@ cepte-teb-mobile.my-homeip.de
 cepte-teb-mobilim.my-homeip.de
 cepte-teb-pro.my-homeip.de
 cepte-tep-den.my-homeip.de
-cepte-tepli-firsat.my-homeip.de
 cepte.teb.com.se
 cepteb.mobile-login.org
 ceptebi.my-homeip.de
@@ -4120,7 +4119,6 @@ digitalinadresiyapi.xyz
 digitalmeyislemenu.work.gd
 digittal.cfd
 digittal.sbs
-diji-teb.my-homeip.de
 dijital-aldinaldin-kampanya.sbs
 dijital-aldinaldin-siparisver.sbs
 dijital-internetkampanya.duckdns.org
@@ -4712,6 +4710,7 @@ emeklimaasbasvuru.com
 emeklirotasi.cyou
 emekliye-cepten.my-homeip.de
 emekliye-ceptetebde.my-homeip.de
+emekliye-ozel-promosyon.myonlineportal.ch
 emekliye-teb-promosyonu.my-homeip.de
 emekliyeozelpromosyon218922.myonlineportal.de
 emekliyeozelpromosyon21895.myonlineportal.de
@@ -4756,7 +4755,6 @@ enparamcekilis.ph
 enparamobilkampanyalari.ph
 enterkaitaelleme.sbs
 enuweveh.online
-enuygunsigorta.my-homeip.de
 enviiraandnevu.com
 enviiranndevuu.com
 envilerdesin.online
@@ -5876,7 +5874,6 @@ gittigidiyor-calculations.ph
 gizaycicek.com
 gizemliaysubesindeyzbz.duckdns.org
 gizemlisubesindyz.duckdns.org
-gizlieyllkmpnysiwax.giize.com
 gizzcicek.com
 gjp9pfzq0nq1wit.icu
 glamourevive.com
@@ -6060,6 +6057,8 @@ gufesu.space
 gulusunbilebaskadir.xyz
 gumburgumburdom.com
 guncel24.pro
+guncelgiris1.abrdns.com
+guncelgiris2.abrdns.com
 guncelicerigimiz.abrdns.com
 guncellemezamani.abrdns.com
 guncelrehbermerkezi.net
@@ -14379,6 +14378,7 @@ www-at-ayricalik-tb.myonlineportal.ch
 www-atbde-ayricalik-dunyasi.myonlineportal.ch
 www-atime-zonetb-cepte.myonlineportal.ch
 www-aurtb-webtan-cptayrica.myonlineportal.ch
+www-available-cepttb-weptan.myonlineportal.ch
 www-avr-cep-web.myonlineportal.ch
 www-ayicalikla-dolu-tbc.myonlineportal.ch
 www-ayri-calik-tb-on.myonlineportal.ch
@@ -15074,7 +15074,6 @@ zinciretkinlik.online
 zion-pulse.com
 zipfiloarackiralama.com
 zir-bank-turkiye.top
-ziraa-t-login-int.my-homeip.de
 ziraat-ban-emekli.my-homeip.com
 ziraat-bank-giris.online
 ziraat-banka-mobil.my-homeip.com
