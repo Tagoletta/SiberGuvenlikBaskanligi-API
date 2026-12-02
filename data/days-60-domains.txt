@@ -3736,7 +3736,6 @@ gecis-hizli.lol
 gecisetktleyklebakies.web.app
 geciskontrolls.click
 gecisler-hizlnyklyapac.web.app
-gecisleretiketbakieykl.web.app
 gecisrehberogrenhsg.web.app
 geciss-bakymizzs.art
 gecmezdemehepsigecer.com
