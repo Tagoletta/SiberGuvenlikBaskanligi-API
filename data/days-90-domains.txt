@@ -745,7 +745,6 @@
 315455564447889889989993.duckdns.org
 315ygdsagad.duckdns.org
 317sndaaereckkmpnya.pro
-3212221112445479892.duckdns.org
 3212221112445479895.duckdns.org
 3212221112445479897.duckdns.org
 3212221112445479898.duckdns.org
@@ -3352,8 +3351,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
