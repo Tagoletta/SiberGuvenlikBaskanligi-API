@@ -4077,7 +4077,6 @@ e-sube.cepteteb-online.com
 e-sube.hedefborsa.com
 e-sube.hedefportfoyfon.com
 e-sube.hpfon.com
-e-sube.tunaportfoyyonetimitr.com
 e-tog.com
 e-yatirimci.com
 e2lshs9wv2kk8l46h.theworkpc.com
@@ -8942,7 +8941,6 @@ mobile-cepteb.online
 mobile-facebook.com.ph
 mobilehalkdankmagaza.duckdns.org
 mobilguvenle.sbs
-mobilhizmetlerim1.sbs
 mobili-cepteteb.my-homeip.de
 mobilim-cepte-teb.my-homeip.de
 mobilim-cepteteb.my-homeip.de
@@ -10930,7 +10928,6 @@ sahibinden-get.islemsepetleri-45.sbs
 sahibinden-get.jethizmetin2-ru.online
 sahibinden-get.kargoilesiparis.com
 sahibinden-get.mobilguvenle.sbs
-sahibinden-get.mobilhizmetlerim1.sbs
 sahibinden-get.mobilsepetalim-40.sbs
 sahibinden-get.mobilsepetlerim1.com
 sahibinden-get.mobilservis-25.sbs
