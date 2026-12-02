@@ -1535,7 +1535,6 @@ ahahahahadebili.help
 ahbap-tr.pro
 ahdeferete-sedeteye.lol
 ahefi.com
-ahlatcimenkuldegerler.xyz
 ahlatciyatirim.co
 ahlprosube.com
 ahlsube.com
@@ -3337,8 +3336,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4055,7 +4054,6 @@ e-sozlesmem.com
 e-store-tr.online
 e-sube.cepteteb-online.com
 e-sube.hedefborsa.com
-e-sube.hedefportfoyfon.com
 e-sube.hpfon.com
 e-tog.com
 e-yatirimci.com
@@ -8448,7 +8446,6 @@ masakvezne.online
 masakvezne.org
 masakvezneformu.com
 masakvezneislem.online
-masakveznetalepformu.com
 maskulenshow.duckdns.org
 maslakofficebye.duckdns.org
 massgravel.net
