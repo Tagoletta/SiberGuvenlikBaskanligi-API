@@ -2501,7 +2501,6 @@ iskurdesteklis.com
 iskurdestekmerkezi.duckdns.org
 islammemisbnp.store
 islemlerin-sepet-20.sbs
-islemlerin-sepet-25.sbs
 islemsepetleri-45.sbs
 islemtalepmobil.online
 islmkntaln.net
@@ -3867,7 +3866,6 @@ sahibinden-get.urundetay-sepet-35.sbs
 sahibinden-guvenli-odeme.ilan-siparis-servisi.online
 sahibinden-param-guvende-tr.siparis-onayi.shop
 sahibinden-param-guvende.get-servis-onay.online
-sahibinden-param-guvende.guvenli-alisveris-hizmet.online
 sahibinden-param-guvende.ilan-siparis-servisi.online
 sahibinden-param-guvende.servis-hizmet.online
 sahibinden-param-guvende.siparis-get-servis.online
