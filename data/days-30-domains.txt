@@ -1814,7 +1814,6 @@ filegust.sbs
 filehingulsubes.sbs
 filemarketi.com.tr
 filemarketsiparis.sbs
-filemmarket.xyz
 filemmrkt.click
 filemobil.com.tr
 filemobil.cyou
@@ -2262,7 +2261,6 @@ hizlicozum.icu
 hizlifilokirala.net
 hizlifilokiralama.net
 hizligecisbakyrhber.web.app
-hizligecisbakyukyylen.web.app
 hizligecisdolumunuz.web.app
 hizligecisportalin.web.app
 hizligecisrehberi.web.app

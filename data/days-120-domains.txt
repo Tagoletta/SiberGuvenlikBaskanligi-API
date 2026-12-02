@@ -5228,7 +5228,6 @@ e-alisverissepet.sbs
 e-bayi-hgs.lol
 e-devlet-kap-s.vercel.app
 e-devlet-rehberi.com
-e-devlet-tr.vip
 e-devlet-trust.xyz
 e-devlet-turkiye-tr.vercel.app
 e-devlet.de
@@ -10686,7 +10685,6 @@ kukluhguhuderesede.lol
 kulkiwears.sbs
 kullanimkosulu.abrdns.com
 kuluhrrre-rederete.lol
-kunaz.xyz
 kunumalima.duckdns.org
 kur.e-abakus.net
 kura-sans.online
