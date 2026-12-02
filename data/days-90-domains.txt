@@ -3355,8 +3355,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -11763,7 +11763,6 @@ sosyalyardimelim.com
 sosylkiralamabsvr.xyz
 sourceuse.cyou
 south-shoulder-tags-construct.trycloudflare.com
-sowixpro.tr
 soxnewwork.homedns.org
 soylebisaat.duckdns.org
 soylebisigeciyimmi.xyz
