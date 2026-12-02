@@ -14417,7 +14417,6 @@ qnb-emekli-promosyon.my-homeip.com
 qnb-enpara-cekilis.ph
 qnb-kampanya-lp.vercel.app
 qnb-kampanya-standardi.vercel.app
-qnbbank.site
 qnbfinansbank-cekilis.com.ph
 qnbfinansbank-internetsube-com-tr.ph
 qnbfinansbank-subeweb.vg
