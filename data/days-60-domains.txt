@@ -4264,7 +4264,6 @@ hgjmkb3434.shop
 hglerbrdgelsorgla.web.app
 hgs-bakye-yuklme.art
 hgs-e-bayi.lol
-hgsbakiyebayim.art
 hgsbakiykleme.web.app
 hgsbayieyukmelmefs.art
 hgsdeodemedeyeridir.vercel.app

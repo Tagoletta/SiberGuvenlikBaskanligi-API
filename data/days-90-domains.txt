@@ -5052,7 +5052,6 @@ fomesnetlerkest.duckdns.org
 fonts.chrorne.com
 fonts.tarotfree101.top
 foodcooksoftware.com
-forarackiralama.com
 foreignmartbd.com
 forge-fitness-wobmedsy.pages.dev
 form-statonline-here.sbs
@@ -12552,7 +12551,6 @@ trendyol-bridge.duckdns.org
 trendyol-khaki-one.vercel.app
 trendyol-poc.ommateum.ninja
 trendyol.e-hizmetler-35.sbs
-trendyol.im
 trendyol.lol
 trendyol.luxe
 trendyol.mobilservisler-37.sbs
