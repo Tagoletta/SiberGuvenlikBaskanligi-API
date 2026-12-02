@@ -4237,8 +4237,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamahkeme.com
 cezamahkeme.org
 cezamahkemelerin.org
@@ -13637,7 +13637,6 @@ paribu-arabahediyen.info
 paribu-arabahediyen.link
 paribu-arabakazanma.com
 paribu-arabakazanma.info
-paribu-arabakazanma.link
 paribu-arabayakala.com
 paribu-arabayakala.info
 paribu-arabayakala.link
@@ -13698,7 +13697,6 @@ paribu.trade
 paribu1.eu
 paribuaraba-burada.com
 paribuaraba-burada.info
-paribuaraba-burada.link
 paribuaraba-kazanci.com
 paribuaraba-kazanci.info
 paribuaraba-kazanci.link
