@@ -1793,7 +1793,6 @@ bilgilendirmeportali2.web.app
 bilgilendirmesayfam.org
 bilgilendirmesler.date
 bilgilendirmetakgu-516ff.web.app
-bilgilendirmezamani.abrdns.com
 bilgimahkeme.org
 bilgin.gifts
 bilgisel-cepte.online
@@ -9606,7 +9605,6 @@ ysokumi.online
 ytkmdaals.net
 ytnvhfdk.com
 yucemizandanim.pro
-yudumyudum.online
 yuhujukulu-dereteye.lol
 yukifabrikasatisi.com
 yukimora.live
