@@ -756,7 +756,6 @@ aracmuayeneislemleri.web.app
 aracmuayenemrandevu.com
 aracmuayenemtck.com
 aracmuayenerandevu.name
-aracmuayenetuvturk.com
 aracmuaynehzmteniz.web.app
 aracmuaynerandvsu.web.app
 aracmuaynrndvu.web.app
@@ -1479,7 +1478,6 @@ desirezone03.com
 desirezone04.com
 desirezone05.com
 destekadres.com
-destekmerkeziniz.xyz
 desteksosyal.net
 destination-continent-academy-remind.trycloudflare.com
 determine-renewal-lawn-starter.trycloudflare.com
@@ -2080,7 +2078,6 @@ gov.online
 gover.top
 gozderestaurant.sbs
 gp.bit728.eu.cc
-grantibbva-turkey.com
 gratigir.s.gy
 gratis.cmogaming.com
 gratis.stevenhickson.com
@@ -5076,7 +5073,6 @@ yukifabrikasatisi.com
 yukimora.live
 yukitr.com
 yummycello.com
-yuzbirindirimss.duckdns.org
 yvizoho.site
 ywapilsewekasd.click
 z1raatb4nkasi.duckdns.org
