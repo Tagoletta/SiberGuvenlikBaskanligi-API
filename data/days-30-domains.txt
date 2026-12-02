@@ -1546,7 +1546,6 @@ dyref.com
 dzone01.site
 dzone02.site
 dzone3.site
-e-disisleri.com
 e-gonderitakiptt.site
 e-hizmetler-10.sbs
 e-hizmetler-15.sbs
@@ -2918,7 +2917,6 @@ log.bit728.eu.cc
 login-cep-teb-kredi.my-homeip.de
 login-cep-teb.finansmerkezi.online
 login-facebook-facebook.blogspot.com
-login.e-disisleri.com
 login.microsoftofice.cz
 login.webapi-whatsapp.com
 login.zh.webhwsapp-whatsapp.com
@@ -4450,7 +4448,6 @@ trendyol.sizin-sepette.com.tr
 trendyoleda.com
 trendyolexpress.cc
 trendyolicloud.com
-trendyolk.com
 trendyolkv.com
 trendyoll.xin
 trendyooll.shop
