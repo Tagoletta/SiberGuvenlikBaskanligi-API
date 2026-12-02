@@ -19076,7 +19076,6 @@ xx005.shop
 xx009.shop
 xxxxxxxxx.sbs
 xxxxxxxxx111111.click
-xxxxxxxxx111111.sbs
 xyrqaventhryxion.cyou
 xyzsource.xyz
 xyzsystem.xyz
