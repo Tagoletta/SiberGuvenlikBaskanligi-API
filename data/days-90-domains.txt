@@ -3208,6 +3208,7 @@ bugunbildirim.cfd
 bugunbizyarin.lol
 bugundenhaberlerim.news
 bugundenhazirl.duckdns.org
+bugune-ozel-alisveris-mobil-online-cepte-tr.cepteshop-tr.store
 bugune-ozel-mobil-alisveris-tr.mobilim.store
 bugune-ozel-mobil-sepet-tr.sepetimmobil.store
 bugunsizeozel.cfd
@@ -6444,6 +6445,7 @@ healthiron.space
 healthy.koeln-gastro.com
 healthy39.co
 healthy39.com
+hedefmenkul-d1vn58.app.builtwithrocket.new
 hedefon.hedefborsa.com
 hediye--burada.online
 hegeseodemesi.vercel.app
@@ -6929,6 +6931,7 @@ hizliotoavs.com
 hizliotokirala.com
 hizliotokirala.net
 hizliotokiralama.net
+hizliotomuayenehizmetleri-svg.github.io
 hizlirnvdu.duckdns.org
 hizliservis-35bca7801b37.herokuapp.com
 hizlisgecisnayolsyukleyn.art
@@ -7412,6 +7415,7 @@ infogyo.com
 infomankul.com
 infomenkuldegerler.com
 infomenkuldegerler.net
+infomenkulgiris.pro
 infomenkulyatirim.com
 inform.zapto.org
 informative-center.com
@@ -8408,6 +8412,7 @@ kopermatfrklamlariiriin.blogdns.com
 kopermatfrklamlariiriind.blogdns.com
 kopermatfrklamlarriindd.dnsdojo.com
 kopetaftr-atifmarket.blogdns.com
+kopetaftr-atifmarketdq.blogdns.com
 koplafnmece.giize.com
 kopmarkts.is-leet.com
 kopmarktsss.groks-this.info
@@ -10330,6 +10335,7 @@ online-sozlesme.servisinguvenli-45.sbs
 online-teb.my-homeip.de
 online-trend.online
 online-urun-magzasi-alisveris.sbs
+online-urun-magzasi-satinal.sbs
 online.dokamacto.xyz
 online.esubedunyam.com
 online.teb.com.se
@@ -11671,6 +11677,7 @@ sahibinden-get.guvenle-ode-15.sbs
 sahibinden-get.guvenle-ode-20.sbs
 sahibinden-get.guvenle-ode.sbs
 sahibinden-get.guvenli-siparis-onay-10.sbs
+sahibinden-get.guvenli-siparis-onay-15.sbs
 sahibinden-get.guvenliodeme-61.sbs
 sahibinden-get.guvenliodeme-62.sbs
 sahibinden-get.hementeslimatlar.com
@@ -13046,7 +13053,6 @@ teb-emek-pro.my-homeip.de
 teb-emekli.internet-subesi.site
 teb-emeklilik-promosyon-mobil.myonlineportal.de
 teb-emeklisin.my-homeip.de
-teb-emekliye.my-homeip.de
 teb-f-i-r-s-a-t-l-a-r-i.my-homeip.de
 teb-internet.mobil-bankacilik.site
 teb-mobil.internet-subesi.site
@@ -14144,6 +14150,7 @@ vvvvvvvvvv1212.com
 vwyitsensorjieho.com
 vywerytav.world
 vz.qrdzsq.info
+vz14e.site
 vz7877s.site
 vzz4777.site
 w122411-64886.portmap.host
