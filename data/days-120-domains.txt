@@ -2120,6 +2120,7 @@ aktfburda.sbs
 aktflercdnbers.giize.com
 aktifgirisparibu.xyz
 aktivasyonlinkibasvurusu.duckdns.org
+aktuel-bim-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
 aktuelcebindecom.com
@@ -4531,8 +4532,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -12767,6 +12768,7 @@ mobil-deniz.my-homeip.de
 mobil-dijital-firsatlar.sbs
 mobil-erisim-cepteteb.my-homeip.de
 mobil-firsat-hizmetleri.vercel.app
+mobil-giris-cepteb.my-homeip.de
 mobil-indirimleri.online
 mobil-onay-cepte.my-homeip.de
 mobil-onay-cepteteb.my-homeip.de
@@ -12882,6 +12884,7 @@ monothreads.org
 montavero.gifts
 montevialifestylexhls4.sbs
 moodle.evsahibibasvuru.com
+mooibldeni.duckdns.org
 moonhop.cc
 more-inf.ink
 morentina.com
@@ -17969,6 +17972,7 @@ techrelay.top
 techsupport2337.onmicrosoft.com
 techsysscanner.com
 techsysscanner.lol
+techw.eu.cc
 techzofy.com
 tecnorix.com
 tedbanibuni.duckdns.org
