@@ -2895,7 +2895,6 @@ indirim-cepte.blog
 indirim-sepeti-tr.hizligiris-tr.online
 indirimfirsatlariturkiye.pages.dev
 indirimsepeticep.online
-indirimyuzbirzs.duckdns.org
 infoclyp.info
 infodestek.xyz
 infodexor.com
@@ -4186,7 +4185,6 @@ palmiye-sultan.net
 palmiyesultann.online
 palmyesultan.loan
 panel-sms.top
-panelabi.top
 panelabi.xyz
 panelabi1.xyz
 panelabi2.top
