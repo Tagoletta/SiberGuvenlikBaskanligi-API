@@ -1029,7 +1029,6 @@ a1o1alsvrs.duckdns.org
 a1o1alsvsypyrz.duckdns.org
 a1o1devamet.click
 a1o1halftaninflrsatlari.duckdns.org
-a1o1indirim.com.tr
 a1o1kasmkampanyalar.shop
 a1o1onlinefirsatlari.duckdns.org
 a1o1z.top
@@ -1684,6 +1683,7 @@ atanibibulursamalahini.sbs
 atat.ink
 ataturkai.info
 atayatirimtr.com
+ateskarakus.com
 atiiyoruz.space
 attacker-collector.com
 attgenius.com
@@ -3344,6 +3344,7 @@ emekli-cepteb.ddns.net
 emekli-cepteteb.my-homeip.de
 emekli-garanti.my-homeip.de
 emekli-promosyon.my-homeip.de
+emekli-promosyonlari.cloud
 emekli-teb-pro.my-homeip.de
 emekli.my-homeip.de
 emeklilere-cepteteb-com.my-homeip.de
@@ -3723,7 +3724,6 @@ fatihnvsdc.shop
 faturasorgu.com.tr
 faxtronics.com
 fb-form.pages.dev
-fb36660.site
 fbfnsdhcn.click
 fbnsdjdskjfs.shop
 fbvbv565656.click
@@ -4679,7 +4679,6 @@ hemenkiralafilo.com
 hemenkiralikavs.com
 hemenkontrolsagla.abrdns.com
 hemenltakns.at
-hemenmarket.online
 hemenotokirala.net
 hemenotokiralama.net
 hemenotokurumsal.online
@@ -6960,7 +6959,6 @@ mobilsde.online
 mobilsepetlerservisintr.online
 mobilsepetllerservisim.online
 mobilsepetllerservislerim.online
-mobilservisler-35.sbs
 mobilservisler-38.sbs
 mobilservisler-39.sbs
 mobilservisleri-42.sbs
@@ -8391,7 +8389,6 @@ sahibinden-get.mobilguvenle.sbs
 sahibinden-get.mobilservis-25.sbs
 sahibinden-get.mobilservis-26.sbs
 sahibinden-get.mobilservis-92.sbs
-sahibinden-get.mobilservisler-35.sbs
 sahibinden-get.mobilservisler-76.sbs
 sahibinden-get.mobilservisler-77.sbs
 sahibinden-get.mobilservisler-78.sbs

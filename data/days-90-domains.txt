@@ -2404,6 +2404,7 @@ atat.ink
 ataturkai.info
 atayatirimtr.com
 atb-acb-and.myonlineportal.ch
+ateskarakus.com
 atiiyoruz.space
 atks.group
 atm-acv.myonlineportal.ch
@@ -3606,8 +3607,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4465,7 +4466,6 @@ edocusign.cepoffices.com
 edogrulama.online
 edosyabdk.com
 edosyaceza.com
-edosyadava.com
 edosyainfaz.org
 edosyakurum.com
 edosyasorgulama.com
@@ -4706,6 +4706,7 @@ emekli-cepteb.ddns.net
 emekli-cepteteb.my-homeip.de
 emekli-garanti.my-homeip.de
 emekli-promosyon.my-homeip.de
+emekli-promosyonlari.cloud
 emekli-teb-pro.my-homeip.de
 emekli-tebde.my-homeip.de
 emekli.my-homeip.de
@@ -13547,7 +13548,6 @@ trzlraalislemmenu.duckdns.org
 ts5025.cc
 tt.8s.lv
 tt89.xyz
-ttclid.lol
 ttdenkampanyalarbasladi.site
 ttdenkampanyalareylulayinda.site
 ttes.szfeisi.com
@@ -15059,7 +15059,6 @@ zeguzysu.online
 zehrasoftdanismanlik.space
 zekoma-rupilo.lol
 zeloriaquadsok.com
-zeluspanel.art
 zeluspanel.online
 zeluspanelveriyoruz.click
 zen3bet.shop
