@@ -3282,7 +3282,6 @@ buzzlancing.com
 bva-customer.sbs
 bva-online.click
 bva-promotion.sbs
-bva-request.shop
 bva-tanitim.sbs
 bva-web.shop
 bvc3456.site
@@ -4716,6 +4715,7 @@ emeklirotasi.cyou
 emekliye-cepten.my-homeip.de
 emekliye-ceptetebde.my-homeip.de
 emekliye-ozel-promosyon.myonlineportal.ch
+emekliye-ozel-promosyonlar.myonlineportal.org
 emekliye-teb-promosyonu.my-homeip.de
 emekliyeozelpromosyon218922.myonlineportal.de
 emekliyeozelpromosyon21895.myonlineportal.de
@@ -6119,7 +6119,6 @@ guvenlibasvuru.online
 guvenlibbva.ph
 guvenlidogrulama.online
 guvenligiris.mobil-teb.online
-guvenlihavuzum2026.com
 guvenlihavuzun2026.com
 guvenlikontrol.online
 guvenliodeme-61.sbs
@@ -6331,6 +6330,7 @@ halklimits.online
 halkmarket.app
 halkmarketi.sbs
 halkolanmalko.club
+halkonay.cfd
 halkonay.sbs
 halkonay.tech
 halkooperatif.app
@@ -7916,6 +7916,7 @@ kalakaldimdyorbirbasisma.sbs
 kalbimdesaklibirisin.xyz
 kalemmonst.duckdns.org
 kalskemnsner.duckdns.org
+kalwndkwn.gotdns.ch
 kalyanavaram.com
 kameran5459.duckdns.org
 kameran5554.duckdns.org
@@ -8826,6 +8827,7 @@ lyrynedokyb.online
 lz77311.site
 lzj.cn.ma
 lzsw15.com
+m-a101ceptefirsatburada.lol
 m-facebook-update-help.com.ph
 m-hrndal.cfd
 m-hrndval.cfd
@@ -12181,7 +12183,6 @@ simdiarackiralama.com
 simdibenianliyormusun.sbs
 simdiotokirala.com
 simgecicekcilik.com
-simplehomeskills.com
 simpstti.net
 sinegolimisayu.giize.com
 sinemcicekcilik.com
