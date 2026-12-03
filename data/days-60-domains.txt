@@ -1214,7 +1214,6 @@ aktflercdnbers.giize.com
 aktuel-bim-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
-aktuelindrm-101.com
 aktuelkmp-101.com
 aktuelsite.click
 akyatirim-tr.cfd
@@ -1258,7 +1257,6 @@ alisveris-islemsepetiniz.sbs
 alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
 alisveris-mobil-sepet-online-siparis.onlinesepet.store
 alisveris-mobil-sepet-tr.cebimde.store
-alisveris-odemesepeti.com
 alisveris-sepet-detay-10.sbs
 alisveris-sepet-guvende-10.sbs
 alisveris-sepet-guvende-15.sbs
@@ -7920,7 +7918,6 @@ pttavm.siparisini-olustur.com
 pttavm.sizin-sepetinizde.com.tr
 pttavm.sorunsuzsiparis.online
 pttavmhgsyukle.club
-pttavmhgsyukle.store
 pttavmkmsorgulamamiz.com
 pttavmsepet.com
 pttbakiye.vercel.app
@@ -9207,7 +9204,6 @@ tapu.run
 tapu.surf
 tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
-tarim-kredi.com
 tarim-tr.info
 tarimkapinda.com
 tarimkoop.app
