@@ -3039,6 +3039,7 @@ avisrezervasyonbirimi.com
 avisskiralama.com
 avissozlesmeonline.com
 avistrkurumsal.com
+avisturkiyekirala.com
 avisverification.fr
 avmalisveris.com
 avmalisverislerim.com
@@ -4530,8 +4531,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -11091,6 +11092,7 @@ kopermatfrklamlariiriind.blogdns.com
 kopermatfrklamlarriindd.dnsdojo.com
 kopetaftr-atifmarket.blogdns.com
 kopetaftr-atifmarketdq.blogdns.com
+kopetaftr-atifmarketdqqg.blogdns.com
 kopkop.click
 koplafnmece.giize.com
 kopmarkts.is-leet.com
@@ -12189,6 +12191,7 @@ maxisyatirimtr.com
 maybeshewillcome.top
 maycep.com
 mayisaylarinda.shop
+maymar.store
 mayte.pro
 mayto.pro
 mazi-web.myonlineportal.ch
