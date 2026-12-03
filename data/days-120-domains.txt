@@ -4530,8 +4530,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -7155,7 +7155,6 @@ garantam.com
 garantbvatr.com
 garanthmn.art
 garanti-basvuru-bireysel-com.webredirect.org
-garanti-basvuru-bonus-islemlerim.mayddns.com
 garanti-bb-va.my-homeip.de
 garanti-borc-cozumu.cloud
 garanti-btce-planlama.cloud
