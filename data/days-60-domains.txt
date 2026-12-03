@@ -4804,7 +4804,6 @@ hizlcayklemesgla-hgc.netlify.app
 hizlcayklemesgla-hge.netlify.app
 hizlcayklemesgla-hgf.netlify.app
 hizlcayklemesgla-hgr.netlify.app
-hizlgecisbayniz.art
 hizlgecisiniziyukleyn.art
 hizlgecisistembakiyesi.web.app
 hizli-bakiye-bayi.lol

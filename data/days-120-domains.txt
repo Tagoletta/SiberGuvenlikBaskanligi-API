@@ -9523,7 +9523,6 @@ ilan-get-siparis.online
 ilan-getonay.online
 ilan-getonayi.online
 ilan-getsiparis.online
-ilan-havale-fast.com
 ilan-hizmetim.online
 ilan-hizmetin.online
 ilan-ikinciel.com
@@ -10808,7 +10807,6 @@ kiwebif2403.sbs
 kiymetlermenkuloyak.com
 kizibittik.click
 kizlarburada.click
-kizlarburada.sbs
 kizlarlarara.sbs
 kizlarvixlex.baby
 kizlarvixlex.cfd
@@ -16123,7 +16121,6 @@ sahibinden.id51452.cfd
 sahibinden.id53131.cfd
 sahibinden.id64827.cfd
 sahibinden.id72662.cfd
-sahibinden.ilan-havale-fast.com
 sahibinden.ilan-mobilder.com
 sahibinden.ilan-siparishzmetleri.sbs
 sahibinden.ilanda-sepetim-1099.com

@@ -5855,7 +5855,6 @@ giperon.net
 gipulora-menaxosi.lol
 gir-vesile-ifade.casa
 girartiklanet.duckdns.org
-giresunilozelidare.cyou
 giris-cepte-teb.finansbul.online
 giris-islemler.teb.com.se
 giris-mobilde.online
@@ -7241,7 +7240,6 @@ ilan-getonay.online
 ilan-getonayi.online
 ilan-getsiparis.online
 ilan-hizmetim.online
-ilan-hizmetin.online
 ilan-islem.online
 ilan-islemi.online
 ilan-mobil.com
@@ -9219,7 +9217,6 @@ mheresrandevu.cfd
 mhesers.duckdns.org
 mhhhrrrrs.duckdns.org
 mhhsrrekaliye.lol
-mhhsrssbhsa.site
 mhhssaaakaliya.site
 mhhssaaakaliyc.site
 mhhssrraakaliya.lol
@@ -9443,7 +9440,6 @@ migros-tr.com
 migrosanal.github.io
 milliemlak.online
 milliteknolojiyatirimlari.pro
-mimecast-microsoft-teams-meeting.com
 mimi.saghirmohamed19.workers.dev
 minatalents.xyz
 minernewage.com
@@ -10706,10 +10702,8 @@ pazarama.siparis-detaylari.com
 pazarama.siparis-firsatim.com
 pazarama.siparis-kapinda.com
 pazarama.siparishizi.com
-pazarama.siparisimhizli.com
 pazarama.size-ozel-sepetiniz.com.tr
 pazarama.sizin-sepetleriniz.com.tr
-pazarama.urundetayi.com
 pbbs.cc
 pclnmkraver.giize.com
 pcsdkflyer.ca
@@ -11782,7 +11776,6 @@ sahibinden-paramguvende.guvenli-alisveris-tr.online
 sahibinden-paramguvende.ilan-detayi-tr.online
 sahibinden-paramguvende.ilan-getonay.online
 sahibinden-paramguvende.ilan-hizmetim.online
-sahibinden-paramguvende.ilan-hizmetin.online
 sahibinden-paramguvende.ilan-siparis-servisi.online
 sahibinden-paramguvende.ilan-siparisim.online
 sahibinden-paramguvende.servis-hizmet.online
@@ -13822,7 +13815,6 @@ urundetay-sepet-15.sbs
 urundetay-sepet-25.sbs
 urundetay-sepet-30.sbs
 urundetay-sepet-35.sbs
-urundetayi.com
 urunguvende.online
 urunlerdekampanyalar.duckdns.org
 urunlerin-online-satisi.com
