@@ -412,6 +412,7 @@
 1010010177200.bounceme.net
 101001310177200.bounceme.net
 10100kampanya.duckdns.org
+101010100101001101001.duckdns.org
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
 10108283004588.bounceme.net
@@ -1319,7 +1320,6 @@
 745542655465652256.duckdns.org
 7456565892854851453.duckdns.org
 745896321kmpyaabsvrrsnfrstlarrr.info
-745896321kmpyaabsvrrsnfrstlarrr.pro
 74589snfrprmsyn.info
 746846513.sbs
 7542875425852585385.xyz
@@ -2923,6 +2923,7 @@ aspentrekgoods.org
 aspers.myonlineportal.ch
 asri-as-alt-a.myonlineportal.ch
 asrinprojesi.com
+asrinprojesi.org
 asset-finnans.com
 assetqcnetflixstudios.com
 assignpasskey.com
@@ -4530,8 +4531,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5200,6 +5201,7 @@ dhsssrasc.shop
 dhsssrasc.site
 dhsssrasc.xyz
 difugol.com
+digital-cepteteb.my-homeip.de
 digital-login.shop
 digital-page.shop
 digitalbsvuru.xyz
@@ -7008,6 +7010,7 @@ forward-yonlendir.ink
 forward.my-homeip.de
 forwardjourney.online
 forweb.ink
+forwed.my-homeip.de
 forwerding.my-homeip.de
 fosetya.shop
 fotayecipoyi.shorts.gy
@@ -7583,7 +7586,6 @@ girisyap-hizli.abrdns.com
 girisyap-hizlica.abrdns.com
 girisyap-hizlidan.abrdns.com
 girl.app
-girsizsabiti2026.com
 gitarkursistan.duckdns.org
 gitgidebildiginyerdeyiz.sbs
 githublabs.com
@@ -8225,7 +8227,6 @@ haberler56321.sbs
 haberler612448.shop
 haberler64348.shop
 haberler6555343.shop
-haberler73421.shop
 haberler73452.sbs
 haberler73534.com
 haberler7452523.shop
@@ -8779,7 +8780,6 @@ hisbuket.duckdns.org
 historik-dibayn-tgr.ink
 historyclean.cfd
 hizdiziler.fils.ler.sizler.bizler.ywapilsewekasd.click
-hizhwomantre.pro
 hizl-gecisekt-yklebakieac.web.app
 hizl-gecisleriniz-kolay.web.app
 hizlabasvurlarinionaylara.sbs
@@ -10577,7 +10577,6 @@ karomelo.com
 karpanel.space
 karparenda.click
 karsamansa.click
-kartakip.duckdns.org
 kartalbasvurux12.duckdns.org
 kartepara.click
 karteparta.click
@@ -11588,7 +11587,6 @@ loracicekcilik.com
 loravika.com
 lordoftherings.cfd
 lorenavo.xyz
-lorivexanto.world
 lorveta.cyou
 lorveta.lat
 loseorwin.cfd
@@ -15814,7 +15812,6 @@ sabah-izeltas.dnsup.net
 sabanc-holding.sbs
 sabanciholding.tech
 sabitgilni2026.com
-sabitzgirizsi2026.com
 sackdalskx13x1312.shop
 sacskllkgdcl1k2321kl3123x.shop
 sadakilo-kuljhere.lol
@@ -17791,6 +17788,7 @@ tarmkopmafrketonl.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
+tarmkpmarkonlinsggq.dyndns-remote.com
 tarmksdonlnsddgf.dontexist.com
 tarmonlnsdfg.from-fl.com
 tarmskoopmarkonl.groks-this.info
@@ -19814,6 +19812,7 @@ www-comms-ayricalik-tbde.myonlineportal.ch
 www-coms-cpte-tb.myonlineportal.ch
 www-convtb-cepte-ayrica.myonlineportal.ch
 www-cpt-ayrclk-tb.myonlineportal.ch
+www-cptcentrum-weptan-ayrica.myonlineportal.ch
 www-cpte-ayricalik-tb.myonlineportal.ch
 www-cpte-mark-tbde.myonlineportal.ch
 www-cpte-porty.myonlineportal.ch
@@ -20457,6 +20456,7 @@ yusuflumerkezsubesin.duckdns.org
 yusuflusubesibb.duckdns.org
 yuuzuyuzbr.click
 yuzbirindirimss.duckdns.org
+yuzbirlehayat.duckdns.org
 yuzbirsiparis.sbs
 yuzyilinkonutprojesi.org
 yvizoho.site
