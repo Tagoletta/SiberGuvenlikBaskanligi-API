@@ -6103,9 +6103,7 @@ enterkaitaelleme.sbs
 enterprisefilo.com
 enuweveh.online
 enuygunaraba.com.tr
-enuygunarabakirala.com.tr
 enuygunarabakiralama.com.tr
-enuygunarackirala.com.tr
 enuygunsigorta.my-homeip.de
 enveil.online
 envell.xyz
@@ -14174,7 +14172,6 @@ otokocarackirala.net
 otokocaviskiralama.net
 otokocavs.org
 otokocavskiralama.com
-otokocfilokiralama.com.tr
 otokocfilokiralama.org
 otokocfilootomotiv.com
 otokockirala.com.tr
@@ -19013,7 +19010,6 @@ uyapkurumportal.netlify.app
 uyapvatandas.org
 uygoahsdhashdhashd9092asd.click
 uygosahdahshd2w832saasda.click
-uygunarabakirala.com.tr
 uygunarabakiralama.com.tr
 uygunarackirala.com.tr
 uyguncep.online
