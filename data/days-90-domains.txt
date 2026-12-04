@@ -805,7 +805,6 @@
 315455564447889889989993.duckdns.org
 315ygdsagad.duckdns.org
 317sndaaereckkmpnya.pro
-3212221112445479897.duckdns.org
 3212221112445479898.duckdns.org
 3212221112445479899.duckdns.org
 3212245554555478855589990.xyz
@@ -3620,8 +3619,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9239,7 +9238,6 @@ mheresrandevu.cfd
 mhesers.duckdns.org
 mhhhrrrrs.duckdns.org
 mhhsrrekaliye.lol
-mhhssaaakaliya.site
 mhhssaaakaliyc.site
 mhhssrraakaliya.lol
 mhhssrraakaliyb.lol
@@ -11674,8 +11672,6 @@ sahibinden-get.e-hizmetler-10.sbs
 sahibinden-get.e-servisler10.sbs
 sahibinden-get.ejet-ticaretin1.online
 sahibinden-get.ejet-ticaretin6.online
-sahibinden-get.eservisalimin1.online
-sahibinden-get.eservishizmetleriniz1.online
 sahibinden-get.guvenle-ode-10.sbs
 sahibinden-get.guvenle-ode-15.sbs
 sahibinden-get.guvenle-ode-20.sbs
@@ -11746,7 +11742,6 @@ sahibinden-getilan.tr-alisveris-webislemler.online
 sahibinden-getilan.tr-alisverisler-getislem.online
 sahibinden-getilan.tr-web-alisveris-get-islemler.online
 sahibinden-getilan.tr-web-alisveris.online
-sahibinden-getilan.tr-web-islemler.online
 sahibinden-getilan.tr-webalisveris-tr-getislemler.online
 sahibinden-getilan.tr-webalisverisler-tr-getislemler.online
 sahibinden-getilan.tr-webislemler-tr-alisveris.online
