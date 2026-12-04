@@ -796,6 +796,7 @@ albedorb.world
 aldi.kindredmart.shop
 aldi.noblehart.shop
 aldin-aldin.onthewifi.com
+aldinaldinbunlari.duckdns.org
 aldinaldinsimdiburada.xyz
 aldinkatkat.duckdns.org
 alephzerobuilders.xyz
@@ -861,6 +862,7 @@ alveris.gifts
 am2x.dfxsj.com
 amastwat.blogspot.com
 ambercouncil.xyz
+amberfielt.gifts
 ambertalents.xyz
 amelicen.com
 amexsafekeyupdate.com
@@ -1455,7 +1457,6 @@ cappadociagarden.xyz
 captainsizeworld.cyou
 capulcu.store
 careersggl.icu
-carefourgirismobil.cfd
 carellacicek.com
 carenta360.com
 carfilogom.com
@@ -2038,7 +2039,6 @@ evlaktpklss1.click
 evlerbasvurularbenim.com
 evlerimbasvurubenim.com
 evolutionapi.click
-evtokibasvuru.com
 ew6rmxl3ftuqvht.icu
 ewepejehy.online
 executletd.xyz
@@ -2563,6 +2563,7 @@ halkkoaperatifmarket.firstclasstaste.app
 halkkoopmarket.com
 halkmarketi.sbs
 halkonay.cfd
+halkonlline.cfd
 halksglkrhbr.cfd
 hamhamhamhamhamh.online
 hanpinfa.com
@@ -2808,9 +2809,7 @@ ilan-siparis-servisi.online
 ilan-siparis-tr.online
 ilan-siparishzmetleri.sbs
 ildizbirik.world
-ile-sepet-islemleri.com.tr
 ile-sepet-islemleri.info.tr
-ile-sepet-islemleri.net
 ile-sepet-islemleri.net.tr
 ileguvende.site
 ilekargotakibim.com
@@ -2964,7 +2963,6 @@ isbanksoft.shop
 isbasvurusuyap.xyz
 isbnkitur.com
 isclamslcklasmc.analizleventg.com
-isht.ink
 isirftod-1639245159-uvugdbg-83218.dijital-turkiye.com
 iskurdesteklis.com
 iskurdestekmerkezi.duckdns.org
@@ -5086,7 +5084,6 @@ tarmdaonlmark.dnsdojo.com
 tarmikopmar.istmein.de
 tarmikopmarr.from-co.net
 tarmkoop-onlinemarket.blogdns.com
-tarmkooparatif-market.blogdns.org
 tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
 tarmkoopmarket-onl.blogdns.com
@@ -5240,9 +5237,7 @@ togg.cam
 toggbasvuru.com
 toggkredibasvurum.netlify.app
 toggmobilite.autos
-toggreserve.com
 toggresmitr.com
-toggrezervasyon.com
 toggtrumore.autos
 toggtrumore.com
 tokenmerkezi.online
