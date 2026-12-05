@@ -1,5 +1,4 @@
 000rl.link
-001002.duckdns.org
 00al.link
 00rl.link
 011rl.link
@@ -1133,7 +1132,6 @@ banabatca.lol
 banabatcak.lol
 banabatcaka.lol
 banabatcakal.lol
-banabatcakala.lol
 bandanaman.4324234234234.sbs
 bandanaman.6457893208679.sbs
 bandanaman.986345367834.sbs
@@ -1509,7 +1507,6 @@ cheatseller.com
 chloeturkiye.com
 cibucacuja.online
 ciceekci-world.cyou
-cicekcidunyasi.duckdns.org
 cicekciniz.com.tr
 cikytynoraf.world
 cinupedyra.fun
@@ -1847,7 +1844,6 @@ egmkurum.net
 egmkurum.org
 egmngov.my.id
 egmngovn.my.id
-ehel4he5e2v4266s.webredirect.org
 ehiwadovab.site
 ehukukdosya.com
 eigencouncil.xyz
@@ -1890,7 +1886,6 @@ emekli-garanti.my-homeip.de
 emekli-promosyonlari.cloud
 emekli-teb-pro.my-homeip.de
 emekli.my-homeip.de
-emeklilere-cepteteb-com.my-homeip.de
 emeklilere-promosyon.cloud
 emeklilerepromosyonw2824.myonlineportal.de
 emeklilerepromosyonw28242.myonlineportal.ch
@@ -2214,7 +2209,6 @@ ganh63mks3ys.icu
 gapturkiye.com
 garanti-butce-noktasi.cloud
 garanti-emekli-firsatlari.cloud
-garanti-finans-merkezim.cloud
 garanti-giris.online
 garanti-odeme-portali.cloud
 garanti-para-merkezi.cloud
@@ -2284,6 +2278,7 @@ gdnkdl.eu.cc
 gdp.gasjy.kdns.fr
 gds.gasjy.kdns.fr
 gearixnu.com
+geceninyildizlari1-01.duckdns.org
 gecssetketyukbayniz.web.app
 gedikinveoportfoy.com
 geelburuagelsaldepodan2517.duckdns.org
@@ -2466,7 +2461,6 @@ haberler1267728.sbs
 haberler1327234.sbs
 haberler1327634.sbs
 haberler15341231.sbs
-haberler154232.sbs
 haberler16575228.sbs
 haberler2331112.sbs
 haberler234634.com
@@ -2552,7 +2546,6 @@ hepsifqdh1jk.com
 hepsifqdh1lk.com
 herhangi.feints.cfd
 herzamansizlerleyiz.online
-hesapavantaji.cyou
 hesapbizden.net
 hesaprotasi.cyou
 hew58le4thhchsxs.lan64.de
@@ -2801,7 +2794,6 @@ instagram-clone-kappa-peach.vercel.app
 instagram-verification.online
 instagram-verify-badge.vg
 instagram.tms.valentinrnld.com
-instagramprofiileurl.blogspot.com
 instagramsorgupaneli.click
 instagramsupporte.vercel.app
 instagramtakipcisiparisi.com.ph
@@ -2882,7 +2874,6 @@ istanbularaconarimbakim.store
 istanbulasli.org
 istanbulasliye.net
 istanbulasliye.org
-istanbulbasvurutr.lol
 istanbulhizli.duckdns.org
 istanbulkamu.org
 istanbulkarthemenodeme.com
@@ -3187,7 +3178,6 @@ kooperatifmarket-online.blogdns.org
 kooperatifmarket-onlined.blogdns.com
 kooperatifmarket-onlinei.blogdns.com
 kooperatifmarketd.blogdns.com
-kooperatifmarketde.blogdns.com
 kooperttarim.dnsalias.com
 kooperttarimd.dnsdojo.com
 kopearf-mrkdet.blogdns.net
@@ -3445,7 +3435,6 @@ malisorgula.org
 maliveznedar.org
 maliye-ingbank.ph
 maliyeborcsorgu.com
-maliyecezasi.org
 maliyedevlet.org
 maliyemahkeme.net
 maliyemahkeme.org
@@ -4436,8 +4425,6 @@ rotamix.gifts
 rotavia.gifts
 rovenik.cyou
 rovent.cyou
-rowenta-turkiye.com
-rowentasturkiye.com
 rpc.sepolia.ethpandaops.io
 rplix.cc
 rrt59.com
@@ -5398,7 +5385,6 @@ uyynrealized.info
 uz.yzsp3x.info
 uzayhavas.shop
 uzlasmabilgi.com
-uzman-nobetci.myshopify.com
 v0.ifvfre.info
 v1.knskjb.info
 v2.p9a.xyz
@@ -5662,7 +5648,6 @@ www-blgtb-ceptedir-o.myonlineportal.ch
 www-browserweb-tbcpt-start.myonlineportal.ch
 www-cepteteb.my-homeip.de
 www-ceptetep-com-kampanyalar.my-homeip.de
-www-codtbde-extend-list.myonlineportal.ch
 www-controlwebte-cpt-ayrica.myonlineportal.ch
 www-cptcentrum-weptan-ayrica.myonlineportal.ch
 www-cpte-porty.myonlineportal.ch
@@ -5714,7 +5699,6 @@ www-stafcpte-tb-weptan.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch
 www-tarimorman-gov-tr.translate.goog
-www-tbde-weby-cepte.myonlineportal.ch
 www-tbdynamic-wep-ent.myonlineportal.ch
 www-tbprom-weby-advante.myonlineportal.ch
 www-tbstat-livecpt-ayrica.myonlineportal.ch
@@ -5778,7 +5762,6 @@ xss.xs1.ccwu.cc
 xtancoskanmsa.gleeze.com
 xtmx.cc
 xu59ur.info
-xwlink.cloud
 xx005.shop
 xx009.shop
 xxjij.com
