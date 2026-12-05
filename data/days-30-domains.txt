@@ -772,7 +772,6 @@ aktuel-bim-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
 aktuelsite.click
-akyatirim-tr.cfd
 al01harcaharcabirmez.duckdns.org
 al0lharcaharcabirmez.duckdns.org
 aladlladin-lambasi.click
