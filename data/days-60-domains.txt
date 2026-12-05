@@ -4489,7 +4489,6 @@ haber99.insect.sbs
 haberemekliye.grippex.cfd
 haberler019315.sbs
 haberler10385.sbs
-haberler10978.sbs
 haberler111211123.sbs
 haberler112123.sbs
 haberler1124414.sbs
@@ -7822,6 +7821,7 @@ promosyon-cepteteb-com-tr.my-homeip.de
 promosyon-teb-com-tr.my-homeip.de
 promosyon-teb-com.my-homeip.de
 promosyon.teb.com.se
+promosyonfirsatlarim.sbs
 promotion.storage-data.com
 promsynbasvrusayfasi.click
 prormsynbasvr1.xyz
