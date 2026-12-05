@@ -694,7 +694,6 @@ activisionblizzard-legal.com
 actuallysailor.com
 acun-ai.live
 acysonygyser.online
-ad.starx-net.com
 adaptabledinghy.com
 adenpanel.world
 adhadhagad.art
@@ -1842,7 +1841,6 @@ edavaavukat.com
 edavakurum.com
 edevlet.buzz
 edevletuyap.com
-edge-ord.clouds-stacks.com
 edogrulama.online
 edosyakurum.com
 eetyuursdrthnb.giize.com
@@ -4912,7 +4910,6 @@ staging.knskjb.info
 stanbicfinanceug.com
 stat.ufunpaly.com
 static.docs-helper.top
-static.flux-telemetry.com
 statistical.dev
 statistical.ufunpaly.com
 staxori.com
@@ -5441,7 +5438,6 @@ uyap-teknik-destek.pages.dev
 uyapakademigovtr.com
 uyapborcbilgisi.org
 uyapborcsorgu.org
-uyapgov.app
 uygunfilokirala.net
 uygunfilom.com
 uygunfiyatlihamburger.com
