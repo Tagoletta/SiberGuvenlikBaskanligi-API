@@ -3623,8 +3623,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9609,7 +9609,6 @@ mobilservisler-34.sbs
 mobilservisler-35.sbs
 mobilservisler-38.sbs
 mobilservisler-39.sbs
-mobilservisler-57.sbs
 mobilservisler-61.sbs
 mobilservisler-64.sbs
 mobilservisleri-42.sbs
@@ -13477,7 +13476,6 @@ tr-tog.com
 tr-tpao.com
 tr-urun-detayi.online
 tr-web-alisveris-get-islemler.online
-tr-web-alisveris.online
 tr-web-islemler-get-alisveris.online
 tr-web-islemler-tr-getalisveris.online
 tr-webalisveris-tr-getislemler.online
