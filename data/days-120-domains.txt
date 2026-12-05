@@ -2697,7 +2697,6 @@ arcmuaynerrandevudcs.com
 arendelakral.duckdns.org
 argea-ai.org
 ari-chain.com
-aribu.dev
 arichain.network
 armadacaronline.com
 armine.live
@@ -5131,7 +5130,6 @@ desirezone02.com
 desirezone03.com
 desirezone04.com
 desirezone05.com
-destek-ikame.ink
 destekadres.com
 destekmenkuldegerler.net
 destekmerkeziniz.xyz
@@ -5236,7 +5234,6 @@ diji-fiyat.sbs
 diji-internetsiparis.sbs
 diji-login.shop
 diji-mobile.shop
-diji-siparis.sbs
 diji-teb.my-homeip.de
 dijionline-kampanya.sbs
 dijionline-siparis.sbs
@@ -9909,7 +9906,6 @@ isbrakasi.com
 isbturkey.org
 iscep.bugunsizeozel.cfd
 iscep.ekimozel.cfd
-iscep.nt-fans.com
 iscep.salicep.cfd
 isclamslcklasmc.analizleventg.com
 isdestekbasvuru.sbs
@@ -12850,7 +12846,6 @@ mobilservisleriniz-13.sbs
 mobilsokkamp.site
 mobilsube.teb.com.se
 mobilsubede.my-homeip.de
-mobilsubende.my-homeip.de
 mobiltebcepte.my-homeip.de
 mobiltrsepetleriniz-alim.online
 mobilyamerkezi.shop
@@ -14282,7 +14277,6 @@ package-proxy.cf6oobworker.workers.dev
 package-proxy.cf7oobworker.workers.dev
 package-proxy.cf8oobworker.workers.dev
 paeknotes.giize.com
-paibu.cn
 paimon.alldata.cc
 painel.installscenter.com
 painelwebradiodigital.awardspace.info
@@ -14353,7 +14347,6 @@ parcaofisi.net
 parcelaramex.ink
 parcelaramex.xyz
 pardusyatirim.com
-parebu.click
 parentpreneurx.com
 parfumfinansapp25.com
 paribu--araba.com
@@ -14387,7 +14380,6 @@ paribu-cekilislerim.live
 paribu-cekilislerim.online
 paribu-cevirkazan.com
 paribu-destek.org
-paribu-hediyelicekilisi.com
 paribu-pepe-cekilis.com
 paribu-pepe-cekilis.info
 paribu-pepe-cekilis.link
@@ -14402,9 +14394,7 @@ paribu-pepecekilisin.info
 paribu-pepecekilisin.link
 paribu-pepehediyem.com
 paribu-pepehediyem.info
-paribu-pepehediyesi.com
 paribu-pepehediyesi.info
-paribu-pepehediyesi.link
 paribu-sponsorcekilisi.live
 paribu-sponsorlu-cekilis.live
 paribu-sponsorlu-cekilis.online
@@ -14432,14 +14422,11 @@ paribu.ninjabotai.app
 paribu.trade
 paribu1.eu
 paribuaraba-burada.info
-paribuaraba-kazanci.com
 paribuaraba-kazanci.info
-paribuaraba-kazanci.link
 paribuaraba-kazandim.com
 paribuaraba-kazandim.info
 paribuaraba-kazandim.link
 paribuaraba-kazanma.info
-paribuaraba-kazanma.link
 paribuaraba-yakala.com
 paribuaraba-yakala.info
 paribuaraba-yakala.link
@@ -14451,11 +14438,8 @@ paribucark-geldi.info
 paribucark-hediye.com
 paribucark-hediye.info
 paribucark-hediye.link
-paribucark-hediyesi.com
-paribucark-kazanci.com
 paribucark-kazanci.info
 paribucark-oyna.info
-paribucark-oyna.link
 paribucark-surada.com
 paribucark-surada.info
 paribucarkhediye.com
@@ -14474,12 +14458,8 @@ paribununhediyelicekilisleri.online
 paribununodulluyarismalari.online
 paribununsponsorlucekilisleri.online
 paribupepe-hediyem.info
-paribupepe-hediyen.info
-paribupepe-hediyesi.com
 paribupepe-hediyesi.info
-paribupepehediyem.com
 paribupepehediyem.info
-paribupepehediyem.link
 paribusansliaraba.com
 paribusponsorlu-cekilis.online
 paribusponsorlu-cekils.online
@@ -14874,7 +14854,6 @@ primepanel.shop
 primeproxy.space
 primerecarrent.com
 primesyncify.com
-primexly.com
 primite.webredirect.org
 primmenkulportfoyweb.com
 primorixplc.shop
@@ -20530,7 +20509,6 @@ zeli-home.ink
 zelmarvo.com
 zeloriaquadsok.com
 zelpx.garden
-zeltranix.com
 zeluspanel.art
 zeluspanel.online
 zeluspanelveriyoruz.click
@@ -20606,7 +20584,6 @@ ziraatkatilim.ai
 ziraatkatilimdestek.com
 ziraatkredibasvuru.netlify.app
 ziraatmobilin.mobilsubeden.sbs
-ziraatsbank.cftcrecovry.com
 ziraattli.sbs
 ziraatyatirimborsahesabi.pro
 ziralmobilislemlerl.duckdns.org
