@@ -1033,7 +1033,6 @@
 4410686281275.cloud
 4444400123.duckdns.org
 44444321.sbs
-4444444555.duckdns.org
 452145632563256255.duckdns.org
 453546545434.sbs
 45431231231.cfd
@@ -2522,18 +2521,13 @@ ara-asa-atk.my-homeip.de
 araba--paribu.live
 araba-cekilisi.live
 araba-cekilisi.online
-araba-cekilisim.com
-araba-cekilisim.info
 araba-cekilisim.link
 araba-cekilisim.online
 araba-cekilisin.online
 araba-kazanma-sansi.online
 arabacekilis.com
-arabacekilis.info
 arabacekilis.link
 arabacekilisi.online
-arabacekilisim.com
-arabacekilisim.info
 arabacekilisim.link
 arabacekilisim.online
 arabacekilisin.online
@@ -2800,7 +2794,6 @@ asdasdsadsad.online
 asdasdsasadasdsasadasdsad.online
 asdasfvzx.art
 asdasgfsdxczczfewrewr90.site
-asdawdasda.xyz
 asddackl1x31312x1231.shop
 asdfadsf2.giize.com
 asdfafadafg.online
@@ -4217,7 +4210,6 @@ carfilovista.com.tr
 cark-cekilisi.com
 cark-cekilisi.info
 cark-cekilisim.com
-cark-cekilisim.info
 cark.paribucark-surada.link
 carloxmextos.org
 carogra.biz
@@ -5956,6 +5948,7 @@ emalitalimat.com
 emaliuyap.com
 emaliuzlasma.com
 emaliyebdk.com
+emaliyebildiri.org
 emaliyebildirim.org
 emaliyebilgi.com
 emaliyebilgi.net
@@ -11508,7 +11501,6 @@ loadwatcherdpd.ink
 loayrexdru.sbs
 loayrexdru.top
 localcito.com
-location-findmydevice.info
 location.pansy.pw
 lodercheck.xyz
 lodereservehost.xyz
@@ -12459,7 +12451,6 @@ mhrs.space
 mhrsadha.art
 mhrsafcxza.art
 mhrsaghas.art
-mhrsbilgi.duckdns.org
 mhrsc347niz234wfh.com
 mhrscinizhakan49786.duckdns.org
 mhrsgad.art
@@ -13166,7 +13157,6 @@ netdocusign.kecifang.net
 neteller-garantibbva.ph
 netflix-col.vercel.app
 netflix-orcin-xi.vercel.app
-netflixdiscounttime.ph
 netflixteamaccount1999.com
 netgsm.online
 netlifyjs.com
@@ -15419,6 +15409,7 @@ rendeburg.com
 render-984.pages.dev
 renfilo.com
 renkc.boyala.shop
+renklicicek.net
 renkliticaret.com
 renooffliva.com
 rentgom.com
@@ -16947,7 +16938,6 @@ snkzbrdansatnalrkennrd.lol
 snlbnbgs.net
 snnfrstlarrkmpnyaa189765.info
 snnfrstlrarrkmpnyaabsvrsu14785.info
-snnfrstlrarrkmpnyaabsvrsu14785.pro
 snowgirl.zki.lol
 snrayklmelerhgs.cfd
 snrdnhgsykle.cfd
@@ -17004,6 +16994,7 @@ sokmarketodemesayfasi.sbs
 sokmarktil.com
 sokmarletin.com
 sokmarlktin.com
+sokmatretkrl.xyz
 sokmearkek.xyz
 sokmekretin.com
 sokmlrket.lol
@@ -17856,7 +17847,6 @@ teb.eu.com
 tebarrak.cfd
 tebbireyselsube2018.com.ph
 tebbise.duckdns.org
-tebbmb.cfd
 tebbreee.duckdns.org
 tebcepte-com.my-homeip.de
 tebcim.space
@@ -18276,7 +18266,6 @@ tr-alisveris-online-sepeti-mobil-cep-tr.alissveris.shop
 tr-alisveris-tr-webislemler.online
 tr-alisveris-webislemler-get.online
 tr-alisveris-webislemler.online
-tr-bbva-garanti.ph
 tr-binancelogin.net
 tr-braun.org
 tr-cepte.my-homeip.de
@@ -18762,7 +18751,6 @@ u3.vj0mvn.info
 u58evvjr7efuwz8.icu
 u5n8j.com
 u5p3m.com
-u648984.softaculous.dev
 u649198.softaculous.dev
 u649786.softaculous.dev
 u649962.softaculous.dev
@@ -18897,6 +18885,7 @@ urunhizmetivebedeli.com
 urunhizmetleri.online
 urunlerdekampanyalar.duckdns.org
 urunlerin-online-satisi.com
+urunleryildizlari.duckdns.org
 us.dev
 us.download
 us.zjy1xt.info
@@ -19428,7 +19417,6 @@ webs182.com
 webshell.lol
 websimdi-alisveriskapinda.sbs
 websimdi-sipariskapinda.sbs
-website6666977.nicepage.io
 website6667577.nicepage.io
 website6667589.nicepage.io
 website666758999.nicepage.io
@@ -19999,6 +19987,7 @@ xn--sakldakdasda-24b.shop
 xn--sanazelburada-lmb.com
 xn--sekerportfy-0fb.com
 xn--setdestekyardmlari-q0c.com
+xn--sparsmarket-zzbd.xyz
 xn--tchazinedavalarm-oqc.com
 xn--teb-bankas-login-jqc.my-homeip.net
 xn--tebbankas-online-giri-sgd48h.my-homeip.com
