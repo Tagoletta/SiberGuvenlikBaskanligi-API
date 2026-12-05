@@ -277,7 +277,6 @@
 12182188182343.webredirect.org
 1222233122455666512255990.xyz
 1222233122455666512255994.xyz
-1222233122455666512255995.xyz
 1222233122455666512255999.xyz
 122224457999989999089090.xyz
 122224457999989999089091.xyz
@@ -1200,10 +1199,7 @@ akiralikoto.com
 akkakov.shop
 akpinar.gifts
 akportfoy-bi.pages.dev
-akra-frontdeskt.com
 akraantalyafrontdesk.com
-akrafrontdesk.com
-akrahoteltr.sbs
 akszvm-gaedphsd-hredsggdsp.sbs
 aktflercdnbers.giize.com
 aktuel-bim-bim.duckdns.org
@@ -3005,7 +3001,6 @@ docusign.nngresearch.net
 docusign.waitesguide.com
 dofulb-ui.github.io
 dogrulama.cc
-dogrusalsayfa.abrdns.com
 dojadujozicu.pro
 dojaekrt.trade
 dokamacto.xyz
@@ -4005,7 +4000,6 @@ garanti-giris.online
 garanti-hesap-uzmani.cloud
 garanti-imkredi.vercel.app
 garanti-kredi-basvurusu.cloud
-garanti-kredi-firsati-ekim-ayina-ozel.cloud
 garanti-kredi-firsati.cloud
 garanti-nakit-destek.cloud
 garanti-nakit-hizmeti.click
@@ -4017,7 +4011,6 @@ garanti-odeme-portali.cloud
 garanti-odeme-sistemi.cloud
 garanti-onay-sistemi.cloud
 garanti-onayli-kredi.cloud
-garanti-online-ekim-ayina-ozel.cloud
 garanti-ozkaynak-destegi.cloud
 garanti-para-merkezi.cloud
 garanti-parasal-cozum.cloud
@@ -8167,7 +8160,6 @@ rndvumhsglkmhrnvdu.cfd
 rndvumrs.cfd
 rndvusglka.cfd
 rndvvuhzmmtlerim.com
-rnfs432ad52323fdsa2.icu
 rnhrs-hastnrandvklylastiac.web.app
 rnvduilbasldimh.cfd
 ro.0p9ggc.info
@@ -10114,7 +10106,6 @@ voltaonlinemagaza.com
 voltasatisi.com
 voltataksitlisatis.com
 vonexis-camp-pro-flrsat.com
-vonexis-camp-pro.com
 vortexza.com
 vpn.dailyglad.org
 vps.xs1.ccwu.cc
@@ -10350,9 +10341,7 @@ www-browsertb-ayrica.myonlineportal.ch
 www-browserweb-tbcpt-start.myonlineportal.ch
 www-budgettb-ayrica-cepte.myonlineportal.ch
 www-cept-b-on.myonlineportal.ch
-www-cepte-mikro-tb.myonlineportal.ch
 www-cepte-mobile.my-homeip.de
-www-cepte-off-tvby.myonlineportal.ch
 www-ceptentry-tb-extend.myonlineportal.ch
 www-cepteteb-ayricalik.my-homeip.de
 www-cepteteb-li-com.myonlineportal.ch
