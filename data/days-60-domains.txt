@@ -408,7 +408,6 @@
 21145542224555546668988297.xyz
 21145542224555546668988298.xyz
 21145542224555546668988299.xyz
-212114551221455122452245590.xyz
 212114551221455122452245591.xyz
 212114551221455122452245592.xyz
 212114551221455122452245593.xyz
@@ -861,6 +860,7 @@
 8312211422245222224552245593.biz
 8312211422245222224552245594.biz
 8312211422245222224552245595.biz
+8312211422245222224552245596.biz
 83434834.xyz
 83rq5.com
 846135483558348.duckdns.org
@@ -1191,7 +1191,6 @@ akiralikoto.com
 akkakov.shop
 akpinar.gifts
 akportfoy-bi.pages.dev
-akszvm-gaedphsd-hredsggdsp.sbs
 aktflercdnbers.giize.com
 aktuel-bim-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
@@ -1821,7 +1820,6 @@ bademadamnerede.xyz
 bademamcagelsene.lol
 bademamcagelsene.xyz
 badusyruzokuwe.live
-bafbolta.duckdns.org
 baidubot.com
 baisjdh.com
 bakaltermiz34.linkpc.net
@@ -6758,7 +6756,6 @@ mhsrogren.org
 mhssraca.buzz
 mhssraca.fun
 mhssraca.icu
-mhssraca.monster
 mhssrawga.buzz
 mhssrawga.cfd
 mhyklerdnvusm.cfd
@@ -6930,6 +6927,8 @@ muayene.randsjvjad.store
 muayene.randvhsznstksmdf.store
 muayene.rndhvskjdkzsns.store
 muayene.taprnsdhvsdlsc.store
+muayenebasvuru.sbs
+muayenebasvurun.sbs
 muayenemtck.com
 muayenerandevumtc.com
 muayne-payonline.com
@@ -8841,7 +8840,6 @@ sqlglink.cloud
 sqollink.cloud
 sqqeiscelibates.info
 srfgelnbndenglrsna.lol
-srrddasdasdasdsa.duckdns.org
 srtrserertyrezartrer.duckdns.org
 srv.corehost.ddns.net
 ss.6yet8r.info
@@ -8902,7 +8900,6 @@ sucdens.com
 suggestutterly.com
 sukorocnaksn2321.ooguy.com
 sunt-asperiores-quaerat.top
-suottr.sbs
 supachok.thelazycat.dpdns.org
 supercelletkinlik.infy.click
 supercellws.top
