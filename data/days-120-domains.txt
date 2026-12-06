@@ -908,7 +908,6 @@
 315455564447889889989993.duckdns.org
 315ygdsagad.duckdns.org
 317sndaaereckkmpnya.pro
-31852858529696963.baby
 3212221112445479890.duckdns.org
 3212221112445479892.duckdns.org
 3212221112445479895.duckdns.org
@@ -1666,7 +1665,6 @@ a0sev4.info
 a1-82rvdnalbrdan.org
 a10001firstlari.giize.com
 a101-aktuel.netlify.app
-a101-firsatlariniza-gelin.duckdns.org
 a101-girisfacebook.click
 a101-karacumaindirim.xyz
 a101-kasim-firsatlari.com
@@ -4527,8 +4525,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -10730,7 +10728,6 @@ kilometresorgumrkezi.web.app
 kilometresorgus.web.app
 kilometresorgusubayin.web.app
 kilomtresorgulabilgi.web.app
-kilomtresorgulma.web.app
 kiloporotolimo.com
 kimbunasasirmazkisizinicin.sbs
 kincikdekelmek.world
@@ -14833,7 +14830,6 @@ profitlyatt.com
 profitnow.io
 programupdate-assis.top
 projectcontrolgroup.co
-projectjuventus.xyz
 projectnightcrawler.dev
 projectpartapple.com
 prolixu.com
