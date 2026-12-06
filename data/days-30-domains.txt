@@ -4394,7 +4394,6 @@ roblx.codes-team.com
 robot.avbliud.com
 rodecaster.net
 roduzabopal.live
-rolling-arabic-words-crossing.trycloudflare.com
 rooakcnmanskdasdg.theworkpc.com
 rootechglobal.com
 rootsblowers.co.in
@@ -4517,7 +4516,6 @@ sahibinden-param-guvende.get-servis-onay.online
 sahibinden-param-guvende.ilan-siparis-servisi.online
 sahibinden-param-guvende.ilan-siparis-tr.online
 sahibinden-param-guvende.servis-hizmet.online
-sahibinden-param-guvende.tr-servis-onay.online
 sahibinden-param-guvende.tr-servis-onayi.online
 sahibinden-paramguvende-tr.siparis-onayi.shop
 sahibinden-paramguvende.ilan-siparis-servisi.online
@@ -5125,7 +5123,6 @@ tr-cepteteb-emekli.my-homeip.de
 tr-islemler-web-tr-getalisveris.online
 tr-link-forw.my-homeip.de
 tr-profit-aiapp.com
-tr-servis-onay.online
 tr-servis-onayi.online
 tr-siparis-ilan.online
 tr-siparis-onayi.online
@@ -5791,7 +5788,6 @@ yenilenenbiz.abrdns.com
 yenilenenkayitlar.abrdns.com
 yenilenmisarayuzumuz.abrdns.com
 yeninesilhizli.duckdns.org
-yenipartidestek.duckdns.org
 yenivizyonalani.com
 yeniyilaaozellkmpny.9821bsvrkmpnya.online
 yeniyilaaozellkmpnyyy.9821bsvrkmpnya.online

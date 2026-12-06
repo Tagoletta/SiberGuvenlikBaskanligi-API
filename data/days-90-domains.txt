@@ -394,7 +394,6 @@
 101hizlikapinda.com
 101homenst.duckdns.org
 101kapndasmdi.duckdns.org
-101kariyer.net
 101kariyer.org
 101kariyerim.com
 101ligiris.xyz
@@ -550,7 +549,6 @@
 12axiontheravexultronicengineering.cyou
 1300000.duckdns.org
 13112026.com
-13222112211445799891.duckdns.org
 133213345665578555989899090.duckdns.org
 133213345665578555989899091.duckdns.org
 133213345665578555989899092.duckdns.org
@@ -1457,8 +1455,6 @@ a-cpte-tbde.myonlineportal.ch
 a-hymo.myonlineportal.ch
 a-ri-l.myonlineportal.ch
 a-rs-m.myonlineportal.ch
-a-s-b-c.myonlineportal.ch
-a-vrage-c-b.myonlineportal.ch
 a.101-29kasimdaonir.org
 a.101-29kasimdaonlg.org
 a.101can-firstgecekasim.org
@@ -3621,8 +3617,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5320,7 +5316,6 @@ finansbankasi-eqnbsube.ph
 finansbankkredi.ph
 finansbul.net
 finansdenetim.org
-finansmanmenkul.pro
 finanzzas.cfd
 find-myiphons.live
 findeksgiris.online
@@ -8017,7 +8012,6 @@ karacasepet.homes
 karacasepet.shop
 karacashop.club
 karacastore.shop
-karacasummer.shop
 karayel.live
 karcaekimgnleri.com
 karcher-tr.com
@@ -8535,7 +8529,6 @@ kuzeymenkulgroup.com
 kuzeymenkultr.com
 kuzeyportfoymenkuldegerler.com
 kuzeyportfoytr.com
-kuzeyportfoyyonetim.com
 kuzeytr.com
 kuzeyyorunge.site
 kvadisipsu.click
@@ -9454,8 +9447,6 @@ miboykr.xyz
 michaelkors-turkiye.com
 microscoft.vip
 microsfot.vip
-microsft.run
-microsft.studio
 microsoft-cache.com
 microsoft-online.hoyadar723.workers.dev
 microsoft-secure-login.servehttp.com
@@ -10548,7 +10539,6 @@ oyaktraderplus.com
 oyakyatirimdegerler.com
 oyakyatirimmenkul.com
 oyakyatirimmobil.com
-oyakyatirimtradeplus.com
 oykmenkul.com
 oylebirurunbulduk.xyz
 oylecebakmabana.sbs
@@ -12835,8 +12825,6 @@ syncgoogleadsback-production.up.railway.app
 syncgoogleadsback.onrender.com
 synchvault.co
 syncmykey.com
-syncstime.to
-synctime.to
 sys-tools.cfd
 sys-update-check.top
 sysarackiralama.com
@@ -13211,9 +13199,7 @@ tiktokkl.com
 tiktoklk.com
 tiktokshop.food
 tilkibozum.com
-timesync.to
 timesyncserver-312453.com
-timesysnc.net
 timsahbozum.com
 tinymarvels.org
 tipsma.xyz
@@ -14315,7 +14301,6 @@ windows-updates-check.ddns.net
 windows22.help
 windowsupdate-microsoft-com.servehttp.com
 windowsupdates.us
-windwsecurity.run
 winhgf.buzz
 winnerzo.com
 winpayyatirim.net
