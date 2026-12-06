@@ -138,7 +138,6 @@
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti.sepetteindirim.online
-101-extra-sadece-bugune-ozel-mobil-indirim-vakti-tr.bilgisel-cepte.online
 101-extra-sadece-bugune-ozel-mobil-shop-urunleri-sepette-tr.buys-shop.site
 101-extra-sadece-bugune-ozel-mobil-trend-alisveris-sepeti-tr.bilgimsepette.online
 101-extra-sadece-bugune-ozel-mobil-urun-indirim-sepetleri-tr.trend-cepte.site
@@ -209,7 +208,6 @@
 101-mobil-ozel-alisveris-tr.search-tr.online
 101-mobil-sadece-bugune-ozel-alisveris-indirim-sepetleri-tr.trendextraa.online
 101-mobil-sadece-bugune-ozel-indirim-fiyatlari-cepte-tr.sepetbilgisi.online
-101-mobil-sadece-online-ozel-alisveris-sepeti-tr.indirimkapinda.online
 101-mobil-sadece-online-ozel-tr.cebindevar.top
 101-mobilde-extra-sadece-bugune-ozel-alisveris-indirimi-tr.extraplus-tr.online
 101-mobilde-sadece-online-ozel-alisveris-indirimleri-tr.payssepet.site
@@ -2056,7 +2054,6 @@ binance-turkiye.com
 binancebi.com
 binancedigitalltd.com
 binancehediyefirsati.duckdns.org
-binfrstlariekm.duckdns.org
 bir-sigortam-nas-check-20261018.birsigortam-net-tr.workers.dev
 bir074.site
 birbakmissinsepetedolmus.sbs
@@ -2379,7 +2376,6 @@ capitalmosaic.vip
 capitalone-googlepllry-legalzoom.com.ph
 cappadociagarden.xyz
 captainsizeworld.cyou
-capulcu.net
 capulcu.store
 cardanocrypto.ch
 careers-appointment.com
@@ -7627,8 +7623,6 @@ parayladiploma.com
 parcaofisi.net
 parcelaramex.ink
 parcelaramex.xyz
-paribuaraba-burada.info
-paribuaraba-yakala.link
 paribusansliaraba.com
 parinbugarantiakbankananinami.xyz
 parlak.digital
@@ -7664,7 +7658,6 @@ pazarama.guvenlianindaodeme.com
 pazarama.ikinciel-alisverisler.com
 pazarama.ikinciel-sat.com
 pazarama.ikinciel-sepet.com
-pazarama.ile-siparisleriniz.com.tr
 pazarama.ilekargotakibim.com
 pazarama.islemkanali.com
 pazarama.kargohizi.com
@@ -9051,7 +9044,6 @@ surfanny.com
 surfingforprofit.com
 surgebuilders.ink
 surveillance.1qq.cam
-suwaccqi.com
 svdksvldksnkz.xyz
 svdlryrklrdenbrdsa.duckdns.org
 svglmymnlymbnsd.shop
@@ -10307,7 +10299,6 @@ wwgovturk.yaminabysabrina.de
 wwolink.cloud
 wwptt-express.m-o-bau-sonnenschutztechnik.de
 wwptturkey.osterholzergoldstube.de
-wwstifsteel.com
 wwvietdeliver.cleanpol.de
 www-ac-ptetb-looms.myonlineportal.ch
 www-ac-tb-cpte.myonlineportal.ch
@@ -10327,8 +10318,6 @@ www-altb-cpt-ayricalik.myonlineportal.ch
 www-amoutb-spent-cepte.myonlineportal.ch
 www-andytb-ceptedir-ayrclk.myonlineportal.ch
 www-art-cpte-ekonomi.myonlineportal.ch
-www-as-cepteyiz-ontb.myonlineportal.ch
-www-as-cptb-on.myonlineportal.ch
 www-asist-web-cptet.myonlineportal.ch
 www-asize-tbde-cpte.myonlineportal.ch
 www-asritb-cepte-ayrica.myonlineportal.ch
@@ -10338,7 +10327,6 @@ www-atbde-ayricalik-dunyasi.myonlineportal.ch
 www-atime-zonetb-cepte.myonlineportal.ch
 www-aurtb-webtan-cptayrica.myonlineportal.ch
 www-available-cepttb-weptan.myonlineportal.ch
-www-ayri-calik-tb-on.myonlineportal.ch
 www-ayricalikcepte-tb.myonlineportal.ch
 www-ayricaliktb-dispatch-weptb.myonlineportal.ch
 www-bdgettb-exceps-ayrica.myonlineportal.ch
@@ -10895,7 +10883,6 @@ zuparity.com
 zxcvz.net
 zxedu.vip
 zxnvhvxz-vdskdsgpeq-asxzvas.sbs
-zxopfds.com
 zybtuq.info
 zylvantrexor.lol
 zyntify.com
