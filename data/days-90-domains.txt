@@ -677,6 +677,7 @@
 215466.xyz
 2156124.xyz
 21596126.xyz
+2167121.xyz
 21812821727327272.duckdns.org
 21wd8.com
 2212221455555589989991.duckdns.org
@@ -3615,8 +3616,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4704,7 +4705,6 @@ emaliyekontrol.com
 emaliyekurum.com
 emaliyemasak.com
 emaliyeuyap.com
-emasak.com
 embed-6af2454deaa416cb5385413f--stellular-cobbler-9f9c34.netlify.app
 emekli-cepteb.ddns.net
 emekli-cepteteb.my-homeip.de
@@ -6664,6 +6664,7 @@ hizlgecisbayniz.art
 hizlgecisiniziyukleyn.art
 hizlgecisistembakiyesi.web.app
 hizli-bakiye-bayi.lol
+hizli-basvur-bbvaa14536521.top
 hizli-garanti-kredi.cloud
 hizli-gcsetiketbaksieyklry.web.app
 hizli-gecis-baakiye-yukleme.netlify.app
@@ -9947,6 +9948,7 @@ nobrains.localto.net
 nocturne8.shop
 node8.dijital-turkiye.com
 nodemyayun.otax.store
+noelcarfilogom.com
 nofaceapo.bounceme.net
 noht1ng.top
 noir.black
@@ -11239,7 +11241,6 @@ random.royalifield.app
 randoomom.duckdns.org
 randumanduman.co
 randumanduman.net
-randvshzksimerts.store
 randvvuhzmtlerrim.com
 rapid-craft567.com
 raponto.xyz
@@ -11452,7 +11453,6 @@ rr.hbwney.com
 rreeksksxs.shop
 rrrhrsnrdnsda123123.duckdns.org
 rrrrdsareelklk123.duckdns.org
-rrrrrddddyyyy.duckdns.org
 rrrrsnrsernblmmnrdns.com
 rrt59.com
 rsvpconnect-events.com
@@ -11684,6 +11684,7 @@ sahibinden-get.mobilguvenle.sbs
 sahibinden-get.mobilservis-25.sbs
 sahibinden-get.mobilservis-26.sbs
 sahibinden-get.mobilservis-92.sbs
+sahibinden-get.mobilservis-94.sbs
 sahibinden-get.mobilservisler-35.sbs
 sahibinden-get.mobilservisler-62.sbs
 sahibinden-get.mobilservisler-63.sbs
@@ -14625,6 +14626,7 @@ www-teb-com-tr-mobil-site.myonlineportal.ch
 www-teb-com-tr-musteri-girisi.my-homeip.de
 www-teb-com-tr.internet-subesi.site
 www-teb-mobilden.my-homeip.de
+www-temaweb-ayricalik-weptan.myonlineportal.ch
 www-tesctb-exit-cepte.myonlineportal.ch
 www-tesitb-thangu-cepte.myonlineportal.ch
 www-tesptb-cepte-wond.myonlineportal.ch
@@ -14710,6 +14712,7 @@ xn--konakgecednercisi-8zb.com
 xn--marketnpar-2ubbd35dfa.beauty
 xn--marketnpar-2ubbda89dfa.beauty
 xn--marketparler-64bdd14efa.online
+xn--marketparler-64bdd14efa.site
 xn--marketspar-3ubda75d.online
 xn--marketspar-3ubda75d.site
 xn--misyonportfy-fjb.com
