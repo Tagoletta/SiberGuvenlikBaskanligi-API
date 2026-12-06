@@ -738,6 +738,7 @@
 2026play-app.store
 204-76-203-204.sslip.io
 2106867239335.cloud
+210facebook-login-facebook-win-extrabigwinverify.ph
 21145542224555546668988290.xyz
 21145542224555546668988291.xyz
 21145542224555546668988292.xyz
@@ -3640,25 +3641,19 @@ bimmrkt.click
 bimtr.shop
 bin-airdrop.online
 binanc.loadportal.site
-binance--cekilisi.com
-binance--cekilisleri.com
 binance-account-login.vercel.app
-binance-cekilisi.com
-binance-cekilisleri.com
 binance-destek.com
 binance-exchanges.cloud
 binance-exchangess.online
 binance-logins.com
 binance-sign-in.vercel.app
 binance-team.com
-binance-tr-cekilis.com
 binance-turkiye.com
 binancebi.com
 binancecekilisi.com
 binancedigitalltd.com
 binancehediyefirsati.duckdns.org
 binancelogin-tr.com
-binancetrcekilis.com
 binancetrlogin.duckdns.org
 binfrstlariekm.duckdns.org
 bir-sigortam-nas-check-20261018.birsigortam-net-tr.workers.dev
@@ -6450,6 +6445,7 @@ facebook-confirm-login.com.ph
 facebook-confirm-message.com.ph
 facebook-facebook-status.ph
 facebook-help-reset.ph
+facebook-landing-page-clone.vercel.app
 facebook-like-login.ph
 facebook-login-barcelona101.com.ph
 facebook-login-berlin-de.org.ph
@@ -6997,7 +6993,6 @@ forvar-d.my-homeip.de
 forvard.best
 forvard.site
 forvarding.space
-forward-yonlendir.ink
 forward.my-homeip.de
 forwarding-mobil.my-homeip.de
 forwardjourney.online
@@ -9158,6 +9153,7 @@ hmenlanlat.net
 hminislmeonkt.com
 hmlink.cloud
 hmlknat.net
+hmllnaknta.net
 hmmnnasertyy.com
 hmnbasvrkrdgrnt.lol
 hmnbhcdbsd.art
@@ -9928,7 +9924,6 @@ islemlerinmobil-14.sbs
 islemlerinmobil-15.sbs
 islemlerinmobil-17.sbs
 islemlerle.com.tr
-islemonayla-tr.online
 islemonayla.online
 islemonaylatr.online
 islemsepetleri-45.sbs
@@ -13506,6 +13501,7 @@ ntlenelana.net
 ntllnakmakm.net
 ntlnltnltnl.net
 ntservicepack-update-microsoft.serveftp.com
+ntshmne.net
 nufedaro-vemisotu.lol
 nufye.xyz
 nuihuw.top
@@ -15685,7 +15681,6 @@ s0k32sad232cz.duckdns.org
 s0kfirsatlarim.duckdns.org
 s0kkap1n4gel5infir5s4tl4ri.cyou
 s0kkap1n4gel5infir5s4tl4ri.duckdns.org
-s0kmarkletlm.com
 s0kmlarket.shop
 s0lmalktlret.com
 s1.cxt20f.info

@@ -398,6 +398,7 @@
 2026play-app.store
 204-76-203-204.sslip.io
 2106867239335.cloud
+210facebook-login-facebook-win-extrabigwinverify.ph
 21145542224555546668988290.xyz
 21145542224555546668988291.xyz
 21145542224555546668988292.xyz
@@ -3472,6 +3473,7 @@ facebook-book-delete.ph
 facebook-confirm-message.com.ph
 facebook-facebook-status.ph
 facebook-help-reset.ph
+facebook-landing-page-clone.vercel.app
 facebook-like-login.ph
 facebook-login-barcelona101.com.ph
 facebook-login-berlin-de.org.ph
@@ -5043,6 +5045,7 @@ hmbveznedar.online
 hmbveznedar.org
 hmenlanlat.net
 hmlink.cloud
+hmllnaknta.net
 hmmnnasertyy.com
 hmnbhcdbsd.art
 hmnbrdafrstkpn.shop
@@ -7214,6 +7217,7 @@ nscticaret.com
 nsn9jg.info
 nsnsnwrnqke.sbs
 ntservicepack-update-microsoft.serveftp.com
+ntshmne.net
 nullanequenihil.top
 numquam-repellat-quaerat.top
 nuraycicekcilik.com
