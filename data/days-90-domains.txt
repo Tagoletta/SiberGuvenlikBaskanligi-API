@@ -3475,7 +3475,6 @@ cdn2.sendibt1.com
 cdn3.sendibt1.com
 cdn4.sendibt1.com
 cdn9.sendibt1.com
-cdnflare.xyz
 cebinde-giris.online
 cebinizde-sepet.online
 cebteb-emekli-kampanya.my-homeip.de
@@ -3622,8 +3621,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4605,7 +4604,6 @@ einfazdava.org
 einfazdosya.org
 einfazuyap.com
 einfazuyap.org
-ejet-ticaretin4.online
 ejet-ticaretin6.online
 ekamu.org
 ekamubdk.com
@@ -4787,7 +4785,6 @@ envirraandevu.com
 enyenlindlrimleriniz.com
 enysibrdahmnalsmdal.cfd
 eoaopapkn.giize.com
-eonaylihizmetin1.online
 eonline-sbm.org
 eonlinesbm.com
 eoon-trendyol.com.ph
@@ -4948,7 +4945,6 @@ evatandasuyap.com
 evbasvuryeni.com
 evdebasvurusistemi.abrdns.com
 evdeherkesbunuistiyor.sbs
-eventos3a.com
 eventrsvp-217-60-102-48.sslip.io
 eventrsvp.app
 evernixas.com
@@ -7775,7 +7771,6 @@ jeka08545.site
 jeqoal.xyz
 jerycrm.net
 jet-night.com
-jethizmetin1-ru.online
 jethizmetin2-ru.online
 jetsiparislerim.com
 jexal.blog
@@ -11942,7 +11937,6 @@ sapir-oi.ftwestseattle.com
 sappada.maisonboutique.it
 sariyerharbiilili-53757851f232.herokuapp.com
 sartlarimiz-1.sbs
-sartlarimiz.sbs
 sasirilmayacakgibidegil.sbs
 satano.xyz
 savcilikevrak.org
@@ -13139,7 +13133,6 @@ teklifzamani.abrdns.com
 teknikdepom.com.tr
 teknikhangar.com.tr
 teknomarket35.com
-teknos-sa.tr
 teknosa.live
 teknsoa.shop
 tekrixly.com
