@@ -3623,8 +3623,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -7671,7 +7671,6 @@ istanbulkrtlahmnodemeya.com
 istanbulkurum.org
 istanbullbelgimkartt.xyz
 istanbullbelgimmkart.xyz
-istanbullbelgimmkartt.xyz
 istanbullbellggimmm.xyz
 istanbullbellgiimkartt.xyz
 istanbulmaliye.org
