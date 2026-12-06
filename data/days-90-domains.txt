@@ -1165,7 +1165,6 @@
 78214752145185.duckdns.org
 78245245625325632565525.duckdns.org
 7847468445484858814.duckdns.org
-7854263515615612313152.duckdns.org
 78545215242.duckdns.org
 78585256325.duckdns.org
 7874651498656844864864.duckdns.org
@@ -1508,7 +1507,6 @@ a101lerdenalisveris.online
 a101market.netlify.app
 a101marketaliverisaktif.duckdns.org
 a101marketing.duckdns.org
-a101marketler2026.duckdns.org
 a101onlines.com
 a101perekende.duckdns.org
 a101pro.shop
@@ -1614,7 +1612,6 @@ adlibirimi.org
 adlicezatakip.org
 adlievrak.org
 adliyearabulucu.org
-adliyekamu.com
 adliyemaliye.org
 adm-govuz.com
 admin-create-user.v01design.it
@@ -1776,7 +1773,6 @@ akraantalyafrontdesk.com
 akrafrontdesk.com
 akrahoteltr.sbs
 akronestermalhotel.com
-akronneshotel.com
 akszvm-gaedphsd-hredsggdsp.sbs
 aktaring.online
 aktaring.space
@@ -3619,8 +3615,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -6020,7 +6016,6 @@ grantibbva-turkey.com
 graticececucu11.dpdns.org
 gratigir.s.gy
 gratis-tr.ask4tree.com
-gratis-tr.doordk.com
 gratis-tr.iynsed.com
 gratis-tr.raspberrydevice.com
 gratis-tr.rataforo.com
@@ -10337,7 +10332,6 @@ online-sepet-indirimi-tr.alisverissepeti.store
 online-shoptrx.online
 online-siparis-ver-101-tr-mobil.duckdns.org
 online-siparisler-burda.com
-online-siparisler-onaylama.com
 online-sozlesme.e-islem-hizmet.com
 online-sozlesme.odeme-birim-10.sbs
 online-sozlesme.odeme-birimi-15.sbs
@@ -13577,7 +13571,6 @@ tttt22222.duckdns.org
 ttttt.red
 tttuvturkhizlirandvu.web.app
 tttuwtukr.govt.hu
-ttuuvturk.govt.hu
 tty8kj.info
 tu.gomqs1.info
 tubitakdergileri.info
@@ -14259,7 +14252,6 @@ webtr.cfd
 webtrader.inveoportfoydanismanlik.com
 webtrader.phillipcapitaldanismanlik.com
 weedstealer.xyz
-wefdasfdasf.duckdns.org
 weibo.fjyxdm.com
 wekash.net
 wekinni.top
