@@ -3034,6 +3034,7 @@ ave-art-alk.myonlineportal.ch
 avela.top
 aveliwili.online
 avenscar.com
+aventino.gifts
 avesotofilo.com
 avis-online-kirala.com
 avis-otokiralama.com
@@ -4335,7 +4336,6 @@ cdnflare.xyz
 cdnjsdelivr.beer
 cebinde-giris.online
 cebinde-temmuz.org.tr
-cebinde-temmuz.tv.tr
 cebinizde-sepet.online
 cebr-ly-fonsi.myonlineportal.ch
 cebteb-emekli-kampanya.my-homeip.de
@@ -4553,8 +4553,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8042,7 +8042,6 @@ guvenliodeme-get.online
 guvenliodeme-siparis.online
 guvenliodemeget.online
 guvenliodemehizli.com
-guvenlipanel.store
 guvenliportal.online
 guvenlisepetim.site
 guvenlisiparisim.com
@@ -8484,6 +8483,7 @@ hedefon.hedefonportfoyum.com
 hedefon.hedefportfoyfon.com
 hedefonportfoyum.com
 hedefportfoyfon.com
+hedefra.com
 hediye--burada.online
 hediye-burada.online
 hediyeler--burada.online
@@ -15571,6 +15571,7 @@ rndevualsmdi.cfd
 rndevuhizmtlerim.com
 rndevuuhzmtlerim.com
 rndevvuhzmtlerimm.com
+rndmrmrnsdezlere.giize.com
 rndsglk.cfd
 rndvalhmn.cfd
 rndvalmazmni.cfd
@@ -17787,6 +17788,7 @@ tarmkopermarket.blogdns.com
 tarmkopmafrketonl.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkoppmarkonls.blogdns.com
+tarmkoppmarkonlsitevik.writesthisblog.com
 tarmkopsddg.is-lost.org
 tarmkopsddgg.dontexist.com
 tarmkopsdf.from-co.net
