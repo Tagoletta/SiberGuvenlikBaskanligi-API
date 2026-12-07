@@ -103,7 +103,6 @@
 101-extra-bugune-ozel-online-mobil-indirim.mooo.com
 101-extra-bugune-ozel-online-mobil-sepet-indirimleri-tr.magaza-mobil.online
 101-extra-cepte-online-siparis-onay-bugune-ozel-indirim-tr.mobils-tr.online
-101-extra-da-sadece-bugune-ozel-firsat-mobilde-tr.indirimsepette.online
 101-extra-mobil-alisveris-bugune-ozel-indirim-tr.shoplas-tr.online
 101-extra-mobil-alisveris-cep.trendburdacep.online
 101-extra-mobil-alisveris-mobil.trendextracep.online
@@ -6453,7 +6452,6 @@ facebook--signupzzzzzzzzzzzzzzzyu.ph
 facebook--update-available.ph
 facebook-bakim.ph
 facebook-book-delete.ph
-facebook-confirm-login.com.ph
 facebook-confirm-message.com.ph
 facebook-facebook-status.ph
 facebook-help-reset.ph
@@ -6623,20 +6621,10 @@ facebookloginfriends-art.com.ph
 facebookloginhelp-denmark.com.ph
 facebookloginideas-help.ph
 facebookloginideas-resourceguidebook.ph
-facebookloginlabd.com.ph
-facebookloginlabe.com.ph
-facebookloginlabe.net.ph
-facebookloginlabg.com.ph
-facebookloginlabg.net.ph
 facebookloginlabz1.com.ph
 facebookloginlakezx.net.ph
-facebookloginlal.com.ph
-facebookloginlal.net.ph
-facebookloginlam.com.ph
 facebookloginlambda.net.ph
 facebookloginlamp.net.ph
-facebookloginlan.com.ph
-facebookloginlan.net.ph
 facebookloginlawfirms.com.ph
 facebookloginleads.com.ph
 facebookloginmysteryk.com.ph
@@ -10785,7 +10773,6 @@ kisgunlerindeyiz.cfd
 kisim-edinim-hakkinda.ink
 kisitkaldirma-linki.duckdns.org
 kisitkaldirmaaktivasyonlinki.duckdns.org
-kisitkaldirmalinkibasvuru.duckdns.org
 kisiyedegilherkesegecerli.sbs
 kisiyeozeldegilherkeseozel.sbs
 kissfirsatlariiprsmynn.ksmmkmpnylrbsvr8547.click
