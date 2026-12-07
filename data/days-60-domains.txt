@@ -1699,10 +1699,12 @@ aveliwili.online
 avenscar.com
 avis-online-kirala.com
 avis-otokiralama.my-homeip.com
+avisarackirala.net
 avisfilo-kurumsal.com
 avisfilo-rezervasyon.com
 aviskocturkiye.com
 aviskurumsal.org
+aviskurumsalfilo.net
 avismuhasebe.com
 avisotokoc.net
 avisotokocturkey.com
@@ -3491,6 +3493,7 @@ facebook-login-error.com.ph
 facebook-login-facebook-web-fast-secure.ph
 facebook-login-facebook-web-secure-checkfast.ph
 facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-win.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
 facebook-login-facebook-win-websignup.ph
@@ -7957,6 +7960,7 @@ rafaeltokyotebmeb.sbs
 rafateb.space
 rafdakalmasinyildizlar.duckdns.org
 rafoteb.space
+raftakalmasinyildiz.duckdns.org
 ragbetteknoloji.com
 rahinlesime.pro
 ralix39.com
