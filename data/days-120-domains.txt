@@ -2086,6 +2086,7 @@ akbank-bireysel-subesi.ph
 akbank-data.pages.dev
 akbank-direkt-firsatkampanyasi-esubetr.ph
 akbank-odeme.online
+akbank-teslim.ph
 akbank-tr.biz
 akbank-tr.info
 akbank-tr.live
@@ -3268,6 +3269,7 @@ baidu-pan.com.cn
 baidubot.com
 baisjdh.com
 bakaltermiz34.linkpc.net
+bakalurunleriburda.duckdns.org
 bakbrdannlrvarrvd.lol
 bakinsedensi.com
 bakisova.com
@@ -3952,6 +3954,7 @@ brandvexoria.com
 brandzyx.com
 brasimhrsrandvlrmz.sbs
 bravento.blog
+braventon.digital
 bravylo.com
 brcnsfdasbdgx.art
 brcnsfdasdg.art
@@ -4560,8 +4563,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8099,6 +8102,7 @@ h3hpslehws4.kozow.com
 h3l9ss3947l9sl65.tcp64.de
 h3lls3hl63982h28.opik.net
 h443e25hl2we8hs9.mytunnel.org
+h46935eehe64e934.mywire.org
 h47474cc.click
 h533s7256445e35l.eth64.de
 h5b9t.com
@@ -18090,6 +18094,7 @@ terea.serveexchange.com
 teriar.cyou
 terminal.evsahibibasvuru.com
 terminal.menkulkiymetlertr.com
+terralume.gifts
 terratpasorg.web.app
 terraverro.info
 terraverro.space
@@ -18259,6 +18264,7 @@ togg-e.com
 togg-faizsizlimitlerim.com
 togg-finans-kredim.com
 togg-finansman.com
+togg-kredi-basvurum.netlify.app
 togg-tasit-kredileri.com
 togg-tr.com
 togg-turk.com
@@ -18583,6 +18589,7 @@ trinstroisbank.com
 trip3.top
 trixsolvesxa.shop
 trjdsh2151adf.duckdns.org
+trkampoiw.click
 trkamubirim.org
 trkaraca.club
 trkaraca.homes
@@ -19037,6 +19044,7 @@ user2.bsnotespublication.com
 usinagesuperieur.enervscler.com
 usjshak.com
 usludanismanlik.space
+usmszmhbrdars.cfd
 ustadjmagaza.duckdns.org
 ustam.cc
 ustumuzeyokbualemdeeee.digital
