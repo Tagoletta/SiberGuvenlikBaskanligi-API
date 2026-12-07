@@ -2824,7 +2824,6 @@ asdfdsafas.duckdns.org
 asdffdsdfs.duckdns.org
 asdfoafaslroasdl.online
 asdfsadfsdf.webredirect.org
-asdfsdfgdssdf.duckdns.org
 asdfsdfsdf.duckdns.org
 asdfsdsfd.duckdns.org
 asdfsfdsdf.duckdns.org
@@ -3239,7 +3238,6 @@ bademamcagelsene.xyz
 bademamcakim.lol
 bademamcakim.xyz
 bademamcanereli.lol
-badsfghsadasdds.gleeze.com
 badusyruzokuwe.live
 bafbolta.duckdns.org
 baglanti-tamamlama.com
@@ -4534,8 +4532,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -12339,7 +12337,6 @@ metakaitaamin.duckdns.org
 metakaitabmplreas.sbs
 metakaitaoffline.sbs
 metakaitareklamofflinebee.sbs
-metakamp.site
 metalaroralarburalar.sbs
 metamanus.im
 metaofflinereklam.sbs

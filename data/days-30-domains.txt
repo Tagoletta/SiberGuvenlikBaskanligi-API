@@ -2005,7 +2005,6 @@ facebook-login-help-jakarta.com.ph
 facebook-login-im-zulu.ph
 facebook-login-intl-instant.com.ph
 facebook-login-it-hk.com.ph
-facebook-login-urgent-reset.ph
 facebook-login10deal.com.ph
 facebook-loginassistant.com.ph
 facebook-loginnn-uk.net.ph
@@ -2950,7 +2949,6 @@ juioprtexi.com
 jx.xkun.cc
 jybysoloh.online
 jypt.cc
-k-morlsk.web.app
 k13fa.com
 k16mq.com
 k35vb.com
