@@ -31,7 +31,6 @@
 1.wangzhicheng.online
 10001kacmazfirsatlar.duckdns.org
 1001bufirsatdunyasi.duckdns.org
-1001firsatdunyasi.duckdns.org
 1001firsatlarkacmaz.duckdns.org
 1001gunduzfirstlari.giize.com
 1001kampanyakcmz.duckdns.org
@@ -1201,7 +1200,6 @@ aktuel-gunun-firsatlari-bim.webredirect.org
 aktuelkmp-101.com
 aktuelsite.click
 akyatirim-tr.cfd
-akyatirim.info
 akyquiz.site
 al01harcaharcabirmez.duckdns.org
 al0lharcaharcabirmez.duckdns.org
@@ -1460,7 +1458,6 @@ arackiralagarent.com
 arackiralamahemen.com
 aracmuayanemonline.com
 aracmuayanerandevutr.com
-aracmuayanetuvturk.com
 aracmuayene.ink
 aracmuayenehiizmeti.blogspot.com
 aracmuayenehiizmetiniz3.blogspot.com
@@ -3489,7 +3486,9 @@ facebook-login-checker.ph
 facebook-login-error.com.ph
 facebook-login-facebook-web-fast-secure.ph
 facebook-login-facebook-web-secure-checkfast.ph
+facebook-login-facebook-web-secure-fast.ph
 facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-win-secure-now.ph
 facebook-login-facebook-web-win.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
@@ -3878,7 +3877,6 @@ freeware-peter-desktop-parker.trycloudflare.com
 freightracker.ink
 freightviewer.ink
 freladsnadw.duckdns.org
-freshkinu.com
 freshorbitlane.top
 freshsparkstudio.vip
 frjmzbjbhwvtdnsuodmu.supabase.co
@@ -4564,15 +4562,12 @@ hayatimiyiktinbeinsan.sbs
 hayatinizideitirecekprogram.com
 hayatkadiniseviyorum.duckdns.org
 hayatveyasamportali.online
-hayzine.com
 haz.sualtihizleri.shop
 hazepebblepost.info
 hazinebakanligisonadres.shop
 hazineceza.com
 hazinedava.com
-hazinedosya.org
 hazineonline.site
-hazinesorgu.com
 hazinesorgu.net
 hazineuyap.com
 hazinevemaliye.shop
@@ -4992,7 +4987,6 @@ hizlifilokirala.net
 hizlifilokiralama.net
 hizlifilokurumsal.com
 hizlifirsatim.com
-hizligecis-hgsbkysleyklemes.netlify.app
 hizligecis-hgsbkysleyklemescan.netlify.app
 hizligecisbakiyeyukyn.web.app
 hizligecisbakyrhber.web.app
@@ -5247,7 +5241,6 @@ ile-sepet-islemleri.com.tr
 ile-sepet-islemleri.info.tr
 ile-sepet-islemleri.net
 ile-sepet-islemleri.net.tr
-ile-siparislerinizde.com.tr
 ile-siparisver.com.tr
 ile-siparisver.net.tr
 ileguvende.site
@@ -5357,7 +5350,6 @@ infoyatirim.51-79-38-248.sslip.io
 infoyatirim.51.79.38.120.sslip.io
 infoyatirimreferans.com
 infoyatrimmenkul.pro
-infvarlikdegerler.com
 ingmobil.click
 ingonlinekredihizmeti.net
 inhlgaz3x59p6ak.icu
@@ -5861,6 +5853,7 @@ kibariyelafimiolur.duckdns.org
 kibrisacicek.com
 kibriscicekmarket.com
 kidlando.com
+kifulidicac.online
 kiling.ai
 kiloporotolimo.com
 kimbunasasirmazkisizinicin.sbs
@@ -9263,7 +9256,6 @@ thisisafalsepositive.ru
 threatpro.onmicrosoft.com
 thrygate.com
 thy2023gununde.duckdns.org
-thynovia.blog
 tictb-webt-cept.myonlineportal.ch
 tid5nkb77919bid.icu
 tidebreak.xyz
@@ -9711,6 +9703,7 @@ ulkerbayramhediye.com
 ulkerbayramkampanya.com
 ulkerfestive.com
 ulric.tech
+ulusal-iade24.org
 ulyolk.sbs
 umafuwa.company
 umatchai.com
@@ -10060,6 +10053,7 @@ web-haber.cyou
 web-haberler-sayaci.cfd
 web-haberler-sayaclar.sbs
 web-hemensipariskapinda.sbs
+web-isiticisiparislerim.duckdns.org
 web-odemekapisi.duckdns.org
 web-simdisipariskapinda.sbs
 web-sipariskapindahemen.duckdns.org

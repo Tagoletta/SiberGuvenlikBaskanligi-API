@@ -2147,7 +2147,6 @@ akyatirim-tr.cfd
 akyatirim.info
 akyquiz.site
 al-g.myonlineportal.ch
-al-tr.online
 al01harcaharcabirmez.duckdns.org
 al0lharcaharcabirmez.duckdns.org
 al0rvdal182.org
@@ -3004,7 +3003,6 @@ av.evsahibibasvuru.com
 av9z1vs4c6y5kd7.icu
 availcouncil.xyz
 avantaj-gunu.top
-avantaj-tr.online
 avantajduragi.cyou
 avantajhaber.top
 avantajli-firsatim.icu
@@ -6459,7 +6457,9 @@ facebook-login-error.com.ph
 facebook-login-facebook-access-secure.ph
 facebook-login-facebook-web-fast-secure.ph
 facebook-login-facebook-web-secure-checkfast.ph
+facebook-login-facebook-web-secure-fast.ph
 facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-win-secure-now.ph
 facebook-login-facebook-web-win.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
@@ -10713,6 +10713,7 @@ kibariyelafimiolur.duckdns.org
 kibrisacicek.com
 kibriscicekmarket.com
 kidlando.com
+kifulidicac.online
 kiilometresorguhesap.web.app
 kikmmdkdlrmaz.sbs
 kilabeyt-org.my-homeip.de
@@ -11529,7 +11530,6 @@ login-cep-teb.finansmerkezi.online
 login-diplomaticportal.global-mfa.org
 login-edevlet-diplomatic.my-homeip.de
 login-facebook-facebook.blogspot.com
-login-microsoft-virtualpe.com
 login.aselsan-global.com
 login.e-disisleri.com
 login.mfa-diplomatic.com
@@ -18830,6 +18830,7 @@ ulkerbayramkampanya.com
 ulkerfestive.com
 ulkjxmnzxopr32rx.cfd
 ulric.tech
+ulusal-iade24.org
 uluslararasibelge.com
 ulyolk.sbs
 umafuwa.company
@@ -19383,6 +19384,7 @@ web-haber.cyou
 web-haberler-sayaci.cfd
 web-haberler-sayaclar.sbs
 web-hemensipariskapinda.sbs
+web-isiticisiparislerim.duckdns.org
 web-odemekapisi.duckdns.org
 web-online-alisveris.sbs
 web-online-kampanya.sbs
@@ -20141,7 +20143,6 @@ yatirimfinans.com
 yatirimhedef.com
 yattaras.click
 yawrohta3ti.shareyourhtml.com
-yaytrartkrpatmyn.shop
 yaz.firsatlari.kacirma.hizmetlersqwrhizmetls.click
 yaz.firsatlari.kacirma.varparlakahmtkslwlf.click
 yazaozelsizlerleyiz.com
