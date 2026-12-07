@@ -556,6 +556,7 @@
 123213212121.duckdns.org
 123223323.com
 12333222244422.webredirect.org
+12344asn1.click
 1234567.my
 12345678.my
 123512351235.duckdns.org
@@ -840,6 +841,7 @@
 266016565925.cloud
 2660172556.cloud
 2660176266.cloud
+26610654511269.cloud
 27478900120.bounceme.net
 27478900120127.duckdns.org
 27478900120127.webredirect.org
@@ -1735,7 +1737,6 @@ a101kapindakasim.com
 a101karacumaindirimleri.sbs
 a101kasimda.com
 a101lerdenalisveris.online
-a101magazafislerionline.net
 a101magazafislerionlinefirsati.com
 a101market.duckdns.org
 a101market.netlify.app
@@ -3001,6 +3002,7 @@ audienzo.org
 audiotechnique.top
 auditva.cyou
 aupporte.com
+aurenovva.digital
 aureviontraxeluma.cfd
 auronrentacar.com
 aurum8.shop
@@ -3753,6 +3755,7 @@ bizdenolur.abrdns.com
 bizdensinizkanks.blogspot.com
 bizdensize.abrdns.com
 bizdensizlere1.abrdns.com
+bizdenteklif.abrdns.com
 bizdetrend.com
 bizherzamanaktifizkral.com
 bizibosver.com
@@ -8020,6 +8023,7 @@ guvenilir-checker.online
 guvenilir-islemler.com
 guvenilir-site.info
 guvenilirhizmetler.com
+guvenle-ode-25.sbs
 guvenle-ode.sbs
 guvenli-alisveris-hizmet.online
 guvenli-alisveris-hizmeti.org
@@ -8581,6 +8585,7 @@ hemenotokurumsal.online
 hemenotomobilkirala.com
 hemenotomobilkiralama.com
 hemenotorentacar.net
+hemenotorentacar.online
 hemenportal.lol
 hemenportaldanislem.lol
 hemenrentacarfilo.net
@@ -9404,6 +9409,7 @@ hyperlanecouncil.xyz
 hyperrocket.online
 hypnovi.com
 hytdenemeseris.duckdns.org
+hyulink.cloud
 hzbdjx.com
 hzlalrndeuv.cfd
 hzli-bakye.art
@@ -13810,6 +13816,7 @@ obilet-mobil.online
 obilet-mobil.tr
 obrgee.duckdns.org
 ocam-pc.com.cn
+ocipolyhusup.pro
 ocr.opusaccel.top
 ocsiberanayinaminakoyim.blogspot.com
 ode.maliyeveznetalepformu.com
@@ -15345,7 +15352,6 @@ rafa12djsfcjsdkkjx123kx1kl3x2.shop
 rafa13kcadjkcjkads123x123x12x.sbs
 rafa14caksdcaskckj1k31k23x123x123x12.cfd
 rafa15acdsjkjcakxk12k3x123123c12.cfd
-rafa9jdasjxjhasxakdjaxksx13123.cfd
 rafacicek.sbs
 rafaelbabax.shop
 rafaelcimx.online
@@ -15371,6 +15377,7 @@ rafelllox313c.sbs
 rafoskr.ccwu.cc
 rafoteb.space
 raftakalmasinyildiz.duckdns.org
+rafyildizlaripazartesi.duckdns.org
 ragbetteknoloji.com
 rahatinaduskunolanlara.sbs
 rahinlesime.pro
@@ -17730,7 +17737,6 @@ talent-louisvuitton.com
 taliba.cyou
 talpa-basvuru.vercel.app
 talvona.cyou
-tam-mutabakat.garden
 tambiroe34232.duckdns.org
 tamponculokmandeneme.duckdns.org
 tanitim-cekilis.online
@@ -19423,7 +19429,6 @@ vuguhudere-redesede.lol
 vuguhuferedelilosed.lol
 vuguhufuere-redesedeli.lol
 vulidaronme-cedere.lol
-vulihipolse-sedere.lol
 vulimuralra-venere.lol
 vutariso-melekane.lol
 vutjsf0sd9sdqt2rkzvgzv9a.org
@@ -20665,6 +20670,7 @@ ziraatbank-ssa.com.ph
 ziraatbank-turkey.com
 ziraatbank.abrdns.com
 ziraatbank.mobile-login.org
+ziraatbank.netlify.app
 ziraatbank.onrender.com
 ziraatbankasi-biz-9xtmn.pages.dev
 ziraatbankasi.digital

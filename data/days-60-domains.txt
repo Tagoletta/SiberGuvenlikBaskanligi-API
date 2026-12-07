@@ -303,6 +303,7 @@
 123134353.click
 123213212121.duckdns.org
 123223323.com
+12344asn1.click
 1234567.my
 12345678.my
 123512351235.duckdns.org
@@ -451,6 +452,7 @@
 25825122.xyz
 2612611.xyz
 2660127752123.cloud
+26610654511269.cloud
 27hz5.com
 27wa5.com
 28vd6.com
@@ -1521,7 +1523,6 @@ aracmuayenetuvturk.com
 aracmuayenetuvturk.ink
 aracmuayenetuvturkrandevu.com
 aracmuayenetvtrk.com
-aracmuayenexcvx.com
 aracmuayentuvturk.com
 aracmuaynehzmteniz.web.app
 aracmuaynerandvsu.web.app
@@ -1679,6 +1680,7 @@ attacker-collector.com
 attgenius.com
 au.lpa1.star-boostmedia.com
 audiotechnique.top
+aurenovva.digital
 aurum8.shop
 aurum9.shop
 aut-id-consequatur.top
@@ -2099,6 +2101,7 @@ bizdenolur.abrdns.com
 bizdensinizkanks.blogspot.com
 bizdensize.abrdns.com
 bizdensizlere1.abrdns.com
+bizdenteklif.abrdns.com
 bizdetrend.com
 bizibosver.com
 bizibosver.net
@@ -4392,6 +4395,7 @@ guvendesistemnet.store
 guvendeticaretnet.store
 guvenilir-islemler.com
 guvenilirhizmetler.com
+guvenle-ode-25.sbs
 guvenle-ode.sbs
 guvenli-alisveris-hizmet.online
 guvenli-alisveris-hizmeti.org
@@ -4656,6 +4660,7 @@ hemenotokurumsal.online
 hemenotomobilkirala.com
 hemenotomobilkiralama.com
 hemenotorentacar.net
+hemenotorentacar.online
 hemenrentacarfilo.net
 hemngvmhc.net
 hemngvnc.net
@@ -5152,6 +5157,7 @@ hyperlanecouncil.xyz
 hyperrocket.online
 hypnovi.com
 hytdenemeseris.duckdns.org
+hyulink.cloud
 hzlalrndeuv.cfd
 hzli-bakye.art
 hzlidanismanliik.com
@@ -6071,7 +6077,6 @@ kpermatifmarkt.blogdns.com
 kprtfreklmlndirmarid.blogdns.com
 kqmodehizm.store
 kqmodehizm.study
-kqmodehizmeler.baby
 kralbozum.com
 kraljantonarimbakimm.duckdns.org
 kraltanponret3.duckdns.org
@@ -7296,6 +7301,7 @@ oatahwed.shop
 obacicek.net
 obilet-app.vercel.app
 obrgee.duckdns.org
+ocipolyhusup.pro
 ocsiberanayinaminakoyim.blogspot.com
 odeme-aktif-8911.com
 odeme-birim-10.sbs
@@ -7395,7 +7401,6 @@ onlineislevtuv.com
 onlinekampanyasi.duckdns.org
 onlinekoopmarket.app
 onlineozel1o1.duckdns.org
-onlineozelindirim-101.com
 onlineozldantexx.ct.ws
 onlineozlfrstsadek101.ct.ws
 onlinesepet.store
@@ -7988,6 +7993,7 @@ rafaeltokyotebmeb.sbs
 rafateb.space
 rafdakalmasinyildizlar.duckdns.org
 raftakalmasinyildiz.duckdns.org
+rafyildizlaripazartesi.duckdns.org
 ragbetteknoloji.com
 rahinlesime.pro
 ralix39.com
@@ -10795,6 +10801,7 @@ ziraat-bankas.live
 ziraat-bankas.pro
 ziraatbank.abrdns.com
 ziraatbank.mobile-login.org
+ziraatbank.netlify.app
 ziraatbank.onrender.com
 ziraatbankasi-biz-9xtmn.pages.dev
 ziraatbankasiai-de.live
