@@ -10505,7 +10505,6 @@ karacahomestore.shop
 karacahometr.shop
 karacakitchen.homes
 karacakitchen.shop
-karacakorkmaz.com
 karacalife.homes
 karacaonline.homes
 karacaonlinetr.shop

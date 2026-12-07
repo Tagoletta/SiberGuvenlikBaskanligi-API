@@ -2017,7 +2017,6 @@ bileto.com.tr
 biletsitenizallma.site
 bilge-shop.online
 bilgenta.online
-bilgi-ilan.online
 bilgi-sepeti.online
 bilgilendir-sepet.online
 bilgilendir.sbs
@@ -9918,7 +9917,6 @@ veriearth.space
 verifcontrol-update.top
 verifearth.space
 verifsec-update.top
-verifyaccount-google.com
 verinbitberrak.pro
 veriz0631.site
 verryadsfree.lat
