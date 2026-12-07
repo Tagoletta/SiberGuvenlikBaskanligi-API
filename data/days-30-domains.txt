@@ -305,7 +305,6 @@
 3z5p6.com
 3zentharo.cyou
 403-forbidden.icu
-403-forbidden.sbs
 404-found.icu
 404-found.xyz
 412prmsnynkbmp.online
@@ -2455,6 +2454,7 @@ guvenle-ode.sbs
 guvenli-alisveris-hizmeti.org
 guvenli-siparis-onay-15.sbs
 guvenli-siparis-onay-25.sbs
+guvenli-siparis-onay-30.sbs
 guvenli-siparisin-15.sbs
 guvenli-teslim.com
 guvenligiris.mobil-teb.online
@@ -2624,7 +2624,6 @@ hizlifilokiralama.net
 hizlifilokurumsal.com
 hizligecisbakyrhber.web.app
 hizligecisdolumunuz.web.app
-hizligecisportalin.web.app
 hizligelir.duckdns.org
 hizligirisimbbva.top
 hizliislemler.abrdns.com
@@ -2699,7 +2698,6 @@ hygen.ai
 hyperlanecouncil.xyz
 hyperrocket.online
 hypnovi.com
-hytdenemeseris.duckdns.org
 hyulink.cloud
 hzlidanismanliik.com
 hzlirhblr.cfd
@@ -3112,6 +3110,7 @@ kdaomcnaownr.opik.net
 kdgmv9049f.shop
 keensalmon.com
 keeperfillds.com
+kentora.online
 keshen.top
 kessler-m88.workers.dev
 kfkwrfdd.xyz
@@ -3171,7 +3170,6 @@ kmsorgulamsaxmarz.duckdns.org
 kmsrgoalamxdm.duckdns.org
 knskjb.info
 kntoerksnconceans.gleeze.com
-koadsfced.giize.com
 koaskocnawokcsads.ooguy.com
 koc-finans-tr.top
 koc-finans.online
@@ -3928,6 +3926,7 @@ nvlrtndvushhzm.web.app
 nweenwew234.cc
 nww4i0ajrouw2rt.icu
 nybohubefav.online
+nyfegorypa.world
 nynolocig.online
 nz.freebeiye.eu.org
 nz030201.site
@@ -4243,7 +4242,6 @@ pro-cepteteb.my-homeip.de
 pro-turkishairlines.ph
 prolixu.com
 prom-app.top
-promos-cepteteb.my-homeip.de
 promosyon-teb-com-tr.my-homeip.de
 promosyon.teb.com.se
 promosyonfirsatlari.com
@@ -5161,7 +5159,6 @@ tog-t10.com
 togg-arac-kredileri.com
 togg-basvuru-siparis.com
 togg-basvuru.org
-togg-e.com
 togg-tasit-kredileri.com
 togg-tr.com
 toggbasvuru.com
@@ -5888,6 +5885,7 @@ yenilenenbiz.abrdns.com
 yenilenenkayitlar.abrdns.com
 yenilenmisarayuzumuz.abrdns.com
 yeninesilhizli.duckdns.org
+yeniuyelereozelkampanya.com
 yenivizyonalani.com
 yeniyilaaozellkmpny.9821bsvrkmpnya.online
 yeniyilaaozellkmpnyyy.9821bsvrkmpnya.online

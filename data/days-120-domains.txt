@@ -1042,7 +1042,6 @@
 4410686281275.cloud
 4444400123.duckdns.org
 44444321.sbs
-452145632563256255.duckdns.org
 453546545434.sbs
 45431231231.cfd
 4562525656525252.club
@@ -8033,6 +8032,7 @@ guvenli-hizmet.online
 guvenli-odeme.com
 guvenli-siparis-onay-15.sbs
 guvenli-siparis-onay-25.sbs
+guvenli-siparis-onay-30.sbs
 guvenli-siparisin-15.sbs
 guvenli-tamamla.com
 guvenli-teslim.com
@@ -8262,7 +8262,6 @@ haberler543343.shop
 haberler56311.sbs
 haberler56321.sbs
 haberler612448.shop
-haberler64348.shop
 haberler6555343.shop
 haberler6723728.sbs
 haberler73452.sbs
@@ -9305,7 +9304,6 @@ homusyzuned.online
 honecarlest.duckdns.org
 honejsatery.duckdns.org
 honemkslerkter.duckdns.org
-honesjerkteryers.duckdns.org
 honeskdefeter.duckdns.org
 honeycombcreativeex3q2zcommercehub.cfd
 hooiuse.click
@@ -9643,7 +9641,6 @@ iletisimdestek.online
 iletisimdestek.org
 iletisimkargo.com
 iletisimzimobilde.duckdns.org
-ilginc-detay-web.ink
 ilhamverenprojelerim.sbs
 ilhnvmfdmc.shop
 ilkadim.digital
@@ -9989,7 +9986,6 @@ islemlerinmobil-14.sbs
 islemlerinmobil-15.sbs
 islemlerinmobil-17.sbs
 islemlerle.com.tr
-islemonayla.online
 islemonaylatr.online
 islemsepetleri-45.sbs
 islemtalepmobil.online
@@ -10701,6 +10697,7 @@ kentcicek.com
 kentducks.duckdns.org
 kentermen.duckdns.org
 kentermens.duckdns.org
+kentora.online
 kenzzyslay.duckdns.org
 kep-hepsiburada.com
 kepadresimhepsiburada.com
@@ -13794,6 +13791,7 @@ nww4i0ajrouw2rt.icu
 nwylw.com
 nxsixihozitybwrbahiu.supabase.co
 nybohubefav.online
+nyfegorypa.world
 nynolocig.online
 nysndigital.com
 nyxar.lol
@@ -20321,6 +20319,7 @@ yenimerkezkayiti.abrdns.com
 yeninesilhizli.duckdns.org
 yenipartidestek.duckdns.org
 yenitokibasvuru.online
+yeniuyelereozelkampanya.com
 yenivizyonalani.com
 yeniyilaaozellkmpny.9821bsvrkmpnya.online
 yeniyilaaozellkmpnyyy.9821bsvrkmpnya.online
