@@ -207,7 +207,6 @@
 101-extra-sadece-bugune-ozel-indirim-sepeti-tr.shops-bilgi.online
 101-extra-sadece-bugune-ozel-indirim-shop-sepet-indirimi-tr.buy-tr.online
 101-extra-sadece-bugune-ozel-indirimli-sepet-shop-tr.onlinecep-tr.online
-101-extra-sadece-bugune-ozel-mobil-alisveris-cep-tr.cepteal-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-shops.shops-trendtr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.extra-cepte-blog.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.marketsepeti.online
@@ -3645,8 +3644,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4762,6 +4761,7 @@ emekliyeozelpromosyon218922.myonlineportal.de
 emekliyeozelpromosyon21895.myonlineportal.de
 emekliyeozelpromosyon2189551.myonlineportal.de
 emekrentacar.net
+emezepefoga.company
 emiondafe.giize.com
 emlakatasehirrrssl.duckdns.org
 emlakjetmuhasebe.org
@@ -7954,7 +7954,6 @@ kaihndesign.com
 kaiotosereals.sbs
 kaita1reklamhizmetleri.sbs
 kaita2elleme3434.sbs
-kaitaelleme3434.sbs
 kaitaellemeentermenter.sbs
 kaitageldimeta.sbs
 kaitailemetalardedeler.sbs
@@ -13703,7 +13702,6 @@ turkiyes.xyz
 turkiyeyatirim.xyz
 turknewsfeed.online
 turknow.online
-turkpatent-gov-tr.com
 turkpatentkurumsal.com
 turkpetentodenne.com
 turkspace.online
@@ -13717,7 +13715,6 @@ turvearacbakim.site
 tutm9tq5dicm7f1.icu
 tutyrncjcn.shop
 tuuwttukr.govt.hu
-tuv-arac-muayene-randevu.blogspot.com
 tuv-trkhizmetiniz.duckdns.org
 tuvaracmuaynelerimizinyeri.com.ph
 tuvaslaturtuv.com
