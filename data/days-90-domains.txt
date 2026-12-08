@@ -3644,8 +3644,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -6037,6 +6037,7 @@ goshshare.online
 gota.unaux.com
 gotoaf.xyz
 gouling.eu.org
+gov-tr-toplu-konut-idaresi-baskanligi-toki.workers.dev
 gov-tr-traficfine.pdl-wespenverdelging.be
 gov-tr.cam
 gov-tr.cfd
@@ -6045,6 +6046,7 @@ gov.online
 gov.zapto.org
 govegm.my.id
 gover.top
+govtr-toplu-konut-idaresi-baskanligi-toki.workers.dev
 gozderestaurant.sbs
 gozlerinbaskabaska.sbs
 gp.bit728.eu.cc
@@ -8091,7 +8093,6 @@ kazancsal.org
 kazanfrsat.pro
 kazansal.live
 Kazticaret.com
-kbc-trendyol.ph
 kdaomcnaownr.opik.net
 kdgkdlgldg.com
 kdgmv9049f.shop
@@ -9235,7 +9236,6 @@ metaflownet.com
 metahgshesa.duckdns.org
 metakaitaamin.duckdns.org
 metakaitaoffline.sbs
-metakaitareklamofflinebee.sbs
 metalaroralarburalar.sbs
 metamanus.im
 metaoflinereklam34.sbs
@@ -9566,6 +9566,7 @@ mobil-yayin.com
 mobil.osmanlivportfoy.online
 mobilbasvur.cfd
 mobilbbvuislemenu.linkpc.net
+mobilbireysellsube.com.ph
 mobilbozumist.com
 mobilburada.shop
 mobilcepte.my-homeip.de
@@ -10574,7 +10575,6 @@ oyakmenkulyatirim.com
 oyakmobil.com
 oyakmobilyatirim.com
 oyakportfoytrader.com
-oyaktraderplus.com
 oyakyatirimdegerler.com
 oyakyatirimmenkul.com
 oyakyatirimmobil.com

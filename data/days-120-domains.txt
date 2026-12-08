@@ -4566,8 +4566,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -7760,6 +7760,7 @@ gotoaf.xyz
 gouling.eu.org
 gov-ct.com
 gov-kbstar-garantibbva.ph
+gov-tr-toplu-konut-idaresi-baskanligi-toki.workers.dev
 gov-tr-traficfine.pdl-wespenverdelging.be
 gov-tr.cam
 gov-tr.cfd
@@ -7850,6 +7851,7 @@ gov12366.com
 govct.tr
 govegm.my.id
 gover.top
+govtr-toplu-konut-idaresi-baskanligi-toki.workers.dev
 gozderestaurant.sbs
 gozlerikahverengisunudasorayim.sbs
 gozlerinbaskabaska.sbs
@@ -9860,7 +9862,6 @@ internet-sube.my-homeip.de
 internet-subesi-cepteteb.my-homeip.de
 internet-subesi.site
 internet-teb-entry.my-homeip.de
-internet-teb-entry.myonlineportal.de
 internetkobi.duckdns.org
 internetonline.click
 internetprvpn.ru
@@ -12860,6 +12861,7 @@ mobil.osmanlivportfoy.online
 mobilbasvur.cfd
 mobilbasvurunuz.myonlineportal.de
 mobilbbvuislemenu.linkpc.net
+mobilbireysellsube.com.ph
 mobilbozumist.com
 mobilburada.shop
 mobilcepte.my-homeip.de
