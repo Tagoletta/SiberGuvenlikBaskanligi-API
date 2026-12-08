@@ -1803,6 +1803,7 @@ aktarsana.space
 aktfburd.shop
 aktfburda.sbs
 aktflercdnbers.giize.com
+aktifbanklogin.ph
 aktuel-bim-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
@@ -3644,8 +3645,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9765,7 +9766,6 @@ n8nbot.sytes.net
 n8s1cmw6y649iba.icu
 n927ilgwqgtbjvn.icu
 n9z3k.com
-naazlisubesindyzz.duckdns.org
 nabsbahala-ladnwnaha-dhgdf.sbs
 nadafilo.com
 nadirgold.co
