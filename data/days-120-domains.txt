@@ -1015,7 +1015,6 @@
 412121145441555445591.duckdns.org
 412121145441555445592.duckdns.org
 412121145441555445593.duckdns.org
-412221222145558999892.duckdns.org
 412221222145558999893.duckdns.org
 412221222145558999894.duckdns.org
 412221222145558999896.duckdns.org
@@ -3019,6 +3018,7 @@ aveliwili.online
 avenscar.com
 aventino.gifts
 avesotofilo.com
+avi.liveoakfarmsllc.net
 avis-online-kirala.com
 avis-otokiralama.com
 avis-otokiralama.my-homeip.com
@@ -5389,7 +5389,6 @@ domestlerkest.duckdns.org
 domktslenca.loseyourip.com
 domuzkurtboz.duckdns.org
 donalurdesconfeitos.site
-dondurmakraliduck.duckdns.org
 doneplay.site
 dongu-concepts-gw2l.vercel.app
 doooomm.duckdns.org
@@ -6104,6 +6103,7 @@ eportalmasak.org
 eportaluzlasma.com
 epostgarantibbva.ph
 epsilonsystems.net
+equans.antaiyimin.org
 equinoxoutcast.shop
 equuyl.com
 eraysafe.com
@@ -7703,6 +7703,7 @@ goriltebcan.cfd
 gorllhvleeglyronyyvr.buzz
 gorsite.online
 gorunum-ayarlar.ink
+goshensorg.securemailencryptit.com
 goshshare.online
 gota.unaux.com
 gotoaf.xyz
@@ -14629,7 +14630,6 @@ piyasabizim.org
 piyasanews.company
 piyasaodagi.site
 pl.star-boostmedia.com
-place-goruntu.garden
 placespoon.xyz
 plakasorgupanel.online
 planer7.com
@@ -20055,7 +20055,6 @@ yattaras.click
 yawrohta3ti.shareyourhtml.com
 yayinlar-tubitak-gov-tr.translate.goog
 yaz.firsatlari.kacirma.hizmetlersqwrhizmetls.click
-yaz.firsatlari.kacirma.varparlakahmtkslwlf.click
 yazaozelsizlerleyiz.com
 yazfirsatgunlerinde.sbs
 yazfirsatlaribizden.my-homeip.de
