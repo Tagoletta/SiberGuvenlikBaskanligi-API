@@ -270,6 +270,7 @@
 121277127127217128.webredirect.org
 12128218821821821821.webredirect.org
 12182188182343.webredirect.org
+12213212254122455122455224590.sbs
 122224457999989999089090.xyz
 122224457999989999089091.xyz
 122224457999989999089092.xyz
@@ -294,7 +295,6 @@
 12245112245542224554254598.xyz
 12245112245542224554254599.xyz
 1228282919903.webhop.me
-122991888277.servehttp.com
 123.ishoujika.com
 12301203124.click
 123134353.click
@@ -1277,8 +1277,6 @@ alisverisfirsati.com
 alisverisfirsatlari.com
 alisverisimeyonlendirarzum.online
 alisverisinsepet-20.sbs
-alisverisislemler-10.sbs
-alisverisislemler-20.sbs
 alisverisislemler-30.sbs
 alisverisislemler-40.sbs
 alisverislersepet-10.sbs
@@ -5275,6 +5273,7 @@ imthebestimthegod.app
 imthenightmareyounamed.sbs
 imtuok.com
 imwmpweslgez0s6.icu
+imylymamyvu.online
 imynazebohapu.world
 in-fohesap.com
 in-fovarlik.com
@@ -6293,7 +6292,6 @@ log.bit728.eu.cc
 logbox.hopto.org
 login-cep-teb-kredi.my-homeip.de
 login-cep-teb.finansmerkezi.online
-login-diplomaticportal.global-mfa.org
 login-edevlet-diplomatic.my-homeip.de
 login-facebook-facebook.blogspot.com
 login.e-disisleri.com
@@ -9198,7 +9196,6 @@ teamsmac.codes-team.com
 teb-bankas-login.my-homeip.com
 teb-basvuru.mobil-bankacilik.site
 teb-com-tr-promo.internet-subesi.site
-teb-com-tr.internet-subesi.site
 teb-com-tr.mobil-bankacilik.site
 teb-com.internet-subesi.site
 teb-emek-pro.my-homeip.de
@@ -9863,16 +9860,12 @@ uyptmvfvfk34m32m.shop
 uyuzcangg.dpdns.org
 uyynrealized.info
 uz-whatsapp.com
-uz-y-group.com
 uz.yzsp3x.info
 uzaktanekip.com
 uzayhavas.shop
 uzazolob.online
 uzlasmabilgi.com
 uzman-nobetci.myshopify.com
-uzygroup.org
-uzygroups.com
-uzygrp.com
 v0.ifvfre.info
 v1.io92jujjs33.com
 v1.knskjb.info
@@ -10285,7 +10278,6 @@ www-brovtb-cepte-ayrica.myonlineportal.ch
 www-browsertb-ayrica.myonlineportal.ch
 www-browserweb-tbcpt-start.myonlineportal.ch
 www-budgettb-ayrica-cepte.myonlineportal.ch
-www-cept-b-on.myonlineportal.ch
 www-cepte-mobile.my-homeip.de
 www-ceptentry-tb-extend.myonlineportal.ch
 www-cepteteb-ayricalik.my-homeip.de
@@ -10719,6 +10711,7 @@ yuzbirlehayat.duckdns.org
 yuzbirlekampanya.duckdns.org
 yvizoho.site
 ywapilsewekasd.click
+ywemasalez.com
 yxsvq.com
 yyl6t1.info
 yzhrope.com
