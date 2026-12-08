@@ -2161,6 +2161,7 @@ alderdasdewas.duckdns.org
 aldi.kindredmart.shop
 aldi.noblehart.shop
 aldin-aldin.onthewifi.com
+aldin-aldin1o1.duckdns.org
 aldin-yadaaldin.com
 aldin101kapindan.sbs
 aldinaldin1453.duckdns.org
@@ -5208,7 +5209,6 @@ diji-mobile.shop
 diji-teb.my-homeip.de
 dijionline-sipariskampanya.sbs
 dijionline-siparismarkt.sbs
-dijionline-siparisver.sbs
 dijital-aldinaldin-kampanya.sbs
 dijital-aldinaldin-siparisver.sbs
 dijital-coinim.online
@@ -5524,6 +5524,7 @@ e-devlet-kap-s.vercel.app
 e-devlet-rehberi.com
 e-devlet-toki-tc.com
 e-devlet-trust.xyz
+e-devlet-turkiye-ssk-sorgu.blogspot.com
 e-devlet-turkiye-tr.vercel.app
 e-devlet.de
 e-devletblog.blogspot.com
@@ -5896,7 +5897,6 @@ elektronik-urunler-sepetimiz.com
 elektronikdtm.com
 eleleverdikcesizlerle.cfd
 elementsplugin.duckdns.org
-elenen-edinim-gr.ink
 elevenlebs.io
 elhsls3sj7heebf.ipv64.net
 elitcicekci.com
@@ -6539,6 +6539,7 @@ facebook-verification-system-verify.com.ph
 facebook-yardim-service.ph
 facebookandinstagram.com.ph
 facebookhelpdesklogin.blogspot.com
+facebooklgin.com.ph
 facebooklogin--assistant.com.ph
 facebooklogin-apparel-org.ph
 facebooklogin-bank-xyz.ph
@@ -6564,6 +6565,11 @@ facebookloginanimal.com.ph
 facebookloginapparel.com.ph
 facebookloginapponline.com.ph
 facebookloginbase.org.ph
+facebookloginbookvibetrendc.ph
+facebookloginbookvibetrendf.ph
+facebookloginbookvibetrendm.ph
+facebookloginbookvibetrendt.ph
+facebookloginbookvibetrendu.ph
 facebookloginconfirm-au.com.ph
 facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
@@ -9021,7 +9027,6 @@ hizliarabanikirala.com
 hizliarabanikirala.online
 hizlibaslangic.abrdns.com
 hizlibasvrularain.sbs
-hizlibasvuralartoplan.sbs
 hizlibasvuru.my-homeip.de
 hizlibasvuru.online
 hizlibasvurukanalikonut.cfd

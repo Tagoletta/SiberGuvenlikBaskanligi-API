@@ -796,6 +796,7 @@ albedorb.world
 aldi.kindredmart.shop
 aldi.noblehart.shop
 aldin-aldin.onthewifi.com
+aldin-aldin1o1.duckdns.org
 aldinaldinbunlari.duckdns.org
 aldinaldinsimdiburada.xyz
 aldinkatkat.duckdns.org
@@ -1849,6 +1850,7 @@ dzone01.site
 dzone02.site
 dzone3.site
 e-devlet-toki-tc.com
+e-devlet-turkiye-ssk-sorgu.blogspot.com
 e-gonderitakiptt.site
 e-hizmetler-10.sbs
 e-hizmetler-15.sbs
@@ -2114,6 +2116,12 @@ facebook-uzerinden-basvuru-islemi.webredirect.org
 facebook-verification-system-safe.ph
 facebook-yardim-service.ph
 facebookandinstagram.com.ph
+facebooklgin.com.ph
+facebookloginbookvibetrendc.ph
+facebookloginbookvibetrendf.ph
+facebookloginbookvibetrendm.ph
+facebookloginbookvibetrendt.ph
+facebookloginbookvibetrendu.ph
 facebooklogindatabases-login.ph
 facebooklogineditordeal.ph
 facebooklogineye.com.ph
@@ -2182,7 +2190,6 @@ filemarketsiparis.sbs
 filemmrkt.click
 filemobiil.cyou
 filemobil.cfd
-filemobil.com.tr
 filemobil.cyou
 filemobil.duckdns.org
 filemobil.tr
@@ -3848,7 +3855,6 @@ mrcfilo.com
 mrnfilo.com
 mrxie.asia
 msagsdgv.art
-msdsad.duckdns.org
 mskoanctras.theworkpc.com
 mta-sts.mail.taoyuancun.com
 muayene.randvhsznstksmdf.store
@@ -4964,7 +4970,6 @@ sokmarkerletin.com
 sokmarketinler.com
 sokmarktan.xyz
 sokmarktil.com
-sokmarletin.com
 sokmarlktin.com
 sokmatretkrl.xyz
 sokmearkek.xyz
@@ -5296,7 +5301,6 @@ togg-tasit-kredileri.com
 togg-tr.com
 toggbasvuru.com
 toggkredibasvurum.netlify.app
-toggresmitr.com
 toggtrumore.com
 tok0kasimi.icu
 tokenmerkezi.online
@@ -5537,7 +5541,6 @@ ulyolk.sbs
 umafuwa.company
 umatchai.com
 uml1yy.info
-umndfn89343.click
 umomazowypu.online
 umudimimu.online
 umutcanwuooppinadsde.xyz

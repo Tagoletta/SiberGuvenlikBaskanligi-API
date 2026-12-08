@@ -1736,8 +1736,6 @@ aiagentmi.com
 aiarmor.website
 aiask0912.com
 aicmlxlcmmlclxmc.kocyapimarket.net
-aidat-iades-web-grs-e-devlet-gov-tr.com.ph
-aidatcepdestekmobilkapisi-gov-tr.com.ph
 ailemyardim.com
 ailesosyalyardim.sbs
 ailetr.xyz
@@ -1842,6 +1840,7 @@ aldegeldasfaw.duckdns.org
 aldi.kindredmart.shop
 aldi.noblehart.shop
 aldin-aldin.onthewifi.com
+aldin-aldin1o1.duckdns.org
 aldin-yadaaldin.com
 aldin101kapindan.sbs
 aldinaldin1453.duckdns.org
@@ -3342,7 +3341,6 @@ butunumutlarimibendenaldin.sbs
 buyazbiziz.xyz
 buysoftinstaller.com
 buyukbabacan.net
-buyukcekilis.online
 buza323.site
 buzzarix.com
 buzzlancing.com
@@ -3538,15 +3536,10 @@ ceeompatible.info
 cehte-som.lol
 cekilis-sponsorlu.online
 cekilisbasvuru.online
-cekilisfirsati.online
 cekilisfirsatlari.online
 cekilisim--burada.online
-cekilisim.online
 cekilisin--burada.online
-cekilisin.online
-cekiliskampanyasi.online
 cekilisler.online
-cekilismerkezi.online
 cekmknhzl.net
 cekptesolkmarlktl.lol
 cektesokmarktili.com
@@ -4396,6 +4389,7 @@ e-alisverissepet.sbs
 e-bayi-hgs.lol
 e-devlet-toki-tc.com
 e-devlet-trust.xyz
+e-devlet-turkiye-ssk-sorgu.blogspot.com
 e-devlet-turkiye-tr.vercel.app
 e-devlet.de
 e-devletblog.blogspot.com
@@ -5180,6 +5174,7 @@ facebook-verification-system-safe.ph
 facebook-verification-system-verify.com.ph
 facebook-yardim-service.ph
 facebookandinstagram.com.ph
+facebooklgin.com.ph
 facebooklogin--assistant.com.ph
 facebooklogin-apparel-org.ph
 facebooklogin-bank-xyz.ph
@@ -5203,6 +5198,11 @@ facebookloginambulance.com.ph
 facebookloginanimal.com.ph
 facebookloginapponline.com.ph
 facebookloginbase.org.ph
+facebookloginbookvibetrendc.ph
+facebookloginbookvibetrendf.ph
+facebookloginbookvibetrendm.ph
+facebookloginbookvibetrendt.ph
+facebookloginbookvibetrendu.ph
 facebookloginconfirm-au.com.ph
 facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
@@ -6108,7 +6108,6 @@ gratis.gerenna.com
 gratis.gscmec.com
 gratis.ianmaffett.com
 gratis.iynsed.com
-gratis.jonestonic.com
 gratis.millers-house.com
 gratis.mvolkov.com
 gratis.nexiapy.com
@@ -6746,7 +6745,6 @@ hizlcayklemesgla-hgc.netlify.app
 hizlcayklemesgla-hge.netlify.app
 hizlcayklemesgla-hgf.netlify.app
 hizlcayklemesgla-hgr.netlify.app
-hizlgcsdldr.click
 hizlgecisbayniz.art
 hizlgecisiniziyukleyn.art
 hizlgecisistembakiyesi.web.app
@@ -8023,10 +8021,6 @@ kampanyaarzumindirsim.com
 kampanyafirstlair.sbs
 kampanyalar.teb.com.se
 kampanyalarbasladilar.site
-kampanyali-cekilis.online
-kampanyali-cekilisim.online
-kampanyali-cekilisin.online
-kampanyalicekilis.online
 kampanyaligunlerim.xyz
 kampanyallarkacmaazz.com
 kampanyamarketonline.duckdns.org
@@ -10706,7 +10700,6 @@ papermakellrsocioeconomic.info
 paralar182de.xyz
 param-guvende-secured.com
 param-guvende.cfd
-paramguvende.cfd
 parayladiploma.com
 parcaofisi.net
 parcelaramex.ink
@@ -12697,14 +12690,11 @@ sponsorlu--reklami.online
 sponsorlu--reklamlar.online
 sponsorlu--reklamlari.online
 sponsorlu-ads.online
-sponsorlu-cekilisim.online
 sponsorlu-cekilisin.online
 sponsorlu-cekilisler.online
 sponsorlu-etkinlik.online
 sponsorlu-firsat.online
 sponsorlu-firsatlar.online
-sponsorlu-kampanya.online
-sponsorlu-kampanyalar.online
 sponsorlu-reklam-cekilis.online
 sponsorlu-reklam-cekilisi.online
 sponsorlu-reklam-cekilisin.online
