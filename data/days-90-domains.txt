@@ -549,6 +549,7 @@
 127985698545789555899855999.xyz
 1288300023802.duckdns.org
 1288400002992.webredirect.org
+12919219919293129129.webredirect.org
 12axiontheravexultronicengineering.cyou
 1300000.duckdns.org
 13112026.com
@@ -3539,7 +3540,6 @@ cekilisbasvuru.online
 cekilisfirsatlari.online
 cekilisim--burada.online
 cekilisin--burada.online
-cekilisler.online
 cekmknhzl.net
 cekptesolkmarlktl.lol
 cektesokmarktili.com
@@ -3657,8 +3657,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5131,7 +5131,9 @@ facebook-login-myanmar-intl.com.ph
 facebook-login-new-york.com.ph
 facebook-login-no-logino-com.ph
 facebook-login-osaka10014.com.ph
+facebook-login-page-kappa.vercel.app
 facebook-login-page-secure.ph
+facebook-login-page-seven.vercel.app
 facebook-login-paris-lyon.com.ph
 facebook-login-paris41.com.ph
 facebook-login-problem.ph
@@ -5152,6 +5154,7 @@ facebook-loginhasty.ph
 facebook-loginnn-uk.net.ph
 facebook-loginpage.com.ph
 facebook-maliye.ph
+facebook-old-login-page-suhaib-nadakkavils-projects.vercel.app
 facebook-password-change-media.ph
 facebook-password-recovery-change-password.ph
 facebook-password-reset-new-password-confirm.ph
@@ -5436,7 +5439,6 @@ firsat-zmni.top
 firsat.teb.com.se
 firsatdunyasionline.duckdns.org
 firsatekrani203.online
-firsateylulayi.duckdns.org
 firsatgratis.ooguy.com
 firsatgunlerikcmz.duckdns.org
 firsatgunlerikmpny.duckdns.org
@@ -6370,7 +6372,6 @@ haberler42328.sbs
 haberler443198.sbs
 haberler44542.sbs
 haberler45171154.sbs
-haberler452344.sbs
 haberler453108794.sbs
 haberler456289.sbs
 haberler463221.sbs
@@ -7523,8 +7524,13 @@ instagram-clone-kappa-peach.vercel.app
 instagram-clone-sigma-seven.vercel.app
 instagram-e-mail-confirm-info-desk.ph
 instagram-facebook-update-login.ph
+instagram-login-clone-delta.vercel.app
+instagram-login-clone.vercel.app
 instagram-login-lock-confirm-retry-confirm.com.ph
+instagram-login-page1.vercel.app
+instagram-loginn.vercel.app
 instagram-rosy-alpha.vercel.app
+instagram-sign-in-page.vercel.app
 instagram-verification.online
 instagram-verify-badge.vg
 instagram-verifysecure.com.ph
@@ -8154,6 +8160,7 @@ kentcicek.com
 kentora.online
 kerosand.net
 keshen.top
+kesicitakimmarket.com
 kessler-m88.workers.dev
 kfkwrfdd.xyz
 kfqkfwq91241.duckdns.org
@@ -9351,6 +9358,7 @@ mhrs-onlinerndvu.sbs
 mhrs-rndvburadan.com
 mhrs-yenidenoo.sbs
 mhrs.85-235-74-24.sslip.io
+mhrs.adsgodkrissnow.workers.dev
 mhrs.live
 mhrs.mom
 mhrs.one
@@ -10332,10 +10340,15 @@ odeme-onay-1292.com
 odeme-onay-1293.com
 odeme-onayli-tr.online
 odeme-tamamla.com
+odemehizmetleri.cfd
+odemehizmetleri.cyou
+odemehizmetleri.lat
+odemehizmetleri.live
+odemehizmetleri.online
+odemehizmetleri.rest
 odemeonayli-tr.online
 odgiris.com
 odreferansportal.com
-odullucekilis.online
 oefiratturkmhrsde.ffio.site
 oefsanebasladi.sbs
 oektnscasgbs.giize.com
@@ -12665,7 +12678,6 @@ sponsor-cekilisler.online
 sponsorbasvuru.online
 sponsorbasvurusu.online
 sponsorbul.online
-sponsorcekilis.online
 sponsorcekilisi.online
 sponsorcekilisler.online
 sponsorda.online
@@ -12690,7 +12702,6 @@ sponsorlu--reklami.online
 sponsorlu--reklamlar.online
 sponsorlu--reklamlari.online
 sponsorlu-ads.online
-sponsorlu-cekilisin.online
 sponsorlu-cekilisler.online
 sponsorlu-etkinlik.online
 sponsorlu-firsat.online
@@ -12705,10 +12716,8 @@ sponsorlu-reklamlar.cfd
 sponsorlu-reklamlar.online
 sponsorlu-reklamlari.online
 sponsorlubasvuru.online
-sponsorlucekilis.online
 sponsorlucekilisi.online
 sponsorlucekilisim.online
-sponsorlucekilisin.online
 sponsorlucekilisler.online
 sponsorluetkinlik.online
 sponsorluetkinlikler.online
@@ -12719,7 +12728,6 @@ sponsorlukrehberi.online
 sponsorluorganizasyon.online
 sponsorlureklamlari.online
 sponsporlu-reklam-cekilisim.online
-sponsporlucekilisim.online
 sporoslrws.click
 sportstation.top
 spotify.interview-experts.com
@@ -15277,7 +15285,6 @@ ziraat-bankas.com
 ziraat-bankas.info
 ziraat-bankas.live
 ziraat-bankas.pro
-ziraat-yenilenensubemiz.com.ph
 ziraat.finance
 ziraatbank.abrdns.com
 ziraatbank.mobile-login.org

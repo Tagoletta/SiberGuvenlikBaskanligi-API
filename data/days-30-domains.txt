@@ -153,6 +153,7 @@
 1249124919.duckdns.org
 125125125.duckdns.org
 125954373405.cloud
+12919219919293129129.webredirect.org
 12axiontheravexultronicengineering.cyou
 13112026.com
 132255554222412254224555891.duckdns.org
@@ -298,7 +299,6 @@
 3z1a4.site
 3z5p6.com
 3zentharo.cyou
-403-forbidden.icu
 404-found.icu
 404-found.xyz
 412prmsnynkbmp.online
@@ -1422,7 +1422,6 @@ butarifleriniz.click
 buysoftinstaller.com
 buza323.site
 buzzarix.com
-bvjrebvad.giize.com
 bvxv68yu.free.tryportwarp.cc
 bx3i7e.info
 bylotatawod.com
@@ -2098,10 +2097,13 @@ facebook-login-help-jakarta.com.ph
 facebook-login-im-zulu.ph
 facebook-login-intl-instant.com.ph
 facebook-login-it-hk.com.ph
+facebook-login-page-kappa.vercel.app
+facebook-login-page-seven.vercel.app
 facebook-login10deal.com.ph
 facebook-loginassistant.com.ph
 facebook-loginnn-uk.net.ph
 facebook-maliye.ph
+facebook-old-login-page-suhaib-nadakkavils-projects.vercel.app
 facebook-password-change-media.ph
 facebook-signup-verify99999999999798.ph
 facebook-tutorial-facebook-guide.ph
@@ -2203,7 +2205,6 @@ filessubgunskcm.giize.com
 fille3213x32.duckdns.org
 filleayii.sbs
 filodednce.giize.com
-filodendie.giize.com
 filogomavs.com
 filsgustnonli.duckdns.org
 filsonlismrkst.duckdns.org
@@ -2912,6 +2913,11 @@ innoshe.com
 insaatmalzemelerim77785.duckdns.org
 insaatmazlzmleriminscro3962.duckdns.org
 instagram-clone-kappa-peach.vercel.app
+instagram-login-clone-delta.vercel.app
+instagram-login-clone.vercel.app
+instagram-login-page1.vercel.app
+instagram-loginn.vercel.app
+instagram-sign-in-page.vercel.app
 instagram-verification.online
 instagram-verify-badge.vg
 instagram-verifysecure.com.ph
@@ -3198,6 +3204,7 @@ keensalmon.com
 keeperfillds.com
 kentora.online
 keshen.top
+kesicitakimmarket.com
 kessler-m88.workers.dev
 kfkwrfdd.xyz
 kh0ex9rt5jezlkm.icu
@@ -3707,6 +3714,7 @@ mhrs-gecelrburas.sbs
 mhrs-rndvburadan.com
 mhrs-yenidenoo.sbs
 mhrs.85-235-74-24.sslip.io
+mhrs.adsgodkrissnow.workers.dev
 mhrs.live
 mhrs.mom
 mhrs.one
@@ -4051,6 +4059,12 @@ odeme-aktif-8911.com
 odeme-birim-10.sbs
 odeme-onay-1292.com
 odeme-onay-1293.com
+odemehizmetleri.cfd
+odemehizmetleri.cyou
+odemehizmetleri.lat
+odemehizmetleri.live
+odemehizmetleri.online
+odemehizmetleri.rest
 odgiris.com
 odreferansportal.com
 oektnscasgbs.giize.com
@@ -5130,7 +5144,6 @@ tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
 tarim-tr.info
 tarimkapinda.com
-tarimkooperatif-market.blogdns.com
 tarimkooptegel.duckdns.org
 tarimkoperetifarket.blogdns.com
 tarimkoperetifarket.cechire.com
@@ -5298,7 +5311,6 @@ togg-basvuru-siparis.com
 togg-basvuru.org
 togg-kredi-basvurum.netlify.app
 togg-tasit-kredileri.com
-togg-tr.com
 toggbasvuru.com
 toggkredibasvurum.netlify.app
 toggtrumore.com

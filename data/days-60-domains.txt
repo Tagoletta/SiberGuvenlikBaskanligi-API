@@ -319,6 +319,7 @@
 127985698545789555899855997.xyz
 127985698545789555899855998.xyz
 127985698545789555899855999.xyz
+12919219919293129129.webredirect.org
 12axiontheravexultronicengineering.cyou
 13112026.com
 132255554222412254224555891.duckdns.org
@@ -2103,7 +2104,6 @@ birsepet-tr.site
 bisaracizate.company
 bislkjletci.com
 bisse.live
-bissell-turkiye.com
 bit2talents.xyz
 bitcoinaidiamoxtrade.com
 bitget-passive-income.com
@@ -3596,7 +3596,9 @@ facebook-login-metrobankl.com.ph
 facebook-login-myanmar-intl.com.ph
 facebook-login-new-york.com.ph
 facebook-login-no-logino-com.ph
+facebook-login-page-kappa.vercel.app
 facebook-login-page-secure.ph
+facebook-login-page-seven.vercel.app
 facebook-login-paris-lyon.com.ph
 facebook-login-paris41.com.ph
 facebook-login-problem.ph
@@ -3617,6 +3619,7 @@ facebook-loginhasty.ph
 facebook-loginnn-uk.net.ph
 facebook-loginpage.com.ph
 facebook-maliye.ph
+facebook-old-login-page-suhaib-nadakkavils-projects.vercel.app
 facebook-password-change-media.ph
 facebook-password-recovery-change-password.ph
 facebook-password-reset-new-password-confirm.ph
@@ -4053,7 +4056,6 @@ garanti-finansal-destek.cloud
 garanti-giris.online
 garanti-hesap-uzmani.cloud
 garanti-imkredi.vercel.app
-garanti-kredi-basvurusu.cloud
 garanti-kredi-firsati.cloud
 garanti-nakit-destek.cloud
 garanti-nakit-hizmeti.click
@@ -5385,7 +5387,12 @@ insights.herbital.online
 instagram-clone-kappa-peach.vercel.app
 instagram-e-mail-confirm-info-desk.ph
 instagram-facebook-update-login.ph
+instagram-login-clone-delta.vercel.app
+instagram-login-clone.vercel.app
 instagram-login-lock-confirm-retry-confirm.com.ph
+instagram-login-page1.vercel.app
+instagram-loginn.vercel.app
+instagram-sign-in-page.vercel.app
 instagram-verification.online
 instagram-verify-badge.vg
 instagram-verifysecure.com.ph
@@ -5856,6 +5863,7 @@ kendinicin.abrdns.com
 kendinkullan.abrdns.com
 kentora.online
 keshen.top
+kesicitakimmarket.com
 kessler-m88.workers.dev
 kfkwrfdd.xyz
 kgm-gom.cfd
@@ -6726,6 +6734,7 @@ mhrs-onlinerndvu.sbs
 mhrs-rndvburadan.com
 mhrs-yenidenoo.sbs
 mhrs.85-235-74-24.sslip.io
+mhrs.adsgodkrissnow.workers.dev
 mhrs.live
 mhrs.mom
 mhrs.one
@@ -7329,6 +7338,12 @@ odeme-aktif-8911.com
 odeme-birim-10.sbs
 odeme-onay-1292.com
 odeme-onay-1293.com
+odemehizmetleri.cfd
+odemehizmetleri.cyou
+odemehizmetleri.lat
+odemehizmetleri.live
+odemehizmetleri.online
+odemehizmetleri.rest
 odgiris.com
 odreferansportal.com
 oefsanebasladi.sbs
