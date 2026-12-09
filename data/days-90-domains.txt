@@ -3669,8 +3669,8 @@ cezadosyabilgisi.com
 cezadosyasorgulama.com
 cezagov.com
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -7697,6 +7697,7 @@ iskurdesteklis.com
 iskurdestekmerkezi.duckdns.org
 islammemisbnp.store
 islem-ticaret-sepet-10.sbs
+islem-ticaret-sepet-35.sbs
 islemler.teb.eu.com
 islemlerin-sepet-20.sbs
 islemlerin-sepet-25.sbs
