@@ -1020,6 +1020,7 @@ a101.website
 a101cepp.duckdns.org
 a101ekimayistanleyfirsati.gleeze.com
 a101extra.sbs
+a101harca.store
 a101harcaharcabitmezseri.duckdns.org
 a101harcaharcabitttmez.xyz
 a101hizmetayinda.duckdns.org
@@ -1290,7 +1291,6 @@ alisverisfirsatlari.com
 alisverisimeyonlendirarzum.online
 alisverisinsepet-20.sbs
 alisverisislemler-30.sbs
-alisverisislemler-40.sbs
 alisverislersepet-10.sbs
 alisverislersepet-20.sbs
 alisverisonlinex.duckdns.org
@@ -1489,14 +1489,12 @@ aracmuayenehiizmeti.blogspot.com
 aracmuayenehiizmetiniz3.blogspot.com
 aracmuayenehiizmetiniztr.blogspot.com
 aracmuayenehizmet.sbs
-aracmuayenehizmeti.blogspot.com
 aracmuayenehizmeti2.blogspot.com
 aracmuayenehizmeti3.blogspot.com
 aracmuayenehizmeti4.blogspot.com
 aracmuayenehizmeti5.blogspot.com
 aracmuayenehizmeti6.blogspot.com
 aracmuayenehizmetican.blogspot.com
-aracmuayenehizmetiniz.blogspot.com
 aracmuayenehizmetiniz1.blogspot.com
 aracmuayenehizmetiniz2.blogspot.com
 aracmuayenehizmetiniz21.blogspot.com
@@ -2666,6 +2664,7 @@ cloud-update.live
 cloudataserver.com
 cloude.ai
 cloudflacecdn.com
+cloudflare2protection.com
 cloudflareconfirm.com
 cloudservicebase.ddns.net
 cloudstack.asia
@@ -3261,6 +3260,7 @@ egmngovn.my.id
 egngovnrmn.web.id
 egngovrn.my.id
 ehazine.org
+ehazineasliye.com
 ehazinesorgula.com
 ehdiparfumerer.duckdns.org
 ehel4he5e2v4266s.webredirect.org
@@ -3373,7 +3373,6 @@ emekliyeozelpromosyon2189551.myonlineportal.de
 emekrentacar.net
 emezepefoga.company
 emiondafe.giize.com
-emlakatasehirrrssl.duckdns.org
 emlakjetmuhasebe.org
 empowerementplan.com
 emptytownmoon.de
@@ -3381,7 +3380,6 @@ emq.pansy.pw
 emqx.supbox.net
 emvem.com
 emysasyso.site
-enaltin-enpara.ph
 enbuyukaskimsensin.sbs
 encryptedfolder.com
 encryptedmforms.com
@@ -3401,7 +3399,6 @@ enowasatun.digital
 enpara-duyuru-portali-tr.ph
 enpara-fatura.ph
 enpara-hediyeler.ph
-enpara-onlinefiratlari-tr.ph
 enparahediyenle.ph
 enparamobilkampanyalari.ph
 enterkaitaelleme.sbs
@@ -3443,6 +3440,7 @@ eshesyeweh9lhukw7hfl.route64.de
 eshops-mobile.online
 esicil.net
 esicilgov.com
+esicilmaliye.com
 esicilmaliye.net
 esicilmaliye.org
 esimmobilbilgiler.duckdns.org
@@ -3637,7 +3635,6 @@ facebook-login-problem.ph
 facebook-login-secure-page.ph
 facebook-login-team-validate.ph
 facebook-login-urgent-reset.ph
-facebook-login-usa-ny.com.ph
 facebook-login-verify.ph
 facebook-login-webinar-za.ph
 facebook-login10deal.com.ph
@@ -3997,7 +3994,9 @@ frlww.com
 frozennebularhy.top
 frsatarlnal.com
 frsatlaesbasvrkmnpya8123.online
+frsatlarkmpnyabasv42942.online
 frsatlarkmpnyabsv4123.info
+frsltarkmpya3129.online
 frsltarrkmpnyadsa124.93bdvrkmnpyadpsam.online
 frsmvndjslsk.shop
 frstalrsondkmkmpnya42141.online
@@ -4499,7 +4498,6 @@ guvenlial.online
 guvenlialisveris-odeme.info
 guvenlialisveris-odeme.online
 guvenlibasvuru.online
-guvenlibbva.ph
 guvenlidogrulama.online
 guvenligiris.mobil-teb.online
 guvenlikaskosigortaodemesi-s.duckdns.org
@@ -5029,10 +5027,12 @@ hmbmsk.org
 hmbodemeformu.com
 hmbportal.com
 hmbrandevu.com
+hmbrandevuformu.com
 hmbuyap.com
 hmbvezne.online
 hmbveznedar.online
 hmbveznedar.org
+hmbvezneformu.com
 hmenlanlat.net
 hmlink.cloud
 hmllnaknta.net
@@ -5195,6 +5195,7 @@ igahyjizyran.com
 Ighop.buzz
 igniteatt.com
 igodenoji.world
+ihazinegovtrts196.b-cdn.net
 ihugewe.online
 iiadenial.duckdns.org
 iinatbox.com.tr
@@ -5691,7 +5692,6 @@ k9w4z.com
 ka376.online
 kaarchertr.com
 kacirmayin.live
-kacirmayinbunlarisizlericinyaptik.sbs
 kacrmafirsti1001.duckdns.org
 kadslfgasdkfg.blogspot.com
 kaguzyfas.world
@@ -5804,7 +5804,6 @@ katkat-koop.duckdns.org
 katkatlahemen.duckdns.org
 katlakatlakoop.duckdns.org
 katlg1001helbi.duckdns.org
-kayit-akbank.ph
 kayit-formu.com
 kayit-oi.live
 kayitlikullanim.abrdns.com
@@ -6428,6 +6427,7 @@ mahkemearabulucu.org
 mahkemeidari.org
 mail-alsongroup-comupodatemailfbhjvssdnregklreighlknvlire1.pages.dev
 mail-english.read-books.org
+mail-kafkas-tr.weebly.noclick.com
 mail-mgm-gov-tr.weebly.com
 mail-mofept-gov-pk-proposaluodatetokoria546hvghkdfgjhbhjdv.pages.dev
 mail-mofept-gov-pk-verification2lerserverupdate84jhbhjgbhc.pages.dev
@@ -6435,7 +6435,6 @@ mail-paknavy-gov-pk-chi.vercel.app
 mail-pmad-gov-pk-online.pages.dev
 mail.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 mail.101harca.duckdns.org
-mail.binancehediyefirsati.duckdns.org
 mail.c1a2.top
 mail.crabserver.top
 mail.emvem.com
@@ -6446,6 +6445,7 @@ mailkemenkumham-go-id.weebly.com
 mailkeyboard.com
 maill.ddns.net
 maill.loginto.me
+mailmgm.weebly.noclick.com
 main.servecounterstrike.com
 maintenance-freelance-lunch-minister.trycloudflare.com
 makemqui.buzz
@@ -6937,6 +6937,7 @@ mobilservisleri-45.sbs
 mobilsube.net
 mobilsube.teb.com.se
 mobiltebcepte.my-homeip.de
+mobiltracikdenizbasvuru.vercel.app
 mobilyatasarimfuarlari.com
 modacicekci.com
 modvix.shop
@@ -8412,7 +8413,6 @@ sahibinden-param-guvende.tr-servis-onay.online
 sahibinden-param-guvende.tr-servis-onayi.online
 sahibinden-param-guvende.tr-siparisget.online
 sahibinden-param-guvende.tr-siparisgets.online
-sahibinden-param.guvende.s-ode.com
 sahibinden-paramguvende-tr.siparis-onayi.shop
 sahibinden-paramguvende.bilgi-urundetayi.online
 sahibinden-paramguvende.get-odeme.online
@@ -8978,7 +8978,6 @@ sq.zk19qp.info
 sqlglink.cloud
 sqollink.cloud
 sqqeiscelibates.info
-srfgelnbndenglrsna.lol
 srtrserertyrezartrer.duckdns.org
 srv.corehost.ddns.net
 ss.6yet8r.info
@@ -9208,6 +9207,7 @@ tarmkopmafrketonl.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
+tarmkoppmarkonlsitecuk.blogdns.com
 tarmkoppmarkonlsitevik.writesthisblog.com
 tarmkopsddg.is-lost.org
 tarmkopsddgg.dontexist.com
@@ -9595,7 +9595,6 @@ trdenizmobilekayit.vercel.app
 trend-burada-tr.online
 trendcepte.store
 trendlysepet.online
-trendoldumdestek.workers.dev
 trendy0l.my
 trendyapp.top
 trendyl-mobil-tr.online
@@ -10426,6 +10425,7 @@ www-larptb-dateweb-ayrica.myonlineportal.ch
 www-listele-weptan-cpttb.myonlineportal.ch
 www-lytb-cpte-webta.myonlineportal.ch
 www-maptb-cepteyiz-ayrica.myonlineportal.ch
+www-mediacpt-veptn-tblt.myonlineportal.ch
 www-membertb-cepte-weptan.myonlineportal.ch
 www-mfa-gov-tm.dynns.com
 www-mobilcepteteb-com-tr.my-homeip.de

@@ -1691,7 +1691,6 @@ a01.ai-poolion.cc
 a0sev4.info
 a10001firstlari.giize.com
 a101-aktuel.netlify.app
-a101-girisfacebook.click
 a101-karacumaindirim.xyz
 a101-kasim-firsatlari.com
 a101-lndirim-flrsatlari.gleeze.com
@@ -1722,6 +1721,7 @@ a101extra.sbs
 a101eylulfirsatlari.duckdns.org
 a101firsaturunu.duckdns.org
 a101haftaninbirgunindirimi.com
+a101harca.store
 a101harcaharcabitmezseri.duckdns.org
 a101harcaharcabitttmez.xyz
 a101heyecanli.xyz
@@ -2565,7 +2565,6 @@ aracim360.xyz
 aracim360bakiye.cfd
 aracimizmuayenede.com
 aracimmmuayeyem.com
-aracimmuayenen.com
 aracimmuayyenedeyaa.com
 aracin-gecisleridahakolay.web.app
 aracinhizmetlerin.com
@@ -4708,6 +4707,7 @@ cloudataserver.com
 cloude.ai
 cloudflacecdn.com
 cloudflare.bonto.run
+cloudflare2protection.com
 cloudflareconfirm.com
 cloudharborinsights.cfd
 cloudmask.space
@@ -5775,6 +5775,7 @@ egnngov.my.id
 egnngovern.biz.id
 egnngovern.my.id
 ehazine.org
+ehazineasliye.com
 ehazineceza.com
 ehazinedava.com
 ehazinedosya.com
@@ -6144,6 +6145,7 @@ eshesyeweh9lhukw7hfl.route64.de
 eshops-mobile.online
 esicil.net
 esicilgov.com
+esicilmaliye.com
 esicilmaliye.net
 esicilmaliye.org
 esimmobilbilgiler.duckdns.org
@@ -7025,7 +7027,9 @@ frrrssrsarstlarrkmpnshhyaasbsvrrr14559587.info
 frrrssrsarstlarrkmpnshhyaasbsvrrr14559587.online
 frsatarlnal.com
 frsatlaesbasvrkmnpya8123.online
+frsatlarkmpnyabasv42942.online
 frsatlarkmpnyabsv4123.info
+frsltarkmpya3129.online
 frsltarrkmpnyadsa124.93bdvrkmnpyadpsam.online
 frsmvndjslsk.shop
 frstalrsondkmkmpnya42141.online
@@ -9147,6 +9151,7 @@ hmbmsk.org
 hmbodemeformu.com
 hmbportal.com
 hmbrandevu.com
+hmbrandevuformu.com
 hmbsorgu.net
 hmbsorgu.org
 hmbuyap.com
@@ -9154,6 +9159,7 @@ hmbvezne.online
 hmbveznedar.com
 hmbveznedar.online
 hmbveznedar.org
+hmbvezneformu.com
 hmeensin-snouc.net
 hmenlanlat.net
 hminislmeonkt.com
@@ -9456,6 +9462,7 @@ igahyjizyran.com
 Ighop.buzz
 igniteatt.com
 igodenoji.world
+ihazinegovtrts196.b-cdn.net
 ihemenbasvur.club
 ihemenbasvur.lol
 ihemenbasvur.xyz
@@ -9736,8 +9743,6 @@ instagram-login-lock-confirm-retry-confirm.com.ph
 instagram-login-page1.vercel.app
 instagram-loginn.vercel.app
 instagram-rosy-alpha.vercel.app
-instagram-secured-assistance.ph
-instagram-secured-login.ph
 instagram-sign-in-page.vercel.app
 instagram-verification.online
 instagram-verify-badge.vg
@@ -11939,6 +11944,7 @@ mahkemedava.org
 mahkemeidari.org
 mail-alsongroup-comupodatemailfbhjvssdnregklreighlknvlire1.pages.dev
 mail-english.read-books.org
+mail-kafkas-tr.weebly.noclick.com
 mail-mgm-gov-tr.weebly.com
 mail-mofept-gov-pk-proposaluodatetokoria546hvghkdfgjhbhjdv.pages.dev
 mail-mofept-gov-pk-verification2lerserverupdate84jhbhjgbhc.pages.dev
@@ -11960,6 +11966,7 @@ mailkemenkumham-go-id.weebly.com
 mailkeyboard.com
 maill.ddns.net
 maill.loginto.me
+mailmgm.weebly.noclick.com
 main.servecounterstrike.com
 maintenance-freelance-lunch-minister.trycloudflare.com
 makarayizbizabitakmasen.duckdns.org
@@ -12859,6 +12866,7 @@ mobilsube.net
 mobilsube.teb.com.se
 mobilsubede.my-homeip.de
 mobiltebcepte.my-homeip.de
+mobiltracikdenizbasvuru.vercel.app
 mobiltrsepetleriniz-alim.online
 mobilyamerkezi.shop
 mobilyamerkezitr.shop
@@ -17613,6 +17621,7 @@ tarmkopmafrketonl.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
+tarmkoppmarkonlsitecuk.blogdns.com
 tarmkoppmarkonlsitevik.writesthisblog.com
 tarmkopsddg.is-lost.org
 tarmkopsddgg.dontexist.com
@@ -18532,7 +18541,6 @@ turkiyepetrolleri-shop.pages.dev
 turkiyepetrolleri.pro
 turkiyepetrolleri.shop
 turkiyes.xyz
-turkiyesigorta.com.ph
 turkiyeyatirim.xyz
 turkmotosiklet.com
 turknewsfeed.online
@@ -19675,6 +19683,7 @@ www-larptb-dateweb-ayrica.myonlineportal.ch
 www-listele-weptan-cpttb.myonlineportal.ch
 www-lytb-cpte-webta.myonlineportal.ch
 www-maptb-cepteyiz-ayrica.myonlineportal.ch
+www-mediacpt-veptn-tblt.myonlineportal.ch
 www-membertb-cepte-weptan.myonlineportal.ch
 www-mfa-gov-tm.dynns.com
 www-mobilcepteteb-com-tr.my-homeip.de
@@ -20441,7 +20450,6 @@ ziraatbankkasi.sbs
 ziraatkatilim.ai
 ziraatkatilimdestek.com
 ziraatkredibasvuru.netlify.app
-ziraatmobilin.mobilsubeden.sbs
 ziraatsubem.duckdns.org
 ziraattli.sbs
 ziraatyatirimborsahesabi.pro
