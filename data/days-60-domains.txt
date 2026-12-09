@@ -1007,7 +1007,6 @@ a101.alisveris-sepet-guvende-15.sbs
 a101.alisveris-sepeti-guvende-20.sbs
 a101.alisveris-sepetinde-10.sbs
 a101.buayinsonfirsatlqri.com
-a101.dpdns.org
 a101.e-hizmetler-35.sbs
 a101.e-hizmetler-40.sbs
 a101.guvenli-siparis-onay-10.sbs
@@ -2073,6 +2072,7 @@ bilgilendirmesayfam.org
 bilgilendirmesler.date
 bilgilendirmetakgu-516ff.web.app
 bilgimahkeme.org
+bilgimerkezicepte7852.sbs
 bilgin.gifts
 bilgivermeservisi.bid
 bim-aktuel.bounceme.net
@@ -2104,6 +2104,7 @@ bireysel.top
 bireyselcep-mobilde.online
 bireyselekranlarformlar.duckdns.org
 bireyselformekrani.duckdns.org
+bireyselgarantifirsatlari.ph
 bireyselsube-enpara.ph
 bireyselsudeniz.com
 bireyselyapikredibasvuru.vercel.app
@@ -6415,7 +6416,7 @@ mahkemearabulucu.org
 mahkemeidari.org
 mail-alsongroup-comupodatemailfbhjvssdnregklreighlknvlire1.pages.dev
 mail-english.read-books.org
-mail-kafkas-tr.weebly.noclick.com
+mail-kafkas-tr.weebly.com
 mail-mgm-gov-tr.weebly.com
 mail-mofept-gov-pk-proposaluodatetokoria546hvghkdfgjhbhjdv.pages.dev
 mail-mofept-gov-pk-verification2lerserverupdate84jhbhjgbhc.pages.dev
@@ -6433,7 +6434,7 @@ mailkemenkumham-go-id.weebly.com
 mailkeyboard.com
 maill.ddns.net
 maill.loginto.me
-mailmgm.weebly.noclick.com
+mailmgm.weebly.com
 main.servecounterstrike.com
 maintenance-freelance-lunch-minister.trycloudflare.com
 makemqui.buzz
@@ -7337,6 +7338,7 @@ olivinemeerkat.autos
 olycywumuhu.online
 omimubyzik.world
 omni-search.tech
+omoye.vercel.app
 omt2sj.info
 omurluksorgupaneli.click
 onassets.online
@@ -9623,7 +9625,6 @@ Trentyolgift.com
 treuvermostein-ch.com
 trguncel.vip
 trhisseborsalari.com
-tridariceza.org
 tridentgolfperformance.com
 trip3.top
 trixsolvesxa.shop

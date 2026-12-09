@@ -3608,6 +3608,7 @@ bilgilislem.abrdns.com
 bilgilislemsayfasi.abrdns.com
 bilgimahkeme.org
 bilgimaliye.org
+bilgimerkezicepte7852.sbs
 bilgin.gifts
 bilgipanel.net
 bilgiradar.co
@@ -3668,6 +3669,7 @@ bireysel.ziraat.a-cn.com
 bireyselcep-mobilde.online
 bireyselekranlarformlar.duckdns.org
 bireyselformekrani.duckdns.org
+bireyselgarantifirsatlari.ph
 bireyselonlineservisler.com
 bireyselsiparisin.online
 bireyselsube-akbankasi.ph
@@ -11939,7 +11941,7 @@ mahkemedava.org
 mahkemeidari.org
 mail-alsongroup-comupodatemailfbhjvssdnregklreighlknvlire1.pages.dev
 mail-english.read-books.org
-mail-kafkas-tr.weebly.noclick.com
+mail-kafkas-tr.weebly.com
 mail-mgm-gov-tr.weebly.com
 mail-mofept-gov-pk-proposaluodatetokoria546hvghkdfgjhbhjdv.pages.dev
 mail-mofept-gov-pk-verification2lerserverupdate84jhbhjgbhc.pages.dev
@@ -11961,7 +11963,7 @@ mailkemenkumham-go-id.weebly.com
 mailkeyboard.com
 maill.ddns.net
 maill.loginto.me
-mailmgm.weebly.noclick.com
+mailmgm.weebly.com
 main.servecounterstrike.com
 maintenance-freelance-lunch-minister.trycloudflare.com
 makarayizbizabitakmasen.duckdns.org
@@ -13809,6 +13811,7 @@ omerfarukgun57.xyz
 omimubyzik.world
 ommid.e-wl.com
 omni-search.tech
+omoye.vercel.app
 omt2sj.info
 omurluksorgupaneli.click
 on-pssword.com
@@ -20212,7 +20215,6 @@ yonhome-g.my-homeip.de
 yonlen-buradan-sorgu.cyou
 yonlen.best
 yonlendi.space
-yonlendir-g.my-homeip.de
 yonlendir-secur-gr.my-homeip.de
 yonlendir-sifre-guncel.ink
 yonlendiriliyor1234.blogspot.com

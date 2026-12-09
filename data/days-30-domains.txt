@@ -669,7 +669,6 @@ a101harca.store
 a101harcaharcabitmezseri.duckdns.org
 a101karacumaindirimleri.sbs
 a101lerdenalisveris.online
-a101perekende.duckdns.org
 a1nsmdnsdkn.click
 a1o1alsvsypyrz.duckdns.org
 a1o1kasmkampanyalar.shop
@@ -761,8 +760,6 @@ akbank-odeme.online
 akbank-teslim.ph
 akbank-tr.biz
 akbank-tr.info
-akbank-tr.live
-akbank-tr.pro
 akbank-trkiye.top
 akbank.blog
 akbank.live
@@ -1212,10 +1209,8 @@ basvurunceptesimdi156412.sbs
 basvvrkmpyaprmsyn645.info
 basvvrkmpyaprmsyn645.pro
 baykar-basvuru-merkezi.netlify.app
-baykar-devlet-destekli-projesi.online
 baykar-eu-invest.us.com
 baykar-news-invest.com
-baykar-tr.pro
 baykar-yat-r-m-program.top
 baykar-yatirim-programi.top
 baykardevletdestekliprojesi.cfd
@@ -1238,7 +1233,6 @@ begdirect.org
 begendiginisepetineat.website
 beiye935.ie.eu.org
 bekleyiniz112233.blogspot.com
-bekleyiniz34455656.blogspot.com
 bekleyiniz8899.blogspot.com
 beli0374.site
 bellacarkiralama.com
@@ -1268,6 +1262,7 @@ biletsitenizallma.site
 bilgenta.online
 bilgilendir.sbs
 bilgilendirmetakgu-516ff.web.app
+bilgimerkezicepte7852.sbs
 bilgin.gifts
 bim-aktuel.bounceme.net
 bim-bim-bim.duckdns.org
@@ -1284,6 +1279,7 @@ bireysel-giris-cepteb.my-homeip.de
 bireysel.top
 bireyselekranlarformlar.duckdns.org
 bireyselformekrani.duckdns.org
+bireyselgarantifirsatlari.ph
 bireyselyapikredibasvuru.vercel.app
 bireyselyapikredimobilebasvurucomtr.vercel.app
 bireyselyapikredimobilkampanya.vercel.app
@@ -1876,7 +1872,6 @@ e-hizmetler-40.sbs
 e-mobile.my-homeip.de
 e-sahibinden.ilan-detay109.com
 e-sahibinden.ile-sepet-islemleri.info.tr
-e-sozlesmem.com
 e-sube-cepteteb-com-tr.my-homeip.de
 e-sube-cepteteb-giris.my-homeip.de
 e-sube.cepteteb-online.com
@@ -1944,7 +1939,6 @@ ekincicekcilik.com
 ekknod.com
 ekmt.tw
 eko-cepteteb.my-homeip.de
-ekonomik-teb.my-homeip.de
 ekonomikbulten.company
 ekstrakasim.online
 elaftapksorg.web.app
@@ -2379,7 +2373,6 @@ garantigelecekfonu.cloud
 garantigucnakit.cloud
 garantihizli.duckdns.org
 garantiimobiill.duckdns.org
-garantikolayfinans.cloud
 garantimobilfinansman.cloud
 garantimobilkasa.cloud
 garantinakitdijital.cloud
@@ -2588,7 +2581,6 @@ habercepte87892.top
 haberemekliye.grippex.cfd
 haberler1236328.sbs
 haberler125423428.sbs
-haberler1267728.sbs
 haberler1323446342152.sbs
 haberler132562152.sbs
 haberler16575228.sbs
@@ -2634,7 +2626,6 @@ hayatbilgimerkezi.info
 hayatinizideitirecekprogram.com
 hayatveyasamportali.online
 hazepebblepost.info
-hazinebakanligisonadres.shop
 hazineceza.com
 hazinedava.com
 hazinegib.com
@@ -3293,7 +3284,6 @@ koc-finans.sbs
 kocfilomcar.net
 kocfinanceportal.online
 kocfinanslimit.online
-kocholding.live
 kocholding.lol
 kocholding2.elitturk.org
 kocholdinginvestment.biz
@@ -3594,7 +3584,7 @@ magejylew.online
 magicbrandhub.top
 mahkemearabulucu.org
 mahkemeidari.org
-mail-kafkas-tr.weebly.noclick.com
+mail-kafkas-tr.weebly.com
 mail-mgm-gov-tr.weebly.com
 mail.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 mail.101harca.duckdns.org
@@ -3603,7 +3593,7 @@ mail.crabserver.top
 mail.emvem.com
 mail.taoyuancun.com
 mailkemenkumham-go-id.weebly.com
-mailmgm.weebly.noclick.com
+mailmgm.weebly.com
 maintenance-freelance-lunch-minister.trycloudflare.com
 makemqui.buzz
 makemqui.icu
@@ -3711,8 +3701,6 @@ meridya.online
 merihcicekcilik.com
 merio.top
 meritels.com
-merkez-bankasi.info
-merkez-bankasi.live
 merkezbizden3.abrdns.com
 merkezcicekcilik.com
 merkeziadeveyatirim.com
@@ -4133,6 +4121,7 @@ olivinemeerkat.autos
 olycywumuhu.online
 omimubyzik.world
 omni-search.tech
+omoye.vercel.app
 omt2sj.info
 onay-sizlerin.biz.tr
 onay-sizlerin.com
@@ -4727,7 +4716,6 @@ s9.u01mgu.info
 sa.7dwi4q.info
 sa.ht7k0r.info
 saaoniaa.opik.net
-sabanc-holding.sbs
 sabancholding.info
 sabanciholding.tech
 sadasdgagsd8sad.insect.sbs
@@ -4945,7 +4933,6 @@ shouban.cc
 showkeji.com
 shuanhun.com
 siadiasssa.duckdns.org
-siberciyiz.xyz
 siewshd.asia
 sifirsystems.net
 silacicek.com
@@ -5199,7 +5186,6 @@ tamaradiginurunlerburada.online
 tambiroe34232.duckdns.org
 taoyuancun.com
 tapfelrandvv.web.app
-tapu.run
 tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
 tapusal.web.app
@@ -5363,7 +5349,6 @@ today-tbde-ayricalik.myonlineportal.ch
 todayskie.best
 tofegetuz.info
 tog-t10.com
-togg-arac-kredileri.com
 togg-basvuru-siparis.com
 togg-basvuru.org
 togg-kredi-basvurum.netlify.app
