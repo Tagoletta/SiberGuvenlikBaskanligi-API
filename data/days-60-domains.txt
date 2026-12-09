@@ -3709,7 +3709,6 @@ facebookloginfinance-brokers.ph
 facebookloginfinance-loans.ph
 facebookloginfinance-rich.ph
 facebookloginfinanceforum.com.ph
-facebookloginfinancehelp.com.ph
 facebookloginfitnesspage.com.ph
 facebookloginfloristonline.com.ph
 facebookloginfranchise.com.ph
@@ -4075,7 +4074,6 @@ garanti-nakit-sistemi.cloud
 garanti-odeme-portali.cloud
 garanti-odeme-sistemi.cloud
 garanti-onay-sistemi.cloud
-garanti-onayli-kredi.cloud
 garanti-ozkaynak-destegi.cloud
 garanti-para-merkezi.cloud
 garanti-parasal-cozum.cloud
@@ -4312,7 +4310,6 @@ gldbrt.com
 gle-access-eventregister.icu
 glmentuncfirsat.duckdns.org
 glmentuncfirst.giize.com
-global-mfa.com
 globe-marksandspencer.com.ph
 glowstoryzone.top
 glsgroupvip.cfd
@@ -4964,7 +4961,6 @@ hizlibasvuru.my-homeip.de
 hizlibasvuru.online
 hizlicahalledin.biz
 hizlicarfilom.com.tr
-hizlicicekci.org
 hizlicozum.icu
 hizlifilokirala.net
 hizlifilokiralama.net
