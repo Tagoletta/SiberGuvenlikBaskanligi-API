@@ -1,6 +1,6 @@
 {
   "pass_id": 82,
-  "last_run": "2026-12-09T15:16:01",
+  "last_run": "2026-12-09T16:11:02",
   "last_full_completed": "2026-12-09T03:21:42",
   "types": {
     "domain": {
@@ -21,8 +21,8 @@
       "full_crawl_complete": true,
       "next_page": 1,
       "total_pages": 18,
-      "last_max_id": 1205720,
-      "total_count": 17127
+      "last_max_id": 1205728,
+      "total_count": 17131
     },
     "ip6": {
       "full_crawl_complete": true,
