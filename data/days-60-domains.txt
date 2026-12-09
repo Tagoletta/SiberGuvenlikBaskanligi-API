@@ -2104,7 +2104,6 @@ bireysel.top
 bireyselcep-mobilde.online
 bireyselekranlarformlar.duckdns.org
 bireyselformekrani.duckdns.org
-bireyselsube-akbankasi.ph
 bireyselsube-enpara.ph
 bireyselsudeniz.com
 bireyselyapikredibasvuru.vercel.app
