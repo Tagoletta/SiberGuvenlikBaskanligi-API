@@ -2579,9 +2579,7 @@ aracin-gecisleridahakolay.web.app
 aracinhizmetlerin.com
 arackiralagarent.com
 arackiralamahemen.com
-arackiralamaislem.com
 arackiralamaonline.com
-arackiralamasozlesmesi.com
 aracla.com
 aracmuayanemonline.com
 aracmuayanerandevu.xyz
@@ -4550,8 +4548,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9557,7 +9555,6 @@ ilanonayin.online
 ilanonayla.online
 ilaynaturizm.com
 ildizbirik.world
-ile-e-islem.com.tr
 ile-e-islemlerle.com.tr
 ile-e-sepet.com.tr
 ile-e-sepetler.com.tr
@@ -11057,6 +11054,7 @@ konut-basvurusutoki.com
 konut-firsatlari.sbs
 konut-toki-firsat.sbs
 konutlar-tok.com
+konuttbilgiall.site
 kookjar.com
 kookokookokookokokokokkoooo.online
 kookokookokookokokokokkoooo.site
@@ -15296,7 +15294,6 @@ refdyb.com
 referans-infomenkul.pro
 referans-infoyatirim.pro
 referansdunyamportfoy.com
-referansfba.com
 referansicbc.com
 referansin-foyatirim.com
 referansinfo.com
@@ -19909,6 +19906,7 @@ xn--bsvrurmalyeonlineekap-sgdm.site
 xn--bzbrdyzsaaaa-14b.xyz
 xn--catsmayadevammm-9kc.xyz
 xn--dhsssrascrod-d5b.shop
+xn--e-devlet-rapor-merkez-4gd.shop
 xn--halfevwjekqkvweleklbwndilnklndwi-z9fk.xyz
 xn--hsvlbjkedvshjoklejisasvlnkdlo-tqfl.xyz
 xn--hzlkmpssa-vpbc.com
