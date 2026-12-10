@@ -1,14 +1,14 @@
 {
-  "pass_id": 82,
-  "last_run": "2026-12-11T00:09:41",
-  "last_full_completed": "2026-12-10T02:13:50",
+  "pass_id": 83,
+  "last_run": "2026-12-11T00:10:15",
+  "last_full_completed": "2026-12-11T01:56:15",
   "types": {
     "domain": {
       "full_crawl_complete": true,
       "next_page": 1,
       "total_pages": 486,
       "last_max_id": 1206458,
-      "total_count": 485148
+      "total_count": 485153
     },
     "url": {
       "full_crawl_complete": true,
@@ -35,7 +35,7 @@
       "full_crawl_complete": true,
       "next_page": 1,
       "total_pages": null,
-      "last_max_id": 0,
+      "last_max_id": null,
       "total_count": null
     }
   }
