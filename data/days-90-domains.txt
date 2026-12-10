@@ -1599,7 +1599,6 @@ account-sync-data.com
 accounts-bvets-au.cncsinks.com
 accounts-cgi.lvborses.net
 accounts-google-signin.duckdns.org
-accounts-mail-google.com
 accounts.natrlyi.com
 acdsafwevsd.giize.com
 aceaonporsa.gleeze.com
@@ -3468,7 +3467,6 @@ carrefuorsonlinozl.net
 carrentplus.com
 cartierrrr.duckdns.org
 cartoonmines.com
-carts-tr.online
 casasbella.org
 caseys-rewardbox.com
 casfgaetawewada.giize.com
@@ -3671,8 +3669,8 @@ cezadosyabilgisi.com
 cezadosyasorgulama.com
 cezagov.com
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -7520,7 +7518,6 @@ infomankul.com
 infomenkuldegerler.com
 infomenkuldegerler.net
 infomenkulgiris.pro
-infomenkulyatirim.com
 inform.zapto.org
 informative-center.com
 informehoy.live
@@ -8864,7 +8861,6 @@ login.mfa-diplomatic.com
 login.microsoftofice.cz
 login.webapi-whatsapp.com
 login.zh.webhwsapp-whatsapp.com
-login10matik.shop
 login4matik.shop
 loginfacebook-lockedsecure.ph
 logins-offcevents.icu
@@ -12127,7 +12123,6 @@ sekolonozus3-erij.workers.dev
 sekuyo-mahopilur.lol
 sel6bu6eft06.primevoria.com
 selamherkese.duckdns.org
-selectumresorts.net
 selectumresortshotels.net
 selgeresortbeachside.com
 selgesidebeachhotel.com
@@ -12453,7 +12448,6 @@ smartoffer.lol
 smartsyncbox.com
 smartviewdevices.com
 smdialrndvual.cfd
-smdihgsykleme.cfd
 smdsndehmnbsvr.click
 sn-ni.com
 sn.r3unt1.info
@@ -15040,7 +15034,6 @@ yetim-vakfi-cop31.pages.devu-cop31.org
 yetkisiz-qnbfinansbank.ph
 yffmt7eb4kclzmh.icu
 yfportfoy.org
-yfyatirimgiris.com
 yfyatirimgiris.online
 yg2gh9erfyh5f4g.top
 yglasan.world

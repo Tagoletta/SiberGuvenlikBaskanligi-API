@@ -4538,8 +4538,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9537,7 +9537,6 @@ ilaynaturizm.com
 ildizbirik.world
 ile-e-islemlerle.com.tr
 ile-e-sepet.com.tr
-ile-e-sepetler.com.tr
 ile-guvende-islemini-yap.com
 ile-guvende-tamamla.com
 ile-guvenle-islem-tr.com
@@ -13096,7 +13095,6 @@ nahis.online
 naijapulse.org
 nailproxy.space
 nailscanai.com
-nakil-web.my-homeip.de
 nakilotokiralama.com
 nakletmek-web.garden
 nakliyathizmetlerieniyisiburada.sbs
@@ -15206,7 +15204,6 @@ randevucunuz.com
 randevuhaliyle.duckdns.org
 randevuhzmtlebrusds.store
 randevumtuvturkorg.duckdns.org
-randevunoktasi.duckdns.org
 randevuntuvturkorg.duckdns.org
 randevunuzayaginizageldi.sbs
 randevunuzayaginizageldi2.sbs
@@ -17975,7 +17972,6 @@ tkg-tapursavnevunz.com
 tkg-tapvrandunuz.com
 tkg-tapvrandunuz.net
 tkg-tapvrdvsunuz.info
-tkg-tapvrdvsunuz.org
 tkg-tapvzsurandevun.com
 tkg-tapvzsurandevun.net
 tkg-tapvzsurandevunz.net
