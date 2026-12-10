@@ -457,7 +457,6 @@
 122048882008329.bounceme.net
 122111145541155455455899990.duckdns.org
 122111145541155455455899992.duckdns.org
-12211455441554555889891.xyz
 12211455441554555889894.xyz
 12211455441554555889895.xyz
 12212111455447885588952225590.duckdns.org
@@ -4073,7 +4072,6 @@ degervizyonmerkezi.com
 degilmii.sbs
 degisoreth.live
 dehe.wang
-delel.org
 delmavio.com
 deltaclient.xyz
 delvanto.gifts
@@ -4991,6 +4989,7 @@ evatandasportal.org
 evatandastakip.com
 evatandasuyap.com
 evbasvuryeni.com
+evcilal.live
 evdebasvurusistemi.abrdns.com
 evdeherkesbunuistiyor.sbs
 eveast.opik.net
@@ -7239,7 +7238,6 @@ hzlirndal.com
 hzlirndvlr.cfd
 hzlirndvuhzlizmn.cfd
 hzlirndvuzmnlrdna.cfd
-hzliyklmednsnrhgs.cfd
 hzliyklmenktsi.cfd
 hzliyuklme.art
 hzlmyndsvzen.net
@@ -7488,6 +7486,7 @@ indrmlrmbnlrkapida-kpaid-9sn3dk.sbs
 industryspotlightreport.com
 ineroz.com
 inetcities.net
+inf.menkulcuzdanim.trade
 infazcbs.org
 infazceza.com
 infazdava.com
@@ -8810,7 +8809,6 @@ lndirimayieylultt.com
 lndirimieyluldehemen.com
 lndirimler-enlylrerden.com
 lndirimtakipcilerindentt.com
-lndirimttakpctst.com
 lndlrllmkaplndaa.com
 lnktab.net
 lnktans.net
@@ -9065,7 +9063,6 @@ maliyehmb.com
 maliyemahkeme.net
 maliyemahkeme.org
 maliyeodemeislemleri.com
-maliyerandevusistemi.com
 maliyesorgulama.net
 maliyesorgulamasi.com
 maliyesorgutc.net
@@ -9532,7 +9529,6 @@ mhsssraa.cfd
 mhsssraa.rest
 mhsssraa.sbs
 mhsssras.sbs
-mhsssrassd.live
 mhyklerdnvusm.cfd
 miboykr.xyz
 michaelkors-turkiye.com
@@ -10510,6 +10506,7 @@ onlinesiparis.online
 onlinesite.teb.com.se
 onlinetarim.sbs
 onlinetokibasvuru.net
+onlineyapay.duckdns.org
 onlineyedeparcacin.com
 onlinozlxxldante.gt.tc
 onllineyapimagazarehberi.store
@@ -11120,7 +11117,6 @@ pttavm.ilan-alisverisi-sepeti.com
 pttavm.ilan-detay107.com
 pttavm.ilan-sepetlerimiz-buradan.com
 pttavm.ilanlar.duckdns.org
-pttavm.ile-guvenli-web-tr.com
 pttavm.ile-guvenlice-web-tr.com
 pttavm.ile-odemeyi-tamamla.com
 pttavm.ile-onay-sepete.net.tr
@@ -12318,7 +12314,6 @@ siparis-onayi.online
 siparis-onayi.shop
 siparis-onayla.online
 siparis-teslimat.com
-siparis-tr.online
 siparisim-guvenli.online
 siparisimkargo.com
 siparisimtakip.com
@@ -13293,7 +13288,6 @@ tipsma.xyz
 tirreklerebalon.duckdns.org
 titlebra.com
 titlepo.com
-titlevoy.com
 tivryle.com
 tizalumo.com
 tjcz.online
@@ -13637,7 +13631,6 @@ trmalidosya.org
 trmalimasak.org
 trmaliportal.org
 trmalisorgu.net
-trmaliyebirim.net
 trmaliyeceza.net
 trmaliyekurum.net
 trmaliyesorgu.net
@@ -14234,7 +14227,6 @@ vomeka-jupiseraton.lol
 vonexis-camp-pro-flrsat.com
 vonexis-camp-pro.com
 vonexiscamppro.com
-vorfy.org
 vortexza.com
 votile-safemur.lol
 vpn.dailyglad.org
@@ -15141,7 +15133,6 @@ yudumtoptan.site
 yudumyag.site
 yudumyudum.online
 yuhujukulu-dereteye.lol
-yukafilorent.com
 yukifabrikasatisi.com
 yukimora.live
 yukimotorluaraclar.com

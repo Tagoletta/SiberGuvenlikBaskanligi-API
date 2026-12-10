@@ -78,7 +78,6 @@
 101-mobil-online-cepinde-alisveris-tr.cebindesepet.online
 101-mobil-online-siparis-sepet.cupon-tr.online
 101-mobil-ozel-alisveris-tr.search-tr.online
-101-mobil-sadece-bugune-ozel-alisveris-indirim-sepetleri-tr.trendextraa.online
 101-mobil-sadece-online-ozel-tr.cebindevar.top
 101-mobilde-sadece-online-ozel-alisveris-indirimleri-tr.payssepet.site
 101-online-alisveris-tr.cebinde-giris.online
@@ -93,7 +92,6 @@
 10101firsattl.duckdns.org
 10102929393.duckdns.org
 101fiifirsat.duckdns.org
-101firsatlarikacirrma.duckdns.org
 101flrsatdiyari.com
 101homenst.duckdns.org
 101ligiris.xyz
@@ -2052,6 +2050,7 @@ euyapsorgu.com
 euzlasmahukuk.com
 euzlasmatr.com
 evastatasd.giize.com
+evcilal.live
 eveast.opik.net
 evernixas.com
 evlaktpklss1.click
@@ -2895,6 +2894,7 @@ indirim-cepte.blog
 indirim-sepeti-tr.hizligiris-tr.online
 indirimfirsatlariturkiye.pages.dev
 ineroz.com
+inf.menkulcuzdanim.trade
 infobasedomain.click
 infoclyp.info
 infodexor.com
@@ -3934,7 +3934,6 @@ naminexu.com
 namixio.com
 namixpo.com
 navbvbwercx.giize.com
-navelo.cyou
 nc.522g86.info
 nds.cool
 nebogoluboe.click
@@ -4153,6 +4152,7 @@ onlinekampanyasi.duckdns.org
 onlineozlfrstsadek101.ct.ws
 onlinesepet.store
 onlinesite.teb.com.se
+onlineyapay.duckdns.org
 onllineyapimagazarehberi.store
 onnumaramalabi.online
 onsatissozlesmesi2026sistemiresmin.online
@@ -4840,7 +4840,6 @@ sepetenize-ekle.com.tr
 sepetimdeonline.shop
 sepetimizburada.online
 sepetimizburadatopla.online
-sepetimonaycom.surf
 sepetimonline724.duckdns.org
 sepetindevar-tr.online
 sepetinize-ekle.com.tr
@@ -5150,7 +5149,6 @@ talvona.cyou
 tamaradiginurunlerburada.online
 taoyuancun.com
 tapfelrandvv.web.app
-tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
 tapusal.web.app
 tarim-tr.info
