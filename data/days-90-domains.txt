@@ -457,9 +457,7 @@
 122048882008329.bounceme.net
 122111145541155455455899990.duckdns.org
 122111145541155455455899992.duckdns.org
-12211455441554555889890.xyz
 12211455441554555889891.xyz
-12211455441554555889892.xyz
 12211455441554555889894.xyz
 12211455441554555889895.xyz
 12212111455447885588952225590.duckdns.org
@@ -469,6 +467,7 @@
 12213212254122455122455224592.sbs
 12213212254122455122455224594.sbs
 12213212254122455122455224595.sbs
+12213212254122455122455224596.sbs
 1222222222994949388.webredirect.org
 1222233122455666512255990.xyz
 1222233122455666512255991.xyz
@@ -603,6 +602,7 @@
 182x182.xyz
 185125125.click
 185256852858596.duckdns.org
+190001-hemenihizmet.servebeer.com
 1919102994543223.webredirect.org
 196135808be492.app.lhr.life
 19kl9cd2tc9czvy.icu
@@ -1256,6 +1256,7 @@
 8879696.xyz
 888.bossjy.kdns.fr
 8888gd.com
+889999999.co
 88dhabr9s.com
 88qfjnp.com
 891244.xyz
@@ -1938,7 +1939,6 @@ alo182randevu.xyz
 alobarmak.sbs
 alohapages.pp.ua
 alolharcaharcasbitmez.duckdns.org
-alomenstkerest.duckdns.org
 alpha.diyanetisleribakanligi.vercel.app
 alphanoob.com
 alphapro-zyx.lovable.app
@@ -2580,7 +2580,6 @@ avsfilomturkiye.com
 avsfilonkirala.com
 avsfilonrentcara.com
 avsfilonukirala.com
-avsfilorent.com
 avsfilorentacar.net
 avsfilorentacarkurumsal.com
 avsfilorentkirala.com
@@ -3669,8 +3668,8 @@ cezadosyabilgisi.com
 cezadosyasorgulama.com
 cezagov.com
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -6223,7 +6222,6 @@ gustavomartinz.duckdns.org
 gustavopelnikanli.duckdns.org
 gustonaleyi.giize.com
 gustonmartinez.duckdns.org
-guvendeilan.online
 guvendesepetimnet.shop
 guvendesistemnet.store
 guvendeticaretnet.store
@@ -7208,7 +7206,6 @@ hukukidari.org
 hukukmali.org
 hukukportal.org
 hulifpo-desedu.lol
-hulihpo-desedu.lol
 humamawi.shorts.gy
 huncvkov9.icu
 hurriyet.finance
@@ -7243,7 +7240,6 @@ hzlirndvlr.cfd
 hzlirndvuhzlizmn.cfd
 hzlirndvuzmnlrdna.cfd
 hzliyklmednsnrhgs.cfd
-hzliyklmehgs.cfd
 hzliyklmenktsi.cfd
 hzliyuklme.art
 hzlmyndsvzen.net
@@ -10428,6 +10424,7 @@ onayda-sepet-7182.com
 onayda-sepet-7183.com
 onayda-sepet-7184.com
 onayda-sepet-7186.com
+onaylarbasvurular.xyz
 onayli-alisveris-1501901.com
 onayli-alisveris-1501903.com
 onayli-alisveris-1501905.com
@@ -11852,7 +11849,6 @@ sahibinden-getilan.tr-alisveris-webislemler-get.online
 sahibinden-getilan.tr-web-alisveris-get-islemler.online
 sahibinden-getilan.tr-webalisveris-tr-getislemler.online
 sahibinden-getilan.tr-webalisverisler-tr-getislemler.online
-sahibinden-getilan.tr-webislemler-tr-alisveris.online
 sahibinden-getilan.tr-webislemler-tr-getalisveris.online
 sahibinden-getilan.tr-webislemler-tr-getislemler.online
 sahibinden-getilan.tr-webislemlerim-getalisveris.online
@@ -13283,6 +13279,7 @@ tid5nkb77919bid.icu
 tidakipyz.company
 tidebreak.xyz
 tiegsela.sbs
+tierbirgizlar.lol
 tijuguzale.company
 tiktok.dev
 tiktokkl.com
