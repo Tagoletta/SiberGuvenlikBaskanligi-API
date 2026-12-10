@@ -669,7 +669,6 @@
 1808nett.xyz
 182-onlines.cfd
 182-onlines.fun
-182-onlines.help
 182-web.cfd
 182-webb.cfd
 182-webpsp.com
@@ -4908,7 +4907,6 @@ cs.lee361.com
 csb-govtr.site
 csdf.rauzmiklimlendirme.com
 csgb-gov-ct.com
-csgbgovtr.me
 csgodownload.ru
 csis-scrs.ru
 csiscontact.ru
@@ -5226,7 +5224,6 @@ diji-teb.my-homeip.de
 dijital-aldinaldin-kampanya.sbs
 dijital-aldinaldin-siparisver.sbs
 dijital-coinim.online
-dijital-indirimler.sbs
 dijital-internetkampanya.duckdns.org
 dijital-kampanyaindirimler.sbs
 dijital-kampanyalarindirim.sbs
@@ -14345,7 +14342,6 @@ paribu--cekilis.live
 paribu-app.digital
 paribu-araba-cekilis.live
 paribu-araba-cekilis.online
-paribu-araba.online
 paribu-arababurada.info
 paribu-arabahediyem.link
 paribu-arabahediyen.link
@@ -14709,7 +14705,6 @@ pokkamdces.giize.com
 pol.star-boostmedia.com
 polami-nutegax.lol
 policenationale.cc
-policesozlesmesi.com
 poligidere-sederetede.lol
 polihigidere-sederete.lol
 polihigifereterese-deretesede.lol
@@ -17665,6 +17660,7 @@ tarmkoopmonlinds.blogdns.com
 tarmkoopmonlindsbur.dyndns-at-work.com
 tarmkoopmonlindsvukk.blogdns.com
 tarmkoopsd-markt.blogdns.com
+tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
 tarmkoparmatifmarket.blogdns.com
 tarmkopds.sells-it.net
@@ -18319,6 +18315,7 @@ trailcrownllc.com
 tralkegr.duckdns.org
 tramdarsa.net
 tramdarssa.net
+tramkoopsfikk.dyndns-wiki.com
 trampdonkey.icu
 transgendersubratccional.info
 transitwatch.ink
@@ -18789,7 +18786,6 @@ ukrinform-share.net
 uktservice.sa.com
 ukzjcj.info
 ulahayattt.click
-ulandunya.sbs
 ulanegufyhy.online
 ulker-eidgift.com
 ulkerbayramhediye.com
@@ -19037,7 +19033,6 @@ vatandas-uyapgov.sbs
 vatandasgiris.org
 vatankonutlari-toki.vercel.app
 vaultvpn.space
-vaydunyavay.sbs
 vaysizinbenasdsda.duckdns.org
 vaz061.site
 vazoist34.linkpc.net
