@@ -23,7 +23,6 @@
 101-cep-alisveris-mobil-tr.indirim-cepte.blog
 101-extra-alisveris-indirim-mobil-online-tr.alisveris.me
 101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
-101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
 101-extra-alisveris-online-ozel-tr.alisverisde.me
 101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
@@ -42,12 +41,10 @@
 101-extra-online-mobil-alisveris-indirimi-tr.boy040563.site
 101-extra-online-ozel-alisveris-indirim-tr.alisveris.top
 101-extra-online-ozel-alisveris.bireysel.top
-101-extra-online-ozel-firsatlar-mobil-sepet-tr.bilgi-ver.online
 101-extra-ozel-sadece-bugune-ozel-sepette-indirim-tr.extradacep.online
 101-extra-sadece-bugune-ozel-alisveris-indirimi-mobil-tr.links36.site
 101-extra-sadece-bugune-ozel-alisveris-indirimi-mobil-tr.nz030201.site
 101-extra-sadece-bugune-ozel-alisveris-indirimi-online-tr.e-mails-tr.com
-101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.cepteindirims-tr.online
 101-extra-sadece-bugune-ozel-indirim-sepeti-cepte-tr.b70004.site
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
@@ -73,7 +70,6 @@
 101-mobil-extra-sadece-bugune-ozel-alisverisde-tr.shopnot.online
 101-mobil-extra-sadece-bugune-ozel-indirimli-alisveris-sepette.shopinger-tr.online
 101-mobil-extra-sadece-bugune-ozel-online-alisveris-sepeti.links1333.site
-101-mobil-extra-sadece-bugune-ozel-sepet-indirimi-tr.indirimsepeticep.online
 101-mobil-online-alisveris-tr.mobil-alisveris.online
 101-mobil-online-alisverisi-extra.cebinde-giris.online
 101-mobil-online-cepinde-alisveris-tr.cebindesepet.online
@@ -145,6 +141,7 @@
 1249124919.duckdns.org
 125125125.duckdns.org
 125954373405.cloud
+1272374371273777177.webredirect.org
 12919219919293129121.webredirect.org
 12919219919293129129.webredirect.org
 12axiontheravexultronicengineering.cyou
@@ -261,6 +258,7 @@
 2zzc2as42d.duckdns.org
 308-forward.xyz
 313131313313133.xyz
+317sndaaereckkmpnya.online
 317sndaaereckkmpnya.pro
 333.autos
 35rq1.com
@@ -300,18 +298,16 @@
 404-found.xyz
 412prmsnynkbmp.online
 415591276923.cloud
-4312211422245222224552245590.xyz
-4312211422245222224552245592.xyz
 4312211422245222224552245593.xyz
-4312211422245222224552245594.xyz
-4312211422245222224552245595.xyz
-4312211422245222224552245596.xyz
 4312211422245222224552245597.xyz
 432btrz.com
 435002.com
 4410686281275.cloud
+4441110441662592.cloud
 45431231231.cfd
 4582754752578545.duckdns.org
+47859snfrsltarredi.online
+4785anndbsvrkrdprmsyn.online
 47896kmpnyabsvrsondk.online
 48128bsvrrkredisnfrstl.online
 485455486248485.duckdns.org
@@ -369,6 +365,7 @@
 518518.asia
 522g86.info
 524125213.sbs
+5258232snfrstlarkmpnya.online
 52ndk.com
 52sfpk.com
 5312211422245222224552245590.xyz
@@ -497,6 +494,7 @@
 7456565892854851453.duckdns.org
 74589snfrprmsyn.info
 746846513.sbs
+748596sonfrstlarmkn.online
 7521485248525.duckdns.org
 75489snfrsltar.info
 75489snfrsltar.pro
@@ -603,6 +601,7 @@
 91j4ez.info
 91sp.eu.org
 92136sonsanstknpya.online
+93bdvrkmnpyadpsam.online
 93wb4.com
 940598.com
 9417prmsnkmpnyabasvr1543.online
@@ -779,6 +778,7 @@ aklmdysakapmda.com
 akpinar.gifts
 aktifbanklogin.ph
 aktuel-bim-bim.duckdns.org
+aktuel-firsatlar-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
 aktuel-sana-ozel-bim.duckdns.org
@@ -972,6 +972,7 @@ arcovox.org
 arentfilo.com
 aritmacihazlari.shop
 armadacaronline.com
+arnvdumhrnvu.cfd
 arobinufeh.online
 arorayedekparcamagaza.com
 artardamhr-s.cfd
@@ -1339,7 +1340,6 @@ bonusbasvurusayfasi1254123.sbs
 bonusbasvurusayfasi125562705.sbs
 bonusbasvurusayfasi1256705.sbs
 bonusbasvurusayfasi126532.sbs
-bonusbasvurusayfasi12r345325.sbs
 bonusbasvurusayfasi1533232.sbs
 bonusbasvurusayfasi223414.sbs
 bonusbasvurusayfasi2342355.sbs
@@ -1384,6 +1384,7 @@ brodyagup.com
 bs8qzz3rvmdm2xp.icu
 bsv-grnb-asc.top
 bsvrprmsyn4353.online
+bsvrprsmytn218.pro
 btcturk.kriptom.info
 btcturk.kriptom.pro
 btparibu-girisnoktasi.site
@@ -1942,7 +1943,6 @@ eil786npto9u5bq.icu
 ekincicekcilik.com
 ekknod.com
 ekmt.tw
-eko-cepteteb.my-homeip.de
 ekonomikbulten.company
 ekstra-aldin-aldin-a101.opik.net
 ekstrakasim.online
@@ -1972,6 +1972,7 @@ emekli-garanti.my-homeip.de
 emekli-promosyonlari.cloud
 emekli-teb-pro.my-homeip.de
 emekli.my-homeip.de
+emekli.teb.com.se
 emeklilere-promosyon.cloud
 emeklilerepromosyonw2824.myonlineportal.de
 emeklilerepromosyonw28242.myonlineportal.ch
@@ -1992,6 +1993,7 @@ emekliyeozelpromosyon2189551.myonlineportal.de
 emekrentacar.net
 emezepefoga.company
 emiondafe.giize.com
+emlakkonut-toki.com
 emq.pansy.pw
 emqx.supbox.net
 emvem.com
@@ -2011,6 +2013,7 @@ eonlinesbm.com
 epats-turkpatent.com
 eportaldosyasorgu.org
 eraysafe.com
+erecekksonnakpnya132.online
 erenfirardasefirtuvturk.duckdns.org
 erkenerisimbilgilendirmesim.store
 erma.quest
@@ -2093,6 +2096,9 @@ f7n4w.com
 f9v3t.com
 f9z7n.com
 facebook--signupzzzzzzzzzzzzzzzdz.ph
+facebook-aok-apparel-bankersssssss.ph
+facebook-aok-apparel-bankersssssssssss.ph
+facebook-aok-apparel-billingsssssss.ph
 facebook-book-delete.ph
 facebook-landing-page-clone.vercel.app
 facebook-login-berlin-de.org.ph
@@ -2112,19 +2118,15 @@ facebook-login-facebook-win-webwinearnfast.ph
 facebook-login-facebook-win-webwinearnnew.ph
 facebook-login-facebook-win-webwingift.ph
 facebook-login-fast-facebook-webcash.ph
-facebook-login-help-jakarta.com.ph
 facebook-login-im-zulu.ph
 facebook-login-it-hk.com.ph
 facebook-login-page-kappa.vercel.app
 facebook-login-page-seven.vercel.app
 facebook-login10deal.com.ph
-facebook-loginassistant.com.ph
 facebook-loginnn-uk.net.ph
 facebook-maliye.ph
 facebook-old-login-page-suhaib-nadakkavils-projects.vercel.app
-facebook-password-change-media.ph
 facebook-password-wizard-change.ph
-facebook-signup-verify99999999999798.ph
 facebook-tutorial-facebook-guide.ph
 facebook-tutorial-facebook-help.ph
 facebook-tutorial-facebook-insights.ph
@@ -2543,6 +2545,7 @@ gunfilessfun.duckdns.org
 gunlukgundemrehberi.news
 gunsfilesmeyy.duckdns.org
 gunun-firsatlari-bim-aktuel.duckdns.org
+gunun-firsatlari-bim-aktuel.webredirect.org
 gunun-firsatlari-market-bim.duckdns.org
 guohfbmxpq8shda.icu
 gupiao.dev
@@ -2635,6 +2638,7 @@ havowegajegym.site
 hayatbilgimerkezi.info
 hayatinizideitirecekprogram.com
 hayatveyasamportali.online
+hayhyahsnbnsn.duckdns.org
 hazepebblepost.info
 hazineceza.com
 hazinedava.com
@@ -3020,6 +3024,7 @@ isbasvurusuyap.xyz
 isbonline.pro
 isik-vertoplex.com
 isirftod-1639245159-uvugdbg-83218.dijital-turkiye.com
+isit-trust.cloud
 islammemisbnp.store
 islem-ticaret-sepet-10.sbs
 islem-ticaret-sepet-35.sbs
@@ -3256,6 +3261,7 @@ kiralikotoavs.com
 kiralikotonavs.com
 kisalink-teb.my-homeip.de
 kisfirsatlaricebinizdeyuzbir.duckdns.org
+kisfrstlariikmpya.kmpnyysncerek534.online
 kissfirsatlariiprsmynn.ksmmkmpnylrbsvr8547.click
 kissfrsiatlarii31.yakndaasonaerecek1325.click
 kiymetlermenkuloyak.com
@@ -3279,6 +3285,7 @@ kmpnyaprmsyn12391.info
 kmpnyaprmsyn12391.pro
 kmpnyasvr3453.info
 kmpnybsvrrprmsyn319.pro
+kmpnyysncerek534.online
 kmpuani.web.app
 kmpynlrefsanetukenyr1o1.xyz
 kmpysrnfrstlar1238.online
@@ -4430,6 +4437,7 @@ prismao-84.wixsite.com
 privatel11ayer.com
 prizewheel.space
 prjocoseness.xyz
+prmoonokmpny231523.online
 prmsnynkbmp412.online
 prmsnynkmpnyabasrvr6546.online
 prmspshlsgpame.mywire.org
@@ -4451,6 +4459,7 @@ prospory.com
 protectedviewer.linkpc.net
 protokol-mfa.com
 prsmymknpn14543.online
+prsmynbsvrrkm.prmsynnkmpny143.online
 prsmynkmnpya219.online
 prsmynnkmpya12391.info
 prsmynnkmpya12391.pro
@@ -4787,7 +4796,6 @@ sahibinden-get.guvenli-siparis-onay-15.sbs
 sahibinden-get.guvenli-siparis-onay-20.sbs
 sahibinden-get.guvenli-siparis-onay-35.sbs
 sahibinden-get.guvenliodeme-61.sbs
-sahibinden-get.guvenliodeme-62.sbs
 sahibinden-get.islem-ticaret-sepet-15.sbs
 sahibinden-get.islemsepetler-20.sbs
 sahibinden-get.islemsepetler-25.sbs
@@ -4827,7 +4835,6 @@ sahibinden.mobil-siparis-odeme.com
 sahibinden.odeme-aktif-8911.com
 sahibinden.odeme-onay-1293.com
 sahibinden.param-guvende-secured.com
-sahibinden.secure-ilan.com
 sahibinden.secured-ilan.com
 sahibindenarap.com
 sahibindendestekkasko.com
@@ -4985,7 +4992,6 @@ sirkipdol.net
 sistemqnbiades.duckdns.org
 sit-nulla-dicta.top
 site-novnew18.com
-site-velnora.cyou
 site.hfgjjkrewjk.com
 site.jiancai008.com
 site.vietnam852.com
@@ -5027,7 +5033,6 @@ skibidistealer.team
 skyarackiralama.com
 sleyokupanta.info
 slmbrdansnkzlerden.duckdns.org
-slokmarkltin.lol
 sltcatas.top
 slycaronline.com
 smallyu.us.ci
@@ -5070,6 +5075,8 @@ solina.soleadosrl.eu
 solkemarketk.com
 solska.etler.sizler.icin.hasdawww.click
 son.gun.hizli.islemler.firmamslslqs.click
+sonaaericekkyakind141.online
+sonbahrdakasmfrsi.online
 soncucksan.gleeze.com
 sondkkkmnpybsvrr141.online
 sondkkmpnyaarlikayi142824.online
@@ -5081,8 +5088,11 @@ sonichires.site
 sonictalent.xyz
 sonikjp.org
 sonkmpnyasbdrs4252.info
+sonkmpnyasbdrs4252.pro
 sonkonutislemleri.com
+sonnerecekkmpnya92142.online
 sonnerecekkmpnya92142.pro
+sonnfrstlarkmpnya215.pro
 sonnkmpnyabsvrs439.online
 sonnnftsltarkmpy12543.online
 sonnsanslarkmpn.prmsynnkmpny143.online
@@ -5329,6 +5339,7 @@ tf.iasxa3.info
 tfgistanbul.co
 tg.proxy
 tg.quickkey.cc
+tgg-t10.com
 tgxmessenger.com
 th.mbyc8h.info
 thailisting.net
@@ -5915,6 +5926,7 @@ world-captain-dextt.xyz
 wosback.cc
 wovplaying.help
 wozuishuai.com
+wrenledgerco.com
 ws-help.help
 wufakese.online
 wufanking.com
@@ -5922,7 +5934,6 @@ wuvyhujawa.world
 wvfkiat.com
 ww-fibabanka.ph
 wwvietdeliver.cleanpol.de
-www-actuel-time-tbcpte.myonlineportal.ch
 www-addstb-wptan-ayrica.myonlineportal.ch
 www-addtb-yourcepte-ayrica.myonlineportal.ch
 www-ai-tb-cepteayricalik.myonlineportal.ch
@@ -5952,10 +5963,10 @@ www-dialogweb-newcepte-tb.myonlineportal.ch
 www-ediltb-luo-cepte.myonlineportal.ch
 www-encrytb-weptan-ayricalik.myonlineportal.ch
 www-ertelecpte-wptan-dolu.myonlineportal.ch
-www-extend-time-tbde.myonlineportal.ch
 www-frstcpt-ayricalikli-wptan.myonlineportal.ch
 www-generatb-cepte-ayrica.myonlineportal.ch
 www-guvtb-cpt-weptant.myonlineportal.ch
+www-hizatb-l0gin-weptn.myonlineportal.ch
 www-hizmettb-sozcepte-ayrica.myonlineportal.ch
 www-iletitb-gorunum-ascepte.myonlineportal.ch
 www-inoutb-cepte-kepte.myonlineportal.ch
@@ -6001,7 +6012,6 @@ www-tesctb-exit-cepte.myonlineportal.ch
 www-tesitb-thangu-cepte.myonlineportal.ch
 www-tesptb-cepte-wond.myonlineportal.ch
 www-valuetb-sourcpt-weptn.myonlineportal.ch
-www-verytbd-cept-izinler.myonlineportal.ch
 www-weekcpt-weptan-static.myonlineportal.ch
 www-weptan-cpt-tbayricalik.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
