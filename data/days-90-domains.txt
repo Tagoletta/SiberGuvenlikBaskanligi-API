@@ -887,7 +887,6 @@
 403-forbidden.sbs
 404-found.icu
 404-found.xyz
-412121145441555445593.duckdns.org
 412prmsnynkbmp.online
 415591276923.cloud
 421412421412124.duckdns.org
@@ -2294,6 +2293,7 @@ artisoft.duckdns.org
 artkkrodyykoovrrrr.duckdns.org
 arvessa.sbs
 arviscar.com.tr
+arvisroelcar.com
 arvisto.digital
 arvolitha.vip
 arway.eu.org
@@ -4827,7 +4827,6 @@ enulytud.online
 enuweveh.online
 enviiraandnevu.com
 enviiranndevuu.com
-envilerdesin.online
 envirraandevu.com
 enyenlindlrimleriniz.com
 enysibrdahmnalsmdal.cfd
@@ -5480,7 +5479,6 @@ fisios0-a22.sbs
 fisios0-debitis96.sbs
 fisios0-nihil77.sbs
 fisios1-est62.sbs
-fisios1-voluptate46.sbs
 fisios2-delectus26.sbs
 fisios2-qui70.sbs
 fisios3-velit95.sbs
@@ -7744,7 +7742,6 @@ istanbulbelgimkartr.xyz
 istanbulbelgimkartrr.xyz
 istanbulbelgimkartt.xyz
 istanbulbelgimonline.xyz
-istanbulbelgimrandevutrkart.xyz
 istanbulbelimkart.xyz
 istanbulhizli.duckdns.org
 istanbulhovardasi.sbs
@@ -8424,6 +8421,7 @@ kocotomonlineodeme.com
 kocotorezervasyon.com
 kocotorezervasyon.net
 kocrentfilo.net
+koctedariikler.com
 koctoplulugu100.online
 kocyaninda.com
 kodoacnaktnase.mywire.org
@@ -9794,7 +9792,6 @@ mutluevmutluaile.mobile
 muvb.net
 muyiju.org
 muzebaharim.com
-muzebilgilendirmesi.com
 muzedekultur.com
 muzegezi.com
 muzegezide.com
@@ -10072,7 +10069,6 @@ nocturne8.shop
 node8.dijital-turkiye.com
 noelcarfilogom.com
 nofaceapo.bounceme.net
-noht1ng.top
 noir.black
 nomadiccookapp.com
 nomadiccooknow.com
@@ -10164,7 +10160,6 @@ nv4r8z1p6.lol
 nvidia-aidat.netlify.app
 nvidia-destek.vercel.app
 nvidia.feedback-study.com
-nviilerrndevusu.org
 nviirandevubilgilendirme.blogspot.com
 nviirandevubilgilendirme10.blogspot.com
 nviirandevubilgilendirme73.blogspot.com
@@ -13861,7 +13856,6 @@ u7.6uxnsa.info
 u8y6k.com
 u93hmcd8g3siwfe.icu
 ua.iuz5kp.info
-uaiubifas.top
 uasputn.com
 uasputnik.com
 uat.diyanetisleribakanligi.vercel.app
@@ -14954,7 +14948,6 @@ yapskazxp-afsafkasp-safkdasksaf.top
 yapuikredisubesigiris.com.ph
 yaralarapatchgibizehirliduman.lol
 yardimetmeyiseviyoruz.com
-yardimevim.org
 yardimyanimda.com
 yarencicekcilik.com
 yarinabirikim.cyou

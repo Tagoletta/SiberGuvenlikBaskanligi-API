@@ -1876,7 +1876,6 @@ adlibirimi.org
 adlicezatakip.org
 adlievrak.org
 adlikayit.com
-adlikayit.org
 adliyearabulucu.org
 adliyedosyatakip.org
 adliyekamu.com
@@ -2732,6 +2731,7 @@ artsketch.pl
 arvanokamplndirimleri.com
 arvessa.sbs
 arviscar.com.tr
+arvisroelcar.com
 arvisto.digital
 arvolitha.vip
 arway.eu.org
@@ -4542,8 +4542,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5531,7 +5531,6 @@ e-hizmetler-20.sbs
 e-hizmetler-40.sbs
 e-imza-filo.com
 e-mobile.my-homeip.de
-e-nvirandevu.net
 e-rndval.cfd
 e-rndval.com
 e-sagliklibiryasammucadele.digital
@@ -6183,7 +6182,6 @@ esube-teb.my-homeip.de
 esube.cepteteb-online.com
 esube.fbreferans.com
 esube.fibvportfoy.com
-esube.hedefonportfoyum.com
 esube.misyongroup.com
 esube.my-homeip.de
 esube.osmnlportfoy.com
@@ -7931,7 +7929,6 @@ guncelsikayetler-554.sbs
 guncelsikayetler-557.sbs
 guncelsistemgirisi.abrdns.com
 guncelsistemgirisiniz.abrdns.com
-gunceltrsikayetler-258.sbs
 guncelwep.forum
 guncelyasamportali.online
 gundelikbilgilerim.net
@@ -8443,9 +8440,7 @@ healthy39.com
 heddalesedc.duckdns.org
 hedefmenkul-d1vn58.app.builtwithrocket.new
 hedefon.hedefborsa.com
-hedefon.hedefonportfoyum.com
 hedefon.hedefportfoyfon.com
-hedefonportfoyum.com
 hedefportfoyfon.com
 hedefra.com
 hediye--burada.online
@@ -10992,6 +10987,7 @@ kocotorezervasyon.com
 kocotorezervasyon.net
 kocrentfilo.net
 koctas.live
+koctedariikler.com
 koctoplulugu100.online
 kocyaninda.com
 kodoacnaktnase.mywire.org
@@ -14246,7 +14242,6 @@ palmyesultan.com
 palmyesultan.loan
 panel-sms.top
 panel.alwaysdata.net
-panel.hedefonportfoyum.com
 panelabi.top
 panelabi.xyz
 panelabi1.xyz
@@ -16110,7 +16105,6 @@ sapancakonaklamarehberiniz.com
 sapiente-dolores-non.top
 sapir-oi.ftwestseattle.com
 sappada.maisonboutique.it
-sarah199012344.workers.dev
 sarcmqyerehqbeqrsiniqz.blogspot.com
 sarcmqyerehqberiniqz.blogspot.com
 sarcmqyerehqberiniz.blogspot.com
@@ -17108,7 +17102,6 @@ sparkwell.today
 speak-g.garden
 spectre.pp.ua
 spettegelsnfrstlarextra.xyz
-spicehotelbelek.net
 spider-off-unlock.one
 spidervpn.online
 spiritswift.digital
@@ -19295,7 +19288,6 @@ webs182.com
 webshell.lol
 websimdi-alisveriskapinda.sbs
 websimdi-sipariskapinda.sbs
-website666758999.nicepage.io
 website6667589999.nicepage.io
 website6667809.nicepage.io
 website6668123.nicepage.io
@@ -19784,7 +19776,6 @@ www.ruhsuzpanel6.site
 www.ruhsuzpanel9.site
 wwwaww.sbs
 wwwbnq.sannevanommen.nl
-wwwdhl-parcel.dffbeauty.com.au
 wwwmartfirsatlarimizqnbfinansbankcom.ph
 wwwptt-gov-tr.express-online.website
 wwwptt-tr.tracking-online.website
