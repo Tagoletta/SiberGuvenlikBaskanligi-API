@@ -35,7 +35,6 @@
 101-extra-mobil-online-bugune-ozel-alisveris-sepet-indirim-tr.mobilci.online
 101-extra-mobil-ozel-alisveris-firsatlari-tr.extraburada.online
 101-extra-mobil-sadece-bugune-ozel-alisveris-indirim-tr.n44444s4.site
-101-extra-mobil-sadece-bugune-ozel-alisveris-shop-tr.bzz1114.site
 101-extra-mobil-sadece-bugune-ozel-indirim-var-tr.verifysepet.online
 101-extra-mobil-sadece-bugune-ozel-online-mobil-sepet-tr.bizz7778.site
 101-extra-online-alisveris-tr.onlinetrde.click
@@ -45,7 +44,6 @@
 101-extra-online-ozel-alisveris.bireysel.top
 101-extra-online-ozel-firsatlar-mobil-sepet-tr.bilgi-ver.online
 101-extra-ozel-sadece-bugune-ozel-sepette-indirim-tr.extradacep.online
-101-extra-sadece-bugune-ozel-alisveris-indirim-sepeti-tr.zam070504.site
 101-extra-sadece-bugune-ozel-alisveris-indirimi-mobil-tr.links36.site
 101-extra-sadece-bugune-ozel-alisveris-indirimi-mobil-tr.nz030201.site
 101-extra-sadece-bugune-ozel-alisveris-indirimi-online-tr.e-mails-tr.com
@@ -1124,6 +1122,7 @@ avsguncelkirala.com
 avsilecomtr.com
 avskirala.online
 avskiralla.com
+avskurumsalarac.com
 avskurumsalotomotiv.com
 avsotokirala.net
 avsotokirala.online
@@ -1198,7 +1197,6 @@ basvur.my-homeip.de
 basvuru-cep-teb.my-homeip.de
 basvuru.cepteteb-online.com
 basvurucepteflash34532.sbs
-basvuruilkevimform.com
 basvurular123675213.sbs
 basvurularinakasimdabaslat.cloud
 basvurulistesi.com
@@ -1340,7 +1338,6 @@ bonusbasvurusayfasi236704.sbs
 bonusbasvurusayfasi3123125.sbs
 bonusbasvurusayfasi3127523.sbs
 bonusbasvurusayfasi3233.sbs
-bonusbasvurusayfasi3254325.sbs
 bonusbasvurusayfasi326525.sbs
 bonusbasvurusayfasi32675685.sbs
 bonusbasvurusayfasi906705.sbs
@@ -1478,6 +1475,7 @@ carfilogomavs.com.tr
 carfilonavs.com
 carfilovista.com.tr
 carpilotrent.com
+carrefungunlrs.duckdns.org
 carrefuorsonlinozl.net
 carrentplus.com
 caseys-rewardbox.com
@@ -2140,6 +2138,7 @@ facebookloginbookvibetrendu.ph
 facebookloginbookvibetrendw.com.ph
 facebookloginbrokeragebook.ph
 facebooklogindatabases-login.ph
+facebooklogindatabases-media.ph
 facebooklogineditordeal.ph
 facebooklogineye.com.ph
 facebookloginfairbandfactory.org.ph
@@ -2799,6 +2798,7 @@ hzmuzlasma.com
 hzxcvldsf.art
 i-s-bankas.blog
 i-s-bankas.live
+i-s-bankas.top
 i.binaner.com
 i5r4z.com
 ialscasoclxc.kocyapimarket.net
@@ -3140,7 +3140,6 @@ k92wp.com
 k9q3z.com
 k9v2x.com
 k9w4z.com
-kaarchertr.com
 kacirmayin.live
 kadifecicek.com
 kadslfgasdkfg.blogspot.com
@@ -3855,7 +3854,6 @@ mobile-grs.my-homeip.de
 mobile-sube-cepte.my-homeip.de
 mobiledenlzkayit.vercel.app
 mobiledenlzkayittr.vercel.app
-mobilehalkdankmagaza.duckdns.org
 mobilguvenle.sbs
 mobilite.online
 mobilonay-teb.my-homeip.de
@@ -4699,7 +4697,6 @@ s1aszxku4x7o2qe.icu
 s2.nh0t9e.info
 s2d7c.com
 s2xyx3r9g1vvgki12i.icu
-s34hs29s7h9l63l2.srv64.de
 s4.yaph17.info
 s4lh5h4398e6shl6.mytunnel.org
 s4m2p.com
@@ -5014,7 +5011,6 @@ soemanckta.gleeze.com
 sofewasujyl.company
 softsetupstudio.com
 sogmarlt.lol
-sogou-cdn.com
 sohkmlrktin.shop
 sok-marketler-magazacilik.cfd
 sokmafetil.com
@@ -5038,7 +5034,6 @@ son.gun.hizli.islemler.firmamslslqs.click
 soncucksan.gleeze.com
 sondkkkmnpybsvrr141.online
 sondkkmpnyaarlikayi142824.online
-sonfrsltar2371.info
 sonfrsltar2371.pro
 sonfrstlar.75489snfrsltar.info
 sonfrstlarkmpny418.online
@@ -5403,6 +5398,7 @@ tr-profit-aiapp.com
 tr-servis-onayi.online
 tr-siparis-onayi.online
 tr-siparisget.online
+tr-t0gg.com
 tr-tc.my-homeip.de
 tr-teb.my-homeip.de
 tr-tpao.com
@@ -6011,7 +6007,6 @@ xn--misyonportfy-fjb.com
 xn--mobile-kampanyalari-juk.my-homeip.de
 xn--nabercanms-6ub.com
 xn--netfix-t9a.com.tr
-xn--osmanlmenkul-64b.com.tr
 xn--otokockiralk-c5b.com
 xn--parmarket-upbd16cfa.beauty
 xn--rapor-merkez-d5b.xyz

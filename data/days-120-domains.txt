@@ -1200,7 +1200,6 @@
 5ljvjo.info
 5m6d1.com
 5ma4v.com
-5mp.eu
 5mq1m.com
 5n6k2.com
 5p1v9.com
@@ -3127,6 +3126,7 @@ avskiralikaraclar.com
 avskiralla.com
 avskockiralama.com
 avskocrental.net
+avskurumsalarac.com
 avskurumsalkirala.com
 avskurumsalotomotiv.com
 avsotokirala.net
@@ -4234,6 +4234,7 @@ carogra.biz
 carpilotrent.com
 carrefoursafirsatlariniz991.duckdns.org
 carrefoursasuperim.com.ph
+carrefungunlrs.duckdns.org
 carrefuorsa.sbs
 carrefuorsonlinozl.net
 carrentplus.com
@@ -4541,8 +4542,8 @@ cezadosyasorgulama.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5198,7 +5199,6 @@ diji-fiyat.sbs
 diji-login.shop
 diji-mobile.shop
 diji-teb.my-homeip.de
-dijionline-siparismarkt.sbs
 dijital-aldinaldin-kampanya.sbs
 dijital-aldinaldin-siparisver.sbs
 dijital-coinim.online
@@ -6565,6 +6565,7 @@ facebookloginbrokeragebook.ph
 facebookloginconfirm-au.com.ph
 facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
+facebooklogindatabases-media.ph
 facebooklogineditordeal.ph
 facebookloginepsilon.com.ph
 facebooklogineye.com.ph
@@ -9391,6 +9392,7 @@ i-mhrdnal.cfd
 i-nfodegerler.com
 i-s-bankas.blog
 i-s-bankas.live
+i-s-bankas.top
 i-saglkrnd.cfd
 i-sube-passwordentrypersonal-tr.my-homeip.net
 i.binaner.com
@@ -10698,11 +10700,7 @@ kgmgovhelp.cc
 kgmgovi.cfd
 kgmgovm.cfd
 kgmgovs.cfd
-kgmhelps.click
 kgmigov.homes
-kgmigov.qpon
-kgmipfngmsypp.online
-kgmnmubeyb.xyz
 kh0ex9rt5jezlkm.icu
 khoury-cgi.lvborses.net
 khpdenblnevrkbrda.me
@@ -11567,7 +11565,6 @@ lohugufe-polisedere.lol
 lohukugede-suresede.lol
 lojinhadoluiz.online
 lokkotokyo.co
-loli32.vip
 lolmetareklamfalan.shop
 lolohugudere-sedere.lol
 lomir2.com
@@ -12264,7 +12261,6 @@ melerdesladwsw.duckdns.org
 mellowbuilding.com
 melrtaviona.com
 meltemdnsmnzlikz.com
-meltraviona.com
 melvani.sbs
 melvionex.com
 melvoriax.com
@@ -14034,7 +14030,6 @@ opticaberl.com
 optimalfy.com
 options-zmyra-klg.myonlineportal.ch
 optronza.com
-optryvo.com
 opulatrix.ch
 opusaccel.top
 oralarburalars.duckdns.org
@@ -15096,7 +15091,6 @@ quasi-esse-quos.top
 qubervantelligence.cyou
 queencreekwatersofteners.com
 quellrendoire-ai.com
-quelvozy.com
 quia-voluptatibus-magnam.top
 quick-conn.shop
 quickfly.online
@@ -15338,7 +15332,6 @@ repo-centos-webstatic-world.securitytactics.com
 repo-centos-webtatic.serveftp.com
 repo-ubuntu-webstatic-world.securitytactics.com
 repo-webtatic-server.servehttp.com
-reportifynu.com
 rerrasnahfd.blogspot.com
 resafilo.com
 rescar.online
@@ -16614,7 +16607,6 @@ sikavemo-durepali.lol
 silacicek.com
 silashield.space
 silkhavenkaiellc.com
-silva.rest
 silvacheck.com
 silvacheck.net
 silventon.com
@@ -18208,6 +18200,7 @@ tr-siparis-ilan.online
 tr-siparis-onayi.online
 tr-siparisget.online
 tr-siparisgets.online
+tr-t0gg.com
 tr-tc.my-homeip.de
 tr-teb-com.my-homeip.de
 tr-teb.my-homeip.de
@@ -19293,7 +19286,6 @@ webhemen-sipariskapinda.sbs
 webislemlerimiz.sbs
 webmail.101-de-indirimler-bugune-ozel-firsatlar.duckdns.org
 webmail.cabelenet.com
-webmaxly.com
 webmobilyap.vercel.app
 webmobilyapionline.vercel.app
 webonline-alisveriskapinda.sbs

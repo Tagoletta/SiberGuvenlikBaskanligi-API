@@ -223,7 +223,6 @@
 101anindafirsatyakala.duckdns.org
 101campanyam.click
 101extraaldinaldinkapinda.sbs
-101extrakampanyalari.online
 101extrakapidanaldinaldin.sbs
 101fiifirsat.duckdns.org
 101firsatlarikacirrma.duckdns.org
@@ -1810,6 +1809,7 @@ avskiralamamerkezi.com
 avskiralamayeri.com
 avskiralikaraclar.com
 avskiralla.com
+avskurumsalarac.com
 avskurumsalotomotiv.com
 avsotokirala.net
 avsotokirala.online
@@ -2436,6 +2436,7 @@ carfilovista.com.tr
 carloxmextos.org
 carpilotrent.com
 carrefoursafirsatlariniz991.duckdns.org
+carrefungunlrs.duckdns.org
 carrefuorsa.sbs
 carrefuorsonlinozl.net
 carrentplus.com
@@ -3703,6 +3704,7 @@ facebookloginbrokeragebook.ph
 facebookloginconfirm-au.com.ph
 facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
+facebooklogindatabases-media.ph
 facebooklogineditordeal.ph
 facebookloginepsilon.com.ph
 facebooklogineye.com.ph
@@ -4819,7 +4821,6 @@ hgsodeme.vercel.app
 hgssfbakiyyukle.art
 hhadssasdkasd.click
 hhg.bar
-hhizli-gecis-bakiye-yukleme269.web.app
 hhizli-gecis-bakiye-yukleme270.web.app
 hhizli-gecis-bakiye-yukleme2710.web.app
 hhizli-gecis-bakiye-yukleme27342.web.app
@@ -4830,7 +4831,6 @@ hhuy544d5up2zl2.icu
 hicetnihil.top
 hicretkuruyemismagaza.com
 high-cpmbd.top
-hiizli-gecis-bakiye-yukleme269.web.app
 hiizli-gecis-bakiye-yukleme270.web.app
 hiizli-gecis-bakiye-yukleme2710.web.app
 hiizli-gecis-bakiye-yukleme27342.web.app
@@ -4851,7 +4851,6 @@ hizlcayklemesgla-hgr.netlify.app
 hizlgecisiniziyukleyn.art
 hizlgecisistembakiyesi.web.app
 hizli-basvur-bbvaa14536521.top
-hizli-gecis-baakiye-yukleme269.web.app
 hizli-gecis-baakiye-yukleme2691.web.app
 hizli-gecis-baakiye-yukleme2692.web.app
 hizli-gecis-baakiye-yukleme2693.web.app
@@ -4861,18 +4860,11 @@ hizli-gecis-baakiye-yukleme2710.web.app
 hizli-gecis-baakiye-yukleme27342.web.app
 hizli-gecis-baakiye-yukleme281.web.app
 hizli-gecis-baakiye-yukleme282.web.app
-hizli-gecis-bakiye-yukleme2691.web.app
-hizli-gecis-bakiye-yukleme2692.web.app
-hizli-gecis-bakiye-yukleme2693.web.app
-hizli-gecis-bakiye-yukleme269can.web.app
-hizli-gecis-bakiye-yukleme269tr.web.app
-hizli-gecis-bakiye-yukleme270.web.app
 hizli-gecis-bakiye-yukleme2701.web.app
 hizli-gecis-bakiye-yukleme2702.web.app
 hizli-gecis-bakiye-yukleme2703.web.app
 hizli-gecis-bakiye-yukleme270can.web.app
 hizli-gecis-bakiye-yukleme270tr.web.app
-hizli-gecis-bakiye-yukleme2710.web.app
 hizli-gecis-bakiye-yukleme27101.web.app
 hizli-gecis-bakiye-yukleme27102.web.app
 hizli-gecis-bakiye-yukleme27103.web.app
@@ -5121,6 +5113,7 @@ hzxcvldsf.art
 i-mhrdnal.cfd
 i-s-bankas.blog
 i-s-bankas.live
+i-s-bankas.top
 i-saglkrnd.cfd
 i.binaner.com
 i5r4z.com
@@ -9529,6 +9522,7 @@ tr-siparis-ilan.online
 tr-siparis-onayi.online
 tr-siparisget.online
 tr-siparisgets.online
+tr-t0gg.com
 tr-tc.my-homeip.de
 tr-teb.my-homeip.de
 tr-tog.com

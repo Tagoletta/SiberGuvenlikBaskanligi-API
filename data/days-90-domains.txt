@@ -501,7 +501,6 @@
 12245112245542224554254597.xyz
 12245112245542224554254598.xyz
 12245112245542224554254599.xyz
-122455512222455588899890.duckdns.org
 1227300299930.webredirect.org
 1228282919903.webhop.me
 122991888277.servehttp.com
@@ -888,7 +887,6 @@
 403-forbidden.sbs
 404-found.icu
 404-found.xyz
-412121145441555445592.duckdns.org
 412121145441555445593.duckdns.org
 412prmsnynkbmp.online
 415591276923.cloud
@@ -2611,6 +2609,7 @@ avskiralikaraba.com
 avskiralikaraclar.com
 avskiralla.com
 avskocrental.net
+avskurumsalarac.com
 avskurumsalkirala.com
 avskurumsalotomotiv.com
 avsotokirala.net
@@ -3463,6 +3462,7 @@ cark.paribucark-surada.link
 carloxmextos.org
 carpilotrent.com
 carrefoursafirsatlariniz991.duckdns.org
+carrefungunlrs.duckdns.org
 carrefuorsa.sbs
 carrefuorsonlinozl.net
 carrentplus.com
@@ -3824,7 +3824,6 @@ cluo.cc
 cmdpspsfsocs.click
 cmfbadminton.com
 cmhceza.org
-cms.infomenkulyatirim.com
 cms.referansinfo.com
 cms83p.info
 cn.ensiwei.com
@@ -4283,7 +4282,6 @@ dokamacto.xyz
 dokunurcrm.duckdns.org
 dolap.alisveris-sepeti-guvende-20.sbs
 dolap.hemen-al-islem.sbs
-dolap.ile-sepet-islemler.com.tr
 dolores-quaerat-in.top
 dolu-yatrmotiv.info
 dolu-yatrmotiv.pro
@@ -5219,6 +5217,7 @@ facebookloginbrokeragebook.ph
 facebookloginconfirm-au.com.ph
 facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
+facebooklogindatabases-media.ph
 facebooklogineditordeal.ph
 facebookloginepsilon.com.ph
 facebooklogineye.com.ph
@@ -6386,7 +6385,6 @@ haberler274556.sbs
 haberler298451.sbs
 haberler311534.com
 haberler323534.com
-haberler324874.sbs
 haberler3273428.sbs
 haberler411235.sbs
 haberler41289.sbs
@@ -7272,6 +7270,7 @@ i-mhrdnal.cfd
 i-nfodegerler.com
 i-s-bankas.blog
 i-s-bankas.live
+i-s-bankas.top
 i-saglkrnd.cfd
 i.binaner.com
 i5r4z.com
@@ -7377,7 +7376,6 @@ ile-isleminiz.com.tr
 ile-islemlerdeyim.com.tr
 ile-odemen-tamamla.com
 ile-odemeyi-tamamlayin.com
-ile-sepet-islemler.com.tr
 ile-sepet-islemleri.com.tr
 ile-sepet-islemleri.info.tr
 ile-sepet-islemleri.net
@@ -11901,9 +11899,7 @@ sahibinden-param-guvende.tr-servis-onayi.online
 sahibinden-param-guvende.tr-siparisget.online
 sahibinden-param-guvende.tr-siparisgets.online
 sahibinden-param-guvende.tr-urun-detayi.online
-sahibinden-param-guvende.urunguvende.online
 sahibinden-param.guvende.s-ode.com
-sahibinden-paramguvende-ilanitemid12218373.gt.tc
 sahibinden-paramguvende-tr.siparis-onayi.shop
 sahibinden-paramguvende.bilgi-urundetayi.online
 sahibinden-paramguvende.get-odeme.online
@@ -13512,6 +13508,7 @@ tr-siparis-ilan.online
 tr-siparis-onayi.online
 tr-siparisget.online
 tr-siparisgets.online
+tr-t0gg.com
 tr-tc.my-homeip.de
 tr-teb.my-homeip.de
 tr-tog.com
@@ -13957,7 +13954,6 @@ urundetay-sepet-15.sbs
 urundetay-sepet-25.sbs
 urundetay-sepet-30.sbs
 urundetay-sepet-35.sbs
-urunguvende.online
 urunlerdekampanyalar.duckdns.org
 urunlerin-online-satisi.com
 urunleryildizlari.duckdns.org
@@ -14164,7 +14160,6 @@ veterete-sedertete.lol
 vexoralis.vip
 vexoritha.vip
 veyramarketcollective.com
-veznedarodemeislemleri.com
 vezyjusewisu.online
 vf.ukzjcj.info
 vfdabaed.giize.com
