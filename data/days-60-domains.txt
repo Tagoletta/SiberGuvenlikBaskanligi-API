@@ -4282,7 +4282,6 @@ get-servis-onay.online
 get-sys-info.top
 get-upd-sys.top
 get.islemsepetleri-45.sbs
-getcartablets.shop
 getmidas.org
 getmobaxterm.com
 getmremoteng.com
@@ -4862,16 +4861,10 @@ hizlgecisiniziyukleyn.art
 hizlgecisistembakiyesi.web.app
 hizli-basvur-bbvaa14536521.top
 hizli-gecis-baakiye-yukleme27342.web.app
-hizli-gecis-bakiye-yukleme27338.web.app
-hizli-gecis-bakiye-yukleme27339.web.app
-hizli-gecis-bakiye-yukleme27340.web.app
-hizli-gecis-bakiye-yukleme27341.web.app
 hizli-gecis-bakiye-yukleme273411.web.app
 hizli-gecis-bakiye-yukleme273412.web.app
-hizli-gecis-bakiye-yukleme27342.web.app
 hizli-gecis-bakiye-yukleme273421.web.app
 hizli-gecis-bakiye-yukleme273422.web.app
-hizli-gecis-bakiye-yukleme27343.web.app
 hizli-giris-basvuru-bbvva.sbs
 hizli-girisgrnti523.sbs
 hizli-girisim-cepte34523.sbs
