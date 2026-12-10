@@ -101,7 +101,6 @@
 101fiifirsat.duckdns.org
 101firsatlarikacirrma.duckdns.org
 101flrsatdiyari.com
-101hemenkapinnda.duckdns.org
 101homenst.duckdns.org
 101ligiris.xyz
 101olayindirimleriyle.duckdns.org
@@ -664,7 +663,6 @@ a101.kaslminlerlnden.com
 a101.kaslmlnsonunayaklastik.com
 a101.pics
 a101.website
-a101cepp.duckdns.org
 a101harca.store
 a101harcaharcabitmezseri.duckdns.org
 a101karacumaindirimleri.sbs
@@ -1180,7 +1178,6 @@ balusug.site
 banabakca.lol
 banabatca.lol
 bandanaman.4324234234234.sbs
-bandanaman.6457893208679.sbs
 bandanaman.986345367834.sbs
 banka.teb.com.se
 bankofamerica-maliye.ph
@@ -1529,7 +1526,6 @@ cepte-teb-pro.my-homeip.de
 cepteb.mobile-login.org
 ceptebi.my-homeip.de
 ceptebli.my-homeip.de
-cepteindirims-tr.online
 ceptesokindirim.gt.tc
 cepteteb-den.my-homeip.de
 cepteteb-emekli-teb.my-homeip.de
@@ -2903,7 +2899,6 @@ inatboxz.com.tr
 indirim-cepte.blog
 indirim-sepeti-tr.hizligiris-tr.online
 indirimfirsatlariturkiye.pages.dev
-indirimsepeticep.online
 ineroz.com
 infobasedomain.click
 infoclyp.info
@@ -3259,7 +3254,6 @@ klydroza.com
 kmc2db.info
 kmnpyabsvrpsmyn43.online
 kmnpyfrstlarrbsvr139154.online
-kmogren.xyz
 kmpnyaabsvrr9321.info
 kmpnyabasvr4219.online
 kmpnyafrstlari.sonnfrslta9221.pro
@@ -4766,7 +4760,6 @@ sahibinden-get.mobilservisleri-43.sbs
 sahibinden-get.mobilservisleri-45.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.urundetay-sepet-30.sbs
-sahibinden-get.urundetay-sepet-35.sbs
 sahibinden-guvenli-odeme-ikinci-el-alisveris-ilan22738392.workers.dev
 sahibinden-guvenli-odeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme.ilan-siparis-servisi.online
@@ -5600,7 +5593,6 @@ upywogojymo.world
 urganltd.com
 uroker.casa
 urosefif.world
-urundetay-sepet-35.sbs
 urunlerdekampanyalar.duckdns.org
 urunleryildizlari.duckdns.org
 urunleryildizpazartesi.duckdns.org
@@ -6037,7 +6029,6 @@ y97h32.store
 ya-user-experience.ru
 yakindsasdf438.online
 yakndaasonaerecek1325.click
-yale-people-correct-staffing.trycloudflare.com
 yan-stat.ru
 yangon.it.com
 yaoliubaba.com
@@ -6052,7 +6043,6 @@ yapikredimobilegiristr.vercel.app
 yapimobilbasvurugiristr.vercel.app
 yapppi.duckdns.org
 yapppi.webredirect.org
-yarinabirikim.cyou
 yasamalaniportali.com
 yasamrehberkutusu.info
 yasamvegundemim.net
@@ -6065,7 +6055,6 @@ ydx-stat.ru
 yeettrsesra.giize.com
 yekpstad.giize.com
 yenibasvurular.com
-yenibbvuislemenu.linkpc.net
 yenibilgikaynagi.info
 yenibolge.online
 yenidalga.gifts
