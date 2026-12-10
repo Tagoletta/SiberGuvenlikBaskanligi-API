@@ -3833,6 +3833,7 @@ file.dgjm.online
 file.marketbugun.cfd
 fileaslvgunleri.giize.com
 filebinsubesin.sbs
+filegunsnubizhhizmet.giize.com
 filegunsonuhizmetleri.giize.com
 filegust.sbs
 filehingulsubes.sbs

@@ -886,7 +886,6 @@
 403-forbidden.sbs
 404-found.icu
 404-found.xyz
-412121145441555445591.duckdns.org
 412121145441555445592.duckdns.org
 412121145441555445593.duckdns.org
 412prmsnynkbmp.online
@@ -1345,7 +1344,6 @@
 98652314prmsynnkmpnyaabsvrr.pro
 987458sonfrsltarkmpny.click
 9875616641.duckdns.org
-9876523basvrrkmpnyaasonnnfrstlarrr.info
 9876523basvrrkmpnyaasonnnfrstlarrr.pro
 98aiblog.com
 98aicai.com
@@ -2093,8 +2091,6 @@ api.truesmart.org
 api.umatchai.com
 api.uubmi.com
 apilohiguferevilo.club
-apimantax.otax.fun
-apixnxx.otax.fun
 apkinatbox.com.tr
 apltrrsanc.giize.com
 app-halkbank.synapsai.ai
@@ -3860,7 +3856,6 @@ comfacebookloginfansonlineprizes.com.ph
 comforthavenyyds.com
 commarksandspencernederland.net.ph
 commonwealth-post.com
-company.add-passkey.com
 companyharbor.xyz
 comyrotub.com
 confirm-payments.com
@@ -3934,7 +3929,6 @@ crfsa-indlrm6.vercel.app
 crfsshpalvrs.cfd
 crhas.online
 crmeb.log
-cromwell.danzzichosting.my.id
 crsprokn.click
 crypto-insider.top
 crypto-nsw-app-au.com
@@ -5379,6 +5373,7 @@ file.dgjm.online
 file.marketbugun.cfd
 fileaslvgunleri.giize.com
 filebinsubesin.sbs
+filegunsnubizhhizmet.giize.com
 filegunsonuhizmetleri.giize.com
 filegust.sbs
 filehingulsubes.sbs
@@ -10067,7 +10062,6 @@ noblehart.shop
 nobrains.localto.net
 nocturne8.shop
 node8.dijital-turkiye.com
-nodemyayun.otax.store
 noelcarfilogom.com
 nofaceapo.bounceme.net
 noht1ng.top
@@ -12325,7 +12319,6 @@ siparis-onayi.shop
 siparis-onayla.online
 siparis-teslimat.com
 siparis-tr.online
-siparisguvenli.online
 siparisim-guvenli.online
 siparisimkargo.com
 siparisimtakip.com

@@ -6744,6 +6744,7 @@ file.dgjm.online
 file.marketbugun.cfd
 fileaslvgunleri.giize.com
 filebinsubesin.sbs
+filegunsnubizhhizmet.giize.com
 filegunsonuhizmetleri.giize.com
 filegust.sbs
 filehingulsubes.sbs
@@ -6780,7 +6781,6 @@ filsgustnonli.duckdns.org
 filsonlismrkst.duckdns.org
 filtreden-al-urunlerini.sbs
 fin-zen-ai.com
-financeavira.com
 financialmatcher.com
 finansaldestekler.cfd
 finansalpiyasa.cfd
@@ -16134,7 +16134,6 @@ sazan.city
 sb-it-support.com
 sbelnlcan.duckdns.org
 sbm-police.com
-sbmrsbsvr.com
 sbogovtr.xn--tt-8ja.net
 sbseatw.sbs
 sbshsdgshsbwws8.click
@@ -16538,7 +16537,6 @@ sharepoint.nngresearch.net
 sharkninija.com
 sharkturkiye.com
 shashen.top
-shb-guvenlimuhasebeodemesi.duckdns.org
 shelternode18.com
 shershvpn.space
 shieldtunnel.space
@@ -17963,7 +17961,6 @@ tkg-tapursavnevun.site
 tkg-tapursavnevunz.com
 tkg-tapvrandunuz.com
 tkg-tapvrandunuz.net
-tkg-tapvrdvsunuz.info
 tkg-tapvzsurandevun.com
 tkg-tapvzsurandevun.net
 tkg-tapvzsurandevunz.net
@@ -18450,7 +18447,6 @@ turbotunnel.space
 turbowave45.com
 turbrelaytrx-ai-es.com
 turingbuilders.xyz
-turirapolra-fidere.lol
 turkbasin.blog
 turkcell-garantibbva-ria.com.ph
 turkcell-maliye.ph
