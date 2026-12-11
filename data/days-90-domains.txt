@@ -532,7 +532,6 @@
 125122151251.duckdns.org
 125125121.xyz
 125125125.duckdns.org
-1254598989899898.duckdns.org
 1256121.xyz
 125954373405.cloud
 1267125.xyz
@@ -1484,8 +1483,6 @@ a-1o1-giris-menuleri.duckdns.org
 a-1o1-hizmet-ekim-stanley-termoslari.duckdns.org
 a-1o1-market-stanley-aktif-indirimi.opik.net
 a-cpte-tbde.myonlineportal.ch
-a-hymo.myonlineportal.ch
-a-ri-l.myonlineportal.ch
 a.101-29kasimdaonir.org
 a.101-29kasimdaonlg.org
 a.101can-firstgecekasim.org
@@ -1901,7 +1898,6 @@ alisveris-sepetinde-20.sbs
 alisveris-sepetinde-25.sbs
 alisveriscebinde.store
 alisverisepet-islem-10.sbs
-alisverisepetin-12.sbs
 alisverisepetin-13.sbs
 alisverisepetislem-15.sbs
 alisverisfirsati.com
@@ -3035,7 +3031,6 @@ bireysel-bireysel-ziraat.my-homeip.de
 bireysel-cebte.my-homeip.de
 bireysel-cepte.my-homeip.de
 bireysel-giris-cepteb.my-homeip.de
-bireysel-guvenli-siparis-onay-sistemi-guncel.online
 bireysel-indirim.online
 bireysel-shops-mobil.online
 bireysel-zirai-tarim.my-homeip.de
@@ -3688,8 +3683,8 @@ cezadosyasorgulama.com
 cezaevinepara.com
 cezagov.com
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5067,7 +5062,6 @@ eylul-burada.org.tr
 eylul-izeltassepet.dnsup.net
 eylulaylburda.com
 eylulfirsatlarim.com
-eylulfrstgnleri.duckdns.org
 ezdata88.com
 ezejyjycyc.world
 ezikchecker.xyz
@@ -8408,7 +8402,6 @@ kmpnybsvrrprmsyn319.info
 kmpnybsvrrprmsyn319.pro
 kmpnydunyasi.duckdns.org
 kmpnydunyasikacmaz.duckdns.org
-kmpnyeylulsn.duckdns.org
 kmpnyfirstkcmaz.duckdns.org
 kmpnyybsvrr32352.info
 kmpnyybsvrr32352.online
@@ -8612,11 +8605,9 @@ kredddbsvrrprmsynnkmpnya745896.pro
 krediaktarimdeniz.com
 krediaktarimhalk.com
 kredifirsatstatusu.com
-krediibsvrrrkmnpyyyprmsnnn.pro
 krediiziraaatkmpnyabasvr.pro
 kredim-togg.com
 kredimvodafone.ph
-krediniz-hazir-online.cloud
 krediradar.org
 kredts-mpay.online
 krekdsfsdcvncmndjf.shop
@@ -9884,7 +9875,6 @@ mvnrepo.net
 mxzkvaksapf-samxzkvsap-asfkwqpsaf.sbs
 mydirect.space
 myfavoriteprintercom.securemailencryptit.com
-myheabmkatlsende58.info
 myhomequote.xyz
 mylvarion.vip
 mypdfsoftware.com
