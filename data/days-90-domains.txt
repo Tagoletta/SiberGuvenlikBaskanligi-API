@@ -251,7 +251,6 @@
 101-extra-sadece-internete-bugune-ozel-alisveris-indirimi-tr.alisveris-sepeti.online
 101-extra-sadece-mobil-online-shop-indirim-sepeti-tr.store-ceptr.online
 101-extra-sadece-mobil-ozel-indirimler-shop-mobil-tr.hemenal-tr.online
-101-extra-sadece-mobile-ozel-online-sepet-indirimleri-mobil-tr.ucuzshop.online
 101-extra-sadece-online-alisveris-tr.alisverisburada.top
 101-extra-sadece-online-bugune-ozel-alisveris-indirim-sepeti-tr.shops-alisveris-tr.online
 101-extra-sadece-online-bugune-ozel-alisveris-indirimi-tr.extrago-tr.online
@@ -2510,7 +2509,6 @@ avenscar.com
 aventino.gifts
 avi.liveoakfarmsllc.net
 avis-online-kirala.com
-avis-otokiralama.com
 avis-otokiralama.my-homeip.com
 avisarackirala.net
 avisfilo-kurumsal.com
@@ -13711,7 +13709,6 @@ trmalimasak.org
 trmaliportal.org
 trmalisorgu.net
 trmaliyeceza.net
-trmaliyekurum.net
 trmaliyesorgu.net
 trmobilyapigirisonlinetr.vercel.app
 trmskelr.store
@@ -13943,7 +13940,6 @@ ucocasi.site
 ucp1revhkr3wc36.icu
 ucretsiz-umre-firsatlarimiz.sbs
 ucuzindirimlliurun.com
-ucuzshop.online
 ue41yz.info
 ufkselghsbs.duckdns.org
 ufksvvs22.cfd
