@@ -591,6 +591,7 @@
 1272374371273777177.webredirect.org
 127478900120.duckdns.org
 1274883050699.duckdns.org
+127919552781.webredirect.org
 127919552784050.webredirect.org
 1279199552030.duckdns.org
 127985698545789555899855990.xyz
@@ -3346,6 +3347,7 @@ basvuruform.com
 basvuruformev.com
 basvuruilkevimform.com
 basvurular123675213.sbs
+basvurular235242324.sbs
 basvurular273413.sbs
 basvurularbasladitoki.cloud
 basvurularburdan.cfd
@@ -5106,6 +5108,7 @@ denizbank.ozelekran.cfd
 denizbankdestek.com
 denizdegerlimenkuller.com
 denizfinansman.cfd
+denizgiyimmagaza.duckdns.org
 denizonlinebasvur.duckdns.org
 denmarkh.shop
 denvor.cyou
@@ -8346,7 +8349,6 @@ halklimit.help
 halklimit.homes
 halklimit.lat
 halklimit.lol
-halklimit.my
 halklimit.shop
 halklimitim.help
 halklimitim.online
@@ -10626,6 +10628,7 @@ kasimaozel.cfd
 kasimdarhber.cfd
 kasimfirsatlariibassvrkmpny.kmnpyfrstlarrbsvr139154.online
 kasimindirimleri.cfd
+kaskovesigortaodemenoktaniz-s.duckdns.org
 kaskovesigortaodemesi-s.duckdns.org
 kaslm-flrsatlari-10-1.cfd
 kaslmdabufrsatlkacllrma.com
@@ -14376,7 +14379,6 @@ paribu-cark.com
 paribu-cekilisi.online
 paribu-cekilisim.live
 paribu-cekilisim.online
-paribu-cekilislerim.live
 paribu-destek.org
 paribu-pepe-cekilis.info
 paribu-pepe-cekilis.link
@@ -16432,6 +16434,7 @@ sf.kswj42.info
 sfee.waitesguide.co
 sffshomesnetsfsf.duckdns.org
 sfgiantslive.com
+sfiegy.surf
 sfjalsflasfaksflkasflkasfljafkasfjasl.lol
 sfjalsflasfaksflkasflkasfljafkasfjasl.xyz
 sfo.emvem.com
@@ -16620,6 +16623,7 @@ sharepoint.nngresearch.net
 sharkninija.com
 sharkturkiye.com
 shashen.top
+shdvdd.com
 she-g8f.pages.dev
 shelternode18.com
 shershvpn.space
@@ -18354,6 +18358,7 @@ trbuyukbenbir.click
 trc006.com
 trcxwedaxm.sharedmsform.com
 trdenizmobilekayit.vercel.app
+trdigitaldenizbasvuru.vercel.app
 trekmesh15.com
 trend-burada-tr.online
 trendcepte.store

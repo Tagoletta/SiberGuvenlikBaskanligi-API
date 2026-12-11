@@ -539,6 +539,7 @@
 1272374371273777177.webredirect.org
 127478900120.duckdns.org
 1274883050699.duckdns.org
+127919552781.webredirect.org
 127919552784050.webredirect.org
 1279199552030.duckdns.org
 127985698545789555899855990.xyz
@@ -740,7 +741,6 @@
 2660176266.cloud
 26610654511269.cloud
 27478900120.bounceme.net
-27478900120127.duckdns.org
 27478900120127.webredirect.org
 2747890012056.duckdns.org
 27660175439.cloud
@@ -1834,7 +1834,6 @@ albedorb.space
 albedorb.world
 albinofennel.com
 albox-tr.online
-ald-logr-lt.myonlineportal.ch
 aldegeldasfaw.duckdns.org
 aldi.kindredmart.shop
 aldi.noblehart.shop
@@ -2770,7 +2769,6 @@ basvrulistem.cfd
 basvrurrrpmrsmynnnkmphyaaa.pro
 basvrurrrprsmynnkmpnyaaaa9183219.info
 basvrurrrprsmynnkmpnyaaaa9183219.pro
-basvruukmpnyasibkreidvi.pro
 basvur-cepte.my-homeip.de
 basvur-toki.com.tr
 basvur.cepteteb-online.com
@@ -2797,6 +2795,7 @@ basvuruform.com
 basvuruformev.com
 basvuruilkevimform.com
 basvurular123675213.sbs
+basvurular235242324.sbs
 basvurular273413.sbs
 basvurularbasladitoki.cloud
 basvurularburdan.cfd
@@ -3089,7 +3088,6 @@ bizdetrend.com
 bizherzamanaktifizkral.com
 bizibosver.com
 bizibosver.net
-bizimgencleryilmazyilmaz.duckdns.org
 bizimleysenar.lol
 bizimleysenasdas.blogspot.com
 bizimsepet-tr.site
@@ -3689,8 +3687,8 @@ cezadosyasorgulama.com
 cezaevinepara.com
 cezagov.com
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4137,6 +4135,7 @@ denizbank.mobilbasvur.cfd
 denizbank.ozelekran.cfd
 denizbankdestek.com
 denizfinansman.cfd
+denizgiyimmagaza.duckdns.org
 denizonlinebasvur.duckdns.org
 denmarkh.shop
 denvor.cyou
@@ -8220,6 +8219,7 @@ kasimaozel.cfd
 kasimdarhber.cfd
 kasimfirsatlariibassvrkmpny.kmnpyfrstlarrbsvr139154.online
 kasimindirimleri.cfd
+kaskovesigortaodemenoktaniz-s.duckdns.org
 kaskovesigortaodemesi-s.duckdns.org
 kaslm-flrsatlari-10-1.cfd
 kaslmdabufrsatlkacllrma.com
@@ -8413,7 +8413,6 @@ kmogren-kmbilgilendirici.firebaseapp.com
 kmogren.xyz
 kmogreninsorgulayin.web.app
 kmpgunkcrma.duckdns.org
-kmphyaabprmsynnbsvrrsonfrlati.online
 kmphyaprmsynnbasvrr25748.pro
 kmpnyaaavasvrrrusofnrsalari.online
 kmpnyaabasvrrrprsmynn.online
@@ -9594,8 +9593,6 @@ mhsmsmsmsmmm.xyz
 mhsmsmsmsmsms.xyz
 mhsmsmsmsmszz.xyz
 mhsraaggwa.cfd
-mhsraaggwa.rest
-mhsraaggwa.sbs
 mhsraca.cfd
 mhsraca.sbs
 mhsraca.site
@@ -12351,6 +12348,7 @@ sf.kswj42.info
 sfee.waitesguide.co
 sffshomesnetsfsf.duckdns.org
 sfgiantslive.com
+sfiegy.surf
 sfo.emvem.com
 sfromiledra-es.com
 sfrundamolu-ai.com
@@ -12386,6 +12384,7 @@ sharepoint.nngresearch.net
 sharkninija.com
 sharkturkiye.com
 shashen.top
+shdvdd.com
 she-g8f.pages.dev
 shift-api-control.com
 shifts.icu
@@ -12683,7 +12682,6 @@ sonfirsatlarihemenyakala.xyz
 sonfirsatlarkmpnyaaa1200.info
 sonfirsltarrribkmpnyabsavr.info
 sonfristlarrskmpnabascr937125.info
-sonfrlasaltikmpnyasirfvsavr.info
 sonfrlstarrkmpnya18232.online
 sonfrsiattlarbsasvrkmnpyaaa.pro
 sonfrsltar2371.info
@@ -13723,6 +13721,7 @@ trbuyukbenbir.click
 trc006.com
 trcxwedaxm.sharedmsform.com
 trdenizmobilekayit.vercel.app
+trdigitaldenizbasvuru.vercel.app
 trend-burada-tr.online
 trendcepte.store
 trendly-shops.online
@@ -14257,7 +14256,6 @@ vatandas-uyap.eu
 vatandas-uyap.sbs
 vatandas-uyapgov.sbs
 vatandasgiris.org
-vaysizinbenasdsda.duckdns.org
 vazoist34.linkpc.net
 vazz3321.site
 vbcdjsnsm.click
@@ -15271,7 +15269,6 @@ yolcu360filosu.com
 yolcufilom.com
 yolcum360.com
 yolink.cloud
-yoluyok.duckdns.org
 yomeneskters.duckdns.org
 yonelt.site
 yonelttir.live
