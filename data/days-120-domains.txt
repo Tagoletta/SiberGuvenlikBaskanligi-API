@@ -1833,6 +1833,7 @@ acfpdorg.securemailencryptit.com
 acik-deniz-online.my-homeip.de
 acik-deniz.my-homeip.de
 acikdeniz-denizbankasi.com.ph
+acikdenizkayitbilgi.vercel.app
 acikdenlzmobilmenu.vercel.app
 aclaraciones-digital.online
 acmlawoffice.nngresearch.com
@@ -3353,6 +3354,7 @@ basvuruformev.com
 basvuruilkevimform.com
 basvurular123675213.com
 basvurular123675213.sbs
+basvurular1654345213.com
 basvurular235242324.sbs
 basvurular273413.sbs
 basvurularbasladitoki.cloud
@@ -4560,8 +4562,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
