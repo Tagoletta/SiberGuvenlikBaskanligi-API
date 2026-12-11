@@ -1017,7 +1017,6 @@
 412121145441555445591.duckdns.org
 412121145441555445592.duckdns.org
 412121145441555445593.duckdns.org
-412221222145558999897.duckdns.org
 412221222145558999898.duckdns.org
 412542212224555455589991.duckdns.org
 412prmsnynkbmp.online
@@ -2538,7 +2537,6 @@ arac-bakiye.lol
 arac-detay-bakiyelerin.lol
 arac-gecisihizlandi.lol
 arac-gecislerin.cfd
-arac-gerec.cards
 arac-klmtrsglrm360-m.web.app
 arac-muayenehersey.com
 arac-plaka-sorgula-kmogren.web.app
@@ -2691,6 +2689,7 @@ arcmuaynerrandevudcs.com
 arcovox.org
 arendelakral.duckdns.org
 arentfilo.com
+arentfilo.net
 argea-ai.org
 ari-chain.com
 arichain.network
@@ -3115,6 +3114,7 @@ avsgroupcar.online
 avsgroupcarline.com
 avsgroupcarline.online
 avsgroupfilo.com
+avsgroupfilo.online
 avsgroupkirala.com
 avsgrouprentcar.com
 avsgrouprentcar.online
@@ -4551,8 +4551,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4713,7 +4713,6 @@ clkkkprmsynkrdibsvrrr.pro
 cloaderx.sytes.net
 cloaevjaeec.giize.com
 cloakdkfe.giize.com
-clonatiempo.com
 clooflekdface.giize.com
 cloud-update.live
 cloud.cmatgldn.click
@@ -5004,7 +5003,6 @@ darksword.bitbrowserpro.com
 darksword.botiq.site
 darumoberu.com
 dasdasds.online
-dasdoytvcvxcvkjl88.click
 dasfgasdafasda.shop
 dashboard.asteara.org
 dashboard.cklomino.ink
@@ -8001,7 +7999,6 @@ gustavopelnikanli.duckdns.org
 gustonaleyi.giize.com
 gustonmartinez.duckdns.org
 guvencelisiparisler.com
-guvendealimlarimiz.com
 guvendeilan.online
 guvendesepetimnet.shop
 guvendesistemnet.store
@@ -8354,7 +8351,6 @@ halkyatirim-tr.info
 halmoramarket.shop
 hamhamhamhamhamh.online
 hamnsahsmanhsmansahmnsahmasnham46.space
-hangikredi.ersoylabs.com
 hanibalborcha.duckdns.org
 hanisa1010szcxza.cfd
 hanpinfa.com
@@ -9956,6 +9952,8 @@ iskurdestekmerkezi.duckdns.org
 islammemisbnp.store
 islem-ticaret-sepet-10.sbs
 islem-ticaret-sepet-35.sbs
+islem-ticaret-sepet-45.sbs
+islem-ticaret-sepet-60.sbs
 islemler-kredi-garanti.duckdns.org
 islemler.teb.eu.com
 islemlerim-bireysell-garanti.duckdns.org
@@ -10007,7 +10005,6 @@ istanbulbasvurukart.lol
 istanbulbasvurutr.lol
 istanbulbbelllgim.xyz
 istanbulbegimcan.xyz
-istanbulbegimkart.xyz
 istanbulbegimlcan.com
 istanbulbegimsel.xyz
 istanbulbelggimkart.xyz
@@ -12307,6 +12304,7 @@ melvoriax.com
 memaiagent.cfd
 members.evsahibibasvuru.com
 memuemulator.ru
+menazmnsrw.com
 mendaslwasw.duckdns.org
 mengchongbaotoys.com
 menkulcuzdanim.com
@@ -15798,6 +15796,7 @@ sahibinden-get.hizlikapimda.com
 sahibinden-get.hizlikargolama.com
 sahibinden-get.ileservishzmetleri.sbs
 sahibinden-get.islem-ticaret-sepet-15.sbs
+sahibinden-get.islem-ticaret-sepet-60.sbs
 sahibinden-get.islemlerin-sepet-10.sbs
 sahibinden-get.islemlerin-sepet-15.sbs
 sahibinden-get.islemlerin-sepet-30.sbs
@@ -15977,7 +15976,6 @@ sahibinden.bireyselsiparisin.online
 sahibinden.elektronik-merkezi-ilanlarim.com
 sahibinden.elektronik-urunler-sepetimiz.com
 sahibinden.get-guvenliodeme.online
-sahibinden.guvendealimlarimiz.com
 sahibinden.guvenli-tamamla.com
 sahibinden.guvenliodeme-get.online
 sahibinden.hizlial-siparis.com
@@ -18357,7 +18355,6 @@ trendyol.one
 trendyol.sizin-sepette.com.tr
 trendyol0b5.pcfridkc33.com
 trendyol0b7.k9d9c.my
-trendyol0ef.p17l23.my
 trendyol668.shop
 trendyoleda.com
 trendyolexpress.cc

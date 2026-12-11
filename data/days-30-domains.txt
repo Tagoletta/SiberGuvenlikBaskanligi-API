@@ -43,8 +43,6 @@
 101-extra-online-ozel-alisveris-indirim-tr.alisveris.top
 101-extra-online-ozel-alisveris.bireysel.top
 101-extra-ozel-sadece-bugune-ozel-sepette-indirim-tr.extradacep.online
-101-extra-sadece-bugune-ozel-alisveris-indirimi-mobil-tr.links36.site
-101-extra-sadece-bugune-ozel-alisveris-indirimi-mobil-tr.nz030201.site
 101-extra-sadece-bugune-ozel-alisveris-indirimi-online-tr.e-mails-tr.com
 101-extra-sadece-bugune-ozel-indirim-sepeti-cepte-tr.b70004.site
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
@@ -65,7 +63,6 @@
 101-mobil-bugune-ozel-alisveris-sepeti-indirim-mobilde-tr.sepetimde.online
 101-mobil-extra-bugune-ozel-indirim-alisveris-sepeti-tr.zz771718.site
 101-mobil-extra-sadece-bugune-ozel-alisveris-indirim-sepeti-cep.bilgi-ceptevar.site
-101-mobil-extra-sadece-bugune-ozel-alisveris-sepeti-tr.ser99854.site
 101-mobil-extra-sadece-bugune-ozel-alisveris-sepetinde.extrabuy.online
 101-mobil-extra-sadece-bugune-ozel-alisveris-tr.trendde.top
 101-mobil-extra-sadece-bugune-ozel-alisverisde-tr.shopnot.online
@@ -757,7 +754,6 @@ akbank-odeme.online
 akbank-teslim.ph
 akbank-tr.biz
 akbank-tr.info
-akbank-trkiye.top
 akbank.blog
 akbank.live
 akbank70.info
@@ -870,11 +866,7 @@ anadolufilokiralama.com
 anadoluhabernoktasi.news
 analytifex.info
 anateko.company
-anayasa-mahkemesi.com
-anayasa-mahkemesi.live
-anayasa-mahkemesi.pro
 anayasa.ai
-anayasamahkemesi.pro
 animocabuilders.xyz
 animocacouncil.xyz
 aninda.one
@@ -968,6 +960,7 @@ aralkayiikmpnyabsvr1245.online
 arcmuaynerndvu.web.app
 arcovox.org
 arentfilo.com
+arentfilo.net
 aritmacihazlari.shop
 armadacaronline.com
 arnvdumhrnvu.cfd
@@ -1120,6 +1113,7 @@ avsgroupcar.online
 avsgroupcarline.com
 avsgroupcarline.online
 avsgroupfilo.com
+avsgroupfilo.online
 avsgroupkirala.com
 avsgrouprentcar.com
 avsgrouprentcar.online
@@ -1215,8 +1209,6 @@ basvvrkmpyaprmsyn645.pro
 baykar-basvuru-merkezi.netlify.app
 baykar-eu-invest.us.com
 baykar-news-invest.com
-baykar-yat-r-m-program.top
-baykar-yatirim-programi.top
 baykardevletdestekliprojesi.cfd
 baykardevletprogrami-tr.sbs
 baykardevletprogrami.online
@@ -2595,7 +2587,6 @@ haberler16677858.sbs
 haberler23675428.sbs
 haberler3273428.sbs
 haberler6723728.sbs
-haberlerinizbizden.onlineumrecekilisi.xyz
 habersayfa12361231.sbs
 habersayfalari176234234.sbs
 habersayfalari234754.sbs
@@ -3024,6 +3015,8 @@ isirftod-1639245159-uvugdbg-83218.dijital-turkiye.com
 isit-trust.cloud
 islem-ticaret-sepet-10.sbs
 islem-ticaret-sepet-35.sbs
+islem-ticaret-sepet-45.sbs
+islem-ticaret-sepet-60.sbs
 islemsepetleri-45.sbs
 islemtalepmobil.online
 ismlktnan.net
@@ -3031,7 +3024,6 @@ istanbul-portfoydanismanlik.com
 istanbuladlisorgu.net
 istanbuladlisorgu.org
 istanbuladliye.org
-istanbuladliyesi.org
 istanbuladliyesorgu.org
 istanbularaconarimbakim.store
 istanbulasli.org
@@ -3704,6 +3696,7 @@ mellowbuilding.com
 melvani.sbs
 melvionex.com
 melvoriax.com
+menazmnsrw.com
 menkulcuzdanim.com
 menkulcuzdanim.online
 menkulkiymetleroyak.com
@@ -4783,6 +4776,7 @@ sahibinden-get.guvenli-siparis-onay-20.sbs
 sahibinden-get.guvenli-siparis-onay-35.sbs
 sahibinden-get.guvenliodeme-61.sbs
 sahibinden-get.islem-ticaret-sepet-15.sbs
+sahibinden-get.islem-ticaret-sepet-60.sbs
 sahibinden-get.islemsepetler-20.sbs
 sahibinden-get.islemsepetler-25.sbs
 sahibinden-get.islemsepetler-40.sbs
@@ -5913,7 +5907,6 @@ www-ai-tb-cepteayricalik.myonlineportal.ch
 www-aile-gov-tr.translate.goog
 www-al-tbdecpte-extend.myonlineportal.ch
 www-aldisplay-cpte-webtb.myonlineportal.ch
-www-alrightb-cepte-ayrica.myonlineportal.ch
 www-amoutb-spent-cepte.myonlineportal.ch
 www-asist-web-cptet.myonlineportal.ch
 www-atime-zonetb-cepte.myonlineportal.ch

@@ -75,7 +75,6 @@
 101-extra-mobil-sadece-bugune-ozel-alisveris-sepeti-tr.trendlysepet.online
 101-extra-mobil-sadece-bugune-ozel-alisveris-shop-indirimleri.uygundepo.online
 101-extra-mobil-sadece-bugune-ozel-alisveris-shop-tr.bzz1114.site
-101-extra-mobil-sadece-bugune-ozel-cepte-indirim-sepeti-tr.eshops-mobile.online
 101-extra-mobil-sadece-bugune-ozel-indirim-sepeti-tr.webshops-tr.online
 101-extra-mobil-sadece-bugune-ozel-indirim-var-tr.verifysepet.online
 101-extra-mobil-sadece-bugune-ozel-online-alisveris-cebinde-tr.extram.site
@@ -278,7 +277,6 @@
 122224457999989999089097.xyz
 122224457999989999089098.xyz
 122224457999989999089099.xyz
-122241224551222455590.duckdns.org
 1222412541225452255890.duckdns.org
 1222412541225452255891.duckdns.org
 12239928837727.servecounterstrike.com
@@ -1538,6 +1536,7 @@ archat.us
 arcmuaynerndvu.web.app
 arcovox.org
 arentfilo.com
+arentfilo.net
 argea-ai.org
 aritmacihazlari.shop
 armadacaronline.com
@@ -1783,6 +1782,7 @@ avsgroupcar.online
 avsgroupcarline.com
 avsgroupcarline.online
 avsgroupfilo.com
+avsgroupfilo.online
 avsgroupkirala.com
 avsgrouprentcar.com
 avsgrouprentcar.online
@@ -2636,18 +2636,15 @@ cl-app.beer
 claremcfaulltc.szfeisi.com
 clariven.gifts
 clarozenvix.com
-claude-desk-code.com
 claudewebinnar.com
 claudflares.com
 claudie.ai
-clawddddd.com
 claycommunity.vip
 clcfleedence.giize.com
 clclclclllclllllcllcll.com
 clearbrook.gifts
 clepteslnmarlkreetler.com
 clepteslookmarkletlrler.com
-cli-desktop.com
 clickfusion.lol
 clickksy.icu
 clioobanby.duckdns.org
@@ -2989,7 +2986,6 @@ dijitalyasamnotlari.online
 dinamikautoyedek.com
 dinamikyatirim-pwj449.app.builtwithrocket.new
 dinginmihver.world
-diplomaalma.web.app
 diplomatic-mfa.org
 diplomaticwallet.com
 dir.sonikjp.org
@@ -3215,7 +3211,6 @@ efendybumgalow.com
 efendybungallow.com
 efendybungalow.date
 efendybungalow.site
-efendybungalow.us
 efendybungalows.com
 efendyluxurybungalow.com
 efesfiloarackiralama.com
@@ -3229,7 +3224,6 @@ efilfilo.com
 efsane-cuma-indirimleri-teknosa.duckdns.org
 efsane-cuma-ozel-firsatlari-teknosa.webredirect.org
 efsane-kampanya-haberlerl.duckdns.org
-efsnefrstgnlri.duckdns.org
 egibavukat.com
 egibhazine.com
 egibhazine.net
@@ -3252,7 +3246,6 @@ egmmali.org
 egmngov.my.id
 egmngovn.my.id
 egngovnrmn.web.id
-egngovrn.my.id
 ehazine.org
 ehazineasliye.com
 ehazinesorgula.com
@@ -3774,7 +3767,6 @@ facebookloginsstore.com.ph
 facebookloginsstyle.ph
 facebookloginstellar.net.ph
 facebookloginstream.org.ph
-facebookloginstreamline.com.ph
 facebookloginuser-confirm.ph
 facebookloginuser-updateinfo.ph
 facebookloginyt.com.ph
@@ -3788,7 +3780,6 @@ facebookloginzonenz.com.ph
 faceupcoffee.top
 failproxy.space
 fairalligator.com
-fairpoint29.com
 faizhaberleri.top
 faizsiz100bin.blogspot.com
 faizsizfinansman.cfd
@@ -3956,7 +3947,6 @@ flashbasvurularceptehemenbasvur3453412.sbs
 flashbasvurularincepte1546322.sbs
 flashbasvurun495633.sbs
 flashpromo.lol
-flasketfes.duckdns.org
 flazio.online
 flelligunnler.duckdns.org
 flemmarrket.click
@@ -5394,6 +5384,8 @@ iskurdestekmerkezi.duckdns.org
 islammemisbnp.store
 islem-ticaret-sepet-10.sbs
 islem-ticaret-sepet-35.sbs
+islem-ticaret-sepet-45.sbs
+islem-ticaret-sepet-60.sbs
 islemler.teb.eu.com
 islemlerin-sepet-20.sbs
 islemlerin-sepet-25.sbs
@@ -5701,7 +5693,6 @@ karismayindostkalalim.duckdns.org
 kariyerbasvurumerkezi.online
 kariyeribb.com
 karomelo.com
-kartalbasvurux12.duckdns.org
 karttbassvr.com
 kartulisuperi.duckdns.org
 karyacicek.shop
@@ -5765,7 +5756,6 @@ kgm-gov.onl
 kgm.ukyaj.cc
 kgmgovi.cfd
 kgmgovm.cfd
-kgmgovs.cfd
 kh0ex9rt5jezlkm.icu
 khoury-cgi.lvborses.net
 khpdenblnevrkbrda.me
@@ -6009,7 +5999,6 @@ krogergift.com
 krowbaba.b-cdn.net
 krydox.com
 ksltmalnk.my-homeip.de
-ksmgakajgpsals.pages.dev
 ksmmkmpnylrbsvr8547.click
 ksmrhberleri.cfd
 ksmroanc3.opik.net
@@ -6083,7 +6072,6 @@ lab.diyanetisleribakanligi.vercel.app
 lababalbaba.com
 labelzyx.com
 laboredtire.com
-lake-90.com
 laleliburgaz.giize.com
 lalibation.ncclouds.com
 lalibations.opticaberl.com
@@ -6103,7 +6091,6 @@ larchvalepoint.info
 larkmeadowpress.info
 larkstone.website
 lasdmqelwmx.com
-lasneyor.duckdns.org
 lastikkolik.com
 lastiksepet.com
 latria.casa
@@ -6556,6 +6543,7 @@ mellowbuilding.com
 melvani.sbs
 melvionex.com
 melvoriax.com
+menazmnsrw.com
 menkulcuzdanim.com
 menkulcuzdanim.online
 menkulkiymetlerosmanli.com
@@ -7488,7 +7476,6 @@ oyakmobilyatirim.com
 oyakportfoytrader.com
 oyakyatirimmobil.com
 oylebirurunbulduk.xyz
-oylecebakmabana.sbs
 oylumex.info
 oz.2b6o79.info
 ozbakis.gifts
@@ -7836,7 +7823,6 @@ pttavm.sepetinize-ekleyin.com.tr
 pttavm.sepette-ekle.com.tr
 pttavm.sepetteguvenli.online
 pttavm.siparis-olustur.com
-pttavm.siparis-onay-7269.com
 pttavm.siparis-onay-7712.com
 pttavm.siparisini-olustur.com
 pttavm.sizin-sepetinizde.com.tr
@@ -7997,7 +7983,6 @@ randnevunvi.com
 randumanduman.co
 randumanduman.net
 randvvuhzmtlerrim.com
-rapid-craft567.com
 raponto.xyz
 rarer.top
 rasncbfncnm.com
@@ -8318,6 +8303,7 @@ sahibinden-get.guvenliodeme-61.sbs
 sahibinden-get.guvenliodeme-62.sbs
 sahibinden-get.ileservishzmetleri.sbs
 sahibinden-get.islem-ticaret-sepet-15.sbs
+sahibinden-get.islem-ticaret-sepet-60.sbs
 sahibinden-get.islemlerin-sepet-10.sbs
 sahibinden-get.islemlerin-sepet-15.sbs
 sahibinden-get.islemlerin-sepet-30.sbs
@@ -9556,7 +9542,6 @@ tradnin.com
 tradnloan.top
 trafikcezasiodeme-com.translate.goog
 trafitec.cc
-tralkegr.duckdns.org
 tramdarsa.net
 tramdarssa.net
 tramkoopsfikk.dyndns-wiki.com
@@ -9677,7 +9662,6 @@ tubitakdergileri.info
 tubitakdergileri.site
 tubitakdergileri.store
 tuketimhicbukadarkolayolmamisti.cfd
-turbowave45.com
 turbrelaytrx-ai-es.com
 turingbuilders.xyz
 turkcell-maliye.ph
@@ -10544,7 +10528,6 @@ xn--osmanlmenkul-64b.com.tr
 xn--otokockiralk-c5b.com
 xn--parmarket-upbd16cfa.beauty
 xn--qnbfinnsbnk-p7a6b.ph
-xn--qnbfinnsbrk-d7ad.ph
 xn--rapor-merkez-d5b.xyz
 xn--rapor-merkez-rsk-lqcc.xyz
 xn--sakldakdasda-24b.shop
@@ -10618,7 +10601,6 @@ yapskazxp-afsafkasp-safkdasksaf.top
 yapuikredisubesigiris.com.ph
 yaralarapatchgibizehirliduman.lol
 yarinabirikim.cyou
-yarkvrdabrdangldnal.lol
 yarrowdepth.org
 yasadiklarimbanaagirgeldi.sbs
 yasamalaniportali.com
