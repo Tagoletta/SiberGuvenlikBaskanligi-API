@@ -3136,6 +3136,7 @@ avskocrental.net
 avskurumsalarac.com
 avskurumsalkirala.com
 avskurumsalotomotiv.com
+avsotocar.net
 avsotocars.com
 avsotokirala.net
 avsotokirala.online
@@ -4554,8 +4555,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5559,6 +5560,7 @@ e-hizmetler-20.sbs
 e-hizmetler-40.sbs
 e-imza-filo.com
 e-mobile.my-homeip.de
+e-patsturkpatent.org
 e-rndval.cfd
 e-rndval.com
 e-sagliklibiryasammucadele.digital
@@ -9133,6 +9135,7 @@ hizliotokiralama.net
 hizliotomotivkirala.net
 hizliotomotivkiralama.net
 hizliotomuayenehizmetleri-svg.github.io
+hizliotorentacar.com
 hizlirentacarkirala.net
 hizlirnvdu.duckdns.org
 hizliservis-35bca7801b37.herokuapp.com
@@ -10809,6 +10812,7 @@ kinveralis.online
 kipdownon.net
 kira-sozlesmesi-sistemi.vercel.app
 kiralamago.online
+kiralamayabugunbasla.com
 kiralikarabanavs.com
 kiralikaraclarimislemler.com
 kiralikkonutbasvurularim.cfd
@@ -12798,6 +12802,7 @@ mintora.gifts
 mintvalley.online
 miporuk-tasewilo.lol
 miporukan-tasewilore.lol
+mirageparkhotels.com
 mirror-centos-vault.serveftp.com
 mirteko.com
 misafirdogrulama.com
@@ -15224,6 +15229,7 @@ rabbitmqpro.com
 rabygile.online
 racks-reference-tournament-transmit.trycloudflare.com
 rad2016.publicvm.com
+radarkredi.online
 radarpublico.live
 radaukraine.top
 radium-client.com
@@ -17640,6 +17646,7 @@ tapurandevulari.web.app
 tapusal.web.app
 tapvetrsm.space
 tarakanvpn.online
+tarasapan.click
 tarbil-gov.net
 taresototamirrci34.duckdns.org
 tarim-kredi.com
@@ -19052,6 +19059,7 @@ vartn8iau6vpk.org
 vastrend.com
 vastt2ascaca.ooguy.com
 vasw.faswq.bls.vvasw.c.kasdwqwdasd.click
+vatanarackiralama.com
 vatandas-basvuru-islemleri.sbs
 vatandas-uyap-gov-tr-evrak-dogrulama-uyap.vercel.app
 vatandas-uyap.eu

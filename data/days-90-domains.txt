@@ -741,7 +741,6 @@
 2660176266.cloud
 26610654511269.cloud
 27478900120.bounceme.net
-27478900120127.webredirect.org
 2747890012056.duckdns.org
 27660175439.cloud
 2776449155152618.cloud
@@ -2289,7 +2288,6 @@ arracrndvual.govt.hu
 arracrndvuicn.lozan.com
 arrow-berry-gem.pages.dev
 ars-aek-arn.myonlineportal.ch
-art-rol.myonlineportal.ch
 artardamhr-s.cfd
 artikkatildiburdaherkescabukbak76.site
 artikyalanyokye.sbs
@@ -2625,6 +2623,7 @@ avskocrental.net
 avskurumsalarac.com
 avskurumsalkirala.com
 avskurumsalotomotiv.com
+avsotocar.net
 avsotocars.com
 avsotokirala.net
 avsotokirala.online
@@ -2750,7 +2749,6 @@ basakcicekcilik.com.tr
 basbrrkmpyprmsyn1454.online
 basbugrentacar.com
 basewise.cc
-baskenslfmds.click
 bassslyyyrz.duckdns.org
 bassvrnzbzldv.cfd
 basv-gunlgm.top
@@ -3689,8 +3687,8 @@ cezadosyasorgulama.com
 cezaevinepara.com
 cezagov.com
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4459,6 +4457,7 @@ e-hizmetler-20.sbs
 e-hizmetler-40.sbs
 e-imza-filo.com
 e-mobile.my-homeip.de
+e-patsturkpatent.org
 e-rndval.cfd
 e-rndval.com
 e-saglkrhber.cfd
@@ -6395,7 +6394,6 @@ haberler10385.sbs
 haberler10978.sbs
 haberler111211123.sbs
 haberler112123.sbs
-haberler11237489.sbs
 haberler1124414.sbs
 haberler11255126423.sbs
 haberler1126423.sbs
@@ -7116,6 +7114,7 @@ hizliotokiralama.net
 hizliotomotivkirala.net
 hizliotomotivkiralama.net
 hizliotomuayenehizmetleri-svg.github.io
+hizliotorentacar.com
 hizlirentacarkirala.net
 hizlirnvdu.duckdns.org
 hizliservis-35bca7801b37.herokuapp.com
@@ -8349,6 +8348,7 @@ kinveralis.online
 kipdownon.net
 kira-sozlesmesi-sistemi.vercel.app
 kiralamago.online
+kiralamayabugunbasla.com
 kiralikarabanavs.com
 kiralikkonutbasvurularim.cfd
 kiralikotoavs.com
@@ -9598,7 +9598,6 @@ mhsglklarnvdu.cfd
 mhsmsmsmsmmm.xyz
 mhsmsmsmsmsms.xyz
 mhsmsmsmsmszz.xyz
-mhsraaggwa.cfd
 mhsraca.cfd
 mhsraca.sbs
 mhsraca.site
@@ -9693,6 +9692,7 @@ minilomiafile.giize.com
 ministryofsound2026.digital
 mintora.gifts
 mintvalley.online
+mirageparkhotels.com
 mirror-centos-vault.serveftp.com
 mirteko.com
 misafirdogrulama.com
@@ -11448,6 +11448,7 @@ rabbitmqpro.com
 rabygile.online
 racks-reference-tournament-transmit.trycloudflare.com
 rad2016.publicvm.com
+radarkredi.online
 radarpublico.live
 radaukraine.top
 radnewage.com
@@ -13137,6 +13138,7 @@ tapu.surf
 tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
 tapusal.web.app
+tarasapan.click
 tarim-kredi.com
 tarim-tr.info
 tarimbirlikmarket.com
@@ -14258,6 +14260,7 @@ vartn8iau6vpk.org
 vastrend.com
 vastt2ascaca.ooguy.com
 vasw.faswq.bls.vvasw.c.kasdwqwdasd.click
+vatanarackiralama.com
 vatandas-uyap-gov-tr-evrak-dogrulama-uyap.vercel.app
 vatandas-uyap.eu
 vatandas-uyap.sbs
@@ -14927,7 +14930,6 @@ www-teb-com-tr-emekli-kampanya-firsatlari.myonlineportal.eu
 www-teb-com-tr-emeklilik-promosyonu.my-homeip.de
 www-teb-com-tr-firsatlar-emeklilik.myonlineportal.ch
 www-teb-com-tr-internet-mobil-sube.my-homeip.de
-www-teb-com-tr-internet-subesi.my-homeip.de
 www-teb-com-tr-mobil-site.myonlineportal.ch
 www-teb-com-tr-musteri-girisi.my-homeip.de
 www-teb-com-tr.internet-subesi.site
