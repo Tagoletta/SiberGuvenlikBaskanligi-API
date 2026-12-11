@@ -3696,6 +3696,11 @@ facebookloginambulance.com.ph
 facebookloginanimal.com.ph
 facebookloginapponline.com.ph
 facebookloginbase.org.ph
+facebookloginbookbook.ph
+facebookloginbookbrandvibe.ph
+facebookloginbookbrandvibex.ph
+facebookloginbookstory.ph
+facebookloginbookstoryz.ph
 facebookloginbookvibetrendc.ph
 facebookloginbookvibetrendf.ph
 facebookloginbookvibetrendm.ph
@@ -3711,6 +3716,9 @@ facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
 facebooklogindatabases-media.ph
 facebooklogineditordeal.ph
+facebookloginentrada.com.ph
+facebookloginentrance.com.ph
+facebookloginentrancepage.com.ph
 facebookloginepsilon.com.ph
 facebooklogineye.com.ph
 facebookloginf.com.ph
@@ -3770,6 +3778,7 @@ facebookloginsstyle.ph
 facebookloginstellar.net.ph
 facebookloginstream.org.ph
 facebookloginstreamline.com.ph
+facebookloginuser-confirm.ph
 facebookloginuser-updateinfo.ph
 facebookloginyt.com.ph
 facebookloginzbliss.ph
@@ -5270,6 +5279,9 @@ instagram-login-clone.vercel.app
 instagram-login-lock-confirm-retry-confirm.com.ph
 instagram-login-page1.vercel.app
 instagram-loginn.vercel.app
+instagram-new-login-stage-ad.ph
+instagram-new-login-stage.ph
+instagram-new-login-step.ph
 instagram-reset-team-verify.ph
 instagram-sign-in-page.vercel.app
 instagram-verification.online

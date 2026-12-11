@@ -2132,6 +2132,11 @@ facebook-yardim-service.ph
 facebookandinstagram.com.ph
 facebooklgin.com.ph
 facebooklogin21.blogspot.com
+facebookloginbookbook.ph
+facebookloginbookbrandvibe.ph
+facebookloginbookbrandvibex.ph
+facebookloginbookstory.ph
+facebookloginbookstoryz.ph
 facebookloginbookvibetrendc.ph
 facebookloginbookvibetrendf.ph
 facebookloginbookvibetrendm.ph
@@ -2145,6 +2150,9 @@ facebookloginbrokeragebook.ph
 facebooklogindatabases-login.ph
 facebooklogindatabases-media.ph
 facebooklogineditordeal.ph
+facebookloginentrada.com.ph
+facebookloginentrance.com.ph
+facebookloginentrancepage.com.ph
 facebookloginfairbandfactory.org.ph
 facebookloginfairbandfactorytests.com.ph
 facebookloginfairbandfactorytests.ph
@@ -2154,6 +2162,7 @@ facebookloginfinance-loans.ph
 facebookloginfinance-rich.ph
 facebookloginideas-help.ph
 facebookloginideas-resourceguidebook.ph
+facebookloginuser-confirm.ph
 facebookloginzbliss.ph
 faceupcoffee.top
 failproxy.space
@@ -2931,6 +2940,9 @@ instagram-login-clone-delta.vercel.app
 instagram-login-clone.vercel.app
 instagram-login-page1.vercel.app
 instagram-loginn.vercel.app
+instagram-new-login-stage-ad.ph
+instagram-new-login-stage.ph
+instagram-new-login-step.ph
 instagram-reset-team-verify.ph
 instagram-sign-in-page.vercel.app
 instagram-verification.online
@@ -3609,7 +3621,6 @@ mail.emvem.com
 mail.taoyuancun.com
 mailkemenkumham-go-id.weebly.com
 mailmgm.weebly.com
-maintenance-freelance-lunch-minister.trycloudflare.com
 makemqui.buzz
 makemqui.icu
 makeneg458.workers.dev
