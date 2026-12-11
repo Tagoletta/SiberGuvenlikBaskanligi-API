@@ -459,7 +459,6 @@
 122048882008329.bounceme.net
 122111145541155455455899990.duckdns.org
 122111145541155455455899992.duckdns.org
-12211455441554555889894.xyz
 12211455441554555889895.xyz
 12212111455447885588952225590.duckdns.org
 12212111455447885588952225591.duckdns.org
@@ -3681,8 +3680,8 @@ cezadosyasorgulama.com
 cezaevinepara.com
 cezagov.com
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -7522,7 +7521,6 @@ indirimsel-tr.online
 indirimsepeticep.online
 indirimtakip.online
 indirimyuzbirzs.duckdns.org
-indrismteklfsdnfdv.com
 indrmlrmbnlrkapida-kpaid-9sn3dk.sbs
 industryspotlightreport.com
 ineroz.com

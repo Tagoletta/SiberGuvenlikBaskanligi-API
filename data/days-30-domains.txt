@@ -3504,7 +3504,6 @@ liveupdate.shop
 livingmist.com
 ljwz.site
 lk-nintynine.com
-lnaktnaksnta.net
 lndirim-cepte-flrsatlar-sizinle.duckdns.org
 lnltaknas.net
 lnltkanan.net
@@ -3913,7 +3912,6 @@ moyin.ensiwei.com
 mrcfilo.com
 mrnfilo.com
 mrxie.asia
-msagsdgv.art
 msdn.ajax-microsoft.com
 mskoanctras.theworkpc.com
 mta-sts.mail.taoyuancun.com
@@ -4903,7 +4901,6 @@ server-dark-raptor.com
 server.vietnam852.com
 service.saveai.vip
 service.system
-servis-hizmet.online
 setup-assistant.com
 setuppdfsoft.com
 sf.kswj42.info
