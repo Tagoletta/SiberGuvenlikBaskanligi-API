@@ -1008,7 +1008,6 @@
 541251765.cloud
 54126694271275.cloud
 5430811591840151.sbs
-543543534534.sbs
 5435663434565.sbs
 544504d7fe1e.xyz
 551099127572.cloud
@@ -10991,6 +10990,7 @@ pnmrud.cc
 pnzx6dwm5ed0amqrjq-y.com
 poadvewxca.giize.com
 poadvnave.giize.com
+pobierz-kwote-bonusu.shop
 pocketbench.info
 pocleamvec.giize.com
 pocolink.com
@@ -11182,7 +11182,6 @@ pttavm.ilan-sepetlerimiz-buradan.com
 pttavm.ilanlar.duckdns.org
 pttavm.ile-guvenlice-web-tr.com
 pttavm.ile-odemeyi-tamamla.com
-pttavm.ile-onay-sepete.net.tr
 pttavm.ile-sepet-islemleri.net.tr
 pttavm.ile-sepete-islemler.info.tr
 pttavm.ile-sepete-islemler.net.tr
@@ -13262,6 +13261,7 @@ techw.eu.cc
 techzofy.com
 teenage-summaries-wild-weekly.trycloudflare.com
 teenfinger.online
+tefasportfoyyonetimtr.com
 tej0kygaj0g3-tad7.workers.dev
 tek-tkla-lndirim.com
 tekbasvuru.abrdns.com
@@ -13563,6 +13563,7 @@ tr-islemlerin-web-alisveris.online
 tr-link-forw.my-homeip.de
 tr-medevlet-aidatt-iade-bilgi-sorgu-ekran.ph
 tr-odemeilan.online
+tr-param-guvende.link
 tr-profit-aiapp.com
 tr-sahibinden.com.tr
 tr-sepettex.online
@@ -13893,7 +13894,6 @@ tvtrkmynexx.duckdns.org
 tvtrkogren.org
 tvtrkrndv.duckdns.org
 tvtrkrndvu.co
-tvtrkrnvdmlrm.com
 tvtrkslerdenrvd.duckdns.org
 tvtrkslerdenrvdalhmn.com
 tvturandevusu.cfd
