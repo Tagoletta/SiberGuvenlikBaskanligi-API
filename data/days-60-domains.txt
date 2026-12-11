@@ -5660,7 +5660,6 @@ kaita1reklamhizmetleri.sbs
 kaitaellemeentermenter.sbs
 kaitareklamhizmetleri.sbs
 kajkasfnasn.com
-kalakaldimdyorbirbasisma.sbs
 kalbimdesaklibirisin.xyz
 kalemmonst.duckdns.org
 kalskemnsner.duckdns.org
@@ -9317,7 +9316,6 @@ teklifzamani.abrdns.com
 teknikdepom.com.tr
 teknikhangar.com.tr
 teknomarket35.com
-teknsoa.shop
 tektiklahizlihizmet.site
 tektikmettoreko.sbs
 tektikonlinehizmet.site
