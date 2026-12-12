@@ -1819,7 +1819,6 @@ aktuelfirsati.duckdns.org
 aktuelindirimgunleri.duckdns.org
 aktuelindrm-101.com
 aktuelkmp-101.com
-aktuelsinirlisayiak.sbs
 aktuelsite.click
 akyatirim-tr.cfd
 akyatirim.info
@@ -1898,7 +1897,6 @@ alisveris-sepetinde-20.sbs
 alisveris-sepetinde-25.sbs
 alisveriscebinde.store
 alisverisepet-islem-10.sbs
-alisverisepetin-13.sbs
 alisverisepetislem-15.sbs
 alisverisfirsati.com
 alisverisfirsatlari.com
@@ -3251,7 +3249,6 @@ brilliancefragment.shop
 brily.org
 brintaxo.com
 british-daily.com
-britishairways-noon-garantibbva.com.ph
 broadcastiy.com
 brockdevelopmentcorp.szfeisi.com
 brodyagup.com
@@ -5478,7 +5475,6 @@ filsonlismrkst.duckdns.org
 filtreden-al-urunlerini.sbs
 fin-zen-ai.com
 financialmatcher.com
-finansaldestekler.cfd
 finansbankasi-eqnbsube.ph
 finansbankkredi.ph
 finansbul.net
@@ -6297,6 +6293,7 @@ gustavomartinz.duckdns.org
 gustavopelnikanli.duckdns.org
 gustonaleyi.giize.com
 gustonmartinez.duckdns.org
+guvende-sepetin-online-5.sbs
 guvendesepetimnet.shop
 guvendesistemnet.store
 guvendeticaretnet.store
@@ -7460,7 +7457,6 @@ ile-sepet-islemleri.com.tr
 ile-sepet-islemleri.info.tr
 ile-sepet-islemleri.net
 ile-sepet-islemleri.net.tr
-ile-sepete-islemler.com.tr
 ile-sepetiniz.com.tr
 ile-siparis-olustur.com
 ile-siparisiniz.com.tr
@@ -9447,7 +9443,6 @@ metakaitaamin.duckdns.org
 metalaroralarburalar.sbs
 metamanus.im
 metaoflinereklam34.sbs
-metaorasiburasioffline.sbs
 metareklamlari.cfd
 metareklamlari.cyou
 metareklamlari.sbs
@@ -11941,6 +11936,7 @@ sahibinden-get.alisverislersepet-35.sbs
 sahibinden-get.e-hizmetler-10.sbs
 sahibinden-get.e-hizmetler-40.sbs
 sahibinden-get.e-servisler10.sbs
+sahibinden-get.guvende-sepetin-online-5.sbs
 sahibinden-get.guvenle-ode-10.sbs
 sahibinden-get.guvenle-ode-15.sbs
 sahibinden-get.guvenle-ode-20.sbs
@@ -11987,6 +11983,7 @@ sahibinden-get.mobilservisleri-43.sbs
 sahibinden-get.mobilservisleri-45.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
+sahibinden-get.servis-islemleri-guvende-22.sbs
 sahibinden-get.servisepetin-10.sbs
 sahibinden-get.servisepetin-15.sbs
 sahibinden-get.servisepetin-20.sbs
@@ -12686,7 +12683,6 @@ sollink.cloud
 solska.etler.sizler.icin.hasdawww.click
 somelitersofblood.pw
 somlarletler.com
-son.firsatlar.bitiyor.hizmelgk.click
 son.gun.hizli.islemler.firmamslslqs.click
 son.gun.hizli.islemler.osofkdosad23.click
 son.gun.hizli.islemler.realmardinssad23.click
@@ -12969,7 +12965,6 @@ subem.cepteteb-online.com
 subemdunya.com
 subesizmobilekranlari.duckdns.org
 submarinergold777.duckdns.org
-subplatewallet.com
 succinctbuilders.xyz
 succinctstomach.com
 sucdens.co
@@ -13695,7 +13690,6 @@ tr-webalisveris-tr-getislemler.online
 tr-webalisverisler-tr-getalisveris.online
 tr-webalisverisler-tr-getislemler.online
 tr-webislemler-alisveris-get.online
-tr-webislemler-get-alisveris.online
 tr-webislemler-tr-getalisverisler.online
 tr-webislemler-tr-getislemler.online
 tr-webislemlerim-getalisveris.online
@@ -13897,7 +13891,6 @@ turkeysystems.org
 turkeywish.com
 turkfinex.digital
 turkgm-gov.cc
-turkhavayollari.se
 turkiaee.dothome.co.kr
 turkish-air-lines.ru
 turkishairlines-alibaba.com.ph
@@ -15429,8 +15422,6 @@ zeloriaquadsok.com
 zeluspanel.online
 zeluspanelveriyoruz.click
 zelussorgupaneli.xyz
-zen3bet.shop
-zen8bet.shop
 zenavero.gifts
 zencarsfilo.com
 zenimar.com

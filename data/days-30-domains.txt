@@ -1511,7 +1511,6 @@ cepte-lndirim-flrsatlari.duckdns.org
 cepte-lndirim-gunleri.com
 cepte-teb-den.my-homeip.de
 cepte-teb-mobil-giris.interinterlink.com
-cepte-teb-pro.my-homeip.de
 cepteb.mobile-login.org
 ceptebi.my-homeip.de
 ceptebli.my-homeip.de
@@ -2548,6 +2547,7 @@ gunun-firsatlari-market-bim.duckdns.org
 guohfbmxpq8shda.icu
 gupiao.dev
 gurgnecler.com
+guvende-sepetin-online-5.sbs
 guvendesepetimnet.shop
 guvendesistemnet.store
 guvenilir-islemler.com
@@ -4816,6 +4816,7 @@ sahibinden-get.alisveris-sepeti-guvende-35.sbs
 sahibinden-get.alisverislersepet-35.sbs
 sahibinden-get.e-hizmetler-10.sbs
 sahibinden-get.e-hizmetler-40.sbs
+sahibinden-get.guvende-sepetin-online-5.sbs
 sahibinden-get.guvenle-ode-10.sbs
 sahibinden-get.guvenle-ode-15.sbs
 sahibinden-get.guvenle-ode-20.sbs
@@ -4841,6 +4842,7 @@ sahibinden-get.mobilservisleri-43.sbs
 sahibinden-get.mobilservisleri-45.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
+sahibinden-get.servis-islemleri-guvende-22.sbs
 sahibinden-get.urundetay-sepet-30.sbs
 sahibinden-guvenli-odeme-ikinci-el-alisveris-ilan22738392.workers.dev
 sahibinden-guvenli-odeme.ilan-siparis-servisi.online

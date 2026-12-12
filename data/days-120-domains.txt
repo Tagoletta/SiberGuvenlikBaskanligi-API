@@ -1717,7 +1717,6 @@ a101.kaslmlnsonunayaklastik.com
 a101.pics
 a101.website
 a1011.frstlarbrdsmgs.store
-a101aktuelfiyatlari.com
 a101cepp.duckdns.org
 a101dehayatvar.duckdns.org
 a101destanleyindirimiaktif.duckdns.org
@@ -4560,8 +4559,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8035,6 +8034,7 @@ gustavopelnikanli.duckdns.org
 gustonaleyi.giize.com
 gustonmartinez.duckdns.org
 guvencelisiparisler.com
+guvende-sepetin-online-5.sbs
 guvendeilan.online
 guvendesepetimnet.shop
 guvendesistemnet.store
@@ -14408,8 +14408,6 @@ paribu-arabahediyen.link
 paribu-arabayakala.link
 paribu-cark.com
 paribu-cekilisi.online
-paribu-cekilisim.live
-paribu-cekilisim.online
 paribu-destek.org
 paribu-pepe-cekilis.info
 paribu-pepe-cekilis.link
@@ -15857,6 +15855,7 @@ sahibinden-get.ejet-ticaretin1.online
 sahibinden-get.ejet-ticaretin6.online
 sahibinden-get.eservisalimin1.online
 sahibinden-get.eservishizmetleriniz1.online
+sahibinden-get.guvende-sepetin-online-5.sbs
 sahibinden-get.guvenle-ode-10.sbs
 sahibinden-get.guvenle-ode-15.sbs
 sahibinden-get.guvenle-ode-20.sbs
@@ -15921,6 +15920,7 @@ sahibinden-get.mobilservisleriniz-11.sbs
 sahibinden-get.mobilservisleriniz-3.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
+sahibinden-get.servis-islemleri-guvende-22.sbs
 sahibinden-get.servisepetin-10.sbs
 sahibinden-get.servisepetin-15.sbs
 sahibinden-get.servisepetin-20.sbs
@@ -16344,7 +16344,6 @@ selectumresorts.net
 selectumresortshotels.com
 selectumresortshotels.net
 selesy-mlg-tr.myonlineportal.ch
-selgebeachs.com
 selgeresortbeachside.com
 selgeside.com
 selgesidebeachhotel.com
