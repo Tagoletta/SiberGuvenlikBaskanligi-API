@@ -297,6 +297,7 @@
 125125125.duckdns.org
 125954373405.cloud
 1264341236234.sbs
+12712712712728821.duckdns.org
 1272374371273777177.webredirect.org
 12791952780055.webredirect.org
 127919552781.webredirect.org
@@ -310,6 +311,7 @@
 127985698545789555899855998.xyz
 127985698545789555899855999.xyz
 12912929299292121212.webredirect.org
+1291919199191912.webredirect.org
 12919219919293129121.webredirect.org
 12919219919293129129.webredirect.org
 12axiontheravexultronicengineering.cyou
@@ -2862,6 +2864,7 @@ data-sys-seq.top
 data-xbn2bvt.net
 data-zt.newpayapp.com
 datamons.org
+dataroid.auth-service.info
 datforgehub.world
 datvanton.info
 davocan.online
@@ -5760,7 +5763,6 @@ kasmmykmpybsv48213.online
 katafeester.company
 kataloghaftasn.giize.com
 katarageliriz.duckdns.org
-katarfalan.duckdns.org
 katescraftybakes.com
 katilim-girisi.online
 katilim-paneli.online
@@ -6053,6 +6055,7 @@ kritik.siaaem.yisonu.baslar.korkskelsc.click
 krogergift.com
 krowbaba.b-cdn.net
 krydox.com
+ksalnkcrfsagnlerim.cfd
 ksltmalnk.my-homeip.de
 ksmmkmpnylrbsvr8547.click
 ksmrhberleri.cfd
@@ -6690,7 +6693,6 @@ mhilernduhlzi.cfd
 mhilernvduicnbrdamh.cfd
 mhilrndvuzmni.cfd
 mhmhmmrsms.click
-mhmrmermrems.duckdns.org
 mhmrmsenszlerebzm.mywire.org
 mhmrmsrnzlerle.giize.com
 mhr-sfr.cfd
@@ -7079,7 +7081,6 @@ navbvbwercx.giize.com
 navelo.cyou
 navikry.com
 nawntawt.blogspot.com
-nbvndhxnsj.shop
 nc.522g86.info
 ncclouds.co
 ncclouds.com
@@ -7601,7 +7602,6 @@ palmiyesultam.site
 palmiyesultanb.uk
 palmiyesultann.online
 palmiyesultanrezervasyon.com
-palmiyesultn.com
 palmiyesultns.com
 palmiyesulttan.com
 palmyesultan.com
@@ -9451,6 +9451,7 @@ tg.proxy
 tg.quickkey.cc
 tgfautomotive.kecifang.net
 tgg-t10.com
+tgg-t10x.com
 tgxmessenger.com
 th.mbyc8h.info
 thailisting.net

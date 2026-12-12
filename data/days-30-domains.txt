@@ -130,10 +130,12 @@
 125125125.duckdns.org
 125954373405.cloud
 1264341236234.sbs
+12712712712728821.duckdns.org
 1272374371273777177.webredirect.org
 12791952780055.webredirect.org
 127919552781.webredirect.org
 12912929299292121212.webredirect.org
+1291919199191912.webredirect.org
 12919219919293129121.webredirect.org
 12919219919293129129.webredirect.org
 12axiontheravexultronicengineering.cyou
@@ -1042,7 +1044,6 @@ avisfilo.net
 aviskurumsalfilo.net
 avisotokoc.net
 avisotokoconline.com
-avisotokocturkey.com
 avisotomotivfilo.com
 avisrentacarturkiye.com
 avisskiralama.com
@@ -1706,6 +1707,7 @@ dashboard.cklomino.ink
 dashboard.gaganata.ink
 data-xbn2bvt.net
 data-zt.newpayapp.com
+dataroid.auth-service.info
 datforgehub.world
 davocan.online
 daxoriven.site
@@ -2171,7 +2173,6 @@ facebookloginuser-confirm.ph
 faceupcoffee.top
 failproxy.space
 faizhaberleri.top
-faizsiz100bin.blogspot.com
 faizsizfinansman.cfd
 faldreni.digital
 fallback-c2.rplix.cc
@@ -3417,6 +3418,7 @@ kriptotakvim.online
 kriptotoken.online
 kritik.siaaem.yisonu.baslar.korkskelsc.click
 krogergift.com
+ksalnkcrfsagnlerim.cfd
 ksltmalnk.my-homeip.de
 ksmmkmpnylrbsvr8547.click
 ksmroanc3.opik.net
@@ -4754,7 +4756,6 @@ rotamavsfilo.com
 rotamiral.com
 rotamix.gifts
 rotavia.gifts
-rovenik.cyou
 rovent.cyou
 rpc.sepolia.ethpandaops.io
 rplix.cc
@@ -5366,7 +5367,6 @@ teamsmac.codes-team.com
 teb-emek-pro.my-homeip.de
 teb-firsatlar.com
 teb-pro-tr.my-homeip.de
-teb-pro.my-homeip.de
 teb-promosyon-emekli.my-homeip.de
 teb-tr.my-homeip.de
 tebemeklim.com
@@ -5409,6 +5409,7 @@ tfgistanbul.co
 tg.proxy
 tg.quickkey.cc
 tgg-t10.com
+tgg-t10x.com
 tgxmessenger.com
 th.mbyc8h.info
 thailisting.net
@@ -6244,7 +6245,6 @@ ykobovases.online
 ykportfoy.kampanya-bilgilendirme.com
 ykygobaku.online
 ylalaocgr.lol
-ylalaocgrdas.lol
 ylalaocgrz.lol
 ylalaocgrza.lol
 ylaocgrdaslar.lol
