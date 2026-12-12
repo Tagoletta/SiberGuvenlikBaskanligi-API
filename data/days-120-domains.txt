@@ -3127,8 +3127,6 @@ avskirala.online
 avskiralama.org
 avskiralama724.com
 avskiralamaarac.com
-avskiralamafilo.com
-avskiralamafilo.online
 avskiralamamerkezi.com
 avskiralamayeri.com
 avskiralikaraba.com
@@ -7296,7 +7294,6 @@ garantibbva-giris.web.app
 garantibbva-gov.ph
 garantibbva-hepsiburada.com.ph
 garantibbva-iade.netlify.app
-garantibbva-isbank.com.ph
 garantibbva-isbank.ph
 garantibbva-kraken.ph
 garantibbva-kredi-firsati2.cloud
