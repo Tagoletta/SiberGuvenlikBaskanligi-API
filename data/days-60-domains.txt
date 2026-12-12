@@ -2005,7 +2005,6 @@ beli0374.site
 beliefdesk.xyz
 bellacarkiralama.com
 bellebox.gifts
-bellislem.22web.org
 belsilsorgupaneli1.click
 belsis.live
 belsis1.world
@@ -3157,6 +3156,7 @@ e-devletplatformu.xyz
 e-devlettc.netlify.app
 e-disisleri.com
 e-gonderitakiptt.site
+e-guvenli-satinal.com
 e-hizmetler-10.sbs
 e-hizmetler-15.sbs
 e-hizmetler-20.sbs
@@ -4455,7 +4455,6 @@ gptbot.sytes.net
 grantibbva-turkey.com
 graticececucu11.dpdns.org
 gratigir.s.gy
-gratis-tr.iynsed.com
 gratis-tr.raspberrydevice.com
 gratis.aarikpokras.com
 gratis.cmogaming.com
@@ -4801,6 +4800,7 @@ hemenotorentacar.net
 hemenotorentacar.online
 hemenrentacarfilo.net
 hemenrentacartr.net
+hemensiparisver.com
 hemngvmhc.net
 hemngvnc.net
 hemngvsahc.net
@@ -4895,6 +4895,7 @@ hizlibasvuru.my-homeip.de
 hizlibasvuru.online
 hizlicahalledin.biz
 hizlicarfilom.com.tr
+hizlicasiparis-ver.com
 hizlicozum.icu
 hizlifilokirala.net
 hizlifilokiralama.net
@@ -5675,7 +5676,6 @@ kaicouncil.xyz
 kaihndesign.com
 kaita1reklamhizmetleri.sbs
 kaitaellemeentermenter.sbs
-kaitareklamhizmetleri.sbs
 kajkasfnasn.com
 kalbimdesaklibirisin.xyz
 kalemmonst.duckdns.org
@@ -7858,7 +7858,10 @@ pttavm-bireysel-siparis.com
 pttavm-hemenogrenin.web.app
 pttavm-siparisim.ile-guvenlice-web-tr.com
 pttavm.com.siparis-olustur.com
+pttavm.e-guvenli-satinal.com
 pttavm.guvenlisite.online
+pttavm.hemensiparisver.com
+pttavm.hizlicasiparis-ver.com
 pttavm.hizliguvenli.online
 pttavm.ilan-detay107.com
 pttavm.ilan-sepetlerimiz-buradan.com
@@ -7877,6 +7880,7 @@ pttavm.odeme-onay-1286.com
 pttavm.odeme-onay-1291.com
 pttavm.odeme-sepet-1920.com
 pttavm.online-satislari-burada.com
+pttavm.satinal-ilan.com
 pttavm.sepete-ekle.com
 pttavm.sepetinize-ekleyin.com.tr
 pttavm.sepette-ekle.com.tr

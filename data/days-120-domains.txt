@@ -4560,8 +4560,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5558,6 +5558,7 @@ e-devletplatformu.xyz
 e-devlettc.netlify.app
 e-disisleri.com
 e-gonderitakiptt.site
+e-guvenli-satinal.com
 e-hgs-bayi.lol
 e-hgs.de
 e-hizmetler-10.sbs
@@ -8608,6 +8609,7 @@ hemensansburaya.online
 hemensielm-sonuc.net
 hemensiparis.online
 hemensiparissolustur.click
+hemensiparisver.com
 hemensisn-sonu.net
 hemenyukleniyoruz.blogspot.com
 hemesilskem-sonuc.net
@@ -9093,6 +9095,7 @@ hizlicahalledin.biz
 hizlicarfilom.com.tr
 hizlicasatinalhemensendebirlikteyiz.sbs
 hizlicasatinalhemensendebirlikteyiz.site
+hizlicasiparis-ver.com
 hizliciadevametmeliyiz.sbs
 hizliciatoplama.sbs
 hizlicicekci.org
@@ -14985,10 +14988,13 @@ pttavm.baglanti-mobilde.com
 pttavm.baglanti-tamamlama.com
 pttavm.bireysel-ilan.com
 pttavm.com.siparis-olustur.com
+pttavm.e-guvenli-satinal.com
 pttavm.guvenlisite.online
 pttavm.gvnliodeme.com
+pttavm.hemensiparisver.com
 pttavm.hizli-guvenli-alim.com
 pttavm.hizli-siparisislem.com
+pttavm.hizlicasiparis-ver.com
 pttavm.hizliguvenli.online
 pttavm.ilan-alisverisi-sepeti.com
 pttavm.ilan-detay107.com
@@ -15026,6 +15032,7 @@ pttavm.online
 pttavm.online-satislari-burada.com
 pttavm.online-siparisler-burda.com
 pttavm.online-siparisler-onaylama.com
+pttavm.satinal-ilan.com
 pttavm.satinal-siparis.com
 pttavm.sepete-ekle.com
 pttavm.sepetinize-ekleyin.com.tr
