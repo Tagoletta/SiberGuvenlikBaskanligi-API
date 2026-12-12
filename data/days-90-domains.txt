@@ -457,7 +457,6 @@
 122048882008329.bounceme.net
 122111145541155455455899990.duckdns.org
 122111145541155455455899992.duckdns.org
-12211455441554555889895.xyz
 12212111455447885588952225590.duckdns.org
 12212111455447885588952225591.duckdns.org
 12213212254122455122455224590.sbs
@@ -2161,6 +2160,7 @@ aracim360.vercel.app
 aracim360.xyz
 aracim360bakiye.cfd
 aracin-gecisleridahakolay.web.app
+aracinisechemen.com
 aracinisecyola.com
 arackiralagarent.com
 arackiralamahemen.com
@@ -2618,6 +2618,7 @@ avsilecomtr.com
 avskirala.online
 avskiralama.org
 avskiralama724.com
+avskiralamaaraba.com
 avskiralamaarac.com
 avskiralamamerkezi.com
 avskiralamayeri.com
@@ -3783,6 +3784,7 @@ cicekci.xyz
 cicekcidunyasi.duckdns.org
 cicekciniz.com.tr
 cicekcirafa33.sbs
+Cicekkenti.com
 cicekrebalitee.sbs
 ciceksepeti.store
 cigifugeredese-piloaisada.lol
@@ -4237,6 +4239,7 @@ dijital-borsa.online
 dijital-coinim.online
 dijital-teb.my-homeip.de
 dijital-turkiye.com
+dijital-varlik.online
 dijitalbasvuru-kredi.sbs
 dijitalbasvuru-simdikampanya.duckdns.org
 dijitalbbvaagirsim46523.top
@@ -6053,6 +6056,7 @@ gibgiris.com
 gibgovern.biz.id
 gibgovern.my.id
 gibgovre.web.id
+gibgovrem.biz.id
 gibgovren.biz.id
 gibgovren.my.id
 gibharcpuluodeme.com
@@ -6146,6 +6150,7 @@ gohome.douwen.me
 gokretmade.giize.com
 gokyolu.gifts
 gol.to
+goldavscar.com
 golden-digger.art
 goldenbrook.gifts
 goldencarfilo.com
@@ -7508,6 +7513,7 @@ ilkadim.digital
 ilkbasvuruev.com
 ilkeevimtoki.cfd
 ilkevimbasvurusu.com
+ilkevimmuracat.com
 ilkevtoplu.com
 ilkhedef.biz
 illkevim.biz
@@ -8962,6 +8968,7 @@ lndirimayieylultt.com
 lndirimieyluldehemen.com
 lndirimler-enlylrerden.com
 lndirimtakipcilerindentt.com
+lnktaknsam.net
 lnktans.net
 lnlatknamtans.net
 lnlenktaknans.net
@@ -10692,6 +10699,7 @@ onlinesite.teb.com.se
 onlinetarim.sbs
 onlinetokibasvuru.net
 onlinetrdenizmobil.vercel.app
+onlineurunlerim.blog
 onlineyapay.duckdns.org
 onlineyedeparcacin.com
 onlinozlxxldante.gt.tc
@@ -13516,6 +13524,7 @@ tidakipyz.company
 tidebreak.xyz
 tiegsela.sbs
 tierbirgizlar.lol
+tierbirgizlar.sbs
 tigerneon.sbs
 tijuguzale.company
 tiktok.dev
@@ -15066,6 +15075,7 @@ xbsti.com
 xc84w84dx6f4.duckdns.org
 xcdr12wq1w.com
 xd.unfair.cc.cd
+xdrivemagaza.com
 xdxdxdxdd.duckdns.org
 xfuaxlw4-afs.icu
 xfxf.liconsinc.top
@@ -15181,6 +15191,7 @@ yangon.it.com
 yanmandar.com
 yaoliubaba.com
 yapamadiklarimizyaptiklariizi.duckdns.org
+yapayzekaanaliz.duckdns.org
 yapayzekayatirimplatformu.digital
 yaph17.info
 yapibasvuru.sbs
@@ -15356,6 +15367,7 @@ yokabisenibkldm.duckdns.org
 yoksis.yok-edu-tr.cc.cd
 yoksis.yok.gov.tr.deuedu.ccwu.cc
 yolcu360filosu.com
+yolcufilobayi.com
 yolcufilom.com
 yolcum360.com
 yolink.cloud
