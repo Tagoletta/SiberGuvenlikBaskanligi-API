@@ -9502,7 +9502,6 @@ togg-tasit-kredileri.com
 togg-tr.com
 togg-turk.com
 togg-turkiye.com
-togg.bar
 togg.cam
 togg.casa
 togg.lat
