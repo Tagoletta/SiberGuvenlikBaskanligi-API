@@ -1,4 +1,5 @@
 00al.link
+018512666512.cloud
 02302392932932.gleeze.com
 03214aa.site
 0717.freebeiye.eu.org
@@ -1266,7 +1267,6 @@ bireyselformekrani.duckdns.org
 bireyselgarantifirsatlari.ph
 bireyselyapikredibasvuru.vercel.app
 bireyselyapikredimobilebasvurucomtr.vercel.app
-bireyselyapikredimobilkampanya.vercel.app
 bireyselyapikredimoblilgirisbasvuru.vercel.app
 bireyselyapimobilekreditr.vercel.app
 birgulcicekci.com
@@ -1624,7 +1624,6 @@ cpcalendars.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 cpcontacts.101-de-indirimler-bugune-ozel-firsatlar.duckdns.org
 cpcontacts.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 cptb-per-sync.myonlineportal.ch
-crabserver.top
 creativeflowhub.top
 creatyra.com
 creotagix.com
@@ -3591,7 +3590,6 @@ mail-verify-center.com
 mail.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 mail.101harca.duckdns.org
 mail.c1a2.top
-mail.crabserver.top
 mail.emvem.com
 mail.taoyuancun.com
 mailkemenkumham-go-id.weebly.com

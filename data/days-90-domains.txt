@@ -8,6 +8,7 @@
 010137473737.duckdns.org
 011rl.link
 01829374.duckdns.org
+018512666512.cloud
 01rl.link
 02302392932932.gleeze.com
 03214aa.site
@@ -2083,9 +2084,7 @@ api.lovegwj.asia
 api.north-star.vip
 api.quickkey.cc
 api.tablacysexplorer.com
-api.telephoneip.net
 api.tgxmessenger.com
-api.truesmart.org
 api.umatchai.com
 api.uubmi.com
 apilohiguferevilo.club
@@ -2711,7 +2710,6 @@ babolatsturkiye.com
 backend-j02u.onrender.com
 backend-production-6d75.up.railway.app
 backend-tg0j.onrender.com
-backup-ubt.s3.us-east-1.amazonaws.com
 bademadamnerede.xyz
 bademamcagelsene.lol
 bademamcagelsene.xyz
@@ -5540,7 +5538,6 @@ finessafine.cfd
 finessaticket.cfd
 finesticketsa.cfd
 finetaffice.top
-finger.linked4x.com
 fingercakes4sale.store
 finme1-vero58.sbs
 finsy7-odit59.cyou
@@ -6509,7 +6506,6 @@ haberler44542.sbs
 haberler453108794.sbs
 haberler456289.sbs
 haberler463221.sbs
-haberler465198.sbs
 haberler4782231.sbs
 haberler4787419.sbs
 haberler4922248.sbs
@@ -8617,7 +8613,6 @@ kooperatifmarket-online.blogdns.org
 kooperatifmarket-onlined.blogdns.com
 kooperatifmarket-onlinei.blogdns.com
 kooperatifmarket.online
-kooperatifmarket.vercel.app
 kooperatifmarketd.blogdns.com
 kooperatifmarketde.blogdns.com
 kooperatifmarketi.vercel.app
@@ -10890,7 +10885,6 @@ paletsobacim.com
 pallas-records.biz
 pallas-records.com
 pallmiyesultan.site
-palmiiyesultan.com
 palmiye-sultan.net
 palmiyesulltan.site
 palmiyesultam.site
@@ -12621,7 +12615,6 @@ skechers-turkey.com
 skeegulduz.blog
 skibidiproliv.com
 skibidistealer.team
-skipraid.com
 skmarketlers.duckdns.org
 skotallc.online
 skyarackiralama.com
@@ -12995,7 +12988,6 @@ strategeconaware.info
 strategiefeim.online
 streamyard.appstore.com.mx
 streepinoks.world
-stro7121.blob.core.windows.net
 strong-taiyaki-b6233a.netlify.app
 stun.szbboys.com
 stupendousfreedom.com
@@ -14710,7 +14702,6 @@ wrenspire.org
 wrqrasgfqqwr.sbs
 wrtuzhgfzd.sharedmsform.com
 ws-help.help
-ws.ztts88.cyou
 wslogzimbra.linkpc.net
 wtrzgecsbilgi.sbs
 wufakese.online
