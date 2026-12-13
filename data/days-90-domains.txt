@@ -1724,7 +1724,6 @@ ahbap-tr.pro
 ahdeferete-sedeteye.lol
 ahefi.com
 ahlatcionline.com
-ahlatciyatirim.co
 ahlprosube.com
 ahlsube.com
 ahmetasdds.blogspot.com
@@ -3704,8 +3703,8 @@ cezadosyasorgulama.com
 cezaevinepara.com
 cezagov.com
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9043,7 +9042,6 @@ lodofagida.site
 loesvermest.duckdns.org
 lofmsfonest.duckdns.org
 log.bit728.eu.cc
-log.gitclone.org
 logatmayinitler.sbs
 logbox.hopto.org
 logicnestaisolutions.org
@@ -9787,7 +9785,6 @@ misyonyatirimenkul.com.tr
 miv435enj4e85nd.icu
 mivaro.icu
 mivoracraft.com
-mivoxel.com
 mixalor.com
 mizuai.org
 mjdaofa.com
@@ -10243,7 +10240,6 @@ nltkanasnart.net
 nltkkamats.net
 nltkmamt.net
 nltknam.net
-nltknant.net
 nltknma.net
 nltlankamsa.net
 nltlnalnakar.net
@@ -10605,7 +10601,6 @@ okara.top
 okpay.dev
 okpay.saveai.vip
 okreyxsle.top
-oktasession.com
 okul.acildi.ho.sadhjefaksaf.click
 okuladonuskmp-101.com
 okuneva.sbs
@@ -11697,7 +11692,6 @@ resafilo.com
 rescar.online
 rescarkurumsalkiralama.com
 reserved-urgent-predictions-pipe.trycloudflare.com
-reservetiontuv.site
 resight-cheats.net
 resinteallcicekci.sbs
 resmi-dogrulama.online
@@ -15473,7 +15467,6 @@ yuuzuyuzbr.click
 yuzbirindirimss.duckdns.org
 yuzbirlehayat.duckdns.org
 yuzbirlekampanya.duckdns.org
-yuzyilinkonutprojesi.org
 yvizoho.site
 ywapilsewekasd.click
 ywemasalez.com

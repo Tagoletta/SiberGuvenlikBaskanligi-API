@@ -9371,7 +9371,6 @@ teb-com-tr.mobil-bankacilik.site
 teb-com.internet-subesi.site
 teb-emek-pro.my-homeip.de
 teb-firsatlar.com
-teb-mobil.mobil-bankacilik.site
 teb-mobil.my-homeip.de
 teb-mobile.my-homeip.de
 teb-online-banka-kura.my-homeip.com
@@ -9382,7 +9381,6 @@ teb-promosyon-emekli.my-homeip.de
 teb-tr.my-homeip.de
 teb.com.de
 teb.eu.com
-tebarrak.cfd
 tebbireyselsube2018.com.ph
 tebbise.duckdns.org
 tebbreee.duckdns.org
@@ -11019,7 +11017,6 @@ zjy1xt.info
 zk03e62naeekdkw.icu
 zk19qp.info
 zk86.com
-zlraatbankaslal.icu
 zmflsafsamfsafa.com
 zmninsaglklisi.cfd
 zmr4343cknazm.com
