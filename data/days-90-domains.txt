@@ -3695,8 +3695,8 @@ cezadosyasorgulama.com
 cezaevinepara.com
 cezagov.com
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4458,6 +4458,7 @@ e-alisveriskampanya.sbs
 e-alisverissepet.sbs
 e-bayi-hgs.lol
 e-devlet-merkez-raporu.xyz
+e-devlet-merkez-risk-raporu.xyz
 e-devlet-toki-tc.com
 e-devlet-trust.xyz
 e-devlet-turkiye-ssk-sorgu.blogspot.com
@@ -5617,6 +5618,7 @@ flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
+flashbasvurularceptehemenbasvur2354334.com
 flashbasvurularceptehemenbasvur3453412.sbs
 flashbasvurularincepte1546322.sbs
 flashbasvurun495633.sbs
@@ -6865,7 +6867,6 @@ hiizli-gecis-bakiye-yukleme27342.web.app
 hiizli-gecis-bakiye-yukleme273tr.web.app
 hiizli-gecis-bakiye-yukleme281.web.app
 hiizli-gecis-bakiye-yukleme282.web.app
-hilallisubesndyzz.duckdns.org
 hiley.com.tr
 hillsidebeach.net
 hillsidebeachclubotel.com
@@ -10770,7 +10771,6 @@ osmanli.rw
 osmanliglobal.com
 osmanlimenkul.org
 osmanlisorgupaneli.space
-osmanlisubesndyzbiz.online
 osmanlivportfoy.online
 osmanliyatirimmenkul.com
 osmanliyatirimwebreferanstrader.com
@@ -13344,7 +13344,6 @@ teb-basvuru.mobil-bankacilik.site
 teb-com-tr-emekli-firsatlari.my-homeip.de
 teb-com-tr-emekli-promosyon.myonlineportal.de
 teb-com-tr-emekli-sayfasi.my-homeip.de
-teb-com-tr-internet-emeklilik.my-homeip.de
 teb-com-tr-mobil-onayli.myonlineportal.ch
 teb-com-tr-promo.internet-subesi.site
 teb-com-tr.internet-subesi.site
@@ -15412,7 +15411,6 @@ yunusikalay.duckdns.org
 yunxse.duckdns.org
 yurng.com
 yurtici-kargo.islemlerinmobil-14.sbs
-yusuflumerkezsubesin.duckdns.org
 yuuzuyuzbr.click
 yuzbirindirimss.duckdns.org
 yuzbirlehayat.duckdns.org
