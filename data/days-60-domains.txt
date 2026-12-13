@@ -4578,6 +4578,7 @@ guvenliodeme-siparis.online
 guvenliodemeget.online
 guvenliportal.online
 guvenotoydkpr.netlify.app
+guvenotoyedekparca.online
 guvenrent.com
 guzel-servis-checkerid2985205.geobi.eu
 guzelnettrhosting.ormafrutta.com
@@ -4952,6 +4953,8 @@ hizliotomotivkirala.net
 hizliotomotivkiralama.net
 hizliotomuayenehizmetleri-svg.github.io
 hizliotorentacar.com
+hizliotoyedekparca.online
+hizliotoyedekparca.site
 hizlirentacarkirala.net
 hizlirnvdu.duckdns.org
 hizliservis-35bca7801b37.herokuapp.com

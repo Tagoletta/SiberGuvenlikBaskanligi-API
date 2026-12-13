@@ -2592,6 +2592,7 @@ guvenli-siparisin-15.sbs
 guvenli-teslim.com
 guvenligiris.mobil-teb.online
 guvenlikaskosigortaodemesi-s.duckdns.org
+guvenotoyedekparca.online
 guvenrent.com
 guzel-servis-checkerid2985205.geobi.eu
 guzelnettrhosting.ormafrutta.com
@@ -2777,6 +2778,8 @@ hizliotomotivkirala.net
 hizliotomotivkiralama.net
 hizliotomuayenehizmetleri-svg.github.io
 hizliotorentacar.com
+hizliotoyedekparca.online
+hizliotoyedekparca.site
 hizlirentacarkirala.net
 hizlirnvdu.duckdns.org
 hizliyapiyoruzherseyi.duckdns.org
@@ -5263,7 +5266,6 @@ t.shoptk.la
 t0kibasvurulariniz.com
 t0kibsvrulari1.com
 t0kievbsvrulari.com
-t0kievleriibbasvuru.sbs
 t0kievleriiikonutkampanyalari.click
 t0kievvbaasvurullaarim.com
 t0kiieevleriiibasvuru.sbs
