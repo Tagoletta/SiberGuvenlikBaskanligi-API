@@ -985,6 +985,7 @@
 512951251.xyz
 51299657326612.cloud
 51515151222.duckdns.org
+516616002176.cloud
 516867200712.cloud
 5169426237609.cloud
 518518.asia
@@ -1079,7 +1080,6 @@
 625671717116.duckdns.org
 62616608764.cloud
 626262mn.duckdns.org
-6267261.sbs
 6312211422245222224552245590.xyz
 6312211422245222224552245591.xyz
 6312211422245222224552245592.xyz
@@ -2597,7 +2597,6 @@ avsfilomkurumsal.net
 avsfilomkurumsal.org
 avsfilomturkiye.com
 avsfilonkirala.com
-avsfilonrentcara.com
 avsfilonukirala.com
 avsfilorentacar.net
 avsfilorentacarkurumsal.com
@@ -3068,6 +3067,7 @@ bireyselyapikredimobilebasvurucomtr.vercel.app
 bireyselyapikredimobilkampanya.vercel.app
 bireyselyapikredimoblilgirisbasvuru.vercel.app
 bireyselyapimobilekreditr.vercel.app
+birgulcicekci.com
 birimmahkeme.org
 birimportal.org
 birisineozeldegilbutunhalkaozel.sbs
@@ -3618,6 +3618,7 @@ cepte-eylul.net.tr
 cepte-eylul.org.tr
 cepte-eylul.web.tr
 cepte-inter.my-homeip.de
+cepte-internet-sube.my-homeip.de
 cepte-lndirim-flrsatlari.duckdns.org
 cepte-lndirim-gunleri.com
 cepte-lndirimlerin.com
@@ -3698,8 +3699,8 @@ cezadosyasorgulama.com
 cezaevinepara.com
 cezagov.com
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -3759,7 +3760,6 @@ cheatscan.club
 cheatseller.com
 check.boegl-krysl.eu
 checkmybtrobot.cc
-cheetos35linkkk.info
 chember4osc.ydns.eu
 cheng770.cyou
 chillplace.pp.ua
@@ -3950,7 +3950,6 @@ corporateitservicellc.onmicrosoft.com
 corralos.beer
 coserflwang.com
 cotiellavigia.com
-covenya.shop
 cozyhavenbroccolillc.com
 cp.dev
 cp.ketts.online
@@ -7365,7 +7364,6 @@ hyulink.cloud
 hzlalrndeuv.cfd
 hzli-bakye.art
 hzlidanismanliik.com
-hzligcshgs.cfd
 hzligcslerinolsn.cfd
 hzlinrdn.cfd
 hzlirand.cfd
@@ -8239,10 +8237,8 @@ kaplumbaga-satin-al.myshopify.com
 kaplumbaga-satinal.myshopify.com
 kaplumbagaci.com
 kapriva.online
-karaca-defas.homes
 karaca-online.shop
 karaca-turkiye.com
-karacadefa.homes
 karacadovs.shop
 karacafirsat.shop
 karacahappy.shop
@@ -8994,7 +8990,6 @@ lnaktnaksnta.net
 lndirim-cepte-flrsatlar-sizinle.duckdns.org
 lndirim-firsatlari-kapinda.opik.net
 lndirimler-enlylrerden.com
-lndirimtakipcilerindentt.com
 lnktaknsam.net
 lnlatknamtans.net
 lnlenktaknans.net
@@ -11248,7 +11243,6 @@ promotion.storage-data.com
 promsynbasvrusayfasi.click
 prormsynbasvr1.xyz
 prosmynkmpnyabsvr3263.online
-prosmynnkmpnyaabsavrr.online
 prospory.com
 protechlabcorp.opticaberl.com
 protectaeeble.info
@@ -12046,7 +12040,6 @@ sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
 sahibinden-get.mobilservis-94.sbs
 sahibinden-get.mobilservisler-35.sbs
-sahibinden-get.mobilservisler-63.sbs
 sahibinden-get.mobilservisler-64.sbs
 sahibinden-get.mobilservisler-76.sbs
 sahibinden-get.mobilservisler-77.sbs
@@ -13044,7 +13037,6 @@ sudecicekcilik.com
 suggestutterly.com
 suitstraw.info
 sukorocnaksn2321.ooguy.com
-summerstore.top
 summitequities.net
 sunt-asperiores-quaerat.top
 suottr.sbs
@@ -13905,6 +13897,7 @@ trmaliyeceza.net
 trmaliyesorgu.net
 trmobilyapigirisonlinetr.vercel.app
 trmskelr.store
+trndyol.pages.dev
 trnimkae.click
 trnovherez.wasmer.app
 tronbid1.top
@@ -14279,7 +14272,6 @@ uzlasmabildirim.com
 uzlasmabilgi.com
 uzlasmabilisim.com
 uzlasmacezasorgu.org
-uzlasmadosyatr.com
 uzlasmahazine.com
 uzman-nobetci.myshopify.com
 uzygroup.net

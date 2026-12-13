@@ -82,7 +82,6 @@
 101-extra-mobil-sadece-bugune-ozel-online-shop-alisveris-cep-tr.e-sepets-tr.online
 101-extra-mobil-sadece-bugune-ozel-online-urun-sepeti-tr.indirimsepeti.site
 101-extra-mobil-sadece-online-bugune-ozel-indirim-sepette-tr.blod334115.site
-101-extra-mobil-sadece-online-ozel-alisveris-indirimi-tr.online
 101-extra-mobil-sadece-online-ozel-alisveris-indirimi-tr.online-shoptrx.online
 101-extra-mobil-sadece-online-ozel-indirim-bilgilendirme-tr.albox-tr.online
 101-extra-mobil-sadece-online-ozel-sepet-indirimleri.bilgilendir-sepet.online
@@ -634,6 +633,7 @@
 51291271766.cloud
 512951251.xyz
 51299657326612.cloud
+516616002176.cloud
 516867200712.cloud
 5169426237609.cloud
 518518.asia
@@ -879,7 +879,6 @@
 889999999.co
 88dhabr9s.com
 88qfjnp.com
-89339912834.sbs
 8945646489.sbs
 8952142.sbs
 8afky0.info
@@ -2097,6 +2096,7 @@ bireyselyapikredimobilebasvurucomtr.vercel.app
 bireyselyapikredimobilkampanya.vercel.app
 bireyselyapikredimoblilgirisbasvuru.vercel.app
 bireyselyapimobilekreditr.vercel.app
+birgulcicekci.com
 birimmahkeme.org
 birimportal.org
 birisineozeldegilbutunhalkaozel.sbs
@@ -2510,6 +2510,7 @@ ceptb.my-homeip.de
 cepte-eylul.org.tr
 cepte-eylul.web.tr
 cepte-inter.my-homeip.de
+cepte-internet-sube.my-homeip.de
 cepte-lndirim-flrsatlari.duckdns.org
 cepte-lndirim-gunleri.com
 cepte-lndirimlerin.com
@@ -2782,7 +2783,6 @@ csis-scrs.ru
 csiscontact.ru
 cskautogo.sharepoint.com
 cslt168.com
-csmonestler.duckdns.org
 ct-a7k2.ekampanya.online
 ct-m9x4.ekampanya.online
 ct-q3w8.ekampanya.online
@@ -3423,7 +3423,6 @@ eosatest.top
 epats-turkpatent.com
 eportaldosyasorgu.org
 eportalhukuk.com
-eportalmaliye.org
 eportalmasak.org
 equans.antaiyimin.org
 equinoxoutcast.shop
@@ -7285,9 +7284,6 @@ nybohubefav.online
 nyfegorypa.world
 nynolocig.online
 nysndigital.com
-nyxar.lol
-nyxarst.lol
-nyxarstealer.lol
 nz.freebeiye.eu.org
 nz030201.site
 nzsis.ru
@@ -7748,7 +7744,6 @@ polijihiedere-refereteye.lol
 polimericana.company
 polink.cloud
 polkecnehcec.giize.com
-polnet.lol
 poluhu-yuhuguerede.lol
 polyrnarket.cc
 pom-qp.ftwestseattle.com
@@ -9730,6 +9725,7 @@ trmaliyeceza.net
 trmaliyesorgu.net
 trmobilyapigirisonlinetr.vercel.app
 trmskelr.store
+trndyol.pages.dev
 trnimkae.click
 tronbid1.top
 tronenergy.space
@@ -11017,6 +11013,5 @@ zz.aiapi2025.top
 zz30147.site
 zz771718.site
 zza7888.site
-zzcv777.site
 zzz.aerosourceasia.com
 zzze.cc
