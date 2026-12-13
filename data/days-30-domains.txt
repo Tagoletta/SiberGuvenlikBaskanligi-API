@@ -647,7 +647,6 @@ a101.website
 a101harca.store
 a101harcaharcabitmezseri.duckdns.org
 a101karacumaindirimleri.sbs
-a101lerdenalisveris.online
 a1024012040.duckdns.org
 a1o1alsvsypyrz.duckdns.org
 a1o1onlinefirsatlari.duckdns.org
@@ -3679,7 +3678,6 @@ mediarizo.net
 mediazoik.info
 medixory.info
 medusacicek.com
-megafiloarackiralama.com
 megafiloarackiralama.org
 megucemizol.online
 meimiao.ltd
@@ -5461,7 +5459,6 @@ trendyol.islem-ticaret-sepet-64.sbs
 trendyol.mobilservisleri-45.sbs
 trendyol.servis-islemleri-guvende-22.sbs
 trendyol.sizin-sepette.com.tr
-trendyoleda.com
 trendyolexpress.cc
 trendyolicloud.com
 trendyolinc.com
@@ -5495,7 +5492,6 @@ trumore-t0gg.com
 trumoresatis.co
 trumoresatis.com
 tryapikredibireyselmobile.vercel.app
-tryapikredimobilegiris.vercel.app
 ts5025.cc
 tt89.xyz
 ttaralikayindanselamlar.site
