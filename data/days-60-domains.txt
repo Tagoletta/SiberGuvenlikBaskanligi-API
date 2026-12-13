@@ -8963,7 +8963,6 @@ sorunsuzsiparis.online
 soscu.online
 sosyalislemitalep.online
 sosyalkonut-turkiye.vercel.app
-sosyalyardim.duckdns.org
 sosyalyardimbasvuruhizmeti.com
 sosyalyardimbasvuruhizmeti.xyz
 sourceuse.cyou
@@ -9500,7 +9499,6 @@ togg.cam
 togg.casa
 togg.lat
 togg.life
-togg.top
 togg.wiki
 toggbasvuru.com
 toggkampanya.com
