@@ -479,7 +479,6 @@
 31114zz.site
 312241222111422245225895.xyz
 312241222111422245225896.xyz
-312241222111422245225897.xyz
 312241222111422245225898.xyz
 312241222111422245225899.xyz
 31313131313113.duckdns.org
@@ -2061,6 +2060,7 @@ bilgilendirmetakgu-516ff.web.app
 bilgimahkeme.org
 bilgimerkezicepte7852.sbs
 bilgin.gifts
+bilyoner.vip
 bim-aktuel.bounceme.net
 bim-bim-bim.duckdns.org
 bimbimbimbim.com
@@ -4106,6 +4106,7 @@ gabengpay.com
 gagareguzuva.live
 gamgambomgam.shop
 gaminjet.com
+gamivora.click
 gamsterb.ink
 gandonmartinez.duckdns.org
 gandozimartinez.duckdns.org
@@ -7396,7 +7397,6 @@ online-ozel-alisveris-sepetim-mobil-cepte-tr.alisveriscebinde.store
 online-ozel-alisveris-sepetim.cebindeshop.store
 online-ozel-alisveris-tr.cebimde.store
 online-sepet-indirimi-tr.alisverissepeti.store
-online-shoptrx.online
 online-sozlesme.odeme-birim-10.sbs
 online-sozlesme.odeme-birimi-15.sbs
 online-sozlesme.r-onayllservishizmeti.com
@@ -10962,7 +10962,6 @@ ziraatkatilim.ai
 ziraatkatilimdestek.com
 ziraatsubem.duckdns.org
 ziravest.biz
-zirgames.site
 zirtanfirsatlar.sbs
 zirvia.finance
 ziyoucao.com
