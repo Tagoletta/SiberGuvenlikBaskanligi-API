@@ -92,6 +92,7 @@
 110100firsat.duckdns.org
 110firsatlari.duckdns.org
 11111000000111111.gotdns.ch
+11111111111111221111111.webredirect.org
 111111111111uu11.xyz
 111111125.sbs
 11210101010101101.duckdns.org
@@ -1832,6 +1833,7 @@ doravio.gifts
 doruka.finance
 dorukk.digital
 dorukyol.com
+dosfilo.com
 dosyaportalivatandaslik.site
 douwen.me
 downtrendyol.me
@@ -3338,6 +3340,7 @@ kocholdinginvestment.biz
 kocholdinginvestment.live
 kocholdng-turkishairlines.com
 kocrentfilo.net
+koctas-lndirim-kampanyasi.opik.net
 koctedariikler.com
 koctoplulugu100.online
 kocyaninda.com
@@ -4321,6 +4324,7 @@ otaarackiralama.com
 otarimkoop.com
 otarimkoop.store
 otoavistr.net
+otokocavis.com
 otokocavs.org
 otokocmerkez.com
 otolastik34.com.tr
@@ -4385,6 +4389,7 @@ pantherbuilders.xyz
 panthertalents.xyz
 pants.milkytuba.info
 paoefdsavn.giize.com
+paparaborsa.com
 paralar182de.xyz
 param-guvende-secured.com
 parcelaramex.ink
@@ -5580,6 +5585,7 @@ trendyol.sizin-sepette.com.tr
 trendyoleda.com
 trendyolexpress.cc
 trendyolicloud.com
+trendyolinc.com
 trendyool.cc
 trendyooll.cc
 trendyooll.com
@@ -5724,6 +5730,7 @@ ukrineis.great-site.net
 ukzjcj.info
 ulahayattt.click
 ulanegufyhy.online
+ulasfilo.online
 ulric.tech
 ulusal-iade24.org
 umafuwa.company

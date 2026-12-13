@@ -460,6 +460,7 @@
 1111111110000000.sbs
 11111111111100993.webredirect.org
 111111111111111332.webredirect.org
+11111111111111221111111.webredirect.org
 111111111111uu11.xyz
 111111125.sbs
 1111112541112.bounceme.net
@@ -4564,8 +4565,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5434,6 +5435,7 @@ doretyhome.space
 doruka.finance
 dorukk.digital
 dorukyol.com
+dosfilo.com
 dosya-takip.com.idea-files.com
 dosyagibsorgula.com
 dosyahazine.com
@@ -10972,6 +10974,7 @@ kocotomonlineodeme.com
 kocotorezervasyon.com
 kocotorezervasyon.net
 kocrentfilo.net
+koctas-lndirim-kampanyasi.opik.net
 koctas.live
 koctedariikler.com
 koctoplulugu100.online
@@ -13830,6 +13833,7 @@ otobus.obilet-mobil.uk
 otocikma-ilan.replit.app
 otojetplus.com
 otokocarackirala.net
+otokocavis.com
 otokocaviskiralama.net
 otokocavs.org
 otokocavskiralama.com
@@ -13983,6 +13987,7 @@ papa-jon-pizza.koeln-gastro.com
 papapapxxxx.mirokamigo4.workers.dev
 papara-hepsiburada.com.ph
 papara-online.com.ph
+paparaborsa.com
 paparaemankuldegerler.com
 paparaemenkuldegerler.com
 paparalnvest.com
@@ -17898,6 +17903,7 @@ trendyolexpress.lnnnnl.club
 trendyolgiftcards.com
 trendyolgifts.com
 trendyolicloud.com
+trendyolinc.com
 trendyolj.com
 trendyolk.com
 trendyolkv.com
@@ -18298,6 +18304,7 @@ uktservice.sa.com
 ukzjcj.info
 ulahayattt.click
 ulanegufyhy.online
+ulasfilo.online
 ulker-eidgift.com
 ulkerbayramhediye.com
 ulkerbayramkampanya.com
