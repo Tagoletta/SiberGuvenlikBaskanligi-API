@@ -2485,7 +2485,6 @@ cepte.teb.com.se
 cepteb.mobile-login.org
 ceptebi.my-homeip.de
 ceptebli.my-homeip.de
-cepteindirim.org
 cepteindirims-tr.online
 ceptemobil.my-homeip.de
 ceptemobile.my-homeip.de
@@ -3911,6 +3910,7 @@ flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
+flashbasvurularceptehemenbasvur12523446435.com
 flashbasvurularceptehemenbasvur125342346435.com
 flashbasvurularceptehemenbasvur2354334.com
 flashbasvurularceptehemenbasvur3453412.sbs
@@ -4574,7 +4574,6 @@ haberler3273428.sbs
 haberler4151231.sbs
 haberler42328.sbs
 haberler44542.sbs
-haberler453108794.sbs
 haberler4782231.sbs
 haberler4787419.sbs
 haberler4922248.sbs
@@ -4807,6 +4806,7 @@ hizliarabakiralama.com.tr
 hizliarabakiralama.net
 hizliarabanikirala.com
 hizliarabanikirala.online
+hizliarackirala.com
 hizliarackirala.com.tr
 hizliarackiralama.com.tr
 hizlibasvuru.my-homeip.de
@@ -5135,7 +5135,6 @@ inatbox2.com.tr
 inatboxaapks.com.tr
 inatboxapk-indir.com.tr
 inatboxapk-indirin.com.tr
-inatboxapk.tools
 inatboxapkindir.tr
 inatboxapkindirin.tr
 inatboxapkindirs.com.tr
@@ -6569,7 +6568,6 @@ mhdeptrkos.cfd
 mhdshgsdfv.art
 mheresrandevu.cfd
 mhesers.duckdns.org
-mhhhrrrrs.duckdns.org
 mhilehrzmnrndvu.cfd
 mhilernduhlzi.cfd
 mhilernvduicnbrdamh.cfd
@@ -8377,6 +8375,7 @@ sahibindensatis.live
 sahibindensigorta.quest
 sahibindenteslimat.com
 sahiblndendestek.com
+sahiblndendestekaskon.com
 sahiblndendestekparamguvende.com
 sahiblndenkaskodestek.com
 sahibnden-paramguvende-tr.siparis-onayi.shop
@@ -9398,7 +9397,6 @@ togg-tr.com
 togg-turk.com
 togg-turkiye.com
 togg.cam
-togg.casa
 togg.lat
 togg.life
 toggbasvuru.com
@@ -9580,6 +9578,7 @@ trguncel.vip
 trhisseborsalari.com
 tridentgolfperformance.com
 trip3.top
+trislemdenizmobilmenu.vercel.app
 trjdsh2151adf.duckdns.org
 trkampoiw.click
 trkampum.click
