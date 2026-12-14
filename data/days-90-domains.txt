@@ -519,7 +519,6 @@
 1241251.xyz
 1241258888.gotdns.ch
 124215151512.duckdns.org
-1244422115455455888899993.duckdns.org
 1245665444.duckdns.org
 1249124919.duckdns.org
 124992004888522.webredirect.org
@@ -1510,6 +1509,7 @@ a101.ilan-sepetlerimiz-burada.com
 a101.kaslminlerlnden.com
 a101.kaslmlnsonunayaklastik.com
 a101.pics
+a101.servis-islemleri-guvende-89.sbs
 a101.website
 a101cepp.duckdns.org
 a101dehayatvar.duckdns.org
@@ -2098,7 +2098,6 @@ app12345678.cyou
 appcom.mom
 appgo.mom
 apple-career.com
-apple.clean-disk-guide.com
 applemuhammed.xyz
 applications-went-add-bias.trycloudflare.com
 applicationsamz.com
@@ -2630,7 +2629,6 @@ avsotocar.net
 avsotocars.com
 avsotokirala.net
 avsotokirala.online
-avsotokiralama.net
 avsotokiralama.online
 avsotomobilkirala.com
 avsotomotivkirala.com
@@ -2803,7 +2801,6 @@ basvurular273413.sbs
 basvurular3457213.sbs
 basvurular675352313.com
 basvurularbasladitoki.cloud
-basvurularburdan.cfd
 basvurularevler.com
 basvurulari-gov.com
 basvurularinakasimdabaslat.cloud
@@ -2812,7 +2809,6 @@ basvurulariyapinkacirmayin2026.cfd
 basvurulariyapinkacirmayinekim.cfd
 basvurulistesi.com
 basvurum.cepteteb-online.com
-basvurumerkezim2026.cfd
 basvurumevler.com
 basvurunceptesimdi12564232.sbs
 basvurunceptesimdi156412.sbs
@@ -3552,7 +3548,6 @@ cebinde-giris.online
 cebinizde-sepet.online
 cebteb-emekli-kampanya.my-homeip.de
 cebteteb-ayricalik.my-homeip.de
-cebteteb-bireysel-emekli.my-homeip.de
 cebteteb-emeklimize.my-homeip.de
 cebteteb-online-com.my-homeip.de
 cebteteb-online-com.myonlineportal.de
@@ -3866,11 +3861,9 @@ cnybrainandspine.coserflwang.com
 co-binance.com
 coacsaleuk.com
 cobaltgrove.online
-code-desktop.com
 codecvideowin.online
 codeonicinc.com
 codes-team.com
-codex-craft.com
 cognithic.com
 coinank.top
 coingateai.com
@@ -6634,9 +6627,6 @@ hazira-aitrading.net
 hb-whatsapp-takip.vercel.app
 hblnife.co
 hblnife.com
-hbomax-macos.com
-hbomaxx.app
-hbomaxx.us
 hdbnyaprcamsnncnbnlr.rest
 hdbrdanrvalsnbrdn.sbs
 hdemiradiyamanedutr.weebly.com
@@ -8309,7 +8299,6 @@ kemalradio.com
 kendineiyibak3r.xyz
 kendinicin.abrdns.com
 kendinkullan.abrdns.com
-kentcicek.com
 kentora.online
 kerosand.net
 keshen.top
@@ -8500,7 +8489,6 @@ kmsorgulamahizmetlerii.web.app
 kmsorgulamahizmetlerim.com
 kmsorgulamahizmetlerinizburada.online
 kmsorgulamahizmetlerinizzz.online
-kmsorgulamahizmetmiz.com
 kmsorgulamahizmettimiz.web.app
 kmsorgulamahzmetleriniz.online
 kmsorgulamaiislemleri.web.app
@@ -8756,7 +8744,6 @@ kurumsalkampanyalar.com
 kurumtakip.org
 kuveyt-gorkemli-basvuru-ekrani.loseyourip.com
 kuveyt-promoslalylari.duckdns.org
-kuveytturk.sbs
 kuveytturkdestek.com
 kuvyt-promosyonlarfirsati.sbs
 kuwadsadhgasdgg929sad.click
@@ -10181,7 +10168,6 @@ nltkamtnas.net
 nltkanasnart.net
 nltkkamats.net
 nltkmamt.net
-nltknam.net
 nltknma.net
 nltlankamsa.net
 nltlnalnakar.net
@@ -12596,6 +12582,7 @@ skibidistealer.team
 skmarketlers.duckdns.org
 skotallc.online
 skyarackiralama.com
+skytlerintmhrndvu.cfd
 sl649s9s9h7l3l32.ipv64.net
 slack.apple03cloudstore.com
 sleyokupanta.info
@@ -13292,7 +13279,6 @@ tcigiris-adresi.cam
 tckmaliye.org
 tckmaliyesorgu.com
 tckmaliyesorgula.com
-tckmaliyesorgulama.com
 tckurum.net
 tckuyap.org
 tclklimadropluyorum.com
@@ -13864,6 +13850,7 @@ trukcnaonscas.ooguy.com
 trulitesupport.com
 trumore-t0gg.com
 trumore-t10.com
+trumore-t10x.com
 trumore.online
 trumoreodeme.com
 trumoresatis.co
@@ -15175,7 +15162,6 @@ yapuikredisubesigiris.com.ph
 yaralarapatchgibizehirliduman.lol
 yardimetmeyiseviyoruz.com
 yardimyanimda.com
-yarencicekcilik.com
 yarinabirikim.cyou
 yarkvrdabrdangldnal.lol
 yarrowdepth.org
@@ -15205,7 +15191,6 @@ yemekkartbasvurusu.com
 yemektarifleri.shop
 yenerscreation.com
 yenibasvurular.com
-yenibasvurumerkezi.cfd
 yenibbvuislemenu.linkpc.net
 yenibilgikaynagi.info
 yenibolge.online
@@ -15505,10 +15490,6 @@ ziraatkatilim.ai
 ziraatkatilimdestek.com
 ziraatkredibasvuru.netlify.app
 ziraatsubem.duckdns.org
-ziraattli.sbs
-ziratkampanyadan.sbs
-ziratkampanyasi.sbs
-ziratligunler.sbs
 ziravest.biz
 zirgames.site
 ziroyun.site
