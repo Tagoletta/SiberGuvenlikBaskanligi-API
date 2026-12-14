@@ -4162,7 +4162,6 @@ garantibbva-kredi-firsati2.cloud
 garantibbva-kredi-firsati3.cloud
 garantibbva-kredi-firsati4.cloud
 garantibbva-kredi-firsati5.cloud
-garantibbva-mobil.abrdns.com
 garantibbva-mobil.netlify.app
 garantibbva-mobil.web.app
 garantibbva-my-login.ph
@@ -6672,7 +6671,6 @@ mhmrmsrnzlerle.giize.com
 mhr-sfr.cfd
 mhr-sonlinex.sbs
 mhrdnve.cfd
-mhremhmsdfksdfkasfa.duckdns.org
 mhrhssrs.duckdns.org
 mhrnduvzmnlri.cfd
 mhrndvuczmmh.cfd
