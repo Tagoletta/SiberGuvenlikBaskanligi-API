@@ -423,7 +423,6 @@
 11111128830029.bounceme.net
 11112222244444.webredirect.org
 11112222244494.webredirect.org
-111194999373845dnz.duckdns.org
 111194999373845dnz.webredirect.org
 1111999937384gr.duckdns.org
 1111x1111.sbs
@@ -2418,7 +2417,6 @@ asitigehagy.online
 askarzadeh.com
 askbayan.22web.org
 askfaskgasogasg.blogspot.com
-aslicicek.com
 asliyearabuluculuk.org
 asliyeistanbul.org
 asnc-tebde-ayricalikli.myonlineportal.ch
@@ -2676,7 +2674,6 @@ ayricaliklar-mobildeyiz.my-homeip.de
 aysfilo.com
 aysuncicek.com
 ayunpay.com
-azracicekcilik.com
 azraflowers.com
 aztecbuilders.xyz
 aztectalents.xyz
@@ -3686,12 +3683,11 @@ cezaarabulucu.org
 cezabildirim.com
 cezadosyabilgi.com
 cezadosyabilgisi.com
-cezadosyasorgulama.com
 cezaevinepara.com
 cezagov.com
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4454,6 +4450,7 @@ e-alisverissepet.sbs
 e-bayi-hgs.lol
 e-devlet-merkez-raporu.xyz
 e-devlet-merkez-risk-raporu.xyz
+e-devlet-risk-merkez-raporu.xyz
 e-devlet-toki-tc.com
 e-devlet-trust.xyz
 e-devlet-turkiye-ssk-sorgu.blogspot.com
@@ -5958,7 +5955,6 @@ geceyildizlarirafta.duckdns.org
 gecis-bayi.cfd
 gecis-hizli.lol
 gecisetktleyklebakies.web.app
-gecishzmtleriniz.art
 geciskontrolls.click
 gecisler-hizlnyklyapac.web.app
 gecisleretiketbakieykl.web.app
@@ -5989,7 +5985,6 @@ gelisera.gifts
 gelisimkoprusu.com
 gelisimrehberligi.com
 gelivra.com
-geliyorgelmekteolanhazirlanin.club
 gelrasd0fd.icu
 gelvebasinial.duckdns.org
 gemgovrmn.my.id
@@ -7142,7 +7137,6 @@ hizligecismerkzi.art
 hizligecisportalin.web.app
 hizligecisrehberi.web.app
 hizligecisyuklemniz.web.app
-hizligecsbakiyecnzzz.web.app
 hizligelir.duckdns.org
 hizligirisimbbva.top
 hizliislem.net
@@ -8392,7 +8386,6 @@ kira-sozlesmesi-sistemi.vercel.app
 kiralamago.online
 kiralamayabugunbasla.com
 kiralikarabanavs.com
-kiralikkonutbasvurularim.cfd
 kiralikotoavs.com
 kiralikotonavs.com
 kiredi-bbav-birligi.sbs
@@ -10577,7 +10570,6 @@ onay-sizlerin.net.tr
 onay-sizlerin.org
 onay-sizlerin.org.tr
 onay-sizlerin.tr
-onayda-sepet-7182.com
 onayda-sepet-7183.com
 onayda-sepet-7184.com
 onayda-sepet-7186.com
@@ -11661,6 +11653,7 @@ rhythova.com
 ri.4n5bgd.info
 ridgewellapparel.com
 rikonara.com
+riskrapormerkezi.lol
 ritpefsir.net
 ritualbuilders.xyz
 ritualhires.xyz
@@ -11964,6 +11957,7 @@ sahibinden-get.alisverislersepet-35.sbs
 sahibinden-get.e-hizmetler-10.sbs
 sahibinden-get.e-hizmetler-40.sbs
 sahibinden-get.e-servisler10.sbs
+sahibinden-get.guvende-sepetin-online-10.sbs
 sahibinden-get.guvende-sepetin-online-5.sbs
 sahibinden-get.guvenle-ode-10.sbs
 sahibinden-get.guvenle-ode-15.sbs
@@ -12013,6 +12007,7 @@ sahibinden-get.mobilservisleri-45.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
 sahibinden-get.servis-islemleri-guvende-22.sbs
+sahibinden-get.servis-islemleri-guvende-26.sbs
 sahibinden-get.servisepetin-10.sbs
 sahibinden-get.servisepetin-15.sbs
 sahibinden-get.servisepetin-20.sbs
@@ -12072,6 +12067,7 @@ sahibinden-param-guvende.siparis-get-servis.online
 sahibinden-param-guvende.siparis-onayi.online
 sahibinden-param-guvende.siparis-onayla.online
 sahibinden-param-guvende.siparisim-guvenli.online
+sahibinden-param-guvende.tr-ilan-satisi.online
 sahibinden-param-guvende.tr-servis-onay.online
 sahibinden-param-guvende.tr-servis-onayi.online
 sahibinden-param-guvende.tr-siparisget.online
@@ -12092,6 +12088,7 @@ sahibinden-paramguvende.siparisim-guvenli.online
 sahibinden-paramguvende.tr-servis-onayi.online
 sahibinden-paramguvende.tr-siparisget.online
 sahibinden-paramguvende.tr-urun-detayi.online
+sahibinden-paramguvendec.duckdns.org
 sahibinden-sepet.guvendesistemnet.shop
 sahibinden-sepet.guvendeticaretnet.store
 sahibinden-sepet.onlinesepetimde.shop
@@ -12103,6 +12100,7 @@ sahibinden-siparis.guvendesepetim.online
 sahibinden-tr-paramguvende.siparis-onayi.shop
 sahibinden.alisveris-islemsepet-15.sbs
 sahibinden.alisveris-sepet-detay.sbs
+sahibinden.detay-siparis-15.sbs
 sahibinden.get-guvenliodeme.online
 sahibinden.guvenliodeme-get.online
 sahibinden.id10482.cfd
@@ -12186,6 +12184,8 @@ sahihinden.com.tr
 sahihindeni.com.tr
 sahinden-param-guvende.siparis-onayi.online
 sahlbindendestek.com
+sahlbindendestekasko.com
+sahlbindenkaskodestek.com
 sahsaninyildizlari.ph
 sahtedom9999.duckdns.org
 sajrtjcd.xyz
@@ -12497,7 +12497,6 @@ simgecicekcilik.com
 simpstti.net
 simulapsdk.com
 sinegolimisayu.giize.com
-sinemcicekcilik.com
 sinirlisayidayagsatisi.sbs
 sioparisethemenkapnda5844.duckdns.org
 siparis-detaylari.com
@@ -12989,7 +12988,6 @@ succinctbuilders.xyz
 succinctstomach.com
 sucdens.co
 sucdens.com
-sudecicekcilik.com
 suggestutterly.com
 sukorocnaksn2321.ooguy.com
 summitequities.net

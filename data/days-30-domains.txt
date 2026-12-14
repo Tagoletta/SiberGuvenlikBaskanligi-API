@@ -1829,6 +1829,7 @@ dzone02.site
 dzone3.site
 e-devlet-merkez-raporu.xyz
 e-devlet-merkez-risk-raporu.xyz
+e-devlet-risk-merkez-raporu.xyz
 e-devlet-toki-tc.com
 e-devlet-turkiye-ssk-sorgu.blogspot.com
 e-gonderitakiptt.site
@@ -4614,6 +4615,7 @@ rhbr-dvl.cfd
 rhbrlesglk.cfd
 ri.4n5bgd.info
 rikonara.com
+riskrapormerkezi.lol
 ritualbuilders.xyz
 ritualhires.xyz
 ritualtalents.xyz
@@ -4734,6 +4736,7 @@ sahibinden-get.alisveris-sepeti-guvende-35.sbs
 sahibinden-get.alisverislersepet-35.sbs
 sahibinden-get.e-hizmetler-10.sbs
 sahibinden-get.e-hizmetler-40.sbs
+sahibinden-get.guvende-sepetin-online-10.sbs
 sahibinden-get.guvende-sepetin-online-5.sbs
 sahibinden-get.guvenle-ode-10.sbs
 sahibinden-get.guvenle-ode-15.sbs
@@ -4761,6 +4764,7 @@ sahibinden-get.mobilservisleri-45.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
 sahibinden-get.servis-islemleri-guvende-22.sbs
+sahibinden-get.servis-islemleri-guvende-26.sbs
 sahibinden-guvenli-odeme-ikinci-el-alisveris-ilan22738392.workers.dev
 sahibinden-guvenli-odeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme.ilan-siparis-servisi.online
@@ -4769,14 +4773,17 @@ sahibinden-param-guvende-tr.siparis-onayi.shop
 sahibinden-param-guvende.ilan-siparis-servisi.online
 sahibinden-param-guvende.ilan-siparis-tr.online
 sahibinden-param-guvende.ilan-siparishzmetleri.sbs
+sahibinden-param-guvende.tr-ilan-satisi.online
 sahibinden-param-guvende.tr-servis-onayi.online
 sahibinden-paramguvende-tr.siparis-onayi.shop
 sahibinden-paramguvende.ilan-siparis-servisi.online
 sahibinden-paramguvende.servis-hizmet.online
 sahibinden-paramguvende.tr-servis-onayi.online
+sahibinden-paramguvendec.duckdns.org
 sahibinden-sepet.guvendesistemnet.shop
 sahibinden-tr-paramguvende.siparis-onayi.shop
 sahibinden.alisveris-sepet-detay.sbs
+sahibinden.detay-siparis-15.sbs
 sahibinden.id45732.com
 sahibinden.ilan-mobilder.com
 sahibinden.ilan-siparishizmetleri.shop
@@ -4799,6 +4806,8 @@ sahiblndendestekparamguvende.com
 sahiblndenkaskodestek.com
 sahibnden-paramguvende-tr.siparis-onayi.shop
 sahlbindendestek.com
+sahlbindendestekasko.com
+sahlbindenkaskodestek.com
 sahsaninyildizlari.ph
 sajrtjcd.xyz
 salifirsatlarirafta.duckdns.org

@@ -4562,8 +4562,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5547,6 +5547,7 @@ e-devlet-kap-s.vercel.app
 e-devlet-merkez-raporu.xyz
 e-devlet-merkez-risk-raporu.xyz
 e-devlet-rehberi.com
+e-devlet-risk-merkez-raporu.xyz
 e-devlet-toki-tc.com
 e-devlet-trust.xyz
 e-devlet-turkiye-ssk-sorgu.blogspot.com
@@ -10596,7 +10597,6 @@ kemalradio.com
 kendineiyibak3r.xyz
 kendinicin.abrdns.com
 kendinkullan.abrdns.com
-kendmzszemenaetettksendebasvur4.click
 kendnols.duckdns.org
 kennszaltas.blogspot.com
 kentcicek.com
@@ -13975,7 +13975,6 @@ parcelaramex.xyz
 pardusyatirim.com
 parentpreneurx.com
 paribu--araba.com
-paribu--araba.live
 paribu-app.digital
 paribu-arababurada.info
 paribu-cark.com
@@ -14273,7 +14272,6 @@ placespoon.xyz
 plakasorgupanel.online
 planer7.com
 planer7.online
-planyapldsendehemengelkatl3.click
 platformunsahipleri.xyz
 platincar.com
 plausiblenesbbses.info
@@ -15028,6 +15026,7 @@ rhythova.com
 ri.4n5bgd.info
 ridgewellapparel.com
 rikonara.com
+riskrapormerkezi.lol
 ritpefsir.net
 ritualbuilders.xyz
 ritualhires.xyz
@@ -15398,6 +15397,7 @@ sahibinden-get.ejet-ticaretin1.online
 sahibinden-get.ejet-ticaretin6.online
 sahibinden-get.eservisalimin1.online
 sahibinden-get.eservishizmetleriniz1.online
+sahibinden-get.guvende-sepetin-online-10.sbs
 sahibinden-get.guvende-sepetin-online-5.sbs
 sahibinden-get.guvenle-ode-10.sbs
 sahibinden-get.guvenle-ode-15.sbs
@@ -15465,6 +15465,7 @@ sahibinden-get.mobilservisleriniz-3.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
 sahibinden-get.servis-islemleri-guvende-22.sbs
+sahibinden-get.servis-islemleri-guvende-26.sbs
 sahibinden-get.servisepetin-10.sbs
 sahibinden-get.servisepetin-15.sbs
 sahibinden-get.servisepetin-20.sbs
@@ -15551,6 +15552,7 @@ sahibinden-param-guvende.siparisguvenli.online
 sahibinden-param-guvende.siparisim-guvenli.online
 sahibinden-param-guvende.siparisonayi.online
 sahibinden-param-guvende.siparisonayin.online
+sahibinden-param-guvende.tr-ilan-satisi.online
 sahibinden-param-guvende.tr-servis-onay.online
 sahibinden-param-guvende.tr-servis-onayi.online
 sahibinden-param-guvende.tr-siparisget.online
@@ -15577,6 +15579,7 @@ sahibinden-paramguvende.siparisim-guvenli.online
 sahibinden-paramguvende.tr-servis-onayi.online
 sahibinden-paramguvende.tr-siparisget.online
 sahibinden-paramguvende.tr-urun-detayi.online
+sahibinden-paramguvendec.duckdns.org
 sahibinden-paramguvendesartlar.duckdns.org
 sahibinden-s-paramguvende-getilan.gt.tc
 sahibinden-s-paramguvende.gt.tc
@@ -15595,6 +15598,7 @@ sahibinden-tr-paramguvende.siparis-onayi.shop
 sahibinden.alisveris-islemsepet-15.sbs
 sahibinden.alisveris-sepet-detay.sbs
 sahibinden.bireyselsiparisin.online
+sahibinden.detay-siparis-15.sbs
 sahibinden.elektronik-merkezi-ilanlarim.com
 sahibinden.elektronik-urunler-sepetimiz.com
 sahibinden.get-guvenliodeme.online
@@ -15701,7 +15705,9 @@ sahihinden.com.tr
 sahihindeni.com.tr
 sahinden-param-guvende.siparis-onayi.online
 sahlbindendestek.com
+sahlbindendestekasko.com
 sahlbindeni.com
+sahlbindenkaskodestek.com
 sahnazceylans.duckdns.org
 sahsaninyildizlari.ph
 sahtedom9999.duckdns.org
