@@ -1245,6 +1245,7 @@ bilgilendir.sbs
 bilgilendirmebasvurus12343123.com
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
+bilgilendirmeplatformhizmetlerimerkezi.sbs
 bilgilendirmetakgu-516ff.web.app
 bilgimerkezicepte7852.sbs
 bilgin.gifts
@@ -2435,6 +2436,7 @@ giris-mobilde.online
 giris-mobile-teb.my-homeip.de
 giris-referans.pro
 giris-teb-cepsube.my-homeip.de
+giris-yatirimfinansmanmenkul.pro
 giris-ziraatmobile.com
 giris-ziraatmobile.online
 giris.e-subemiz.com
@@ -2646,6 +2648,7 @@ hemenfilokirala.net
 hemenfilokiralama.net
 hemenfilorentacar.net
 hemenfilorentacar.online
+hemenkirala.astrafilo.net
 hemenkiralafilo.com
 hemenkiralama.com.tr
 hemenkiralikavs.com
@@ -2961,6 +2964,7 @@ is-bankasi.pro
 is0ufy.info
 isahibinden.com.tr
 isahibinden.tr
+isbank.uppartner.tr
 isbankas.blog
 isbankas.cloud
 isbankas.club
@@ -4289,6 +4293,7 @@ pazarama.alisverisfirsatlari.com
 pazarama.esimbooking.com
 pazarama.firsatli-siparis.com
 pazarama.guvenli-teslim.com
+pazarama.hizli-kargolarim.com
 pazarama.ikinciel-sat.com
 pazarama.ilekargotakibim.com
 pazarama.kargomhizlikapimda.com
@@ -4613,6 +4618,7 @@ rhbr-dvl.cfd
 rhbrlesglk.cfd
 ri.4n5bgd.info
 rikonara.com
+rinnueo.rinovhagroup.eu
 riskrapormerkezi.lol
 ritualbuilders.xyz
 ritualhires.xyz
@@ -5158,6 +5164,7 @@ tamaradiginurunlerburada.online
 taoyuancun.com
 tapfelrandvv.web.app
 tapusal.web.app
+taputoplama.duckdns.org
 tarasapan.click
 tarim-tr.info
 tarimkooptegel.duckdns.org
@@ -5427,6 +5434,7 @@ tramkoopsfikkki.dyndns-at-home.com
 tramkoopsfikkkii.boldlygoingnowhere.org
 transgendersubratccional.info
 transitwatch.ink
+travelmagazammonline.duckdns.org
 trbireyselmobileyapikreditr.vercel.app
 trc006.com
 trdenizmobilekayit.vercel.app
@@ -5441,6 +5449,7 @@ trendyol.guvenli-siparis-onay-25.sbs
 trendyol.islem-ticaret-sepet-64.sbs
 trendyol.mobilservisleri-45.sbs
 trendyol.servis-islemleri-guvende-22.sbs
+trendyol.servis-islemleri-guvende-89.sbs
 trendyol.sizin-sepette.com.tr
 trendyolexpress.cc
 trendyolicloud.com

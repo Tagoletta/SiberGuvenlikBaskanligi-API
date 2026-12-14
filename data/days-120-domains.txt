@@ -3619,6 +3619,7 @@ bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmelerimiz.abrdns.com
 bilgilendirmemm.netlify.app
+bilgilendirmeplatformhizmetlerimerkezi.sbs
 bilgilendirmeportali1.web.app
 bilgilendirmeportali2.web.app
 bilgilendirmerehberi.web.app
@@ -4556,8 +4557,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -7585,6 +7586,7 @@ giris-referans.pro
 giris-sekermenkul.pro
 giris-teb-cepsube.my-homeip.de
 giris-turkiye-gov-tr-translate-goog.translate.goog
+giris-yatirimfinansmanmenkul.pro
 giris-ziraatmobile.com
 giris-ziraatmobile.online
 giris.aracla.com
@@ -8468,6 +8470,7 @@ hemenislmnktasia.net
 hemenkampanyaburaya.online
 hemenkap.online
 hemenkapinda.duckdns.org
+hemenkirala.astrafilo.net
 hemenkiralafilo.com
 hemenkiralama.com.tr
 hemenkiralikavs.com
@@ -9840,6 +9843,7 @@ isatlmacsn.myshopify.com
 isbak.sbs
 isbaknagtia.com
 isbank.lovable.app
+isbank.uppartner.tr
 isbankas.blog
 isbankas.cloud
 isbankas.club
@@ -12030,7 +12034,6 @@ meravito.com
 merayona.top
 mercancicek.com
 mercortalents.xyz
-merhametsizlerdiyari.xyz
 meridavo.gifts
 meridian-protocol.org
 meridiangroup-corp.com
@@ -12863,7 +12866,6 @@ nationalpaversystem.ncclouds.com
 naturturizmvilla.com
 navbvbwercx.giize.com
 navelo.cyou
-navi-happy.ink
 navikry.com
 nawntawt.blogspot.com
 nbnvjdasd.shop
@@ -14085,6 +14087,7 @@ pazarama.guvenlisiparisim.com
 pazarama.guvenliteslimat.com
 pazarama.gvnliodemeniz.com
 pazarama.hementeslimatlar.com
+pazarama.hizli-kargolarim.com
 pazarama.hizlialisverislerim.com
 pazarama.hizlialiverislerim.com
 pazarama.hizlikapimda.com
@@ -14859,7 +14862,6 @@ rathat.me
 rattlijjngly.info
 raulpoloullonpsp.wixsite.com
 ravilon.net
-ravo-world.ink
 ravun8qelix3zonaterima.sbs
 raxeni.site
 rayfilo.com
@@ -15007,6 +15009,7 @@ rhythova.com
 ri.4n5bgd.info
 ridgewellapparel.com
 rikonara.com
+rinnueo.rinovhagroup.eu
 riskrapormerkezi.lol
 ritpefsir.net
 ritualbuilders.xyz
@@ -17047,6 +17050,7 @@ tapurandevudanisma.web.app
 tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
 tapusal.web.app
+taputoplama.duckdns.org
 tapvetrsm.space
 tarasapan.click
 tarbil-gov.net
@@ -17787,6 +17791,7 @@ transportfine.cfd
 transportsfine.cfd
 transzimbra.linkpc.net
 trastnewkt.com
+travelmagazammonline.duckdns.org
 travelzens.com
 travestiilan.com
 trbinance.tr
@@ -17840,6 +17845,7 @@ trendyol.mobilservisleri-45.sbs
 trendyol.my
 trendyol.one
 trendyol.servis-islemleri-guvende-22.sbs
+trendyol.servis-islemleri-guvende-89.sbs
 trendyol.sizin-sepette.com.tr
 trendyol0b5.pcfridkc33.com
 trendyol668.shop
@@ -19871,7 +19877,6 @@ zeguzysu.online
 zehrasoftdanismanlik.space
 zekoma-rupilo.lol
 zelenapo-maledepo.lol
-zeli-home.ink
 zelmarvo.com
 zeloriaquadsok.com
 zeluspanel.art

@@ -423,8 +423,6 @@
 11111128830029.bounceme.net
 11112222244444.webredirect.org
 11112222244494.webredirect.org
-111194999373845dnz.webredirect.org
-1111999937384gr.duckdns.org
 1111x1111.sbs
 111hizligiris.duckdns.org
 111rl.link
@@ -1090,7 +1088,6 @@
 6398916623669.cloud
 63iedjlfjs00jhj.icu
 63tk8.com
-6444s.site
 6454845.xyz
 65168551658600.duckdns.org
 651c4138-94f4e-90784-9167-81s7528d91b4-67lc6hj.com
@@ -2990,6 +2987,7 @@ bilgilendirmebasvurus12343123.com
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmelerimiz.abrdns.com
+bilgilendirmeplatformhizmetlerimerkezi.sbs
 bilgilendirmeportali1.web.app
 bilgilendirmeportali2.web.app
 bilgilendirmerehberi.web.app
@@ -3652,7 +3650,6 @@ ceptetebden-emeklin.my-homeip.de
 ceptetebden-firsati.my-homeip.de
 ceptetebdeniz.my-homeip.de
 ceptetebli-ayricalik.my-homeip.de
-ceptetebli-emekliye.my-homeip.de
 ceptetebli-mobil.my-homeip.de
 ceptetebmobil.my-homeip.de
 ceptetebmobili.my-homeip.de
@@ -6082,6 +6079,7 @@ giris-referans.pro
 giris-sekermenkul.pro
 giris-teb-cepsube.my-homeip.de
 giris-turkiye-gov-tr-translate-goog.translate.goog
+giris-yatirimfinansmanmenkul.pro
 giris-ziraatmobile.com
 giris-ziraatmobile.online
 giris.aracla.com
@@ -6689,6 +6687,7 @@ hemenislemlerm.lol
 hemenislmnktasia.net
 hemenkap.online
 hemenkapinda.duckdns.org
+hemenkirala.astrafilo.net
 hemenkiralafilo.com
 hemenkiralama.com.tr
 hemenkiralikavs.com
@@ -7771,6 +7770,7 @@ isatlmacsn.myshopify.com
 isbak.sbs
 isbaknagtia.com
 isbank.lovable.app
+isbank.uppartner.tr
 isbankas.blog
 isbankas.cloud
 isbankas.club
@@ -8310,7 +8310,6 @@ kgm-gom.cfd
 kgm-gov.biz
 kgm-gov.onl
 kgm.bsygy.help
-kgm.fkdmv.top
 kgm.gkfpe.cc
 kgm.piyka.help
 kgm.ueqgr.xyz
@@ -8509,7 +8508,6 @@ kmsorgulamsaxmarz.duckdns.org
 kmsorgulardan.web.app
 kmsorgulatmahizmetlerim.web.app
 kmsoxgulamaislemleriniz.web.app
-kmsrglamahizmetlerimiz.web.app
 kmsrglmaptt.com
 kmsrglmazmn.cfd
 kmsrgoalamxdm.duckdns.org
@@ -10931,6 +10929,7 @@ pazarama.guvenlipazar.com
 pazarama.guvenliservisler.com
 pazarama.gvnliodemeniz.com
 pazarama.hementeslimatlar.com
+pazarama.hizli-kargolarim.com
 pazarama.hizlialiverislerim.com
 pazarama.hizlisiparishizmeti.com
 pazarama.ikinciel-alisverisler.com
@@ -11639,6 +11638,7 @@ rhythova.com
 ri.4n5bgd.info
 ridgewellapparel.com
 rikonara.com
+rinnueo.rinovhagroup.eu
 riskrapormerkezi.lol
 ritpefsir.net
 ritualbuilders.xyz
@@ -13140,6 +13140,7 @@ tapu.surf
 tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
 tapusal.web.app
+taputoplama.duckdns.org
 tarasapan.click
 tarim-kredi.com
 tarim-tr.info
@@ -13743,6 +13744,7 @@ transportfine.cfd
 transportsfine.cfd
 transzimbra.linkpc.net
 trastnewkt.com
+travelmagazammonline.duckdns.org
 travelzens.com
 travestiilan.com
 trbinance.tr
@@ -13783,6 +13785,7 @@ trendyol.mobilservisler-77.sbs
 trendyol.mobilservisleri-45.sbs
 trendyol.one
 trendyol.servis-islemleri-guvende-22.sbs
+trendyol.servis-islemleri-guvende-89.sbs
 trendyol.sizin-sepette.com.tr
 trendyol668.shop
 trendyoleda.com

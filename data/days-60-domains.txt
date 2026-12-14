@@ -2040,6 +2040,7 @@ bilgilendirmebasvurus12343123.com
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmelerimiz.abrdns.com
+bilgilendirmeplatformhizmetlerimerkezi.sbs
 bilgilendirmeportali1.web.app
 bilgilendirmeportali2.web.app
 bilgilendirmesayfam.org
@@ -4329,6 +4330,7 @@ giris-mobile-teb.my-homeip.de
 giris-referans.pro
 giris-sekermenkul.pro
 giris-teb-cepsube.my-homeip.de
+giris-yatirimfinansmanmenkul.pro
 giris-ziraatmobile.com
 giris-ziraatmobile.online
 giris.e-subemiz.com
@@ -4765,6 +4767,7 @@ hemenfilorentacar.online
 hemenhizlikalirizbizantepekibi.duckdns.org
 hemenislemlerm.lol
 hemenislmnktasia.net
+hemenkirala.astrafilo.net
 hemenkiralafilo.com
 hemenkiralama.com.tr
 hemenkiralikavs.com
@@ -5376,6 +5379,7 @@ isahibinden.tr
 isatlmacsn.myshopify.com
 isbaknagtia.com
 isbank.lovable.app
+isbank.uppartner.tr
 isbankas.blog
 isbankas.cloud
 isbankas.club
@@ -7596,6 +7600,7 @@ pazarama.esimbooking.com
 pazarama.firsatli-siparis.com
 pazarama.guvenli-teslim.com
 pazarama.guvenlianindaodeme.com
+pazarama.hizli-kargolarim.com
 pazarama.ikinciel-sat.com
 pazarama.ikinciel-sepet.com
 pazarama.ilekargotakibim.com
@@ -8110,6 +8115,7 @@ rhumbixproposal.ncclouds.co
 rhythova.com
 ri.4n5bgd.info
 rikonara.com
+rinnueo.rinovhagroup.eu
 riskrapormerkezi.lol
 ritpefsir.net
 ritualbuilders.xyz
@@ -9170,6 +9176,7 @@ tapu.run
 tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
 tapusal.web.app
+taputoplama.duckdns.org
 tarasapan.click
 tarim-tr.info
 tarimkapinda.com
@@ -9620,6 +9627,7 @@ transitwatch.ink
 transportfine.cfd
 transportsfine.cfd
 transzimbra.linkpc.net
+travelmagazammonline.duckdns.org
 travelzens.com
 travestiilan.com
 trbinance.tr
@@ -9649,6 +9657,7 @@ trendyol.mobilservisler-77.sbs
 trendyol.mobilservisleri-45.sbs
 trendyol.one
 trendyol.servis-islemleri-guvende-22.sbs
+trendyol.servis-islemleri-guvende-89.sbs
 trendyol.sizin-sepette.com.tr
 trendyoleda.com
 trendyolexpress.cc
