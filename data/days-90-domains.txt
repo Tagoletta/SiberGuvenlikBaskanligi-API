@@ -3253,7 +3253,6 @@ bsvrprmsyn4353.online
 bsvrprsmytn218.pro
 bsvrrkmpnyaparmooo198123.pro
 bsvrrrrkmpnyaasnfrsltar410649.online
-bsvrrrrkmpnyaasnfrsltar410649.pro
 bsvru.org
 btcturk-cekilis.co
 btcturk.kriptom.cc
@@ -6269,6 +6268,7 @@ guvenliodeme-get.online
 guvenliodeme-siparis.online
 guvenliodemeget.online
 guvenliportal.online
+guvenlisigortaislemleriniz.duckdns.org
 guvenotoydkpr.netlify.app
 guvenotoyedekparca.online
 guvenrent.com
@@ -8398,6 +8398,7 @@ kmsorgulamavaxq.duckdns.org
 kmsorgulamsaxmarz.duckdns.org
 kmsorgulardan.web.app
 kmsorgulatmahizmetlerim.web.app
+kmsorgulmatoplnp.duckdns.org
 kmsoxgulamaislemleriniz.web.app
 kmsrglmaptt.com
 kmsrglmazmn.cfd
@@ -8530,6 +8531,7 @@ kopr-fafmarkdevak.blogdns.com
 kopratf-mrkat.blogdns.com
 koprdrflndmrlreklmar.dyndns-blog.com
 koprtafnrmleklekle.dyndns.tv
+koprtarmmarket.from-ma.com
 koprtf-onlinemarket.blogdns.com
 koprtfmarklndmrleri.does-it.net
 koprtmafmrtketlndmr.gets-it.net
@@ -11103,6 +11105,7 @@ psrtekances.giize.com
 pstlypaa0xh4kt8.icu
 pt.macbookboost.pr
 pt.macosboost.pro
+ptkorperafmrked.endofinternet.net
 ptshu.cloudns.be
 ptshu.cloudns.ch
 ptt-avm-alisveris-islemleri.info
@@ -12781,7 +12784,6 @@ sponsorlu-reklam-cekilisleri.online
 sponsorlu-reklam-tr.online
 sponsorlu-reklami.online
 sponsorlu-reklamlar.cfd
-sponsorlu-reklamlar.online
 sponsorlu-reklamlari.online
 sponsorlubasvuru.online
 sponsorlucekilisi.online

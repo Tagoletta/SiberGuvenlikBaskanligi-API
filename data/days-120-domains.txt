@@ -2185,7 +2185,6 @@ alfa30.giize.com
 alfafilokiralama.com
 alfdc.szfeisi.com
 algolab-trading.pages.dev
-algor-form.site
 alguvendekal.click
 alguvendekal.xyz
 alhadisaglikliyasa.click
@@ -4579,8 +4578,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8009,6 +8008,7 @@ guvenliodeme-siparis.online
 guvenliodemeget.online
 guvenliportal.online
 guvenlisepetim.site
+guvenlisigortaislemleriniz.duckdns.org
 guvenlisiparisim.com
 guvenliteslimat.com
 guvenllisiparis.com
@@ -10948,6 +10948,7 @@ kmsorgulamavaxq.duckdns.org
 kmsorgulamsaxmarz.duckdns.org
 kmsorgulardan.web.app
 kmsorgulatmahizmetlerim.web.app
+kmsorgulmatoplnp.duckdns.org
 kmsoxgulamaislemleriniz.web.app
 kmsrglamahizmetlerimiz.web.app
 kmsrglmaptt.com
@@ -11096,6 +11097,7 @@ kopr-fafmarkdevak.blogdns.com
 kopratf-mrkat.blogdns.com
 koprdrflndmrlreklmar.dyndns-blog.com
 koprtafnrmleklekle.dyndns.tv
+koprtarmmarket.from-ma.com
 koprtf-onlinemarket.blogdns.com
 koprtfmarklndmrleri.does-it.net
 koprtmafmrtketlndmr.gets-it.net
@@ -14045,13 +14047,11 @@ paribu-app.digital
 paribu-arababurada.info
 paribu-cark.com
 paribu-destek.org
-paribu-pepecekilisin.com
 paribu-sponsorcekilisi.live
 paribu-sponsorlu-cekilis.live
 paribu-sponsorlu-cekilis.online
 paribu-sponsorlu-cekilisi.live
 paribu-sponsorlu-cekilisi.online
-paribu-sponsorlu-cekilisler.live
 paribu-sponsorlu-cekils.online
 paribu-sponsorlu.online
 paribu-sponsorlucekilis.live
@@ -14526,6 +14526,7 @@ psrtekances.giize.com
 pstlypaa0xh4kt8.icu
 pt.macbookboost.pr
 pt.macosboost.pro
+ptkorperafmrked.endofinternet.net
 ptshu.cloudns.be
 ptshu.cloudns.ch
 ptt-avm-alisveris-islemleri.info

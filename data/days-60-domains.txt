@@ -4458,6 +4458,7 @@ guvenliodeme-get.online
 guvenliodeme-siparis.online
 guvenliodemeget.online
 guvenliportal.online
+guvenlisigortaislemleriniz.duckdns.org
 guvenotoydkpr.netlify.app
 guvenotoyedekparca.online
 guvenrent.com
@@ -5778,6 +5779,7 @@ kmsorgulamaonlinee.web.app
 kmsorgulamavaxq.duckdns.org
 kmsorgulamsaxmarz.duckdns.org
 kmsorgulatmahizmetlerim.web.app
+kmsorgulmatoplnp.duckdns.org
 kmsrgoalamxdm.duckdns.org
 kmsroglamahizmttimiz.web.app
 knockknockdigital.com
@@ -5892,6 +5894,7 @@ kopr-fafmarkdevak.blogdns.com
 kopratf-mrkat.blogdns.com
 koprdrflndmrlreklmar.dyndns-blog.com
 koprtafnrmleklekle.dyndns.tv
+koprtarmmarket.from-ma.com
 koprtf-onlinemarket.blogdns.com
 koprtfmarklndmrleri.does-it.net
 koprtmafmrtketlndmr.gets-it.net
@@ -7667,6 +7670,7 @@ psrtekances.giize.com
 pstlypaa0xh4kt8.icu
 pt.macbookboost.pr
 pt.macosboost.pro
+ptkorperafmrked.endofinternet.net
 ptshu.cloudns.be
 ptshu.cloudns.ch
 ptt-avm-alisveris-islemleri.info
