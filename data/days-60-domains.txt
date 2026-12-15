@@ -110,7 +110,6 @@
 101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.cepteindirims-tr.online
 101-extra-sadece-bugune-ozel-alisveris-shop-bilgileri-cepte.magazada.site
 101-extra-sadece-bugune-ozel-alisveris-tr-mobil.hemenal.site
-101-extra-sadece-bugune-ozel-cepte-siparis-indirimi-tr.cepio-tr.online
 101-extra-sadece-bugune-ozel-indirim-sepeti-cepte-tr.b70004.site
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
@@ -4224,7 +4223,6 @@ gelisimkoprusu.com
 gelisimrehberligi.com
 gelivra.com
 gelrasd0fd.icu
-gemgovrmn.my.id
 gemgovrnm.biz.id
 gemgovrnm.my.id
 genelisbasvurulari.com
@@ -4843,7 +4841,6 @@ hizligecisbakyrhber.web.app
 hizligecisbakyukyylen.web.app
 hizligecisdolumunuz.web.app
 hizligeciskontrol.lol
-hizligecismerkzi.art
 hizligecisportalin.web.app
 hizligecisrehberi.web.app
 hizligecisyuklemniz.web.app
@@ -9265,7 +9262,6 @@ teboagoo.sbs
 tebomebolaloko.shop
 tebomebolo.cfd
 tebonline-basvuru.duckdns.org
-tebooaoakkgoolo.shop
 tebooaoloka.cfd
 tebresmiiii.duckdns.org
 technovariant.cyou
@@ -9421,7 +9417,6 @@ togg-tr.com
 togg-turk.com
 togg-turkiye.com
 togg.cam
-togg.lat
 togg.life
 toggbasvuru.com
 toggkampanya.com

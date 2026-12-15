@@ -1263,7 +1263,6 @@ bireysel.top
 bireyselekranlarformlar.duckdns.org
 bireyselformekrani.duckdns.org
 bireyselgarantifirsatlari.ph
-bireyselyapikredibasvuru.vercel.app
 bireyselyapikredimobilebasvurucomtr.vercel.app
 bireyselyapikredimoblilgirisbasvuru.vercel.app
 bireyselyapimobilekreditr.vercel.app
