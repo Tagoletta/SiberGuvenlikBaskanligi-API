@@ -532,6 +532,7 @@
 404-found.xyz
 412prmsnynkbmp.online
 415591276923.cloud
+41697612596622.cloud
 429472ae25.nxcli.io
 4312211422245222224552245590.xyz
 4312211422245222224552245591.xyz
@@ -916,6 +917,7 @@
 9652368sonfrsrlakmpny.click
 9652368sonfrsrlakmpny.online
 96547kmnybasbrsnn.online
+96574125sonfrstlarkmpnya.online
 9685sonfrsltar.info
 9685sonfrsltar.pro
 968889999.duckdns.org
@@ -1546,7 +1548,6 @@ arzzumstw.duckdns.org
 arzzuymmav.blogspot.com
 as23423s3.com
 asaderepilo-cerefere.lol
-asan.zapto.org
 asaruvofafys.world
 asc-yukleme.22web.org
 asc40yukleme.22web.org
@@ -1626,7 +1627,6 @@ atanibibulursamalahini.sbs
 atarsapo.click
 atat.ink
 ataturkai.info
-atayatirimtr.com
 ateskarakus.com
 atiiyoruz.space
 atowybepuzip.com
@@ -1640,7 +1640,6 @@ aurum8.shop
 aurum9.shop
 aut-id-consequatur.top
 aut-maiores-asperiores.top
-auth-update-check.myddns.me
 autheti.com
 autocarsfilo.com
 autodiscover.101-de-indirimler-bugune-ozel-firsatlar.duckdns.org
@@ -1675,6 +1674,7 @@ aviskurumsal.org
 aviskurumsalfilo.net
 avismerkez.com
 avismuhasebe.com
+avisotofilo.com
 avisotokoc.net
 avisotokoconline.com
 avisotokocrezervasyon.com
@@ -2103,9 +2103,6 @@ blgirnd.cfd
 blgjemysl0lhq.com
 blnance.click
 blockstermediacoin.live
-blog-tecnet-microsoft.serveftp.com
-blog-tecnet-microsoft.servegame.com
-blog-tecnet-microsoft.servehttp.com
 blog.knskjb.info
 blog.wangmengfun.top
 blokmerkezi.online
@@ -2217,6 +2214,7 @@ bsv-grnb-asc.top
 bsvr-kmpny2.st
 bsvrprmsyn4353.online
 bsvrprsmytn218.pro
+bsvru.org
 btcturk-cekilis.co
 btcturk.kriptom.cc
 btcturk.kriptom.info
@@ -2399,8 +2397,6 @@ cashpulse.top
 caspernotebook3344.duckdns.org
 caspernotebook3347.duckdns.org
 caswpilo-azsedetuyh.lol
-catalog-update-microsoft.serveftp.com
-catalog-update-microsoft.servehttp.com
 catatoster.com
 caterpillarinturkiye.top
 caterpillarturkeyonline.com
@@ -2418,7 +2414,6 @@ cc5034.com
 ccacaca31.myvnc.com
 ccfdc.com
 cdfavwead.giize.com
-cdn-redhatcom.serveftp.com
 cdn-syncnode-server.com
 cdn.gotoiphone.com
 cdn007-digitaldownloads.com
@@ -2724,7 +2719,6 @@ cryptovantix.cyou
 crystalbrook.online
 cryvlentlab.world
 cryvnovanix.world
-cs.access.ly
 cs.lee361.com
 csis-scrs.ru
 csiscontact.ru
@@ -2734,7 +2728,6 @@ ct-a7k2.ekampanya.online
 ct-m9x4.ekampanya.online
 ct-q3w8.ekampanya.online
 ctgoodjobss.top
-ctldl-windowsupdate.ddns.net
 cugufuewdwereresede.lol
 cumaozel.cfd
 cumartesiozel.cfd
@@ -2787,7 +2780,6 @@ dailybriefs24.com
 dailyglad.org
 daltonlar.xyz
 daoweikeji.com
-darkpc.zapto.org
 darksword.bitbrowserpro.com
 darksword.botiq.site
 darumoberu.com
@@ -2803,7 +2795,6 @@ dataroid.auth-service.info
 datforgehub.world
 datvanton.info
 davocan.online
-daww3420.myddns.me
 daxoriven.site
 dayeenterprises.co
 dazzlingguitar.com
@@ -2813,7 +2804,6 @@ dbreferansim.com
 dcasdcv2.giize.com
 dddd3xx11212.duckdns.org
 dealfindrs.cncsinks.com
-debian-update-system.servehttp.com
 debonairroast.com
 deepceek.com
 deepsek.icu
@@ -2992,7 +2982,6 @@ dolores-quaerat-in.top
 dolu-yatrmotiv.info
 dolu-yatrmotiv.pro
 doluyatmrov.info
-domain-server-ms.securitytactics.com
 domainkampanyalari.ipnotika.net
 domktslenca.loseyourip.com
 dongu-concepts-gw2l.vercel.app
@@ -3015,8 +3004,6 @@ drawn-sacrifice-asking-microphone.trycloudflare.com
 dreamclickarena.vip
 dreammarketspace.top
 dressergym.com
-drivers-microsoft-catalog.serveirc.com
-drivers-windows-update.serveirc.com
 drivewindows.com
 drivezylo.com
 drnelektronik.com
@@ -3030,7 +3017,6 @@ dsfdsfdsfkkke.com
 dsfdsfdsfsdfasdfs.shop
 dsfdsfsfs.shop
 dsw.webtest.eu.cc
-dtco.ddns.net
 dtyunbs.giize.com
 dubaicallcunter.duckdns.org
 dubaicoffybyeoffice.com
@@ -3231,7 +3217,6 @@ ekincicekcilik.com
 ekknod.com
 ekmt.tw
 eko-cepteteb.my-homeip.de
-ekolabrecycling.ddns.net
 ekonomi-teb.my-homeip.de
 ekonomik-teb.my-homeip.de
 ekonomikbulten.company
@@ -3383,7 +3368,6 @@ erybotabe.com
 esafilo.com
 esaotkncefiles.giize.com
 esatgsg.mytunnel.org
-esd.asan.gov.zapto.org
 eses.ink
 eshesyeweh9lhukw7hfl.route64.de
 esicil.net
@@ -3954,7 +3938,6 @@ form-viva.site
 forma-viva.com
 formbasvuruev.com
 forpickerpuck.org
-forti.access.ly
 forv.ink
 forward.my-homeip.de
 forwarding-mobil.my-homeip.de
@@ -4367,7 +4350,6 @@ gov-tr.cam
 gov-tr.cfd
 gov-tr.sbs
 gov.online
-gov.zapto.org
 govcia.ru
 gover.top
 govfbi.ru
@@ -4598,9 +4580,11 @@ haftaninyildizlari1o1devamet.click
 haftaninyildizlarigel.duckdns.org
 hailou.ai
 haiulo.ai
+hajshakahajjaja.beauty
 hajuveraje.space
 hakkinda-goruntule.sbs
 haklanmdne.giize.com
+haldehazir1717nk.ddnsgeek.com
 halkacikmagazam.duckdns.org
 halkbankonlinedestek.com
 halkblgi.cfd
@@ -4758,7 +4742,6 @@ hflx64mniw165hv3s1.com
 hfnvmfvkjmv38292.click
 hftaninyldiz.shop
 hftaninyldzi.online
-hftbrdasmd.click
 hftlnin1o1frlstlari.duckdns.org
 hftsnkcrmzfirs.duckdns.org
 hftyldzhmnfrts.click
@@ -5011,6 +4994,8 @@ i-s-bankas.live
 i-s-bankas.top
 i-saglkrnd.cfd
 i.binaner.com
+i.jiancai008.com
+i.zhzy999.net
 i5r4z.com
 iac-ab.waitesguide.co
 ialscasoclxc.kocyapimarket.net
@@ -5151,7 +5136,6 @@ inatboxtvindir.tr
 inatboxv.com.tr
 inatboxx.tr
 inatboxz.com.tr
-inciravm.com
 indirim-cepte.blog
 indirim-sepeti-tr.hizligiris-tr.online
 indirim.ninja
@@ -5176,7 +5160,6 @@ infofinansmenkultr.online
 infogyo.com
 infomankul.com
 infomenkulgiris.pro
-inform.zapto.org
 informative-center.com
 informehoy.live
 infotrsk.casa
@@ -5271,6 +5254,7 @@ investanchor.vip
 investbloom.vip
 investcanvas.top
 investigationj6.com
+investingdyb.com
 investmentcourses.live
 investmentcourses.online
 investmentprogram.pro
@@ -5389,7 +5373,6 @@ isubemlakkatilim.com
 isxto.buzz
 it-assistant.top
 it-seccontrol.top
-it-support.workisboring.com
 it4g.com
 it4you-garantibbva.ph
 itadmin922.onmicrosoft.com
@@ -5871,6 +5854,7 @@ kooperttarimd.dnsdojo.com
 koopmarket.sbs
 kooponline.vercel.app
 koopt.cyou
+kop-tan-al.duckdns.org
 koparmatifmarket.blogdns.com
 kope-rftlndkmerleri.dyndns-at-work.com
 kopearf-mrkdet.blogdns.net
@@ -5958,6 +5942,7 @@ ktlmbsvru.com
 kuai.dev
 kubamotortr.com
 kubamotosikletparcalari.com
+kubasatis.com
 kubilayingibiicin7777.duckdns.org
 kucoiins.cam
 kuda-jitu.com
@@ -6120,7 +6105,6 @@ lh8hl33l62325hl9.mytunnel.org
 lh9l9ll83296l336.mytunnel.org
 lhhlh8l2333h62l5.flashhub.net
 licensedproductioninstaller.com
-licensing-mp-microsoft.serveexchange.com
 licl.eu.org
 liconsinc.top
 lidercicek.com
@@ -6138,7 +6122,6 @@ lineatalent.xyz
 lineizo.com
 link-forwrd.my-homeip.de
 linkforge.cc
-linux-update-system.serveftp.com
 linyijun.com
 listen-adware-dive-shipping.trycloudflare.com
 litellm.dev
@@ -6167,7 +6150,6 @@ lntaklnkasma.net
 lntalnksn.net
 lntlanlaskma.net
 lntlnalanla.net
-loading.hopto.me
 loadshiparamex.ink
 loadshipdpd.ink
 loadtrace.delivery
@@ -6306,7 +6288,6 @@ magicbrandhub.top
 mahkemearabulucu.org
 mahkemeidari.org
 mail-alsongroup-comupodatemailfbhjvssdnregklreighlknvlire1.pages.dev
-mail-english.read-books.org
 mail-kafkas-tr.weebly.com
 mail-mgm-gov-tr.weebly.com
 mail-mofept-gov-pk-proposaluodatetokoria546hvghkdfgjhbhjdv.pages.dev
@@ -6323,14 +6304,11 @@ mail.101harca.duckdns.org
 mail.c1a2.top
 mail.crabserver.top
 mail.emvem.com
-mail.english.read-books.org
-mail.mobatex.ddns.net
 mail.taoyuancun.com
 mailgoogle.app
 mailgoogle.net
 mailkemenkumham-go-id.weebly.com
 mailmgm.weebly.com
-main.servecounterstrike.com
 maintenance-freelance-lunch-minister.trycloudflare.com
 makemqui.buzz
 makemqui.icu
@@ -6490,6 +6468,7 @@ megucemizol.online
 mehasrn.duckdns.org
 mehmetatws.blogspot.com
 meimiao.ltd
+meksamenkulyatirim.pro
 mellowbuilding.com
 melvani.sbs
 melvionex.com
@@ -6590,6 +6569,7 @@ mhrsgad.art
 mhrsgovtr.one
 mhrsgovtr.online
 mhrsgovtr.sbs
+mhrsgovtrr.online
 mhrsgovtrrr.org
 mhrsgovturkiye.online
 mhrsgovvtr.net
@@ -6677,9 +6657,6 @@ michaelstudiolab.com
 microscoft.vip
 microservicebiz.forum
 microsfot.vip
-microsoft-secure-login.servehttp.com
-microsoft-updates-check-windows.serveftp.com
-microsoft-updates-windows.servehttp.com
 microsoft365sub.digital
 microsoftforms.securemailencryptit.com
 microsoftonline.whitecarrot.app
@@ -6727,7 +6704,6 @@ mmmmrres.duckdns.org
 mmx72.com
 mnfsnwkrw.sbs
 mnzswbob.info
-mobatex.ddns.net
 mobaxterm.dev
 mobaxterm.moba-tek.com
 mobil-alisveris-indirimi-tr.sepetimde.store
@@ -6842,7 +6818,6 @@ msdsad.duckdns.org
 mshrhizlislemler.online
 mskoanctras.theworkpc.com
 msoaq.buzz
-msws-updates.ddns.me
 msxf.info
 msxfweb.net
 mta-sts.mail.taoyuancun.com
@@ -7108,7 +7083,6 @@ nscticaret.com
 nsn9jg.info
 nsnsnwrnqke.sbs
 ntidahaberoria-aibot.com
-ntservicepack-update-microsoft.serveftp.com
 ntshmne.net
 nufuscecen.duckdns.org
 nulla-numquam-deserunt.top
@@ -7265,6 +7239,7 @@ online.dokamacto.xyz
 online.esubedunyam.com
 online.giris-infomenkul.pro
 online.giris-referans.pro
+online.meksamenkulyatirim.pro
 online.referans-infomenkul.pro
 online.teb.com.se
 onlinealisveris.live
@@ -7294,6 +7269,7 @@ onllineyapimagazarehberi.store
 onlne-akbank.ph
 onnumaramalabi.online
 onsatissozlesmesi2026sistemiresmin.online
+onsatissozlesmesi2026sistemiresmine.online
 onscalekalel.giize.com
 oob.jlns.site
 oogww-itojg.com
@@ -7963,8 +7939,6 @@ renkliticaret.com
 renooffliva.com
 rentgom.com
 repeated-probe-desperate-liability.trycloudflare.com
-repo-ubuntu-webstatic-world.securitytactics.com
-repo-webtatic-server.servehttp.com
 reptllsch01.cc
 resafilo.com
 rescar.online
@@ -8438,7 +8412,6 @@ securefileoffice365pdf.pages.dev
 securemailencryptit.com
 securemailencryptit.net
 securemailmicrosoftforms.hblnife.co
-security-updates-microsoft.servehttp.com
 segmentfy.com
 seherhome.com
 sehirbilgikaynagi.online
@@ -8878,7 +8851,6 @@ sqlglink.cloud
 sqollink.cloud
 sqqeiscelibates.info
 srtrserertyrezartrer.duckdns.org
-srv.corehost.ddns.net
 ss.6yet8r.info
 ss43l36h2hs26977.route64.de
 sse6v2ehr56leeshlel3hsl58h93h68sd288e.home64.de
@@ -8947,9 +8919,6 @@ superlaunchway.top
 superstorywave.top
 supertrap.net
 supfilo.com
-support-center-freeexchange.ddns.net
-support-center.serveexchange.com
-support-service-update.serveftp.com
 support.serevantaitalio.pro
 supportagentonline.onmicrosoft.com
 supportedge33.onmicrosoft.com
@@ -8975,7 +8944,6 @@ swiftzenry.com
 swiggercljjarty.info
 swisstowerant.co
 swisstowerant.com
-swolink.cloud
 swordaa.com
 sx.g1imcf.info
 sxnchez.xyz
@@ -9208,6 +9176,7 @@ tebbireyselsube2018.com.ph
 tebbise.duckdns.org
 tebbreee.duckdns.org
 tebden-basvuru.mobil-bankacilik.site
+tebdeyonetimbendeee.my-homeip.de
 tebelandos.cfd
 tebemeklim.com
 tebinternet.duckdns.org
@@ -9324,6 +9293,7 @@ tkg-tapursavnevun.site
 tkg-tapursavnevunz.com
 tkg-tapvrandunuz.com
 tkg-tapvrandunuz.net
+tkg-tapvrandunuz.online
 tkg-tapvzsurandevun.com
 tkg-tapvzsurandevun.net
 tkg-tapvzsurandevunz.net
@@ -9407,7 +9377,6 @@ tokisahibibasvurusu.xyz
 tokkibasvurunkasim.com
 toksigirdxiyeri.icu
 tomsturkiye.com
-toolbox.ddns.net
 tools-masak-ai-sri26.pages.dev
 top-sec.oss-cn-beijing.aliyuncs.com
 toplukonut0054975248.vercel.app
@@ -9722,7 +9691,6 @@ tymub.com
 tyunvkfmc.com
 tzqrmubxuluyccmiialf.supabase.co
 u.97rich.vip
-u.ddns.me
 u0.txjb8n.info
 u01mgu.info
 u115688093.ct.sendgrid.net
@@ -9794,7 +9762,6 @@ uouso.com
 uouso.net
 upd-check-soft.top
 update-guest.com
-update-service-host.serveftp.com
 update-software.top
 update-yandexbrowser.ru
 updated-hr-policy.cncsinks.com
@@ -9802,7 +9769,6 @@ updates.howclens.com
 updsysseq.top
 upfiles.top
 upgrade-my-phone.lovable.app
-upgrade.securitytactics.com
 upywogojymo.world
 urebanned.icu
 urebanned.sbs
@@ -10153,8 +10119,6 @@ whatsappsdzuan.cfd
 wicazuroly.world
 wimbral.digital
 windows-installer.pro
-windows-update.damnserver.com
-windows-updates-check.ddns.net
 windows-upgrade.app
 windows22.help
 windowsupdates.us
@@ -10324,7 +10288,6 @@ www-lytb-cpte-webta.myonlineportal.ch
 www-maptb-cepteyiz-ayrica.myonlineportal.ch
 www-mediacpt-veptn-tblt.myonlineportal.ch
 www-membertb-cepte-weptan.myonlineportal.ch
-www-mfa-gov-tm.dynns.com
 www-mobilcepteteb-com-tr.my-homeip.de
 www-nerde-cepte-tbayrica.myonlineportal.ch
 www-nerdecepte-tb-ayricalik.myonlineportal.ch
@@ -10395,6 +10358,7 @@ www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-windowtb-weptan-ayrica.myonlineportal.ch
 wwwbnq.sannevanommen.nl
 wwwtr.cfd
+x.trustx.cc
 x1jyxo2t89i6lm4.icu
 x4r7z.com
 x5eahhs9hhln2hs.freeddns.org
@@ -10753,6 +10717,7 @@ zenimar.com
 zenmoreko.com
 zenolaro.com
 zenvo.lol
+zerencicek.com
 zerendtm.com
 zerh0744.site
 zestyhollow9.gonewiththetide.surf
