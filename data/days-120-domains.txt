@@ -4564,8 +4564,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -11350,6 +11350,7 @@ latest-sencury.myonlineportal.ch
 latria.casa
 lattafasturkiye.com
 lavinyacicek.com.tr
+lavunemi.gifts
 lazaruscollections.cn
 lcloud-maps-support.com.tr
 lcscenter.co
@@ -17411,6 +17412,7 @@ tej0kygaj0g3-tad7.workers.dev
 tek-tkla-lndirim.com
 tekbasvuru.abrdns.com
 tekcihazaktivasyonlinki.duckdns.org
+tekcihazaktivasyonu-binance.duckdns.org
 tekcihazlaraktivasyonlinki.duckdns.org
 tekdoknstaevneglecek.com
 tekdokunusaevegelecek.com
