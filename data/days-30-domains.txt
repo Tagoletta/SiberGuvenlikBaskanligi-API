@@ -4819,7 +4819,6 @@ sahibinden-get.guvenliodeme-61.sbs
 sahibinden-get.islem-ticaret-sepet-15.sbs
 sahibinden-get.islem-ticaret-sepet-60.sbs
 sahibinden-get.islemsepetleri-45.sbs
-sahibinden-get.kargoilesiparis.com
 sahibinden-get.mobilguvenle.sbs
 sahibinden-get.mobilservis-36.sbs
 sahibinden-get.mobilservis-37.sbs
@@ -6243,6 +6242,7 @@ zaiflabs.com
 zaifso.com
 zajusomah.site
 zalupka.website
+zarifdalcicek.com
 zarutafu.online
 zasederete-sederete.lol
 zasederete-sedetegefe.lol
