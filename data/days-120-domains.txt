@@ -398,7 +398,6 @@
 101-sadece-bugune-ozel-online-sepet-indirimleri-tr.shopnet-tr.online
 101-sadece-bugune-ozel-online-siparis-mobil-indirimleri-tr.carts-tr.site
 101-sadece-bugune-ozel-online-siparis-mobil-indirimleri-tr.shopta-buy-tr.online
-101-sadece-mobil-ozel-extra-alisveris-sepet-indirimleri-tr.webstores-tr.online
 101-sadece-online-ozel-sepete-ekle.online-mobil-cep-tr.com
 101-tr-mobile-ozel-sadece-online-sepet-indirimi-shop.bilgilendirme.online
 101-tr-sadece-online-ozel-sepet-indirimleri-tr.secure-tr.online
@@ -3206,6 +3205,7 @@ axs3sl3derc3kolur3.duckdns.org
 axumvoices.org
 ayasdasagsdgasgdw990w.click
 aylincicekcilik.com
+ayliscicekcilik.com
 aylizcicekcilik.com
 aynnnnnn.duckdns.org
 ayplnsnnaa.duckdns.org
@@ -3781,6 +3781,7 @@ bk8qzv1mxt4nry7wpl2hf.click
 bkclenmynrtstrrsr.duckdns.org
 bkjhfkdfjfds.duckdns.org
 bklfbmearve.giize.com
+bkr-site494.com
 bktlegal.waitesguide.co
 black-rock.mom
 blackcat880.shop
@@ -4737,7 +4738,6 @@ cli-desktop.com
 click334785.site
 clickfusion.lol
 clickksy.icu
-clicksetupfile.info
 climberbycuno.live
 clioobanby.duckdns.org
 cliosnurpl.live
@@ -6430,7 +6430,6 @@ f221fmyzfx0922b.icu
 f2g8z.com
 f2k9m.com
 f2m9w.com
-f2nzk8qv4xmc9pta.cfd
 f3dlvbk5edo5s57.icu
 f4m8t.com
 f4n6v.com
@@ -7566,7 +7565,6 @@ getcartablets.shop
 getilan-onay.online
 getilan.online
 getirodeme.com
-getmacforpc.com
 getmacouscloud.com
 getmidas.org
 getmobaxterm.com
@@ -7703,7 +7701,6 @@ glowpixelinnovations.com
 glowstoryzone.top
 glsgroupvip.cfd
 gm38duxoihbmy5o.icu
-gmtrackerreserve.online
 gnbfinansbank-mobilfirsatlari.ph
 gnbmngjk564.click
 gnceladresweb.web.app
@@ -8357,7 +8354,6 @@ hasntanrernere.uk
 hastanebulo.win
 hastanelerinizbilgi.com
 hastanelersizinle.shop
-hastanemrandevumsizlerle.uk
 hastanerandevun.com
 hastnene.com
 hastnmkemell.lol
@@ -9026,7 +9022,6 @@ hizlibasvuru.my-homeip.de
 hizlibasvuru.online
 hizlibasvurukanalikonut.cfd
 hizlibasvurulariolustur3.sbs
-hizlibasvurulariolusturum.sbs
 hizlica-gecislerinburada.lol
 hizlicadevamsektorer.sbs
 hizlicahalledek.web.app
@@ -11175,7 +11170,6 @@ kremlinpalacehotel.com
 kremlinpalaceresort.com
 krevforgevex.top
 krevgridora.top
-kreyzduck.duckdns.org
 kri-t.myonlineportal.ch
 kriptoetkinlik.online
 kriptotakvim.online
@@ -11648,7 +11642,6 @@ lqv7o4nnds28ji9.icu
 lrdansandan.click
 lrdnbrdnrvdalsn.lol
 lrklaytmaynthglk.duckdns.org
-lsksnxcbxz8z9a2.cfd
 lspssvip.live
 lssjhhbelf3se7.any64.de
 ltlankamtam.net
@@ -11816,7 +11809,6 @@ malisorgula.org
 malisorgulama.com
 malisorgulama.net
 malisorgulama.org
-malitilanda-tudore.lol
 malivezne.net
 maliveznedar.org
 malivezneformu.org
@@ -12069,7 +12061,6 @@ meetfin.top
 meetonline.cam
 megafiloarackiralama.com
 megafiloarackiralama.org
-megamacnz.com
 megthegullo.com
 megucemizol.online
 mehasrn.duckdns.org
@@ -12543,6 +12534,7 @@ mintorae.com
 mintvalley.online
 miporuk-tasewilo.lol
 miporukan-tasewilore.lol
+miraccicek.com
 mirageparkhotels.com
 mirelviana.com
 mirror-centos-vault.serveftp.com
@@ -12726,7 +12718,6 @@ mormavicicek.com
 morvellian.com
 moskovapanel.42web.io
 mossguard.cc
-mossmesh17.com
 motivatedhip.com
 motorlineyedekparca.com
 motormotif.com
@@ -15093,7 +15084,6 @@ rivex.space
 rivexsorgupaneli.top
 rivexsrogupaneli.top
 rivonaro.club
-rixosparkhotels.com
 rjb2h9qdxr7qajc.icu
 rk82m.com
 rkddfmk34980.click
@@ -17006,7 +16996,6 @@ sync-mcc-account.com
 sync-mcc-data.com
 sync-mcc-team.com
 sync-node-serv.com
-sync-ofersif-g.ink
 sync-payment.com
 sync-payments.com
 sync-tiktok.com
@@ -17305,7 +17294,6 @@ tcmaliportal.org
 tcmalisorgu.net
 tcmaliyebilgi.org
 tcmaliyeceza.net
-tcmasak.net
 tcommander.ru
 tcpChujwdupepolicji123-40502.portmap.host
 tcrtuk.com
@@ -17973,9 +17961,7 @@ trgirisacikdenizkayit.vercel.app
 trguncel.vip
 trhazine.org
 trhazinemaliye.org
-trhazinemasak.net
 trhisseborsalari.com
-tri-plytas-wr.ink
 trickflag.info
 tridari.org
 tridaribirim.org
@@ -18008,7 +17994,6 @@ trmaliyekamu.org
 trmaliyekurum.net
 trmaliyekurum.org
 trmaliyesorgu.net
-trmasak.net
 trmobiledenizemenum.vercel.app
 trmobilyapigirisonlinetr.vercel.app
 trmskelr.store
@@ -18213,7 +18198,6 @@ tuvtrkaracmuayene.ldtp.com
 tuvtrkk-aracmuayne.web.app
 tuvtrkrandvualma.web.app
 tuvtrkrandvubrdan.web.app
-tuvtruk.com
 tuvtrukaracmuayne.web.app
 tuvtrurkakdddsa.net
 tuvtukrmuayne.govt.hu
@@ -18263,7 +18247,6 @@ tvtrkrnvdmlrm.com
 tvtrkrvdal.org
 tvtrkslerdenrvd.duckdns.org
 tvtrkslerdenrvdalhmn.com
-tvtrksnrhzsdme.online
 tvturandevusu.cfd
 tvutrkdsnrskc.com
 tvuturkaracmuane.web.app
@@ -19883,7 +19866,6 @@ yudumyudum.online
 yuhujukulu-dereteye.lol
 yukafilorent.com
 yukifabrika.com
-yukifabrikasatis.com
 yukifabrikasatisi.com
 yukimora.live
 yukimotorluaraclar.com
