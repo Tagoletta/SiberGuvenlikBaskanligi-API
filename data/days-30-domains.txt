@@ -5905,7 +5905,6 @@ www-offper-tbayrica-cpt.myonlineportal.ch
 www-oran-yakintr-webcpt.myonlineportal.ch
 www-oscpttb-highlight-cepte.myonlineportal.ch
 www-othertb-justweb-cepte.myonlineportal.ch
-www-out-linetb-weptan.myonlineportal.ch
 www-partytb-web-live.myonlineportal.ch
 www-paylasimweb-cpttb-veptn.myonlineportal.ch
 www-processtb-weptan-ayrica.myonlineportal.ch
@@ -5923,6 +5922,7 @@ www-tbstat-livecpt-ayrica.myonlineportal.ch
 www-teabt-cptb1-prof.myonlineportal.ch
 www-temaweb-ayricalik-weptan.myonlineportal.ch
 www-valuetb-sourcpt-weptn.myonlineportal.ch
+www-vartb-loomcpte-vptn1.myonlineportal.ch
 www-weekcpt-weptan-static.myonlineportal.ch
 www-weptan-cpt-tbayricalik.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
