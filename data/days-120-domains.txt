@@ -4590,8 +4590,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -18131,7 +18131,6 @@ turkiyenewshub.online
 turkiyenewsportal.company
 turkiyepetrolleri-pro.pages.dev
 turkiyepetrolleri-shop.pages.dev
-turkiyepetrolleri.shop
 turkiyes.xyz
 turkiyeyatirim.xyz
 turkmotosiklet.com
