@@ -230,7 +230,6 @@
 101-extra-sadece-bugune-ozel-online-alisveris-shop-tr.expres-tr.online
 101-extra-sadece-bugune-ozel-online-cepte-tr.trendboxtr.online
 101-extra-sadece-bugune-ozel-online-indirim-alisveris-sepette.expert-shop.online
-101-extra-sadece-bugune-ozel-online-mobil-shop-indirimleri-tr.alisveriscepte.online
 101-extra-sadece-bugune-ozel-online-sepet-indirimleri-mobil-tr.cepteki-tr.online
 101-extra-sadece-bugune-ozel-online-sepette-alisveris-tr.sepetteyiz-tr.online
 101-extra-sadece-bugune-ozel-online-shop-alisveris-sepetleri-tr.online-bilgisi.online
@@ -447,7 +446,6 @@
 122048882008288.bounceme.net
 122048882008329.bounceme.net
 122111145541155455455899990.duckdns.org
-122111145541155455455899992.duckdns.org
 12212111455447885588952225590.duckdns.org
 12212111455447885588952225591.duckdns.org
 12213212254122455122455224590.sbs
@@ -573,7 +571,6 @@
 15125125.duckdns.org
 151512515asdf.duckdns.org
 15151266.xyz
-1561685465155.sbs
 158606715236.cloud
 166027567602.cloud
 1688360.cc
@@ -1993,6 +1990,7 @@ analwithablond.xyz
 analytifex.info
 ananadageliriz.duckdns.org
 anasart1.abrdns.com
+anasart2.abrdns.com
 anateko.company
 anayasa-mahkemesi.com
 anayasa-mahkemesi.live
@@ -2605,7 +2603,6 @@ avshepyaninda.com
 avsilecomtr.com
 avskirala.online
 avskiralama.org
-avskiralama724.com
 avskiralamaaraba.com
 avskiralamaarac.com
 avskiralamamerkezi.com
@@ -2635,6 +2632,7 @@ avsrentacars.online
 avsrentcarfilo.com
 avsrentfilocar.com
 avsrentkurumsal.com
+avsrezervasyon.com
 avsskiirala.com
 avsturkiyefilo.com
 awovvlink.cloud
@@ -2913,6 +2911,7 @@ berahires.online
 berahotelsresort.com
 beratalents.xyz
 berff3788.com
+berfincicek.net
 berkdonat1.online
 berkdonatci.online
 bernacvecv.giize.com
@@ -3765,7 +3764,6 @@ ckrbymhrdnduv.cfd
 cl-app.beer
 claira.ink
 claremcfaulltc.szfeisi.com
-claritydesk.blog
 clariven.gifts
 clarozenvix.com
 claude-ads-beta.com
@@ -4104,6 +4102,7 @@ denizdeguzel.matchainweb3.com
 denizfinansman.cfd
 denizgiyimmagaza.duckdns.org
 denizonlinebasvur.duckdns.org
+denizonlinemenum.vercel.app
 denmarkh.shop
 denvor.cyou
 denztrmbl.vercel.app
@@ -4502,7 +4501,6 @@ ebilisimceza.com
 ebilisiminfaz.com
 ebilisimteblig.com
 eblgirndv.cfd
-ebtkceza.com
 ebtkportal.com
 ebydz.buzz
 ebypevojabizo.online
@@ -4585,6 +4583,7 @@ egibavukat.com
 egibhazine.com
 egibhazine.net
 egibkontrol.com
+egibsicil.com
 egibsorgu.com
 egibsorgula.com
 egibsorgulama.com
@@ -4731,7 +4730,6 @@ emaliyebilgi.com
 emaliyebilgi.net
 emaliyebilgi.org
 emaliyebirim.org
-emaliyebtk.com
 emaliyecbs.com
 emaliyedava.com
 emaliyedosya.com
@@ -7345,8 +7343,6 @@ iinatbox.tr
 iinatboxapk.com.tr
 iinatboxapks.com.tr
 ijejch.info
-ikbaltermalafyon.com
-ikbalthermalhotel.com
 ikinciel-siparis.com
 ikinciel-siparisler.com
 ikincielsatis.com
@@ -9333,7 +9329,6 @@ merkez-bankasi.live
 merkez-hekim.lol
 merkezbankasi-ai.com
 merkezbizden3.abrdns.com
-merkezbolgesi.com
 merkezcicekcilik.com
 merkezdensizlere.abrdns.com
 merkezi-hekim-randevu-sistemi.xyz
@@ -9495,6 +9490,7 @@ mhrssgovtr.lat
 mhrssgovtr.lol
 mhrssgovtr.online
 mhrssrandevumm.online
+mhrsvcxbaf.sbs
 mhrsxzcvzxc.com
 mhrxfrg.sbs
 mhsaaah.cfd
@@ -10351,7 +10347,6 @@ nvirandevuonline.xyz
 nvirandevutek.xyz
 nvirandevutr.xyz
 nvirandevuu.xyz
-nvirandevuuu.xyz
 nvirandevvu.xyz
 nvlrtndvushhzm.web.app
 nvnsmjakes.shop
@@ -10456,7 +10451,6 @@ onay-sizlerin.net.tr
 onay-sizlerin.org
 onay-sizlerin.org.tr
 onay-sizlerin.tr
-onayda-sepet-7184.com
 onayda-sepet-7186.com
 onaylarbasvurular.cfd
 onaylarbasvurular.click
@@ -11973,7 +11967,6 @@ sahibinden-sepet.guvendeticaretnet.store
 sahibinden-sepet.onlinesepetimde.shop
 sahibinden-sepet.onlinesepetimde.store
 sahibinden-sepet.sepetimonaycom.surf
-sahibinden-sepet.sepetteonline.shop
 sahibinden-sepetim.sepetimdeonline.shop
 sahibinden-tr-paramguvende.siparis-onayi.shop
 sahibinden.alisveris-islemsepet-15.sbs
@@ -12035,7 +12028,6 @@ sahibindenget.ilan-siparishzmetleri.sbs
 sahibindenget.ilanislemleri.com
 sahibindengets.ileservishizmetleri.com
 sahibindeniletisimdestek.com
-sahibindeniletisimkargo.com
 sahibindenin.com.tr
 sahibindenkaskomdestek.com
 sahibindenler.shop
@@ -12661,7 +12653,6 @@ sonsansn41.online
 sonteb.bounceme.net
 sonyilfileskc.giize.com
 soonnnfrsltarara57485kmnpya.info
-soonnnfrstlarrrkmnpyaasii948171.info
 soonnnnnfrstlarrrkmnasdnpyaasii253669874.info
 soonnnnnfrstlarrrkmnasdnpyaasii741258963.info
 soonnnnnfrstlarrrkmnasdnpyaasii94412138171.info
@@ -12780,7 +12771,6 @@ sponsorlufirsatlar45244352.sbs
 sponsorlugun.online
 sponsorlukrehberi.online
 sponsorluorganizasyon.online
-sponsorlureklamlari.online
 sponsporlu-reklam-cekilisim.online
 sporoslrws.click
 sportstation.top
