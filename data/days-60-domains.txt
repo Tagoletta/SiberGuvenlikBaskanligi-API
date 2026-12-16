@@ -290,6 +290,7 @@
 127985698545789555899855997.xyz
 127985698545789555899855998.xyz
 127985698545789555899855999.xyz
+128181281818218812.webredirect.org
 12912929299292121212.webredirect.org
 1291919199191912.webredirect.org
 12919219919293129121.webredirect.org
@@ -383,6 +384,7 @@
 21812821727327272.duckdns.org
 21wd8.com
 22213212254122455122455224590.xyz
+22213212254122455122455224592.xyz
 2222222.sbs
 22222222220.sbs
 2223144.sbs
@@ -1191,6 +1193,7 @@ aktuel-firsatlar-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
 aktuel-sana-ozel-bim.duckdns.org
+aktuelfirsatlari.info.tr
 aktuelfirsatlari.net.tr
 aktuelkmp-101.com
 aktuelsite.click
@@ -2253,7 +2256,6 @@ buhugere-teederesede.lol
 buhugude-refeteresede.lol
 buhugufe-redesedere.lol
 buhugufere-deresede.lol
-buhugugu-fefererede.lol
 buildersemp.sharepoint.com
 buildiwitheigen.xyz
 buildwithalephzero.xyz
@@ -5709,6 +5711,7 @@ kidytymew.online
 kifulidicac.online
 kiingxross.com
 kiling.ai
+kilometregecmisogren.web.app
 kiloporotolimo.com
 kincikdekelmek.world
 kindredmart.shop
@@ -6356,7 +6359,6 @@ malifatiko.xyz
 malirandevu.online
 malirandevuformu.online
 malisorgula.org
-malisorgulama.net
 maliveznedar.org
 maliye-apple.ph
 maliye-deutschebank.ph

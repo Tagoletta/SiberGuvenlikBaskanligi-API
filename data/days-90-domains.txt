@@ -539,6 +539,7 @@
 127985698545789555899855997.xyz
 127985698545789555899855998.xyz
 127985698545789555899855999.xyz
+128181281818218812.webredirect.org
 1288300023802.duckdns.org
 1288400002992.webredirect.org
 12912929299292121212.webredirect.org
@@ -677,6 +678,7 @@
 21812821727327272.duckdns.org
 21wd8.com
 22213212254122455122455224590.xyz
+22213212254122455122455224592.xyz
 2222222.sbs
 22222222220.sbs
 2223144.sbs
@@ -1088,7 +1090,6 @@
 65168551658600.duckdns.org
 651c4138-94f4e-90784-9167-81s7528d91b4-67lc6hj.com
 65321478prsmynnbsvrrkmpnyaaa.online
-65744257157467.duckdns.org
 65757567567.sbs
 65sse.668ddf.cc
 6612012775751.cloud
@@ -1799,6 +1800,7 @@ aktuel-gunun-firsatlari-bim.webredirect.org
 aktuel-sana-ozel-bim.duckdns.org
 aktuelfirsatgunu.duckdns.org
 aktuelfirsati.duckdns.org
+aktuelfirsatlari.info.tr
 aktuelfirsatlari.net.tr
 aktuelindirimgunleri.duckdns.org
 aktuelindrm-101.com
@@ -2767,7 +2769,6 @@ basvurkmnpyaa857496snfrstlar.online
 basvurrrkmpnyaaprsmyn3291.info
 basvurrrkmpnyaaprsmyn3291.pro
 basvurrrkmpnyaaprsmynn12371237.online
-basvurrrprsmynnkmpnyaa94823482.online
 basvursondkkkkmpnyaa98754frstlar.info
 basvuru-aktifledeniz-garanti-kredi-basvuru.vercel.app
 basvuru-cep-teb.my-homeip.de
@@ -8218,6 +8219,7 @@ kikmmdkdlrmaz.sbs
 kiling.ai
 kilometre-kontrol-pttavm.web.app
 kilometregecmisikolay.lol
+kilometregecmisogren.web.app
 kilometreogrendetay.web.app
 kilometresorgubayinz.web.app
 kilometresorgucu.web.app
@@ -9503,7 +9505,6 @@ mhsagh.fun
 mhsagh.rest
 mhsagh.sbs
 mhsdfxzas.art
-mhsdhsfdh.art
 mhsglklamhr.cfd
 mhsglklarnvdu.cfd
 mhsmsmsmsmmm.xyz
@@ -9545,7 +9546,6 @@ mhssraca.website
 mhssracb.cyou
 mhssracb.rest
 mhssracb.sbs
-mhssragb.sbs
 mhssragc.sbs
 mhssragd.sbs
 mhssragva.fun
@@ -9709,7 +9709,6 @@ mobilservisler-34.sbs
 mobilservisler-35.sbs
 mobilservisler-38.sbs
 mobilservisler-39.sbs
-mobilservisler-64.sbs
 mobilservisleri-42.sbs
 mobilservisleri-45.sbs
 mobilsube.net
@@ -11884,7 +11883,6 @@ sahibinden-get.servis-islemleri-guvende-41.sbs
 sahibinden-get.servisepetin-10.sbs
 sahibinden-get.servisepetin-15.sbs
 sahibinden-get.servisepetin-20.sbs
-sahibinden-get.servisinguvenli-67.sbs
 sahibinden-get.servisinguvenli-68.sbs
 sahibinden-get.servisinguvenli-75.sbs
 sahibinden-get.servisinguvenli-80.sbs
@@ -12255,7 +12253,6 @@ servisepetin-10.sbs
 servisepetin-15.sbs
 servisepetin-20.sbs
 servisinguvenli-45.sbs
-servisinguvenli-67.sbs
 servisinguvenli-68.sbs
 servisinguvenli-75.sbs
 servisinguvenli-80.sbs
@@ -14948,7 +14945,6 @@ xn--91-f1ta.99.195.xn--164-7m0a
 xn--asfo322km-xpb.shop
 xn--bireysel-ube-dnc.ph
 xn--bsvrurmalyeonlineekap-sgdm.site
-xn--catsmayadevammm-9kc.xyz
 xn--dhsssrascrod-d5b.shop
 xn--e-devlet-rapor-merkez-4gd.shop
 xn--e-devlet-rapor-merkez-4gd.site
@@ -15334,7 +15330,6 @@ zarifdalcicek.com
 zartelipoluhuguere.club
 zarutafu.online
 zasede-redereteyere.lol
-zasedepilokihidere.lol
 zasedepilokihidfere.lol
 zasederete-sederete.lol
 zasederete-sedetegefe.lol
