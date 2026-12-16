@@ -2117,6 +2117,8 @@ aktfburda.sbs
 aktflercdnbers.giize.com
 aktifbanklogin.ph
 aktivasyonlinkibasvurusu.duckdns.org
+aktradeall.com
+aktradeup.com
 aktuel-bim-bim.duckdns.org
 aktuel-firsatlar-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
@@ -2137,6 +2139,7 @@ aktuelsite.click
 akucalypa.xyz
 akyatirim-tr.cfd
 akyatirim.info
+akyatirim.online
 akyquiz.site
 al-g.myonlineportal.ch
 al01harcaharcabirmez.duckdns.org
@@ -3066,6 +3069,7 @@ avisotokocrezervasyon.com
 avisotokocturkey.com
 Avisotokocturkiye.com
 avisotomotivfilo.com
+avisrentacartr.com
 avisrentacarturkiye.com
 avisresmionlinesozlesme.ltd
 avisrezervasyonbirimi.com
@@ -3176,6 +3180,7 @@ avskocrental.net
 avskurumsalarac.com
 avskurumsalkirala.com
 avskurumsalotomotiv.com
+avsmerkezfilo.com
 avsotocar.net
 avsotocars.com
 avsotokirala.net
@@ -5049,6 +5054,7 @@ darkpc.zapto.org
 darksword.bitbrowserpro.com
 darksword.botiq.site
 darumoberu.com
+dasdasddasdas.site
 dasdasds.online
 dasfgasdafasda.shop
 dashboard.asteara.org
@@ -5870,7 +5876,6 @@ ehazinegib.com
 ehazinegov.com
 ehazinekamu.com
 ehazinemaliye.com
-ehazinemasak.org
 ehazineportal.com
 ehazinesorgu.com
 ehazinesorgula.com
@@ -7024,6 +7029,7 @@ flashbasvurular89456.sbs
 flashbasvurularceptehemenbasvur12523446435.com
 flashbasvurularceptehemenbasvur125342346435.com
 flashbasvurularceptehemenbasvur134634335.com
+flashbasvurularceptehemenbasvur15462344335.com
 flashbasvurularceptehemenbasvur16537612335.com
 flashbasvurularceptehemenbasvur2354334.com
 flashbasvurularceptehemenbasvur3453412.sbs
@@ -7991,6 +7997,7 @@ guvenle-ode.sbs
 guvenli-alisveris-hizmet.online
 guvenli-alisveris-hizmeti.org
 guvenli-alisveris-tr.online
+guvenli-alisvers.com
 guvenli-basvuru.online
 guvenli-odeme.com
 guvenli-siparis-onay-10.sbs
@@ -16280,7 +16287,6 @@ sizinicinburadayiz.opik.net
 sizinicinburadayiz1.sbs
 sizinicinburadayiz2.sbs
 sizinicinburadayiz3.sbs
-sizinicinburadayiz5.sbs
 sizinicinburdayiz.duckdns.org
 sizinicinhazirlananlar.cfd
 sizinicinhemen.abrdns.com
@@ -19654,6 +19660,7 @@ yenicanreklam.sbs
 yenidalga.gifts
 yenidegermerkezi.com
 yenidengor.abrdns.com
+yenidenizmobilmenu.vercel.app
 yenidenteklif.abrdns.com
 yenidom1.shop
 yenidommkadir.shop

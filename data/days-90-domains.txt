@@ -1798,6 +1798,8 @@ aktfburd.shop
 aktfburda.sbs
 aktflercdnbers.giize.com
 aktifbanklogin.ph
+aktradeall.com
+aktradeup.com
 aktuel-bim-bim.duckdns.org
 aktuel-firsatlar-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
@@ -1815,6 +1817,7 @@ aktuelsite.click
 akucalypa.xyz
 akyatirim-tr.cfd
 akyatirim.info
+akyatirim.online
 akyquiz.site
 al01harcaharcabirmez.duckdns.org
 al0lharcaharcabirmez.duckdns.org
@@ -2534,6 +2537,7 @@ avisotokocrezervasyon.com
 avisotokocturkey.com
 Avisotokocturkiye.com
 avisotomotivfilo.com
+avisrentacartr.com
 avisrentacarturkiye.com
 avisrezervasyonbirimi.com
 avisskiralama.com
@@ -2631,6 +2635,7 @@ avskocrental.net
 avskurumsalarac.com
 avskurumsalkirala.com
 avskurumsalotomotiv.com
+avsmerkezfilo.com
 avsotocar.net
 avsotocars.com
 avsotokirala.net
@@ -4047,6 +4052,7 @@ darkpc.zapto.org
 darksword.bitbrowserpro.com
 darksword.botiq.site
 darumoberu.com
+dasdasddasdas.site
 dasdasds.online
 dashboard.asteara.org
 dashboard.cklomino.ink
@@ -5542,6 +5548,7 @@ flashbasvurular89456.sbs
 flashbasvurularceptehemenbasvur12523446435.com
 flashbasvurularceptehemenbasvur125342346435.com
 flashbasvurularceptehemenbasvur134634335.com
+flashbasvurularceptehemenbasvur15462344335.com
 flashbasvurularceptehemenbasvur16537612335.com
 flashbasvurularceptehemenbasvur2354334.com
 flashbasvurularceptehemenbasvur3453412.sbs
@@ -6270,6 +6277,7 @@ guvenle-ode.sbs
 guvenli-alisveris-hizmet.online
 guvenli-alisveris-hizmeti.org
 guvenli-alisveris-tr.online
+guvenli-alisvers.com
 guvenli-basvuru.online
 guvenli-siparis-onay-10.sbs
 guvenli-siparis-onay-15.sbs
@@ -15201,6 +15209,7 @@ yenibolge.online
 yenicanreklam.sbs
 yenidalga.gifts
 yenidegermerkezi.com
+yenidenizmobilmenu.vercel.app
 yenidom1.shop
 yenidommkadir.shop
 yenievl.com
