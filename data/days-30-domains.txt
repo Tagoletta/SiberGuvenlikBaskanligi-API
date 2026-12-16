@@ -643,7 +643,6 @@ a101.e-hizmetler-40.sbs
 a101.guvenli-siparis-onay-10.sbs
 a101.kaslminlerlnden.com
 a101.kaslmlnsonunayaklastik.com
-a101.pics
 a101.servis-islemleri-guvende-89.sbs
 a101.website
 a101.world
@@ -2248,7 +2247,6 @@ firmwealthgroveai.net
 firsat-zmni.top
 firsatisendeyakala.online
 firsatlar-teb-mobil.my-homeip.de
-firsatlar.teb.com.se
 firsatlardunyasii.com
 firsatlari.sizleri.bizleri.mahirizlersense.click
 firsatlarkmphya432.online
@@ -2321,7 +2319,6 @@ frstlabasvrkmnoy4121.online
 frstlarkmpnya53464.online
 frstlarnosprsmyna1543.online
 frstlarrkmpnya43284.online
-frstlr124.kmnpyfrstlarrbsvr139154.online
 fruwertrwasq23.top
 ftglxn.info
 ftpduj8wejf7eek.icu
@@ -3658,7 +3655,6 @@ mediarizo.net
 mediazoik.info
 medixory.info
 medusacicek.com
-megafiloarackiralama.org
 megucemizol.online
 meimiao.ltd
 meksamenkulyatirim.pro
@@ -4200,6 +4196,7 @@ otoliva.com
 otoplusaracsatis.com
 otoplusonlinesatis.com
 otoplusrent.com
+otorentfilo.com
 outagefixed.sbs
 outagerestored.sbs
 outlook-8.onrender.com
@@ -4212,6 +4209,7 @@ ovisfilokurumsal.net
 ovisfilorentacar.net
 oviskiralama.com
 oviskurumsal.com
+ovobinu.xyz
 owawupevym.company
 oxlyraibot.com
 oy.kestrelroute.blog
@@ -4563,7 +4561,6 @@ remote.medochomie.com
 remotedeskmanager.com
 renavora.gifts
 rencararackiralama.com
-renfilo.com
 renkc.boyala.shop
 renklicicek.net
 renooffliva.com
@@ -4904,6 +4901,7 @@ sifirsystems.net
 silacicek.com
 silent-courier.ru
 silentcourier.info
+silivripalmiyesultan.com
 silvacheck.net
 silventon.com
 simdiarabakiralama.com
@@ -4948,7 +4946,6 @@ skibidistealer.team
 skyarackiralama.com
 skytlerintmhrndvu.cfd
 sleyokupanta.info
-slmbrdansnkzlerden.duckdns.org
 sltcatas.top
 slycaronline.com
 smallyu.us.ci
@@ -5115,6 +5112,7 @@ taihe.email
 takaleot.com
 taklscads.click
 tamaradiginurunlerburada.online
+tanevotokiralama.com
 taoyuancun.com
 tapfelrandvv.web.app
 tapusal.web.app
@@ -5327,6 +5325,7 @@ togg-kredi-basvurum.netlify.app
 togg-tasit-kredileri.com
 toggbasvuru.com
 toggkredibasvurum.netlify.app
+toggprodcdn.blob.core.windows.net
 toggtrumore.com
 tok0kasimi.icu
 token-merkezi.online
@@ -5673,7 +5672,6 @@ vakifkatilim.kurumsalduyuru.com
 vakifssank-ai.com
 vakifssank-tr.com
 valenoraxs.com
-valnikat.com
 valtrixera.com
 valuenticeau.com
 valuet-bcpt-vptan2.myonlineportal.ch
@@ -5894,7 +5892,6 @@ www-guvtb-cpt-weptant.myonlineportal.ch
 www-hizatb-l0gin-weptn.myonlineportal.ch
 www-hizmettb-sozcepte-ayrica.myonlineportal.ch
 www-iletitb-gorunum-ascepte.myonlineportal.ch
-www-inoutb-cepte-kepte.myonlineportal.ch
 www-intechtb-cepte-ayrica.myonlineportal.ch
 www-isbank-com-tr.translate.goog
 www-karsitb-weby-weptancpt.myonlineportal.ch
@@ -5961,6 +5958,7 @@ xl9967.com
 xlopz.cn
 xmetaads-viewinvoicepdfcom.vercel.app
 xmetavn.b-cdn.net
+xn--asdhbuwqebwhqekjhwq-n5c.online
 xn--e-devlet-rapor-merkez-4gd.shop
 xn--e-devlet-rapor-merkez-4gd.site
 xn--ehli-snnet-nedir-diyanet-0sc.zuena.it
@@ -6019,7 +6017,6 @@ yapayzekaanaliz.duckdns.org
 yapayzekayatirimplatformu.digital
 yaph17.info
 yapikredibireyselmobileorgtr.vercel.app
-yapimobilbasvurugiristr.vercel.app
 yapppi.duckdns.org
 yapppi.webredirect.org
 yasamalaniportali.com
@@ -6066,13 +6063,13 @@ yerfilo.com
 yerli-oto.com
 yerli-otomobil.com
 yerli-teknoloji.com
+yestavo.com
 yffmt7eb4kclzmh.icu
 yg2gh9erfyh5f4g.top
 ygo2f0xzm2qmun3.icu
 yhazykahylo.online
 yil-promosyonlari-cepteteb.my-homeip.de
 yilbasikampnyasi.bsvrprmsyn4353.online
-yilbasinaozelkmpya.9821bsvrkmpnya.online
 yilbasiozelfirsatlar.biz.tr
 yilbasiozelfirsatlar.com.tr
 yilbasiozelfirsatlar.org.tr
@@ -6088,7 +6085,6 @@ yilishe.com
 yilsonfileskcmz.giize.com
 yilsonfilessube.giize.com
 yilsonfirsatdunya.giize.com
-yilsonuindirimlera101-com.duckdns.org
 yilsonupromosyonlari-teb.my-homeip.de
 yinegolecokyaklastik.cfd
 yiwen.hk
