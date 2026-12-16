@@ -651,7 +651,6 @@
 21145542224555546668988297.xyz
 21145542224555546668988298.xyz
 21145542224555546668988299.xyz
-2121124555555441554445990.xyz
 2121124555555441554445991.xyz
 212114551221455122452245590.xyz
 212114551221455122452245591.xyz
@@ -1498,7 +1497,6 @@ a101.alisveris-sepeti-guvende-20.sbs
 a101.alisveris-sepetinde-10.sbs
 a101.aralikayinineniyilerisiyiz.com
 a101.buayinsonfirsatlqri.com
-a101.dijitalbayim.com
 a101.dpdns.org
 a101.e-hizmetler-35.sbs
 a101.e-hizmetler-40.sbs
@@ -1623,7 +1621,6 @@ adeccohr-calendly.com
 adeccohr-jobs.com
 adembademyemisniyebizegetirmemis.duckdns.org
 adenpanel.world
-adenpanel.xyz
 adfsfdsfa.duckdns.org
 adhadhagad.art
 adilemlakgayrimenkul.org
@@ -1920,6 +1917,7 @@ almadinalmadin.cfd
 almadinalmadin.cyou
 almagestshop.org
 almanac.3dscenebox.online
+almhrnvduvlarimhle.cfd
 alnmmmnrsrttyrs.com
 alo112bet.space
 alo182-nerdesin.sbs
@@ -2253,6 +2251,7 @@ aralilik-lindirimi.shop
 aralkayiikmpnyabsvr1245.online
 aralkkampanayalaricim.site
 aralkkampanayalaricim.store
+aralkkampanyalaricim.store
 aras.takipsorgula.club
 arcaleus.com
 arcelikbayileri.com
@@ -2471,7 +2470,6 @@ auth-update-check.myddns.me
 autheti.com
 autocarsfilo.com
 autodiscover.101-de-indirimler-bugune-ozel-firsatlar.duckdns.org
-autogoarackiralama.com
 autopilotatt.com
 autotradeatt.com
 autovia360.com
@@ -2539,7 +2537,6 @@ avs-kiralama.com
 avs-rentacars.com
 avsanindakapinda.com
 avsaraba.com
-avsarabakiralago.com
 avsarabakiralama.net
 avsarabakiralama.online
 avsaracinfilo.com
@@ -2608,6 +2605,7 @@ avskiralama724.com
 avskiralamaaraba.com
 avskiralamaarac.com
 avskiralamamerkezi.com
+avskiralamatr.com
 avskiralamayeri.com
 avskiralikaraclar.com
 avskiralla.com
@@ -2919,6 +2917,7 @@ best987458sonfrsltarkmpny.click
 besthappyfamily.com
 bestiemovie.com
 bestipip.com
+bestkurumsalfilo.com
 bestutyresdomaonupder.com
 bestutyresdomaonupder.top
 bestutyresdomaonupder2324.com
@@ -3097,7 +3096,6 @@ blog-tecnet-microsoft.servehttp.com
 blog.knskjb.info
 blog.wangmengfun.top
 blokmerkezi.online
-blongrentcar.org
 bloonspace.com
 blsvisa.org
 bltlankama.net
@@ -3712,6 +3710,7 @@ chatwoot.dev
 cheaterix.online
 cheatscan.club
 cheatseller.com
+check-trust.blog
 check.boegl-krysl.eu
 checkmybtrobot.cc
 chember4osc.ydns.eu
@@ -4878,7 +4877,6 @@ esomofirid.company
 esora.top
 esorgudava.com
 esorgudetay.com
-esorgugib.com
 esorguhazine.com
 esorguhazine.org
 esorgukamu.com
@@ -4958,7 +4956,6 @@ evesact.giize.com
 evetogunlergerigeliyor.sbs
 evetsizdegelinn.sbs
 evim-basvurular.com
-evimdeyimavm.com
 evimhemen.net
 evindebunlardanolsun.xyz
 evinealabilecegineniyiler.sbs
@@ -6194,6 +6191,7 @@ guncelsikayetler-554.sbs
 guncelsikayetler-557.sbs
 guncelsistemgirisi.abrdns.com
 guncelsistemgirisiniz.abrdns.com
+guncelyasamdosyasi.info
 guncelyasamportali.online
 gundelikbilgilerim.net
 gundem-sikayet-var.sbs
@@ -8586,7 +8584,6 @@ kubafabrikaonline.com
 kubamodellerisatis.com
 kubamotorsatis.com
 kubamotortr.com
-kubamotoryedekparca.com
 kubamotosikletparcalari.com
 kubaonlineturkiye.com
 kubasatis.com
@@ -10485,7 +10482,6 @@ online-ozel-alisveris-tr.cebimde.store
 online-satislari-burada.com
 online-sepet-indirimi-tr.alisverissepeti.store
 online-shoptrx.online
-online-siparisler-burda.com
 online-sozlesme.e-islem-hizmet.com
 online-sozlesme.odeme-birim-10.sbs
 online-sozlesme.odeme-birimi-15.sbs
@@ -10633,12 +10629,9 @@ otokocavis.com
 otokocavs.org
 otokockirolama.com
 otokocmerkez.com
-otokocrental.net
 otokocrentcars.net
-otokocturkey.org
 otokofilo.com
 otokofilomkurumsal.com
-otokokurumsal.com
 otolastik34.com.tr
 otolastikdepo.com.tr
 otoliva.com
@@ -10772,7 +10765,6 @@ parinbugarantiakbankananinami.xyz
 parlak.digital
 parramguvendee.site
 parsrentcar.net
-parsrentcar.org
 partaonline.click
 pasamotor.net
 pasmonest.duckdns.org
@@ -10813,7 +10805,6 @@ pazarama.guvenliservisler.com
 pazarama.gvnliodemeniz.com
 pazarama.hementeslimatlar.com
 pazarama.hizli-kargolarim.com
-pazarama.hizlialiverislerim.com
 pazarama.hizlisiparishizmeti.com
 pazarama.ikinciel-alisverisler.com
 pazarama.ikinciel-sat.com
@@ -11157,7 +11148,6 @@ pttavm.odeme-onay-1286.com
 pttavm.odeme-onay-1291.com
 pttavm.odeme-sepet-1920.com
 pttavm.online-satislari-burada.com
-pttavm.online-siparisler-burda.com
 pttavm.satinal-ilan.com
 pttavm.sepete-ekle.com
 pttavm.sepetinize-ekleyin.com.tr
@@ -12022,7 +12012,6 @@ sahibindengets.ileservishizmetleri.com
 sahibindeniletisimdestek.com
 sahibindeniletisimkargo.com
 sahibindenin.com.tr
-sahibindenkargoiletisim.com
 sahibindenkaskomdestek.com
 sahibindenler.shop
 sahibindenonlinedestek.com
@@ -12880,7 +12869,6 @@ support.serevantaitalio.pro
 supportagentonline.onmicrosoft.com
 supportedge33.onmicrosoft.com
 supportedge39.onmicrosoft.com
-suratfilo.com
 suratkargotakip.com
 surfanny.com
 surfingforprofit.com
@@ -15090,6 +15078,7 @@ yeettrsesra.giize.com
 yekpstad.giize.com
 yelahaye.surf
 yemekkartbasvurusu.com
+yemeksepetibilethediyesi.com
 yemektarifleri.shop
 yenerscreation.com
 yenibasvurular.com
