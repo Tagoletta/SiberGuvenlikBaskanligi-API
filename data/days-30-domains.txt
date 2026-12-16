@@ -411,7 +411,6 @@
 60.yourhh.com
 608188.com
 6126666.xyz
-612a.duckdns.org
 61726172615.servebeer.com
 6172626262.myftp.org
 61vd8.com
@@ -578,7 +577,6 @@
 8x4f9.com
 8x7r3.com
 8z5t2.com
-8zx8zc89ds8.duckdns.org
 9191039293.click
 9192916272.duckdns.org
 91ec7o.info
@@ -781,7 +779,6 @@ alephzerotalents.xyz
 alidown3.com
 alienatedflleinted.info
 aliihsanizol1998.ddnsgeek.com
-alisveris-guvende-10.sbs
 alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
 alisveris-mobil-sepet-online-siparis.onlinesepet.store
 alisveris-mobil-sepet-tr.cebimde.store
@@ -1113,7 +1110,6 @@ avsilecomtr.com
 avskirala.online
 avskiralamaaraba.com
 avskiralamaarac.com
-avskiralla.com
 avskurumsalarac.com
 avskurumsalotomotiv.com
 avsotocar.net
@@ -2466,7 +2462,6 @@ geoveral.ink
 geoveral.space
 gerlace.com
 get-sahibindendestek.com
-get.islemsepetleri-45.sbs
 getmidas.org
 getmobaxterm.com
 getmremoteng.com
@@ -2539,7 +2534,6 @@ google.webinar-cloud.com
 googleadshizmeti.gleeze.com
 googlet.icu
 goostarackiralama.com
-gorllhvleeglyronyyvr.buzz
 gouling.eu.org
 gov-tr-toplu-konut-idaresi-baskanligi-toki.workers.dev
 gov-tr-traficfine.pdl-wespenverdelging.be
@@ -2897,7 +2891,6 @@ ihazinegovtrts196.b-cdn.net
 ijejch.info
 ilan-detay109.com
 ilan-mobil.com
-ilan-mobilder.com
 ilan-siparis-servisi.online
 ilan-siparis-tr.online
 ilan-siparishizmetleri.sbs
@@ -3040,6 +3033,8 @@ isbankas.vip
 isbankas.win
 isbankasi.copetract.com
 isbankasi.live
+isbankasi.site
+isbankasi.top
 isbanksoft.shop
 isbasvurusuyap.xyz
 isbonline.pro
@@ -4071,7 +4066,6 @@ newpayapp.com
 newshora.com
 nexaviora.gifts
 nexek.org
-nexentharion.cyou
 nexifylon.com
 nexivoru.com
 nexjourn.com
@@ -4599,7 +4593,6 @@ qs.j267hy.info
 quantlentup.com
 quantumtr.online
 quasi-esse-quos.top
-qubervantelligence.cyou
 quellrendoire-ai.com
 quia-voluptatibus-magnam.top
 quiboryx.com
@@ -4844,7 +4837,6 @@ saglklirndvuzmni.cfd
 sahabetgiris.casino
 sahaninyi-ldizlari.ph
 sahibinden-get-ilan.cyou
-sahibinden-get.alisveris-guvende-10.sbs
 sahibinden-get.alisveris-sepet-guvende-20.sbs
 sahibinden-get.alisveris-sepeti-guvende-25.sbs
 sahibinden-get.alisveris-sepeti-guvende-30.sbs
@@ -4865,7 +4857,6 @@ sahibinden-get.guvenli-siparis-onay-35.sbs
 sahibinden-get.guvenliodeme-61.sbs
 sahibinden-get.islem-ticaret-sepet-15.sbs
 sahibinden-get.islem-ticaret-sepet-60.sbs
-sahibinden-get.islemsepetleri-45.sbs
 sahibinden-get.mobilguvenle.sbs
 sahibinden-get.mobilservis-36.sbs
 sahibinden-get.mobilservis-37.sbs
@@ -4899,7 +4890,6 @@ sahibinden.alisveris-sepet-detay.sbs
 sahibinden.detay-siparis-15.sbs
 sahibinden.guvenli-alisveris-hizmet.com
 sahibinden.id45732.com
-sahibinden.ilan-mobilder.com
 sahibinden.ilan-siparishizmetleri.shop
 sahibinden.ilan-siparishzmetleri.sbs
 sahibinden.mobil-siparis-odeme.com
@@ -4907,8 +4897,6 @@ sahibinden.odeme-aktif-8911.com
 sahibinden.odeme-onay-1293.com
 sahibinden.param-guvende-secured.com
 sahibinden.secured-ilan.com
-sahibindenarap.com
-sahibindendestekkasko.com
 sahibindenget.ilan-siparishzmetleri.sbs
 sahibindenget.ilanislemleri.com
 sahibindenkaskomdestek.com
@@ -5406,7 +5394,6 @@ tencbd.com
 tenetur-neque-in.top
 tensealservices.com
 tentrazo.com
-teriar.cyou
 terixa.online
 terminal.menkulkiymetlertr.com
 terralume.gifts
@@ -5617,6 +5604,7 @@ trumore-t10x.com
 trumoresatis.co
 trumoresatis.com
 truomore-t10.com
+truomore-tog.com
 truomore-togg.com
 truomore.com
 tryapikredibireyselmobile.vercel.app
