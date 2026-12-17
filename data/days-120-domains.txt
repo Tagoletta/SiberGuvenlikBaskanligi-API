@@ -3740,7 +3740,6 @@ bireyselyapikredimoblilgirisbasvuru.vercel.app
 bireyselyapimobilekreditr.vercel.app
 birgulcicekci.com
 birimkamu.org
-birimkurum.org
 birimmahkeme.org
 birimmali.org
 birimportal.org
@@ -7307,7 +7306,6 @@ garanti-servis-noktasi.cloud
 garanti-varlik-merkezi.cloud
 garanti-yatirim-destek.cloud
 garanti.abrdns.com
-garanti.giris.yansitek.cam
 garantiadresfinans.cloud
 garantianindacozum.cloud
 garantianindaonay.cloud
@@ -8218,7 +8216,6 @@ haberler34652.shop
 haberler411235.sbs
 haberler41289.sbs
 haberler4151231.sbs
-haberler421352.shop
 haberler4215434.sbs
 haberler42213.sbs
 haberler42328.sbs
@@ -14045,7 +14042,6 @@ paribununodulluyarismalari.online
 paribununsponsorlucekilisleri.online
 paribusansliaraba.com
 paribusponsorlu-cekils.online
-paribusponsorlugudacekilis.online
 paribusponsorlugunda-cekilis.online
 paribusponsorlugundacekilis.live
 paribusponsorlugundacekilisim.online
@@ -14237,6 +14233,7 @@ phillipcapitaldanismanlik.com
 phillipcapitaldanismanliktr.com
 phillipcapitalportfoytr.com
 phillipcapitalportfoyyonetim.com
+phillipcapitalportfoyyonetimtr.com
 phone.evsahibibasvuru.com
 photo.evsahibibasvuru.com
 phpmyadmin.evsahibibasvuru.com
@@ -16272,7 +16269,6 @@ sizin-siparisleriniz.com
 sizingibipanelsatmadim.click
 sizinicinburadayiz.opik.net
 sizinicinburadayiz1.sbs
-sizinicinburadayiz3.sbs
 sizinicinburdayiz.duckdns.org
 sizinicinhazirlananlar.cfd
 sizinicinhemen.abrdns.com
@@ -16923,7 +16919,6 @@ svdlyrklerdenbyzzzz.duckdns.org
 svglmymnlymbnsd.shop
 svglmymnlymbnsd.xyz
 svkkvalcay.lat
-svkvktrcaydan.lat
 svobodalegion.ru
 svsvsvsv123sv.duckdns.org
 svvvdddkkkllddsaa.duckdns.org
@@ -17382,6 +17377,7 @@ tefas.fonlab2023.workers.dev
 tefaskurumsalportfoy.com
 tefaskurumsalyatirim.com
 tefaskurumsalyonetim.com
+tefaskurumsalyonetimhizmetleri.com
 tefasplatfrom.com
 tefasportfoyyonetimtr.com
 tej0kygaj0g3-tad7.workers.dev
@@ -19883,7 +19879,6 @@ yunhaskse.duckdns.org
 yuntuoutdoorbackpack.cc
 yunusikalame.giize.com
 yunusikalay.duckdns.org
-yunussendeburdaolcabuk12.casa
 yunxse.duckdns.org
 yurng.com
 yurtici-kargo.islemlerinmobil-14.sbs

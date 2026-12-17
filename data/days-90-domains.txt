@@ -7158,7 +7158,6 @@ hochuzhit.life
 hochuzhitlife.com
 hodekemenstler.duckdns.org
 hofelkmenst.duckdns.org
-hofesmensetjer.duckdns.org
 hoka-turkiye.com
 holamenskter.duckdns.org
 holdboost.store
@@ -10934,6 +10933,7 @@ phillipcapitaldanismanlik.com
 phillipcapitaldanismanliktr.com
 phillipcapitalportfoytr.com
 phillipcapitalportfoyyonetim.com
+phillipcapitalportfoyyonetimtr.com
 phrashyra.com
 pidytaf.online
 pilokihigugugu-reteyete.lol
@@ -13312,6 +13312,7 @@ tefas.fonlab2023.workers.dev
 tefaskurumsalportfoy.com
 tefaskurumsalyatirim.com
 tefaskurumsalyonetim.com
+tefaskurumsalyonetimhizmetleri.com
 tefasportfoyyonetimtr.com
 tej0kygaj0g3-tad7.workers.dev
 tek-tkla-lndirim.com
@@ -14949,7 +14950,6 @@ www-tbte-cpte-nov.myonlineportal.ch
 www-teabt-cptb1-prof.myonlineportal.ch
 www-teb-com-tr-emekli-kampanya-firsatlari.myonlineportal.eu
 www-teb-com-tr-firsatlar-emeklilik.myonlineportal.ch
-www-teb-com-tr-mobil-site.myonlineportal.ch
 www-teb-com-tr.internet-subesi.site
 www-teb-mobilden.my-homeip.de
 www-temaweb-ayricalik-weptan.myonlineportal.ch
@@ -15425,7 +15425,6 @@ zalupka.website
 zamangeldi.abrdns.com
 zara-tr-tr-indirimler1.top
 zarifdalcicek.com
-zartelipoluhuguere.club
 zarutafu.online
 zasede-redereteyere.lol
 zasedepilokihidfere.lol
