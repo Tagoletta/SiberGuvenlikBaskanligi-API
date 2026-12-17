@@ -4595,8 +4595,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8675,7 +8675,6 @@ hgs-bakye-yuklme.art
 hgs-e-bayi.lol
 hgs-odeme-guncel-429014.vercel.app
 hgs-pttavmhgsyuklemenoktasi.netlify.app
-hgs-v575.vercel.app
 hgsbakieyuklem.web.app
 hgsbakiyebayim.art
 hgsbakiyeukkleme.web.app
@@ -14033,17 +14032,9 @@ paribu-arababurada.info
 paribu-cark.com
 paribu-destek.org
 paribu-sponsorlu-cekils.online
-paribu-sponsorlu.online
-paribu-sponsorlucekilisleri.online
 paribu-sponsorlucekils.online
 paribu-sponsorlugunda-cekilis.online
-paribu-sponsorlugunda-cekilisi.online
-paribu-sponsorlugunda-cekils.online
-paribu-sponsorlugunda.online
 paribu-sponsorlugundacekilis.online
-paribu-sponsorlugundacekilisi.online
-paribu-sponsorlugundacekilisleri.online
-paribu-sponsorlugundacekils.online
 paribuaraba-burada.info
 paribuaraba-yakala.link
 paribudancekilisler.online
@@ -14062,19 +14053,11 @@ paribununodulluyarismalari.online
 paribununsponsorlucekilisleri.online
 paribusansliaraba.com
 paribusponsorlu-cekils.online
-paribusponsorlu.online
-paribusponsorlucekilisim.online
-paribusponsorlucekilisleri.online
-paribusponsorlucekils.online
 paribusponsorlugudacekilis.online
 paribusponsorlugunda-cekilis.online
-paribusponsorlugunda-cekilisi.online
-paribusponsorlugunda-cekils.online
 paribusponsorlugunda.online
 paribusponsorlugundacekilis.live
-paribusponsorlugundacekilisi.online
 paribusponsorlugundacekilisim.online
-paribusponsorlugundacekils.online
 paribusponsorluhediyekampanyalari.online
 paribusponsorluhediyeler.online
 paribusponsporlucekilisi.live
@@ -15687,7 +15670,6 @@ sahibinden.sepetteonline.shop
 sahibinden.servisepetin-30.sbs
 sahibinden.servisinguvenli-58.sbs
 sahibinden.servislermobil-12.sbs
-sahibinden.siparishizliver.com
 sahibinden.sizin-sepetiniz.com.tr
 sahibinden.sizin-sepetinizde.com.tr
 sahibinden.tr-alisveris-e-islemler.online
@@ -16011,7 +15993,6 @@ sepetlikmagaza.duckdns.org
 sepetteal.online
 sepettefirsat.sbs
 sepettefrstkacmaz.duckdns.org
-sepetteonline.click
 sepetteonline.online
 sepetteonline.store
 sepetx.online
@@ -16226,7 +16207,6 @@ siparisbilgilendirmeniz.duckdns.org
 siparisguvende.com
 siparisguvenli.com
 siparisguvenli.online
-siparishizliver.com
 siparisim-guvenli.online
 siparisim-onay-1921.com
 siparisim-onay-1922.com
@@ -16456,7 +16436,6 @@ sokfirsatderken.duckdns.org
 sokflrsatlar.com
 sokflrsatlarbrda.com
 sokflrsatlarburada.com
-sokflrsatlarharikala.shop
 sokkaracaileindir.shop
 sokmafetil.com
 sokmakltil.xyz
@@ -17540,7 +17519,6 @@ timesyncserver-312453.com
 timesysnc.net
 timsahbozum.com
 tintingsd.com
-tiny-cloud.ink
 tinymarvels.org
 tipsma.xyz
 tirreklerebalon.duckdns.org
