@@ -2089,7 +2089,6 @@ bireyselcep-mobilde.online
 bireyselekranlarformlar.duckdns.org
 bireyselformekrani.duckdns.org
 bireyselgarantifirsatlari.ph
-bireyselsube-enpara.ph
 bireyselyapikredibasvuru.vercel.app
 bireyselyapikredimobilebasvurucomtr.vercel.app
 bireyselyapikredimobilkampanya.vercel.app
@@ -3800,7 +3799,6 @@ facebookloginzm.com.ph
 facebookloginzonebe.com.ph
 facebookloginzonebr.com.ph
 facebookloginzonebu.com.ph
-facebookloginzonenz.com.ph
 faceupcoffee.top
 failproxy.space
 fairalligator.com
@@ -3914,7 +3912,6 @@ filsgustnonli.duckdns.org
 filsindkcmgun.duckdns.org
 filsonlismrkst.duckdns.org
 filtreden-al-urunlerini.sbs
-finansbankkredi.ph
 finansbul.net
 fincencontact.ru
 fincengov.ru
