@@ -184,7 +184,6 @@
 10102929393.duckdns.org
 101anindafirsatyakala.duckdns.org
 101campanyam.click
-101extrakapidanaldinaldin.sbs
 101fiifirsat.duckdns.org
 101firsatlarikacirrma.duckdns.org
 101flrsatdiyari.com
@@ -2909,7 +2908,6 @@ derinpusula.site
 dermatologie-klinik.st2.al
 derotaps.icu
 deryaflowers.com
-des199.site
 desirezone01.com
 desirezone02.com
 desirezone03.com
@@ -3130,7 +3128,6 @@ e-devlet-trust.xyz
 e-devlet-turkiye-ssk-sorgu.blogspot.com
 e-devlet.de
 e-devletplatformu.xyz
-e-devlettc.netlify.app
 e-disisleri.com
 e-gonderitakiptt.site
 e-guvenli-satinal.com
@@ -3675,22 +3672,18 @@ facebookandinstagram.com.ph
 facebooklgin.com.ph
 facebooklogin--assistant.com.ph
 facebooklogin-apparel-org.ph
-facebooklogin-bank-xyz.ph
-facebooklogin-distribution.com.ph
 facebooklogin-fashion.com.ph
 facebooklogin-help-beta.ph
 facebooklogin-industrial-mu.com.ph
 facebooklogin-info-delta-gamma.ph
 facebooklogin-info-nu-xyz.ph
 facebooklogin-island.ph
-facebooklogin-medical-lmn.ph
 facebooklogin-medical.ph
 facebooklogin-news.ph
 facebooklogin-pets.ph
 facebooklogin-za-zone.ph
 facebooklogin21.blogspot.com
 facebooklogin33bank.com.ph
-facebookloginaccess-tr.com.ph
 facebookloginalpha.com.ph
 facebookloginambulance.com.ph
 facebookloginapponline.com.ph
@@ -3755,11 +3748,9 @@ facebookloginfashion-finances.ph
 facebookloginfinance-brokers.ph
 facebookloginfinance-loans.ph
 facebookloginfinance-rich.ph
-facebookloginfinanceforum.com.ph
 facebookloginflight.com.ph
 facebookloginfloristonline.com.ph
 facebookloginfranchise.com.ph
-facebookloginfriends-anime.com.ph
 facebookloginfriends-art.com.ph
 facebookloginhelp-denmark.com.ph
 facebookloginideas-help.ph
@@ -3782,8 +3773,6 @@ facebookloginsafe.com.ph
 facebookloginsecure.com.ph
 facebookloginsparkartph.com.ph
 facebookloginsparkstream.com.ph
-facebookloginspool.ph
-facebookloginsstore.com.ph
 facebookloginsstyle.ph
 facebookloginstellar.net.ph
 facebookloginstream.org.ph
@@ -6530,7 +6519,6 @@ mc.333.autos
 mcbumaliye.com
 mcbumaliye.site
 mcbumaliye.xyz
-mcebasvuru.netlify.app
 mcgrawney.com
 mconveyturkiye.com
 mcstb.anyevonline.com
@@ -8085,6 +8073,7 @@ ritualhires.xyz
 ritualtalents.xyz
 rivento.gifts
 rivonaro.club
+rizacicek.com
 rjb2h9qdxr7qajc.icu
 rk82m.com
 rkddfmk34980.click
@@ -8581,7 +8570,6 @@ sepetindeonline.shop
 sepetindevar-tr.online
 sepetinize-ekle.com.tr
 sepetlikmagaza.duckdns.org
-sepetteal.online
 sequi-repellat-non.top
 seras.s.gy
 serenvo.cyou
@@ -8815,6 +8803,8 @@ snmdezamangecrme.duckdns.org
 snowgirl.zki.lol
 so-kekimayiozel-sepet.com
 so.q8osj9.info
+sobamaks.com
+sobamaks.com.tr
 socasttool.com
 social-contributors-andale-installation.trycloudflare.com
 socluo.cc
@@ -9131,7 +9121,6 @@ taihe.email
 taikotalent.xyz
 taiyazilim.com
 takaleot.com
-takip-merkezi.vercel.app
 takipidari.org
 takipkamu.org
 takipmali.org
@@ -9310,7 +9299,6 @@ teb-pro.my-homeip.de
 teb-promosyon-emekli.my-homeip.de
 teb-tr.my-homeip.de
 teb.com.de
-tebbireyselsube2018.com.ph
 tebbise.duckdns.org
 tebbreee.duckdns.org
 tebdeemeklipromosyonlari.my-homeip.de
@@ -10017,6 +10005,7 @@ vagabond-turkiye.com
 vajowigus0p3-yw4k.workers.dev
 vakatmas.site
 vakfank.live
+vakfbank.it.aptoide.com
 vakfbank.org
 vakfbank.tech
 vakfbankfinansalzmleri.biz
