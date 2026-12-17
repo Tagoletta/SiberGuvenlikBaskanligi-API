@@ -301,7 +301,6 @@
 48128bsvrrkredisnfrstl.online
 485455486248485.duckdns.org
 488pdj.com
-48921492132.sbs
 489658656165.sbs
 4ad.pw
 4axiomeltharvonicquantumengineering.cyou
@@ -2225,6 +2224,7 @@ filegunsnubizhhizmet.giize.com
 filegunsonuhizmetleri.giize.com
 filegust.sbs
 filehingulsubes.sbs
+filekapindayiz.gleeze.com
 filekonsonus.giize.com
 filemarketsiparis.sbs
 filemobiil.cyou
@@ -2996,7 +2996,6 @@ istanbul-portfoydanismanlik.com
 istanbuladlisorgu.net
 istanbuladlisorgu.org
 istanbuladliyesorgu.org
-istanbulasliye.net
 istanbulcicekci.net
 istanbulhizli.duckdns.org
 istanbulkamu.org
@@ -3236,9 +3235,7 @@ konuttbilgiall.site
 koop-aralktn.duckdns.org
 koop-web.imthebestimthegod.app
 koopera-afmarketlnd.dynathome.net
-kooperatifmarket-online.blogdns.org
 kooperatifmarket-onlinei.blogdns.com
-kooperttarimd.dnsdojo.com
 koopmarket.sbs
 koopt.cyou
 koopt.tr
@@ -3292,7 +3289,6 @@ korpperatft-mrkdt.blogdns.com
 kosemcicek.com
 kosgebdestekleri.cfd
 kosgebkredibilgileri.sbs
-kpermatifmarkt.blogdns.com
 kprtfreklmlndirmarid.blogdns.com
 kprtfreklmlndirmeri.blogdns.com
 kprtfreklmlndirmericb.blogdns.com
@@ -4041,6 +4037,7 @@ oakmeadow.gifts
 oaktasncmask.giize.com
 oauthsync.link
 obacicek.net
+obiiet.xyz
 obilet-app.vercel.app
 obilet.biz
 obodupelabuca.info
@@ -4750,6 +4747,7 @@ sahibinden-paramguvende.tr-servis-onayi.online
 sahibinden-paramguvendec.duckdns.org
 sahibinden-sepet.guvendesistemnet.shop
 sahibinden-tr-paramguvende.siparis-onayi.shop
+sahibinden-tr.guvenli-alisveris-hizmet.com
 sahibinden.alisveris-sepet-detay.sbs
 sahibinden.detay-siparis-15.sbs
 sahibinden.guvenli-alisveris-hizmet.com
@@ -5391,10 +5389,13 @@ tr-webalisverisler-tr-getalisveris.online
 tr.cepteteb-online.com
 tr01.consequuntur-fugit-sequi.top
 tr1.possimus-deserunt-at.top
+tradaletbilgi.org
 tradaletkurum.org
+tradaletsorgu.org
 tradedunyam.com
 tradefyai.info
 trademaphk.top
+tradlibilgi.org
 tradlimahkeme.org
 tradliyeceza.org
 tradliyekamu.org
@@ -5411,6 +5412,7 @@ tramkoopsfikkkii.boldlygoingnowhere.org
 transgendersubratccional.info
 travelbuildmarketing.com
 travelmagazammonline.duckdns.org
+trbilgikamu.org
 trc006.com
 trdenizkayitmenum.vercel.app
 trdenizmobilekayit.vercel.app
@@ -5444,6 +5446,8 @@ trenndyooll.com
 treuvermostein-ch.com
 trgirisacikdenizkayit.vercel.app
 trguncel.vip
+tridaribilgi.org
+tridarikamu.org
 tridentgolfperformance.com
 trip3.top
 trislemdenizmobilmenu.vercel.app
@@ -5820,12 +5824,12 @@ webdisk.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 webhemen-sipariskapinda.sbs
 webmail.101-de-indirimler-bugune-ozel-firsatlar.duckdns.org
 webmail.cabelenet.com
-webmobilyap.vercel.app
 webonline-alisveriskapinda.sbs
 webonline-sipariskapinda.duckdns.org
 webqr.org
 websimdi-alisveriskapinda.sbs
 websimdi-sipariskapinda.sbs
+website6691572.nicepage.io
 webtr.cfd
 webtrader.gedikinveoyatirimtr.com
 webtrader.inveoyatirimtr.com
@@ -6072,11 +6076,11 @@ yerli-otomobil.com
 yerli-teknoloji.com
 yestavo.com
 yffmt7eb4kclzmh.icu
+yfirsatsaakmnpy.click
 yg2gh9erfyh5f4g.top
 ygo2f0xzm2qmun3.icu
 yhazykahylo.online
 yil-promosyonlari-cepteteb.my-homeip.de
-yilbasikampnyasi.bsvrprmsyn4353.online
 yilbasiozelfirsatlar.biz.tr
 yilbasiozelfirsatlar.com.tr
 yilbasiozelfirsatlar.org.tr
@@ -6189,6 +6193,7 @@ zibll.tg
 zinciretkinlik.online
 zipfiloarackiralama.com
 zir-bankasi-financial.top
+zir360finans.com
 ziraatbank.abrdns.com
 ziraatbank.mobile-login.org
 ziraatbank.netlify.app
@@ -6214,6 +6219,7 @@ zozopuguv.world
 zs.xw92.com
 zsem5hkbld.thearyani.com
 zsf.red
+ztrrestes.giize.com
 zuccaciyekarca.store
 zulalcicekcilik.com
 zunelp.vip
