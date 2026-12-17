@@ -1074,6 +1074,8 @@ avsarackiralama.online
 avsarackiralamafilo.com
 avsaracmerkezi.com
 avsbaerd.giize.com
+avsbireyselkirala.com
+avsbireyselkiralama.com
 avscarfilogom.com
 avscarsfilo.com
 avseasecsae.opik.net
@@ -1110,6 +1112,8 @@ avsgrouprentfilo.com
 avsgrouprentgo.online
 avsguncel.com
 avsguncelkirala.com
+avshemenkiralama.com
+avshizlikirala.com
 avsilecomtr.com
 avskirala.online
 avskiralamaaraba.com
@@ -2382,14 +2386,10 @@ garantiden-emeklilere-mujde.cloud
 garantidenkrediler021m2002.myonlineportal.de
 garantidenkrediler021m2056.my-homeip.com
 garantidenkrediler02220246.my-homeip.com
-garantidenonlinekredi.cloud
 garantifinansrotasi.cloud
 garantihizli.duckdns.org
 garantiimobiill.duckdns.org
-garantimobilkasa.cloud
-garantinakitdijital.cloud
 garantiparadostu.cloud
-garantiparasihirbazi.cloud
 garentabayim.com
 garentabayimrent.com
 garentafilorental.com
@@ -2509,6 +2509,7 @@ gpayid.cfd
 graticececucu11.dpdns.org
 gratigir.s.gy
 gratis.cmogaming.com
+gratis.jayrodrigo.com
 gratlsyilbasi.dpdns.org
 grentacarfilo.net
 grentakurumsal.com
@@ -2692,7 +2693,6 @@ hervdcvawer.giize.com
 hesapbizden.net
 hesaprotasi.cyou
 hew58le4thhchsxs.lan64.de
-hftaninyldiz.shop
 hftaninyldzi.online
 hg0-q-nuu0fy8vm5a.lol
 hgodemes.duckdns.org
@@ -4151,6 +4151,7 @@ onlinebilett.com
 onlinecalr.top
 onlinekampanyasi.duckdns.org
 onlineozlfrstsadek101.ct.ws
+onlinerizecaysatisi.click
 onlinesepet.store
 onlinesite.teb.com.se
 onlinetrdenizmobil.vercel.app
