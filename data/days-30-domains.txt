@@ -71,7 +71,6 @@
 101fiifirsat.duckdns.org
 101flrsatdiyari.com
 101homenst.duckdns.org
-101ligiris.xyz
 101olayindirimleriyle.duckdns.org
 101sanalmarketimsatinal.my
 1037272828.duckdns.org
@@ -2433,7 +2432,6 @@ giris.hesap-bilgilendirme.workers.dev
 giris.internet-sube.com
 giris.mobil-teb.com
 giris.mobil-ziraat.org
-giris.portal-disisleri.org
 girisdy.com
 girisreferans.pro
 girisyap.teb.com.se
@@ -2891,7 +2889,6 @@ infomenkulgiris.pro
 informative-center.com
 infosuport.com
 infotrsk.casa
-infoyatirimreferans.com
 infoyatrimmenkul.pro
 inhlgaz3x59p6ak.icu
 insaatmalzemelerim77785.duckdns.org
@@ -3924,7 +3921,6 @@ nexek.org
 nexivoru.com
 nexjourn.com
 nexonomo.com
-nexoravexalithorium.cyou
 nexorialis.com
 nexsyncium.com
 nextlanding.net
@@ -4303,7 +4299,6 @@ ponttapusorgls.web.app
 poodoobb.com
 porland-shop.ru
 porlandshop.ru
-portal-disisleri.org
 portalreferansod.com
 portfoy.info
 portfoyyf.com
@@ -4885,6 +4880,7 @@ simdiotokirala.com
 simpelpdf.com
 simulapsdk.com
 siparis-detaylari.com
+siparis-firsatim.com
 siparis-islem.com
 siparis-onayi.shop
 siparisbilgilendirmeniz.duckdns.org
