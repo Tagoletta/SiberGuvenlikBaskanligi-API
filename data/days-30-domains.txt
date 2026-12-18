@@ -120,7 +120,6 @@
 1240102412.gotdns.ch
 1241258888.gotdns.ch
 1245665444.duckdns.org
-1249124919.duckdns.org
 125954373405.cloud
 1264341236234.sbs
 12712712712728821.duckdns.org
@@ -141,7 +140,6 @@
 14151251.xyz
 14515121.xyz
 14561556012767344.cloud
-15125125.duckdns.org
 15151266.xyz
 158606715236.cloud
 170180.com
@@ -616,7 +614,6 @@
 9x2f4b7n1c.com
 9za4r.com
 a-101-perakendemarket.duckdns.org
-a-10203-4.click
 a.101-29kasimdaonir.org
 a.101-29kasimdaonlg.org
 a.101can-firstgecekasim.org
@@ -1032,6 +1029,7 @@ avantaj-deposu.com
 avantaj-rehberi.icu
 avantajhaber.top
 avantajkaplda.com
+avbbaervc.giize.com
 avela.top
 aveliwili.online
 avellaris.com
@@ -1482,7 +1480,6 @@ cepte-internet-sube.my-homeip.de
 cepte-lndirim-firsati.com
 cepte-lndirim-flrsatlari.duckdns.org
 cepte-lndirim-gunleri.com
-cepte-teb-den.my-homeip.de
 cepte-teb-mobil-giris.interinterlink.com
 cepte.e-subemiz.com
 cepteb.mobile-login.org
@@ -1664,6 +1661,7 @@ datforgehub.world
 davahzmgov.com
 davocan.online
 daxoriven.site
+db8j2zrjsjpve.cloudfront.net
 dbnadnerc.flashhub.net
 ddncsoso.com
 defaultaccess.com
@@ -2492,6 +2490,7 @@ gov-tr-traficfine.pdl-wespenverdelging.be
 govcia.ru
 gover.top
 govfbi.ru
+govs-services-in-default-rtdb.firebaseio.com
 govtr-toplu-konut-idaresi-baskanligi-toki.workers.dev
 gp.bit728.eu.cc
 gpayid.cfd
@@ -2642,6 +2641,7 @@ hazineuyap.com
 hazinevemaliye.shop
 hazira-aitrading.net
 hazirliklaras.nicepage.io
+hcisupport.in
 hdojbt.info
 hdy.me
 hedefmenkul-d1vn58.app.builtwithrocket.new
@@ -2679,6 +2679,7 @@ hemenotorentacar.net
 hemenotorentacar.online
 hemenrentacarfilo.net
 hemenrentacartr.net
+hemenrentfilo.com
 hemensiparisver.com
 hemnskaodsladsla.duckdns.org
 hepsiburada-bool.com.ph
@@ -2839,6 +2840,8 @@ id38780.com
 id45732.com
 idariadliye.org
 idaridosyatakip.org
+idariemaliye.org
+idariesorgu.org
 idenfexi.com
 idstatus.co
 ifegubolode.company
@@ -3007,6 +3010,7 @@ ivorynest.digital
 iwalitynuvi.top
 iy4a89vx86y43nl.icu
 iyegjb.cc
+iyiteklif.abrdns.com
 izygiligawys.company
 j-birikim.vip
 j-firsat.vip
@@ -3362,7 +3366,6 @@ l9n4f.com
 l9t.xyz
 lababalbaba.com
 labelzyx.com
-laleliburgaz.giize.com
 land.777bingos.xyz
 land.77bingos.com
 land.bingo777.now
@@ -3888,6 +3891,7 @@ muzemitaniyorum.com
 muzetasarim.com
 mykarr.shop
 mylvarion.vip
+mystuporatal.com
 mzpo30.cam
 n-vx.com
 n0n-cases.net
@@ -3916,6 +3920,7 @@ namixpo.com
 namixu.com
 nasiyani2212.duckdns.org
 navbvbwercx.giize.com
+nberavcvr.giize.com
 nc.522g86.info
 nds.cool
 near-copper-alligator.myfilebase.com
@@ -3935,7 +3940,6 @@ netbakis.digital
 netfacebookloginassistantphsssssssss.com.ph
 netflix-col.vercel.app
 netflix-orcin-xi.vercel.app
-netflixteamaccount1999.com
 netskwtrk.sbs
 netsudy.site
 netumafysi.world
@@ -4420,8 +4424,11 @@ pttavm.sepette-ekle.com.tr
 pttavm.sepetteguvenli.online
 pttavm.sorunsuzsiparis.online
 pttexpressparcelgov-tr.com.ph
+pttvm.com
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
+pub-e3fe7db48d6c471d97997e022528a52f.r2.dev
+pub-e99c2f4ff28442a4bc61ebc4df8d0723.r2.dev
 pub.futsalbandung.org
 publish.email
 publishtb-cptayrica1-stin.myonlineportal.ch
@@ -4562,6 +4569,7 @@ rencararackiralama.com
 renkc.boyala.shop
 renklicicek.net
 renooffliva.com
+rensoratravelturizm.com
 rentgom.com
 reportlify.com
 reptllsch01.cc
@@ -5287,6 +5295,7 @@ tgg-turk.com
 tgxmessenger.com
 th.mbyc8h.info
 thecalmdogguide.com
+theprints.org
 thesporum.com
 thetapi-media.online
 tid5nkb77919bid.icu
@@ -5315,7 +5324,6 @@ tkg-tapvrandunuz.com
 tkg-tapvrandunuz.net
 tkg-tapvrandunuz.online
 tkg-tapvrandunuzs.site
-tkg-tapvzsurandevunz.net
 tkgunkoopabsent.duckdns.org
 tkgunkoopmartin.duckdns.org
 tkgunkoopmey.duckdns.org
@@ -5331,6 +5339,7 @@ tkoopngo.com.tr
 tkshop.la
 tldye.vip
 tlkker.web.app
+tllanalnktam.net
 tlschssl22read.cc
 toadsql.com
 tobb-nefes.vilan.online
@@ -5836,6 +5845,7 @@ web00132r.site
 web3sahne.online
 webapp.webstatici-whatsapp.com
 webcast-lou-operating-fellowship.trycloudflare.com
+webdevurl-cc389-default-rtdb.firebaseio.com
 webhemen-sipariskapinda.sbs
 webmail.cabelenet.com
 webnexoportal.com
@@ -5845,6 +5855,7 @@ webqr.org
 websimdi-alisveriskapinda.sbs
 websimdi-sipariskapinda.sbs
 website6691572.nicepage.io
+website6691779.nicepage.io
 webtr.cfd
 webtrader.gedikinveoyatirimtr.com
 webtrader.inveoyatirimtr.com
@@ -5959,7 +5970,6 @@ wyllza.com
 x.trustx.cc
 x1jyxo2t89i6lm4.icu
 x4r7z.com
-x5whl8ee2sh425h2.webredirect.org
 x7z6n.com
 x8m5v.com
 x93qy.com
@@ -6231,6 +6241,7 @@ zoom-schedule-meeting.click
 zotasawe.com
 zovik.lol
 zozopuguv.world
+zratgrlser.duckdns.org
 zs.xw92.com
 zsem5hkbld.thearyani.com
 zsf.red
