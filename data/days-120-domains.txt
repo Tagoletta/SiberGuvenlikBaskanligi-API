@@ -14067,7 +14067,6 @@ panelabi2.top
 panelbalonxfs.xyz
 panelsorgu.buzz
 panelsorgu.online
-panelsorgu.space
 panelsorgu1.world
 panmusic.love
 pansy.lovingjaw.info
@@ -17774,7 +17773,6 @@ toggkredibasvurum.netlify.app
 toggkredim.net
 toggmobilite.autos
 toggmobilite.com
-toggprodcdn.blob.core.windows.net
 toggreserve.com
 toggresmitr.com
 toggrezerv.com
@@ -18026,8 +18024,6 @@ trendyapp.top
 trendyhotelsresort.com
 trendyl-mobil-tr.online
 trendymartshop.shop
-trendyo5.lol
-trendyo5.xyz
 trendyogift.com
 trendyol-alibaba.ph
 trendyol-bridge.duckdns.org

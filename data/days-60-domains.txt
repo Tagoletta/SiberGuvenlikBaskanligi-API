@@ -9665,7 +9665,6 @@ toggkampanya.com
 toggkredibasvurum.netlify.app
 toggmobilite.autos
 toggmobilite.com
-toggprodcdn.blob.core.windows.net
 toggreserve.com
 toggresmitr.com
 toggrezerv.com
