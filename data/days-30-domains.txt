@@ -2482,7 +2482,6 @@ giris.e-subemiz.com
 giris.hesap-bilgilendirme.workers.dev
 giris.internet-sube.com
 giris.mobil-teb.com
-giris.mobil-ziraat.org
 girisdy.com
 girisreferans.pro
 girisyap.teb.com.se
