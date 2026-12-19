@@ -2518,7 +2518,6 @@ ceptb.my-homeip.de
 cepte-eylul.biz.tr
 cepte-eylul.org.tr
 cepte-eylul.web.tr
-cepte-inter.my-homeip.de
 cepte-internet-sube.my-homeip.de
 cepte-lndirim-firsati.com
 cepte-lndirim-flrsatlari.duckdns.org
@@ -9271,6 +9270,7 @@ tarmkoopmarkgcvc.blogdns.com
 tarmkoopmarkhcc.duckdns.org
 tarmkoopmarkktcvc.blogdns.com
 tarmkoopmarkonlnodeme.blogdns.com
+tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
 tarmkoopmarksonlinea.cechire.com

@@ -339,7 +339,6 @@
 512695872123.cloud
 51291271766.cloud
 512951251.xyz
-51299657326612.cloud
 516616002176.cloud
 516867200712.cloud
 5169426237609.cloud
@@ -690,7 +689,6 @@ admins.xiongmaodaxia.top
 admirals-personal.com
 adnanoktaryedi777.duckdns.org
 adventcalendertr.com
-adwadad.duckdns.org
 aee.asia
 aekarackiralama.org
 aerosourceasia.com
@@ -5178,6 +5176,7 @@ tarmkoopmarkgcvc.blogdns.com
 tarmkoopmarkhcc.duckdns.org
 tarmkoopmarkktcvc.blogdns.com
 tarmkoopmarkonlnodeme.blogdns.com
+tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
 tarmkoopmarksonlinea.cechire.com
@@ -5981,7 +5980,6 @@ www-sametb-trnsfervb-vptn.myonlineportal.ch
 www-spacetb-weptan-cpttb.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch
 www-tbprom-weby-advante.myonlineportal.ch
-www-tbstat-livecpt-ayrica.myonlineportal.ch
 www-teabt-cptb1-prof.myonlineportal.ch
 www-temaweb-ayricalik-weptan.myonlineportal.ch
 www-thattb-remotevp-info01.myonlineportal.ch
