@@ -2544,7 +2544,6 @@ cepteteb-com-tr-emekli-ozel.my-homeip.de
 cepteteb-den.my-homeip.de
 cepteteb-emekli-teb.my-homeip.de
 cepteteb-emeklinin-yaninda.my-homeip.de
-cepteteb-internet.my-homeip.de
 cepteteb-internit-sube.my-homeip.de
 cepteteb-kredim.my-homeip.de
 cepteteb-mobil-bankacilik.my-homeip.de
@@ -7688,7 +7687,6 @@ pilschip.com
 pinbozum.com
 pindlewave.com
 pinecrestia.online
-pinekoskim.giize.com
 piranlarrent.online
 pitanie.top
 pitbulldiscount.shop
