@@ -1426,7 +1426,6 @@ aracetketbakyuklmye.web.app
 aracim360-etiketbakiyldolum.web.app
 aracim360-gecis-hizli-bakyler.web.app
 aracim360-gecslerbkyelfykle.web.app
-aracim360-kilo-metre-detay.web.app
 aracim360-portal.online
 aracim360.vercel.app
 aracim360.xyz
@@ -4552,7 +4551,6 @@ gvnliodemeniz.com
 gyi9coh788uuk17a75lw109.org
 gyzhu.com
 h-hzlirnv.cfd
-h-rndal.cfd
 h-saglkrhb.cfd
 h18m4.com
 h23lac.info
@@ -8424,7 +8422,6 @@ sahibinden-guvenli-odeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme.tr-siparisget.online
 sahibinden-param-guvende-tr.siparis-onayi.shop
-sahibinden-param-guvende.bilgi-urundetayi.online
 sahibinden-param-guvende.get-servis-onay.online
 sahibinden-param-guvende.guvenli-alisveris-hizmet.online
 sahibinden-param-guvende.guvenli-alisveris-tr.online
@@ -8447,7 +8444,6 @@ sahibinden-paramguvende.bilgi-urundetayi.online
 sahibinden-paramguvende.get-odeme.online
 sahibinden-paramguvende.getilan.online
 sahibinden-paramguvende.guvenli-alisveris-tr.online
-sahibinden-paramguvende.ilan-detayi-tr.online
 sahibinden-paramguvende.ilan-siparis-servisi.online
 sahibinden-paramguvende.servis-hizmet.online
 sahibinden-paramguvende.tr-servis-onayi.online

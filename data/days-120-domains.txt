@@ -8216,7 +8216,6 @@ haberler14223.shop
 haberler1425123.shop
 haberler14253231.shop
 haberler142536231.shop
-haberler14534925.shop
 haberler15123424.sbs
 haberler15132.sbs
 haberler15341231.sbs
@@ -9588,7 +9587,6 @@ ile-e-islemlerle.com.tr
 ile-e-sepet.com.tr
 ile-guvenle-islem-tr.com
 ile-guvenli-ilan-web.com
-ile-guvenlice-tamamlama.com
 ile-isleminiz.com.tr
 ile-islemlerdeyim.com.tr
 ile-odemen-tamamla.com
@@ -14100,7 +14098,6 @@ parsrentcar.org
 partaonline.click
 pasamotor.net
 pasmonest.duckdns.org
-passiligbasvurun.com
 passkey-mfa.com
 passkeymailchimp.com
 password-protect-pdf.com
