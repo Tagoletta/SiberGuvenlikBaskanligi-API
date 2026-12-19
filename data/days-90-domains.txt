@@ -673,7 +673,6 @@
 265271.duckdns.org
 2660127752123.cloud
 266016565925.cloud
-2660172556.cloud
 2660176266.cloud
 26610654511269.cloud
 27478900120.bounceme.net
@@ -1686,6 +1685,7 @@ ak124124.duckdns.org
 ak19249124.duckdns.org
 ak890909244.duckdns.org
 akakakakak.duckdns.org
+akalnklana.com
 akaryakithesaplama.com
 akbank-aivisibility.lovable.app
 akbank-bireyselli.ph
@@ -2238,6 +2238,7 @@ arobinufeh.online
 aror-al-anmy.myonlineportal.ch
 aroraarabasatis.com
 arorafabrika.com
+aroraonlinecomtr.online
 arorayedekparcamagaza.com
 arorayedekparcamagazasi.com
 arrachizlirndvual.web.app
@@ -2494,6 +2495,7 @@ avisotokoconline.com
 avisotokocrezervasyon.com
 avisotokocturkey.com
 Avisotokocturkiye.com
+avisotomobil.com
 avisotomotivfilo.com
 avisrentacartr.com
 avisrentacarturkiye.com
@@ -3243,6 +3245,7 @@ bsvrprsmytn218.pro
 bsvrrkmpnyaparmooo198123.pro
 bsvru.org
 btcturk-cekilis.co
+btcturk.digital
 btcturk.kriptom.cc
 btcturk.kriptom.info
 btcturk.kriptom.pro
@@ -3526,7 +3529,6 @@ cdn007-digitaldownloads.com
 cebinde-giris.online
 cebinizde-sepet.online
 cebteb-emekli-kampanya.my-homeip.de
-cebteteb-ayricalik.my-homeip.de
 cebteteb-emeklimize.my-homeip.de
 cebteteb-online-com.my-homeip.de
 cebteteb-online-com.myonlineportal.de
@@ -4687,6 +4689,9 @@ ehukukgib.com
 ehukukmaliye.com
 ehukukuyap.com
 ehukukuzlasma.com
+eidarikamu.org
+eidarikurum.org
+eidarimaliye.org
 eigencouncil.xyz
 eignecloudhires.xyz
 eikimfirstlari.hizlifirsatim.com
@@ -4766,6 +4771,7 @@ emails.media
 emakbapaklugimanasehat.my.id
 emaliasliye.com
 emalibirim.org
+emalicezasorgu.com
 emalidosya.com
 emalidosyasorgu.com
 emalievrak.com
@@ -5507,7 +5513,6 @@ finansbul.net
 finanzzas.cfd
 fincencontact.ru
 fincengov.ru
-find-myiphons.live
 findmy-icloud.live
 finefeesa.cfd
 finesaas.shop
@@ -5540,6 +5545,7 @@ firsat-zmni.top
 firsat.teb.com.se
 firsatdunyasionline.duckdns.org
 firsatekrani203.online
+firsatgunleri.web.tr
 firsatgunlerikcmz.duckdns.org
 firsatgunlweri.store
 firsatgunlweri.xyz
@@ -7219,6 +7225,7 @@ hlldrymbrdansnz.duckdns.org
 hlltkanknt.net
 hlnkamsta.net
 hlnktans.net
+hlshh8dehcrv.ooguy.com
 hlushkova.top
 hmbakanlikvezne.com
 hmbdosya.net
@@ -7878,7 +7885,6 @@ istanbulbelgimonline.xyz
 istanbulbelimkart.xyz
 istanbulcicekci.net
 istanbulhizli.duckdns.org
-istanbulhovardasi.sbs
 istanbulkamu.org
 istanbulkartbasvuru.lol
 istanbulkartbasvuru.pro
@@ -8014,6 +8020,7 @@ jgnvmmfk3432.click
 jgsbdrd.cc
 jgvmfkcml34ws.shop
 jgxtbk.info
+jhashdhsahdas.click
 jhashdhsahdas.online
 jiaheqs.com
 jiancai008.com
@@ -10119,6 +10126,7 @@ nequeidet.com
 neravcavece.gleeze.com
 nerbacfvd.giize.com
 nervacvec.opik.net
+nesbebandelarte.duckdns.org
 nescr.online
 neselievler.com
 nesenbununfarkindanedepolisfarkinda2.duckdns.org
@@ -12498,6 +12506,7 @@ siparis-onayi.shop
 siparis-onayla.online
 siparis-teslimat.com
 siparisbilgilendirmeniz.duckdns.org
+siparisbilgilendirmenizvedetaylari.duckdns.org
 siparisim-guvenli.online
 siparisimkargo.com
 siparisimtakip.com
@@ -14345,7 +14354,6 @@ vadelenor.net
 vadimarketim.com
 vadinetwork.com
 vagabond-turkiye.com
-vaha-yatirim.com
 vajowigus0p3-yw4k.workers.dev
 vakatmas.site
 vakfank.live
@@ -14572,6 +14580,7 @@ vta823e5r15w085x.cfd
 vtevens.icu
 vu.sgqnzm.info
 vuguhufuere-redesedeli.lol
+vukodraakglddddkcnn.rest
 vukodrakaykkolunn.rest
 vuzarela.sbs
 vuzocikutyz.world
@@ -14958,7 +14967,6 @@ www-ceptentry-tb-extend.myonlineportal.ch
 www-ceptetb-repstr.myonlineportal.ch
 www-cepteteb-ayricalik.my-homeip.de
 www-cepteteb-com-tr-firsatlar-promosyon.myonlineportal.ch
-www-cepteteb-com-tr-firsatlar.my-homeip.de
 www-cepteteb-com-tr-online-kampanya.myonlineportal.ch
 www-cepteteb-com-tr-online-kampanya.myonlineportal.de
 www-cepteteb-com-tr-promosyon.my-homeip.de
@@ -15445,7 +15453,6 @@ yklemenkthgs.com
 yklemlrhzlicaypin.cfd
 ykleozmnhgsde.cfd
 yklmehgsnktalari.cfd
-yklmenktlarihgs.cfd
 ykndaasncaerece543.online
 ykndaasncaerece543.pro
 ykndaasonacerecek5263.online
