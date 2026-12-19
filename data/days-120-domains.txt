@@ -119,7 +119,6 @@
 101-extra-mobil-online-ozel-urunler-alisveris-sepet-bilgisi-tr.sepet-bilgilendirmesi.online
 101-extra-mobil-online-ozel-urunler-sh.trendsepeti.online
 101-extra-mobil-online-ozel-urunler-shop-sepet-bilgisinde-tr.trendsepeti.online
-101-extra-mobil-online-sadece-bugune-ozel-sepet-indirimi-tr.shop
 101-extra-mobil-online-sadece-bugune-ozel-sepet-indirimi-tr.shop-plus.online
 101-extra-mobil-online-shop-ozel-alisveris-urun-sepetleri-tr.trendbuy-tr.online
 101-extra-mobil-online-shop-ozel-alisveris-urun-sepetleri-tr.trendlytr.site
@@ -1023,7 +1022,6 @@
 415591276923.cloud
 41697612596622.cloud
 41865485646468.sbs
-41m4at124bsbs.com
 421412421412124.duckdns.org
 42942949256.com
 429472ae25.nxcli.io
@@ -1832,7 +1830,6 @@ aceaonporsa.gleeze.com
 acelepay.cfd
 acfpdorg.securemailencryptit.com
 acik-deniz-online.my-homeip.de
-acik-deniz.my-homeip.de
 acikdeniz-denizbankasi.com.ph
 acikdenizkayitbilgi.vercel.app
 acikdenlzmobilmenu.vercel.app
@@ -2747,7 +2744,6 @@ arracrndvual.govt.hu
 arracrndvuicn.lozan.com
 arrow-berry-gem.pages.dev
 ars-aek-arn.myonlineportal.ch
-arsbeyzfstt.com
 art-rol.myonlineportal.ch
 artafana.click
 artardamhr-s.cfd
@@ -4544,7 +4540,6 @@ cepten-mobile-basvur.myonlineportal.de
 ceptes0k-indir1m.gt.tc
 ceptes0k.site.je
 ceptesokindirim.gt.tc
-ceptesokindirmleri.online
 ceptesoklarile.online
 ceptesokmarketim.duckdns.org
 ceptesokmarklrt.lol
@@ -4625,8 +4620,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -11407,6 +11402,7 @@ ld-me.cfd
 ldger-bnb.pages.dev
 le93l9432l9e4996.mytunnel.org
 le9e3l9ss89s4464.mytunnel.org
+leafniva.gifts
 leakops.sanchez.tr
 leaks-entry.com
 leaksentry-security.com
@@ -11670,7 +11666,6 @@ love02.site
 love03.site
 lovegwj.asia
 lovelia.gifts
-lovememore.click
 lovesorgupanelim.click
 lp84s4e8gh.freeddns.org
 lpasoemseters.duckdns.org
@@ -13567,7 +13562,6 @@ odemeni-gerceklestir.com
 odemeonayli-tr.online
 odemsmihgssmid.cfd
 odeykelhgsykleode.cfd
-odeyklehgs.cfd
 odgiris.com
 odmdeyklehgs.cfd
 odmezmnihgsde.cfd
@@ -15733,7 +15727,6 @@ sahibinden.kaskoiletisim.com
 sahibinden.mobil-simdi.com
 sahibinden.mobil-siparis-odeme.com
 sahibinden.mobilsepet-islemler-12.sbs
-sahibinden.mobilservislerim-1.sbs
 sahibinden.odeme-aktif-8911.com
 sahibinden.odeme-onay-1283.com
 sahibinden.odeme-onay-1285.com
@@ -17178,7 +17171,6 @@ tanivuso-gepolemi.lol
 tanuwi-fikosen.lol
 taoyuancun.com
 tapfelrandvv.web.app
-taphzmrl.shop
 taplrksd.web.app
 taprsdbursdksr.com
 tapu.ink
@@ -18019,6 +18011,7 @@ trendyol-alibaba.ph
 trendyol-bridge.duckdns.org
 trendyol-khaki-one.vercel.app
 trendyol-poc.ommateum.ninja
+trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107310.pages.dev
 trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107335.pages.dev
 trendyol.e-hizmetler-35.sbs
 trendyol.guvenli-siparis-onay-20.sbs
@@ -18071,6 +18064,7 @@ trezor-app.com
 trezorfirmwareupdate.com
 trezorstart.com
 trezorstart.net
+trgarantix.win
 trgirisacikdenizkayit.vercel.app
 trguncel.vip
 trhazinemaliye.org
@@ -19555,7 +19549,6 @@ x1opay.co
 x4r7z.com
 x5eahhs9hhln2hs.freeddns.org
 x5whl8ee2sh425h2.webredirect.org
-x7m6ha235fds3df2.duckdns.org
 x7vk2m9q.top
 x7z6n.com
 x8m5v.com

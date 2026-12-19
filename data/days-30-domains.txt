@@ -873,7 +873,6 @@ arabulucuceza.org
 arabulucuistanbul.org
 arabulucukamu.org
 arabulucukurum.org
-arabuluculukadli.org
 arabulucumasak.net
 arabulucusorgu.org
 aracimkapimdagelsin.com
@@ -984,7 +983,6 @@ asilbuket.com
 asiscontact.ru
 asisgov.ru
 asitigehagy.online
-asliyearabuluculuk.org
 asliyecezasorgu.com
 asliyeistanbul.org
 asrin500projesi.com
@@ -1702,7 +1700,6 @@ dengshop.com
 denimtears-turkiye.com
 deniz--as.duckdns.org
 denizbank-tahsilat-test.freyavoice.workers.dev
-denizbank.mobilbasvur.cfd
 denizbank.ozelekran.cfd
 denizdeguzel.matchainweb3.com
 denizdengelecek.click
@@ -3019,7 +3016,6 @@ islem-ticaret-sepet-64.sbs
 islemtalepmobil.online
 ismlktnan.net
 istanbul-portfoydanismanlik.com
-istanbuladliyesorgu.org
 istanbulcicekci.net
 istanbulhizli.duckdns.org
 istanbulkamu.org
@@ -3402,6 +3398,7 @@ lcloud-maps-support.com.tr
 lcwaikikii.shop
 ld-me.cfd
 ldger-bnb.pages.dev
+leafniva.gifts
 leakops.sanchez.tr
 ledcovilco.tech
 ledger-verification.app
@@ -5472,6 +5469,7 @@ trendy-tr.online
 trendy0l.my
 trendyhotelsresort.com
 trendyol-khaki-one.vercel.app
+trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107310.pages.dev
 trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107335.pages.dev
 trendyol.e-hizmetler-35.sbs
 trendyol.guvenli-siparis-onay-20.sbs
@@ -5498,6 +5496,7 @@ trezor-app.com
 trezorfirmwareupdate.com
 trezorstart.com
 trezorstart.net
+trgarantix.win
 trgirisacikdenizkayit.vercel.app
 trguncel.vip
 tridaribilgi.org
