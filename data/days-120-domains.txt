@@ -368,7 +368,6 @@
 101-sadece-bugune-ozel-alisveris-indirim-sepeti-tr.sepetindevar-tr.online
 101-sadece-bugune-ozel-alisveris-indirimi-mobil-sepette.hostextra.online
 101-sadece-bugune-ozel-alisveris-indirimleri-sepette-tr.marketra-tr.online
-101-sadece-bugune-ozel-alisveris-sepet-indirimi-mobilde-tr.buystore-tr.online
 101-sadece-bugune-ozel-alisveris-sepeti-indirimleri-tr.storesmobil-tr.online
 101-sadece-bugune-ozel-cepte-alisveris-indirimleri-sepette-tr.shopier-tr.online
 101-sadece-bugune-ozel-extra-indirim-alisverisi-tr.marketjet.online
@@ -1176,6 +1175,7 @@
 5896328bsrrprsmynnkmpny.click
 59000124.sbs
 59127768203882.cloud
+59353prmsykmpnyabsvr.online
 5943kmpnyasadprsmyn.online
 5959snfprsmasdj.info
 5959snfprsmasdj.pro
@@ -2312,7 +2312,6 @@ altinova.live
 altinova.online
 altinovainsaat.net
 altinyildizclassics.live
-altinyunushotelcesme.com
 aludelepppigeneses.info
 alumni.evsahibibasvuru.com
 alverionix.online
@@ -2523,7 +2522,6 @@ araba-cekilisim.link
 araba-cekilisim.online
 araba-kazanma-sansi.online
 arabacekilis.link
-arabacekilisi.online
 arabacekilisim.link
 arabacekilisim.online
 arabacekilisin.online
@@ -3100,6 +3098,7 @@ avsarackiralafilo.net
 avsarackiralama.online
 avsarackiralamafilo.com
 avsaracmerkezi.com
+avsaracturkiye.com
 avsbaerd.giize.com
 Avsbayisi.com
 avsbireyselkirala.com
@@ -5538,7 +5537,6 @@ drivewindows.com
 drivezylo.com
 drmadanrvdalmyaclsn.click
 drnelektronik.com
-dro4432.site
 dronesat1453al.duckdns.org
 dropcgyuadesdansfr1588a.duckdns.org
 drotdserty.com
@@ -7054,6 +7052,7 @@ fisios2-delectus26.sbs
 fisios2-qui70.sbs
 fisios3-velit95.sbs
 fisios5-amet89.sbs
+fissler-turkiye.com
 fivemsevmeyenerkekler.xyz
 fixstuanceos.xyz
 fiyatinigorunceinanamayacaksin.xyz
@@ -13027,6 +13026,7 @@ newsdigestdesk.com
 newsglaedneds.duckdns.org
 newshora.com
 newsmyorf.com
+newsnewkrander.duckdns.org
 newsnowl.art
 newsoran.com
 newspraberthne.duckdns.org
@@ -15382,6 +15382,7 @@ safaknet.com
 safcdzxg.art
 safety-mcc.com
 safezmnhmn.net
+safirpasta.com
 safjafjsafjfassafjkasfjk.duckdns.org
 safokascnawknwe.giize.com
 safrantermalhotel.com
@@ -15786,7 +15787,6 @@ sanaguzel.abrdns.com
 sanaguzelteklif.abrdns.com
 sanal-market-gunun-firsatlari-bim.duckdns.org
 sanal-varlik.online
-sanalcilarsystems2.pro
 sanalcoin.online
 sanalkontor.shop
 sanalmarketmigro.duckdns.org
@@ -17629,7 +17629,6 @@ tkkoopjet.com
 tkkooponline.vercel.app
 tkkopindrimson.giize.com
 tkkopsongun.giize.com
-tkktktklaspsrlurklm.com
 tkno-sa.info
 tkoiasngfsafs.cfd
 tkoop.com.tr
@@ -17700,7 +17699,6 @@ togg.pro
 togg.top
 togg.wiki
 toggbasvuru.com
-toggfinans.com
 toggkampanya.com
 toggkredibasvurum.netlify.app
 toggkredim.net
@@ -19377,6 +19375,7 @@ www-only-tb-ceptewby.myonlineportal.ch
 www-ontb-web-ayrica.myonlineportal.ch
 www-oran-yakintr-webcpt.myonlineportal.ch
 www-orancpt-tb-webten.myonlineportal.ch
+www-organizationtb-cpt-vptn2.myonlineportal.ch
 www-oscpttb-highlight-cepte.myonlineportal.ch
 www-othertb-justweb-cepte.myonlineportal.ch
 www-out-linetb-weptan.myonlineportal.ch
@@ -19573,6 +19572,7 @@ xn--midasyatrm-4ubb.com
 xn--misyonportfy-fjb.com
 xn--mobile-kampanyalari-juk.my-homeip.de
 xn--nabercanms-6ub.com
+xn--nadiriekilik-odbbc.com
 xn--nadrgold-e2a.com
 xn--netfix-t9a.com.tr
 xn--nvirandevutrkaymakamlk-6ld.com
