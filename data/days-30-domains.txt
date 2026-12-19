@@ -730,7 +730,6 @@ akbank-tr.biz
 akbank.blog
 akbank.live
 akbank70.info
-akbankdirect.online
 akbankkampanya.vercel.app
 akbanknextintpre.vercel.app
 akdenizli.online
@@ -1938,7 +1937,6 @@ emails.media
 emalibirim.org
 emaliyebildiri.net
 emaliyebildiri.org
-emaliyebilgi.com
 emaliyebilgi.net
 emaliyebilgi.org
 emaliyebirim.org
@@ -2663,7 +2661,6 @@ hazinedava.com
 hazinegib.com
 hazineportal.com
 hazineuyap.com
-hazinevemaliye.shop
 hazira-aitrading.net
 hazirliklaras.nicepage.io
 hcisupport.in
@@ -3564,20 +3561,15 @@ mailgoogle.app
 mailgoogle.net
 mailkemenkumham-go-id.weebly.com
 mailmgm.weebly.com
-malirandevuformu.online
-maliveznedar.org
 maliyealternatifbank.ph
 maliyebildiri.net
 maliyebildiri.org
 maliyebirimi.org
-maliyeborcsorgu.com
-maliyedevlet.org
 maliyehaberi.com
 maliyehmb.com
 maliyeidariceza.com
 maliyemahkeme.net
 maliyemahkeme.org
-maliyesorgulamasi.com
 maliyevergi.org
 maltball.ltd
 mamihu.surf
@@ -4011,7 +4003,6 @@ notixraja.com
 notzfz0ip7exl6z.icu
 novaarackiralafilo.com
 novelharbors.com
-novelixra.com
 novento.gifts
 novessa.gifts
 novsparkup.top
@@ -4216,8 +4207,6 @@ overlord.milky1337.ru
 overlord2.milky1337.ru
 ovinuncageyo.com
 ovisfilo.com
-ovisfilokirala.com
-ovisfilokurumsal.com
 ovisfilokurumsal.net
 ovisfilorentacar.net
 oviskiralama.com
@@ -5448,7 +5437,6 @@ trendpay.net
 trendy-tr.online
 trendy0l.my
 trendyhotelsresort.com
-trendyol-khaki-one.vercel.app
 trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107310.pages.dev
 trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107335.pages.dev
 trendyol.e-hizmetler-35.sbs
@@ -5906,7 +5894,6 @@ wordixra.com
 worgusebhtr.sbs
 workfriction.com
 workplace-local.com
-world-captain-dextt.xyz
 worlddatabase.online
 wosback.cc
 wovplaying.help
