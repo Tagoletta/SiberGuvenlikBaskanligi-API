@@ -2520,7 +2520,6 @@ ar-as-m.myonlineportal.ch
 ar-safar.myonlineportal.ch
 ara-asa-atk.my-homeip.de
 araba-cekilisim.link
-araba-kazanma-sansi.online
 arabacekilis.link
 arabacekilisim.link
 arabacekilisim.online
@@ -3087,6 +3086,7 @@ avs-kirala.com
 avs-kiralama.com
 avs-rentacars.com
 avsanindakapinda.com
+avsanindakirala.com
 avsaraba.com
 avsarabakirala.online
 avsarabakiralago.com
@@ -3875,7 +3875,6 @@ bnpparibas-fr.cfd
 bntr-arabacekilisi.com
 bntr-arabacekilisi.online
 bntr-cekilis.online
-bntr-cekilisim.online
 bntr-logintr.click
 bntrarabacekilis.online
 bntrarabacekilisi.online
@@ -7384,7 +7383,6 @@ garantibbva-bb.ph
 garantibbva-bireysel.netlify.app
 garantibbva-boll.com.ph
 garantibbva-bot.com.ph
-garantibbva-cgd.ph
 garantibbva-citi.ph
 garantibbva-claro.com.ph
 garantibbva-destek.netlify.app
@@ -11574,7 +11572,6 @@ loadwatcherdpd.ink
 loayrexdru.sbs
 loayrexdru.top
 localaiphotoshop.com
-localcito.com
 location.pansy.pw
 lodercheck.xyz
 lodereservehost.xyz
@@ -12511,7 +12508,6 @@ midas.com.ng
 midastrade.pro
 midastrade.site
 midastrade.website
-midiroseagustos.sbs
 midj0urney.org
 mig.realtimefuturedev.bizz
 mig.realtimefuturedev.buzz
@@ -12813,7 +12809,6 @@ muhnhakrnsa.theworkpc.com
 muhorese.lol
 muhoresez.lol
 muhtesem-lndirim-havasl-kaplna-geldl.com
-muhtesem-lndrm-kaplna-geldl.com
 muhtesem-yuzyilin-indirimi-sende.com
 muhugilipolisedere.club
 muhuguferedeliseli.lol
@@ -14051,7 +14046,6 @@ parailediploma.com
 paralar182de.xyz
 param-guvende-secured.com
 param-guvende.cfd
-paramguvende-banaozel.sbs
 paramguvende.cfd
 paramguvendepay.store
 paranamarka.click
@@ -14501,7 +14495,6 @@ promosyonfirsatlarim.sbs
 promotion.storage-data.com
 promsynbasvrusayfasi.click
 promsyngunlerndyzbiz.sbs
-promsyongunleriagstos.giize.com
 prormsynbasvr1.xyz
 prosmynkmpnyabsvr3263.online
 prosmynnkmpnyaabsavrr.online
@@ -15333,7 +15326,6 @@ s0k-aktuel.duckdns.org
 s0k-cepte-kasimfirsatlari.duckdns.org
 s0k32sad232cz.duckdns.org
 s0kfirsatlarim.duckdns.org
-s0kkap1n4gel5infir5s4tl4ri.duckdns.org
 s0kmlarket.shop
 s1.cxt20f.info
 s1.evsahibibasvuru.com
@@ -15816,7 +15808,6 @@ sancak2.cfd
 sancaktanek.gleeze.com
 sanchez.tr
 sandbox.diyanetisleribakanligi.vercel.app
-sandegelbasvrkazan81.click
 sanemcicekcilik.com
 sangarlara.click
 sanorapo.online
@@ -16509,7 +16500,6 @@ sokmakltil.xyz
 sokmakrtklin.xyz
 sokmakterin.com
 sokmarkerletin.com
-sokmarket.lat
 sokmarketekstrakampanya2.duckdns.org
 sokmarketik.com
 sokmarketinler.com
@@ -17781,7 +17771,6 @@ toplu-konut.com
 toplubloklar.vercelserver.com
 toplukonut0054975248.vercel.app
 toplukonut12.verceljs.com
-toplukonut2026-toki2026.vercel.app
 toplukonut35912911.vercelcloud.com
 toplukonut81.verceljs.com
 toplukonutaptdetayli.vercelapi.com
@@ -18692,7 +18681,6 @@ veafcdfaxe.giize.com
 vector.my-homeip.de
 veeymndsnrd.gleeze.com
 vegapdf.com
-vekor.my-homeip.de
 velfrey.digital
 velmantoa.icu
 velodium.latrpcsecnoweb.pro
