@@ -94,7 +94,6 @@
 115535235.sbs
 1176340126744.cloud
 12.wkm8.eu.org
-1201828182181.webredirect.org
 12127127127217127.webredirect.org
 121277127127217128.webredirect.org
 12128218821821821821.webredirect.org
@@ -1045,7 +1044,6 @@ avsarabakiralama.net
 avsarabakiralama.online
 avsaracinfilo.com
 avsaracingelsin.com
-avsaracinkurumsal.com
 avsarackirala.net
 avsarackirala.online
 avsarackiralafilo.net
@@ -1114,7 +1112,9 @@ avsotokirala.net
 avsotokirala.online
 avsotokiralama.online
 avsotokiralik.com
+avsotomobil.net
 avsotomobilkirala.com
+avsotomobiltr.com
 avsotomotivkirala.com
 avsotomotivturkiye.com
 avsotorentacar.com
@@ -1261,6 +1261,7 @@ bimtr.shop
 bip-39.top
 bip-39.xyz
 bir074.site
+birances.shop
 bireysel-giris-cepteb.my-homeip.de
 bireysel.top
 bireyselbasvurum.blogspot.com
@@ -1295,7 +1296,6 @@ bnbn-cark.duckdns.org
 bnbtrdnyabrdaym.online
 bndansrnabdadnerodayz.blog
 bneracedvc.flashhub.net
-bnlsmrndlas.com
 bnlziduzxo4r9jmb1jm.cc
 bntrbntrn.click
 bnukf9w2inaqj9c.icu
@@ -1520,7 +1520,6 @@ cezaarabulucu.org
 cezaevinepara.com
 cezagov.com
 cezamaliye.net
-cezamasak.org
 cezasorgulama.blogspot.com
 cezza.site
 cha.login-rthan.com
@@ -1661,6 +1660,7 @@ damibygus.online
 daoweikeji.com
 dasdasddasdas.site
 dashboards.onl
+dasjdbnasdas.store
 data-xbn2bvt.net
 data-zt.newpayapp.com
 dataroid.auth-service.info
@@ -1727,6 +1727,7 @@ dijiitaalbbvvaa325125.top
 dijiitaalbbvvaa45613.top
 dijiitaalbbvvaa4658.top
 dijiitaallbbvaa24562.top
+dijiitaallbbvaa791102.top
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
 dijiitallbbvvaa2351235.top
@@ -1748,6 +1749,7 @@ dijitaletkinlik.online
 dijitalgirisimcepte2531.top
 dijitalgirisincepte34.sbs
 dijitalhizligirisim47845.sbs
+dijitalpara.online
 dijitalvarlik.online
 dijitalyasamalani.online
 dijitalyasamnotlari.online
@@ -2310,7 +2312,6 @@ flashbasvurularincepte1546322.sbs
 flashbasvurun495633.sbs
 flashpromo.lol
 flazio.online
-flemrktmhm.click
 fleokncast.gleeze.com
 flibberjibby.com
 floridenz-ch.com
@@ -2323,6 +2324,7 @@ foliateempoweracute.net
 forge-fitness-wobmedsy.pages.dev
 forkcnakst.opik.net
 formlartokibasvuru.info
+formlartokievleri.org
 forncasoanc.ooguy.com
 forward.my-homeip.de
 forwarding-mobil.my-homeip.de
@@ -3423,7 +3425,6 @@ legionlliberty.ru
 legionofliberty.ru
 legionsliberty.army
 lelebag.com
-letgo.ilan-mobil.com
 letgo.mobil-tamamla.com
 letgocuzdanimguvende.xyz
 leventcicekcilik.net
@@ -4185,6 +4186,7 @@ oss.pansy.pw
 ota.aibigdatausa.com
 otoavistr.net
 otokocavis.com
+otokocavistr.com
 otokocmerkez.com
 otolastik34.com.tr
 otolastikdepo.com.tr
@@ -4402,7 +4404,6 @@ ptt.mobilservisleri-42.sbs
 ptt.mobilservisleri-44.sbs
 pttavm-hemenogrenin.web.app
 pttavm.e-guvenli-satinal.com
-pttavm.guvenlisite.online
 pttavm.hemensiparisver.com
 pttavm.hizlicasiparis-ver.com
 pttavm.hizliguvenli.online
@@ -4738,7 +4739,6 @@ sahibinden-guvenli-odeme-ikinci-el-alisveris-ilan22738392.workers.dev
 sahibinden-guvenli-odeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme.tr-siparisget.online
-sahibinden-param-guvende-tr.siparis-onayi.shop
 sahibinden-param-guvende.ilan-servisi.online
 sahibinden-param-guvende.ilan-siparis-servisi.online
 sahibinden-param-guvende.ilan-siparis-tr.online
@@ -5005,7 +5005,6 @@ sorgu-panel.help
 sorgu.help
 sorgu3156.click
 sorgulamatrafik.blogspot.com
-sorgupaneli.co
 sorgupaneli.my
 sorgupaneliburada.xyz
 sorkancusna.mywire.org
@@ -5897,6 +5896,7 @@ www-dailytb-cept-wepty.myonlineportal.ch
 www-daimitb-cevirweb-ayrica.myonlineportal.ch
 www-deployteb-ayricalikli-dunya.myonlineportal.ch
 www-detailtb-seeweb-cepte.myonlineportal.ch
+www-devicetb-operatveb-ayrca1.myonlineportal.ch
 www-dialogweb-newcepte-tb.myonlineportal.ch
 www-encrytb-weptan-ayricalik.myonlineportal.ch
 www-ertelecpte-wptan-dolu.myonlineportal.ch
