@@ -47,6 +47,7 @@
 101-29kasimdaonir.org
 101-29kasimdaonlg.org
 101-alisveris-extra-cebinde-tr.sepetindevar.online
+101-alisveris-online-sadece-bugune-ozel-mobilde-tr.bilge343.site
 101-alisveris-online-siparis-tr.alisveristrendly.store
 101-bugune-ozel-mobil-alisveris-extra-indirimleri-tr.shopmax-tr.online
 101-cebinde-alisveris-extra-tr.bilgicepte.online
@@ -1438,7 +1439,6 @@ a101dehayatvar.duckdns.org
 a101destanleyindirimiaktif.duckdns.org
 a101ekimayistanleyfirsati.gleeze.com
 a101extra.sbs
-a101eylulfirsatlari.duckdns.org
 a101harca.store
 a101harcaharcabitmezseri.duckdns.org
 a101harcaharcabitttmez.xyz
@@ -1735,6 +1735,8 @@ aktuel-firsatlar-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
 aktuel-sana-ozel-bim.duckdns.org
+aktuelceple.net.tr
+aktuelceple.org.tr
 aktuelfirsati.duckdns.org
 aktuelfirsatlari.biz.tr
 aktuelfirsatlari.info.tr
@@ -1965,6 +1967,7 @@ anndbsvrkrdprmsyn64.online
 annelergunuozll.com
 annuneeciators.info
 anpagros.com
+anpagross.it.com
 anpayilbasi.com
 antaiyimin.com
 antaiyimin.org
@@ -2455,8 +2458,6 @@ avisarackirala.net
 avisfilo-kurumsal.com
 avisfilo-rezervasyon.com
 avisfilo.net
-avisfilorezervasyon.com
-avisfilorezervasyon.net
 avishavalimani.com
 aviskiralama365.com
 aviskocrentacar.com
@@ -3302,6 +3303,7 @@ bunusendegormelisin.sbs
 bupegu.space
 bupre7ohgaiuqt0.icu
 bur031.site
+buradabasla.com.tr
 buradabasla.info.tr
 buradansizlere.abrdns.com
 buradayizkurtler.com
@@ -4196,6 +4198,7 @@ dijiitallbbvvaa2351235.top
 dijital-aldinaldin-kampanya.sbs
 dijital-aldinaldin-siparisver.sbs
 dijital-borsa.online
+dijital-coin.online
 dijital-coinim.online
 dijital-finans.online
 dijital-para.online
@@ -4320,6 +4323,7 @@ domainkampanyalari.ipnotika.net
 domannawlmyrmrr.duckdns.org
 domdomomoo.duckdns.org
 domktslenca.loseyourip.com
+dommhdke.cfd
 domuzkurtboz.duckdns.org
 doneplay.site
 dongu-concepts-gw2l.vercel.app
@@ -5449,6 +5453,7 @@ fileonline365market.shop
 fileonlinemagaza.b-cdn.net
 fileonlineteslimat.com
 filepazarison.giize.com
+fileperakendealisverismerkezi.cyou
 filepremium24market.shop
 filesfunyunsd.giize.com
 filesiento.sbs
@@ -10928,6 +10933,7 @@ perplexity-beta-ads.com
 perplexity-beta.com
 perplexty.ai
 perplixity.ai
+persempeyildizlari.duckdns.org
 persenkdide.site
 persfile.giize.com
 personclouds.com
@@ -12438,6 +12444,7 @@ silkhavenkaiellc.com
 silvacheck.net
 silventon.com
 silverbullet.icu
+simaycicekcilik.online
 simdiarabakiralama.com
 simdiarackiralama.com
 simdiotokirala.com
@@ -15029,6 +15036,7 @@ www-reviewweb-ayrica-cpttb.myonlineportal.ch
 www-saatweb-cept-ayrica.myonlineportal.ch
 www-sametb-trnsfervb-vptn.myonlineportal.ch
 www-sayfatb-cepte-ayricalik.myonlineportal.ch
+www-screent-loyimvb-tbcpt2.myonlineportal.ch
 www-seritbde-ayricalik-web.myonlineportal.ch
 www-sinetb-minh-auxcepte.myonlineportal.ch
 www-sourcetb-weptan-ayrica.myonlineportal.ch

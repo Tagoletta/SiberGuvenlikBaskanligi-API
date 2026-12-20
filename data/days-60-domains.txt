@@ -34,6 +34,7 @@
 101-29kasimdaonir.org
 101-29kasimdaonlg.org
 101-alisveris-extra-cebinde-tr.sepetindevar.online
+101-alisveris-online-sadece-bugune-ozel-mobilde-tr.bilge343.site
 101-alisveris-online-siparis-tr.alisveristrendly.store
 101-cebinde-alisveris-extra-tr.bilgicepte.online
 101-cep-alisveris-mobil-tr.indirim-cepte.blog
@@ -1170,6 +1171,8 @@ aktuel-firsatlar-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.duckdns.org
 aktuel-gunun-firsatlari-bim.webredirect.org
 aktuel-sana-ozel-bim.duckdns.org
+aktuelceple.net.tr
+aktuelceple.org.tr
 aktuelfirsatlari.biz.tr
 aktuelfirsatlari.info.tr
 aktuelfirsatlari.net.tr
@@ -1338,6 +1341,7 @@ anndbsvrkrdprmsyn64.online
 annelergunuozll.com
 annuneeciators.info
 anpagros.com
+anpagross.it.com
 anpayilbasi.com
 antaiyimin.com
 antaiyimin.org
@@ -2320,6 +2324,7 @@ bunlarsana.abrdns.com
 bupegu.space
 bupre7ohgaiuqt0.icu
 bur031.site
+buradabasla.com.tr
 buradabasla.info.tr
 buradansizlere.abrdns.com
 buradayizkurtler.com
@@ -2982,6 +2987,7 @@ dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
 dijiitallbbvvaa2351235.top
 dijital-borsa.online
+dijital-coin.online
 dijital-coinim.online
 dijital-finans.online
 dijital-para.online
@@ -3074,6 +3080,7 @@ dolu-yatrmotiv.pro
 doluyatmrov.info
 domainkampanyalari.ipnotika.net
 domktslenca.loseyourip.com
+dommhdke.cfd
 dongu-concepts-gw2l.vercel.app
 dopinghafiza-ftlmep21a-doping.vercel.app
 dopinghafiza-p47ba1kww-doping.vercel.app
@@ -3881,6 +3888,7 @@ fileonline365market.shop
 fileonlinemagaza.b-cdn.net
 fileonlineteslimat.com
 filepazarison.giize.com
+fileperakendealisverismerkezi.cyou
 filepremium24market.shop
 filesfunyunsd.giize.com
 filesiento.sbs
@@ -6717,7 +6725,6 @@ mhrssgovtr.online
 mhrssrandevumm.online
 mhrsvcxbaf.sbs
 mhrxfrg.sbs
-mhsaaah.cfd
 mhsdfxzas.art
 mhsglklamhr.cfd
 mhsglklarnvdu.cfd
@@ -7628,6 +7635,7 @@ permissibleplane.com
 perplecity.ai
 perplexty.ai
 perplixity.ai
+persempeyildizlari.duckdns.org
 persenkdide.site
 persfile.giize.com
 petrasulin.casa
@@ -8724,6 +8732,7 @@ silivripalmiyesultan.com
 silvacheck.net
 silventon.com
 silverbullet.icu
+simaycicekcilik.online
 simdiarabakiralama.com
 simdiarackiralama.com
 simdiotokirala.com
@@ -10572,6 +10581,7 @@ www-reviewweb-ayrica-cpttb.myonlineportal.ch
 www-saatweb-cept-ayrica.myonlineportal.ch
 www-sametb-trnsfervb-vptn.myonlineportal.ch
 www-sayfatb-cepte-ayricalik.myonlineportal.ch
+www-screent-loyimvb-tbcpt2.myonlineportal.ch
 www-seritbde-ayricalik-web.myonlineportal.ch
 www-sinetb-minh-auxcepte.myonlineportal.ch
 www-sourcetb-weptan-ayrica.myonlineportal.ch
@@ -10802,7 +10812,6 @@ yeninesilhizli.duckdns.org
 yenipartidestek.duckdns.org
 yenipartiyanimda.com
 yenisjdsjjsdjsjdjs.cfd
-yenitokibasvuru.online
 yeniuyelereozelkampanya.com
 yenivizyonalani.com
 yeniyilaaozellkmpny.9821bsvrkmpnya.online
