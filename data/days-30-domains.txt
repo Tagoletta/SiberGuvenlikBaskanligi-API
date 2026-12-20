@@ -2473,7 +2473,6 @@ giris-mobile-teb.my-homeip.de
 giris-referans.pro
 giris-teb-cepsube.my-homeip.de
 giris-yatirimfinansmanmenkul.pro
-giris-ziraatmobile.com
 giris-ziraatmobile.online
 giris.e-subemiz.com
 giris.hesap-bilgilendirme.workers.dev
@@ -4394,7 +4393,6 @@ promosyonfirsatlari.com
 promosyonfirsatlarim.sbs
 prosmynkmpnyabsvr3263.online
 prospory.com
-protectedviewer.linkpc.net
 protokol-mfa.com
 prsmymknpn14543.online
 prsmynbsvrrkm.prmsynnkmpny143.online
@@ -4478,7 +4476,6 @@ ql9pmbms6a3fuq.cfd
 qnbfinansbankcepte.ph
 qnbfinansbanktasarruf.ph
 qnbfinansiibank.ph
-qorvantis.cyou
 qp.91j4ez.info
 qp72k.com
 qqgzs.asia
@@ -5891,7 +5888,6 @@ whatsappwebpag.duckdns.org
 wicazuroly.world
 windows-installer.pro
 windows-upgrade.app
-windows22.help
 winhgf.buzz
 wiocarkurumsal.com
 wkfwzhf.com
