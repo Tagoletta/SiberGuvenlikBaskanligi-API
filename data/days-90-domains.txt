@@ -188,7 +188,6 @@
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti.sepetteindirim.online
 101-extra-sadece-bugune-ozel-mobil-indirim-vakti-tr.bilgisel-cepte.online
-101-extra-sadece-bugune-ozel-mobil-online-indirimleri-sepet-tr.cepsepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-shop-urunleri-sepette-tr.buys-shop.site
 101-extra-sadece-bugune-ozel-mobil-trend-alisveris-sepeti-tr.bilgimsepette.online
 101-extra-sadece-bugune-ozel-mobil-urun-indirim-sepetleri-tr.trend-cepte.site
@@ -1446,7 +1445,6 @@ a101harcaharcabitttmez.xyz
 a101heyecanli.xyz
 a101hizmetayinda.duckdns.org
 a101jethiziyla.ct.ws
-a101kampanya.cyou
 a101kapindakasim.com
 a101karacumaindirimleri.sbs
 a101kasimda.com
@@ -2608,6 +2606,7 @@ avsprimerotan.com
 avsrentacarfilo.com
 avsrentacarfilo.net
 avsrentacars.online
+avsrentacartr.com
 avsrentcarfilo.com
 avsrentfilocar.com
 avsrentkurumsal.com
@@ -2713,6 +2712,7 @@ bannedfromserv.icu
 bannedfromserv.sbs
 bapowifuc.world
 barclaysmenkul.com.tr
+barenbdatelas.duckdns.org
 basakcicekcilik.com.tr
 basbrrkmpyprmsyn1454.online
 basbugrentacar.com
@@ -4280,7 +4280,6 @@ dnzzzzzzzz.duckdns.org
 doaodeme.com
 dobeqnesmot.cc
 docardebiary.blog
-dochead.top
 dociwecubiw.world
 docs-helper.top
 docs-xecure.ftwestseattle.com
@@ -5394,6 +5393,7 @@ ffokncoats2c.gleeze.com
 ffsafsqwwqe.homes
 fg44t.com
 fgbvcdf676.shop
+fghtbfg.weebly.com
 fgutsvmytv.top
 fhdgfdgdfg.shop
 fibabanka-bizeulasin.netlify.app
@@ -6697,6 +6697,7 @@ hemenotomobilkirala.com
 hemenotomobilkirala.net
 hemenotomobilkiralama.com
 hemenotomotiv.com
+hemenotomotiv.com.tr
 hemenotomotivkirala.net
 hemenotorentacar.net
 hemenotorentacar.online
@@ -13493,6 +13494,7 @@ tkoiasngfsafs.cfd
 tkoop.com.tr
 tkoop.cyou
 tkoop.hizlifirsatim.com
+tkoop.net
 tkoop.tr
 tkooparatifmrked.gotdns.com
 tkoopgunmey.duckdns.org
@@ -15019,6 +15021,7 @@ www-sube-cepteteb.my-homeip.de
 www-suptb-extend-ayrica.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
 www-sync-ceptedir.myonlineportal.ch
+www-syncvb-forgettb-vptan1.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch
 www-tamtb-cepte-screen.myonlineportal.ch
 www-tarimorman-gov-tr.translate.goog

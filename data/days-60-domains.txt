@@ -232,7 +232,6 @@
 12213212254122455122455224596.sbs
 12213212254122455122455224597.sbs
 12213212254122455122455224598.sbs
-1222412541225452255891.duckdns.org
 12245112245542224554254592.xyz
 12245112245542224554254593.xyz
 12245112245542224554254594.xyz
@@ -441,7 +440,6 @@
 308-forward.xyz
 30ekim2026.com
 31114zz.site
-31313131313113.duckdns.org
 313131313313133.xyz
 315ygdsagad.duckdns.org
 317sndaaereckkmpnya.online
@@ -1793,6 +1791,7 @@ avsprimerotan.com
 avsrentacarfilo.com
 avsrentacarfilo.net
 avsrentacars.online
+avsrentacartr.com
 avsrentcarfilo.com
 avsrentfilocar.com
 avsrentkurumsal.com
@@ -1872,6 +1871,7 @@ bannedfromserv.icu
 bannedfromserv.sbs
 bapowifuc.world
 barclaysmenkul.com.tr
+barenbdatelas.duckdns.org
 basbrrkmpyprmsyn1454.online
 basbugrentacar.com
 basewise.cc
@@ -3616,18 +3616,14 @@ facebook-login-help-yemen.com.ph
 facebook-login-id-illinois.ph
 facebook-login-im-zulu.ph
 facebook-login-in-dubai.net.ph
-facebook-login-in-eg.com.ph
 facebook-login-in-osaka.com.ph
-facebook-login-in-ru.com.ph
 facebook-login-in-sa.com.ph
-facebook-login-in-se.com.ph
 facebook-login-in-tokyo.com.ph
 facebook-login-in-ve.com.ph
 facebook-login-indonesa-intl.com.ph
 facebook-login-instant-bd.com.ph
 facebook-login-instant-de.com.ph
 facebook-login-instant-de.net.ph
-facebook-login-instant-es.com.ph
 facebook-login-instant-vn.com.ph
 facebook-login-intl-instant.com.ph
 facebook-login-ireland-cork.com.ph
@@ -3817,6 +3813,7 @@ ffokncoats2c.gleeze.com
 ffsafsqwwqe.homes
 fg44t.com
 fgbvcdf676.shop
+fghtbfg.weebly.com
 fgutsvmytv.top
 fhdgfdgdfg.shop
 fibabanka-bizeulasin.netlify.app
@@ -4104,7 +4101,6 @@ garanti-nakit-hizmeti.cloud
 garanti-odeme-portali.cloud
 garanti-para-merkezi.cloud
 garanti-sermaye-hizmeti.cloud
-garanti-sermaye-merkezi.cloud
 garanti-sermaye-portali.cloud
 garanti-servis-noktasi.cloud
 garanti-varlik-merkezi.cloud
@@ -4746,6 +4742,7 @@ hemenotomobilkirala.com
 hemenotomobilkirala.net
 hemenotomobilkiralama.com
 hemenotomotiv.com
+hemenotomotiv.com.tr
 hemenotomotivkirala.net
 hemenotorentacar.net
 hemenotorentacar.online
@@ -6696,7 +6693,6 @@ mhsmsmsmsmszz.xyz
 mhsrbsvrusistemszxc.space
 mhsresem.duckdns.org
 mhsroda182.lifestyle
-mhsroda182.monster
 mhsroda182.motorcycles
 mhssrawga.buzz
 mhssrawga.cfd
@@ -9468,6 +9464,7 @@ tkkopsongun.giize.com
 tkoop.com.tr
 tkoop.cyou
 tkoop.hizlifirsatim.com
+tkoop.net
 tkoop.tr
 tkooparatifmrked.gotdns.com
 tkoopgunmey.duckdns.org
@@ -10550,6 +10547,7 @@ www-stafcpte-tb-weptan.myonlineportal.ch
 www-sube-cepteteb.my-homeip.de
 www-suptb-extend-ayrica.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
+www-syncvb-forgettb-vptan1.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch
 www-tamtb-cepte-screen.myonlineportal.ch
 www-tarimorman-gov-tr.translate.goog
