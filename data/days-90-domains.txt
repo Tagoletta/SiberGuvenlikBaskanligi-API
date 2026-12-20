@@ -6026,7 +6026,6 @@ get-odeme.online
 get-param-guvende.nl
 get-sahibindendestek.com
 get-servis-onay.online
-get-siparis.online
 get-sys-info.top
 get-upd-sys.top
 get.islemsepetleri-45.sbs
@@ -10495,7 +10494,6 @@ onay-sizlerin.net.tr
 onay-sizlerin.org
 onay-sizlerin.org.tr
 onay-sizlerin.tr
-onayda-sepet-7186.com
 onaylarbasvurular.cfd
 onaylarbasvurular.click
 onaylarbasvurular.cyou
@@ -12011,7 +12009,6 @@ sahibinden-param-guvende.bilgi-urundetayi.online
 sahibinden-param-guvende.get-ode.online
 sahibinden-param-guvende.get-odeme.online
 sahibinden-param-guvende.get-servis-onay.online
-sahibinden-param-guvende.get-siparis.online
 sahibinden-param-guvende.guvenli-alisveris-hizmet.online
 sahibinden-param-guvende.guvenli-alisveris-tr.online
 sahibinden-param-guvende.ilan-detayi-tr.online
@@ -12083,7 +12080,6 @@ sahibinden.odeme-aktif-8911.com
 sahibinden.odeme-onay-1283.com
 sahibinden.odeme-onay-1285.com
 sahibinden.odeme-onay-1293.com
-sahibinden.onayda-sepet-7186.com
 sahibinden.online-satislari-burada.com
 sahibinden.param-guvende-secured.com
 sahibinden.s-onayi-tr.sbs
@@ -12319,7 +12315,6 @@ sepetimde-tr.online
 sepetimdeonline.shop
 sepetimizburada.online
 sepetimizburadatopla.online
-sepetimodeme.shop
 sepetimonaycom.surf
 sepetimonline724.duckdns.org
 sepetindeonline.shop
