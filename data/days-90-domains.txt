@@ -15132,6 +15132,7 @@ www-weekcpt-weptan-static.myonlineportal.ch
 www-weptan-cpt-tbayricalik.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-windowtb-weptan-ayrica.myonlineportal.ch
+www-wptecpte-vertizy-tptan.myonlineportal.ch
 www-ziraat-bank-com-tr-internet-islemleri.my-homeip.de
 www.helloharmonyos.com
 www.ruhsuzpanel6.site
