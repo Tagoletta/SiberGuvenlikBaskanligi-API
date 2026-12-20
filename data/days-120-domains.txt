@@ -3664,6 +3664,7 @@ bilgilendirmebasvurus12343123.com
 bilgilendirmebasvurus12352334.sbs
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
+bilgilendirmebasvurus43534334.sbs
 bilgilendirmelerimiz.abrdns.com
 bilgilendirmeplatformhizmetlerimerkezi.sbs
 bilgilendirmeportali1.web.app
@@ -4614,8 +4615,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -12251,7 +12252,6 @@ mhilernvduicnbrdamh.cfd
 mhilrndvuzmni.cfd
 mhkdfkdfka.duckdns.org
 mhkhkdfhkdfla.duckdns.org
-mhlem.com
 mhlerkherk234.duckdns.org
 mhlsactiverse.icu
 mhlsdw.com
