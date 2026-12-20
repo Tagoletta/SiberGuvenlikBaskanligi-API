@@ -3529,6 +3529,7 @@ cep-te-tebden.my-homeip.de
 cep-teb-login.my-homeip.de
 cep-tebde-emekli.myonlineportal.ch
 cep.my-homeip.de
+cep.teb.com.se
 cepapsdpasd.duckdns.org
 cepdeteb-internet-sube.my-homeip.de
 cepdeteb-promosyon.my-homeip.de
@@ -3588,7 +3589,6 @@ ceptesokmarklrt.lol
 cepteteb-ayrica.myonlineportal.ch
 cepteteb-ayricali.my-homeip.de
 cepteteb-ayricalikli.myonlineportal.at
-cepteteb-com-tr-emekli-kampanya.myonlineportal.ch
 cepteteb-com-tr-emekli-ozel.my-homeip.de
 cepteteb-den.my-homeip.de
 cepteteb-emekli-teb.my-homeip.de
@@ -3915,7 +3915,6 @@ crypto-nsw-app-au.com
 cryptofxpro.cyou
 cryptopassive-swiss-switzerland.org
 cryptovantix.cyou
-cryptoxfinance.online
 crystalbrook.online
 crystalbrow.com
 cryvlentlab.world
@@ -4768,7 +4767,6 @@ emekli-garanti.my-homeip.de
 emekli-promosyon.my-homeip.de
 emekli-promosyonlari.cloud
 emekli-teb-pro.my-homeip.de
-emekli-tebde.my-homeip.de
 emekli.my-homeip.de
 emekli.teb.com.se
 emeklilere-cepteteb-com.my-homeip.de
@@ -5561,6 +5559,7 @@ flashbasvurugiris1533235bs.sbs
 flashbasvurugiris234633243.sbs
 flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
+flashbasvurular1212356.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
 flashbasvurularceptehemenbasvur1237512.sbs
@@ -8386,6 +8385,7 @@ kkmmpnyaabasvruprmsynn965841.info
 kkmnsks.shop
 kkmsorgulamaislemleri.web.app
 kknbabeex.shop
+kkoperatftarmmarket.blogdns.com
 kktcedevlet.console.icont.ai
 kleenghjah.com
 klehrera.duckdns.org
@@ -8450,7 +8450,6 @@ kmpnyybsvrr32352.info
 kmpnyybsvrr32352.online
 kmpnyysncerek534.online
 kmpsndehmn.click
-kmpttsrg.cfd
 kmpuani.web.app
 kmpynlrefsanetukenyr1o1.xyz
 kmpysrnfrstlar1238.online
@@ -8539,6 +8538,7 @@ kolayarackiralama.net
 kolaycasnedlkdmkdlrlr.duckdns.org
 kolayfilokirala.com
 kolaygecisrhberi.vercel.app
+kolayicerikrehberi.online
 kolayotokirala.com
 kolayotokiralama.net
 kolayotorentacar.net
