@@ -662,7 +662,6 @@
 250399.fornex.cloud
 2512512.xyz
 2541639kmpnyaabasvrrrsnfrstlar.online
-2541639kmpnyaabasvrrrsnfrstlar.pro
 256012686228.cloud
 256659166120572.cloud
 257812.xyz
@@ -3568,7 +3567,6 @@ ceps-tr.lol
 cepsatis-tr.online
 cepsel-viptr.online
 cepshop24.online
-cepsube.netlify.app
 cepsvar.online
 ceptb.my-homeip.de
 cepte-bilgisel.online
@@ -5670,6 +5668,7 @@ fluxlent.online
 fluxpow.com
 fluxstormhub.com
 fly.ufunpaly.com
+flyer-grades-slight-policies.trycloudflare.com
 flyfun.cc
 flygtrmcs.com
 fmfis-sharepoint-fallsmetal.cncsinks.com
@@ -10796,7 +10795,6 @@ otokocavistr.com
 otokocavs.org
 otokockirolama.com
 otokocmerkez.com
-otokocrentcars.net
 otokofilo.com
 otokofilomkurumsal.com
 otolastik34.com.tr
@@ -11556,7 +11554,6 @@ randevucunuz.com
 randevuhzmtlebrusds.store
 randevumtuvturkorg.duckdns.org
 randevuntuvturkorg.duckdns.org
-randevunuzburda.com
 randevurehberi-2026.help
 randevutkgm.bio.link
 randevutuvturkorg.duckdns.org
@@ -12815,7 +12812,6 @@ sonfrstlar.75489snfrsltar.info
 sonfrstlarkmpbya421.info
 sonfrstlarkmpny418.online
 sonfrstlarkmpyabsvr12532.online
-sonfrstlarrrkmpnyaa96587412.online
 sonfsrtlarkmpny381.info
 sonfsrtlarkmpny381.pro
 songunlerdeyiz.cfd
@@ -13297,6 +13293,7 @@ tarmkoopmsd.blogspot.com
 tarmkoopmslggc.blogspot.com
 tarmkooponlnvcn.blogdns.com
 tarmkooponlnvcntr.blogdns.com
+tarmkooponlnvcntrcanik.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
@@ -14788,7 +14785,6 @@ web3sahne.online
 webapp.webstatici-whatsapp.com
 webcast-lou-operating-fellowship.trycloudflare.com
 webdevurl-cc389-default-rtdb.firebaseio.com
-webdijital-internetsube.sbs
 webdisk.101-de-indirimler-bugune-ozel-firsatlar.duckdns.org
 webdisk.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 webgrntikrdiislemler.info
