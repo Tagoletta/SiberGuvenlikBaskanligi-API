@@ -3308,6 +3308,7 @@ bupre7ohgaiuqt0.icu
 bur031.site
 buradabasla.com.tr
 buradabasla.info.tr
+buradabasla.net.tr
 buradansizlere.abrdns.com
 buradayizkurtler.com
 buradbkece.giize.com
@@ -5551,6 +5552,7 @@ firsat-zmni.top
 firsat.teb.com.se
 firsatdunyasionline.duckdns.org
 firsatekrani203.online
+firsatgunleri.name.tr
 firsatgunleri.web.tr
 firsatgunlerikcmz.duckdns.org
 firsatisendeyakala.online
@@ -6643,6 +6645,7 @@ hayatimiyiktinbeinsan.sbs
 hayatinizideitirecekprogram.com
 hayatkadiniseviyorum.duckdns.org
 hayatveyasamportali.online
+haydarben.sbs
 haydisizdegelinverandevunuzualin.duckdns.org
 hayhyahsnbnsn.duckdns.org
 hayzine.com
@@ -7329,6 +7332,7 @@ howinagawyny.company
 hoyadar723.workers.dev
 hpfonborsa.com
 hpnzskytrmmbradagln.duckdns.org
+hrksbrdarndvualr.cfd
 hs7253h33e469lh5.api64.de
 hsarkmmmsrglma.duckdns.org
 hsb.menkulcuzdan.com
@@ -7554,6 +7558,7 @@ im.dev
 im.douwen.me
 image.7me.wang
 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
+imam-cagdas.com
 imba.mba
 imcmaritime.com
 imei-kayitbasvuru.com
@@ -10315,6 +10320,7 @@ node8.dijital-turkiye.com
 noelcarfilogom.com
 nofaceapo.bounceme.net
 noir.black
+noktayedekparca.net
 nomadiccookapp.com
 nomadiccooknow.com
 nomalix.com
@@ -10785,6 +10791,7 @@ oylumex.info
 oyunstock.com
 oz.2b6o79.info
 oz25ssuqdu.inseteadii.pics
+ozakyatirim.net
 ozbakis.gifts
 ozel-firsatlarsizeozel.vercel.app
 ozelsiplerinizkapinizakadar.sbs
@@ -12615,7 +12622,6 @@ slmbrdansnkzlerden.duckdns.org
 slmmmmbbbrrdsasd.duckdns.org
 slokmarkltin.lol
 slordanslordan.shop
-sls-onlinetuvhizli.site
 sltcatas.top
 sltnnt.ru
 slycaronline.com
@@ -13313,7 +13319,6 @@ tchazinedava.com
 tckurum.net
 tclklimadropluyorum.com
 tcmaliportal.org
-tcmaliyebilgi.org
 tcmaliyeceza.net
 tcmb-tr.live
 tcpChujwdupepolicji123-40502.portmap.host
@@ -14699,7 +14704,6 @@ webapp.webstatici-whatsapp.com
 webcast-lou-operating-fellowship.trycloudflare.com
 webdevurl-cc389-default-rtdb.firebaseio.com
 webdijital-internetsube.sbs
-webdijital-simdikampanya.sbs
 webdisk.101-de-indirimler-bugune-ozel-firsatlar.duckdns.org
 webdisk.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 webgrntikrdiislemler.info
@@ -15100,6 +15104,7 @@ www-suptb-extend-ayrica.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
 www-sync-ceptedir.myonlineportal.ch
 www-syncvb-forgettb-vptan1.myonlineportal.ch
+www-sytbw-takeveptan1.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch
 www-tamtb-cepte-screen.myonlineportal.ch
 www-tarimorman-gov-tr.translate.goog

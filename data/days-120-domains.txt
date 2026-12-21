@@ -4176,6 +4176,7 @@ bur031.site
 burada-nisan.biz.tr
 buradabasla.com.tr
 buradabasla.info.tr
+buradabasla.net.tr
 buradansizlere.abrdns.com
 buradasokaklarfazladacadaar.digital
 buradayizkurtler.com
@@ -5104,7 +5105,6 @@ daltonlar.xyz
 damibygus.online
 danielkleinofficial.live
 daoweikeji.com
-darebazi-rolepara.lol
 dareboko-rolemoli.lol
 darkpc.zapto.org
 darksword.bitbrowserpro.com
@@ -7081,6 +7081,7 @@ firsatdunyasionline.duckdns.org
 firsatekrani203.online
 firsateylulayi.duckdns.org
 firsatgratis.ooguy.com
+firsatgunleri.name.tr
 firsatgunleri.web.tr
 firsatgunlerikcmz.duckdns.org
 firsatgunlerikmpny.duckdns.org
@@ -8510,6 +8511,7 @@ hayatimiyiktinbeinsan.sbs
 hayatinizideitirecekprogram.com
 hayatkadiniseviyorum.duckdns.org
 hayatveyasamportali.online
+haydarben.sbs
 haydisizdegelinverandevunuzualin.duckdns.org
 hayhyahsnbnsn.duckdns.org
 hayzine.com
@@ -9388,6 +9390,7 @@ hoystlerskye.duckdns.org
 hpfonborsa.com
 hpnzskytrmmbradagln.duckdns.org
 hprferruhsa.duckdns.org
+hrksbrdarndvualr.cfd
 hs7253h33e469lh5.api64.de
 hsarkmmmsrglma.duckdns.org
 hsb.menkulcuzdan.com
@@ -9687,7 +9690,6 @@ ilhnvmfdmc.shop
 ilkadim.digital
 ilkbasvuruev.com
 ilkeevimtoki.cfd
-ilkevim.basvurulari-1.sbs
 ilkevimbasvurusu.com
 ilkevimmuracat.com
 ilkevtoplu.com
@@ -9704,6 +9706,7 @@ im.douwen.me
 im.evsahibibasvuru.com
 image.7me.wang
 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
+imam-cagdas.com
 imba.mba
 imcmaritime.com
 imei-kayitbasvuru.com
@@ -11784,7 +11787,6 @@ lyayaydya.duckdns.org
 lygyaou.com
 lynstormora.world
 lyrynedokyb.online
-lysr-tp-gr.my-homeip.de
 lz77311.site
 lzj.cn.ma
 lzsw15.com
@@ -13259,6 +13261,7 @@ nofaceapo.bounceme.net
 noht1ng.top
 noiknowhimwithus.top
 noir.black
+noktayedekparca.net
 nomadhive.cc
 nomadiccookapp.com
 nomadiccooknow.com
@@ -14031,6 +14034,7 @@ oylumex.info
 oyunstock.com
 oz.2b6o79.info
 oz25ssuqdu.inseteadii.pics
+ozakyatirim.net
 ozbakis.gifts
 ozel-firsatlarsizeozel.vercel.app
 ozelbankacilik25.com
@@ -15732,7 +15736,6 @@ sahibinden-paramguvende.tr-urun-detayi.online
 sahibinden-paramguvendec.duckdns.org
 sahibinden-paramguvendesartlar.duckdns.org
 sahibinden-s-paramguvende-getilan.gt.tc
-sahibinden-s-paramguvende.gt.tc
 sahibinden-sepet.guvendesistemnet.shop
 sahibinden-sepet.guvendeticaretnet.store
 sahibinden-sepet.onlinesepetimde.shop
@@ -19522,6 +19525,7 @@ www-suptb-extend-ayrica.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
 www-sync-ceptedir.myonlineportal.ch
 www-syncvb-forgettb-vptan1.myonlineportal.ch
+www-sytbw-takeveptan1.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch
 www-tamtb-cepte-screen.myonlineportal.ch
 www-tarimorman-gov-tr.translate.goog
