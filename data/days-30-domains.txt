@@ -607,7 +607,6 @@ a0sev4.info
 a101-kasim-firsatlari.com
 a101-lndirim-flrsatlari.gleeze.com
 a101-service.ru
-a101.alisveris-sepeti-guvende-20.sbs
 a101.aralikayinineniyilerisiyiz.com
 a101.buayinsonfirsatlqri.com
 a101.e-hizmetler-35.sbs
@@ -768,7 +767,6 @@ alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
 alisveris-mobil-sepet-online-siparis.onlinesepet.store
 alisveris-mobil-sepet-tr.cebimde.store
 alisveris-sepet-detay.sbs
-alisveris-sepeti-guvende-20.sbs
 alisveris-sepeti-guvende-30.sbs
 alisveris-sepetin-guvende-10.sbs
 alisveris-sepetin-guvende-15.sbs
@@ -858,7 +856,6 @@ arabahemenkirala.net
 arabahemenkirala.online
 arabakiralamafilom.com
 arabulucuceza.org
-arabulucuistanbul.org
 arabulucukamu.org
 arabulucukurum.org
 arabulucumasak.net
@@ -877,7 +874,6 @@ aracmuayenemtuvturk.com
 aracmuayenemtuvturk.lol
 aracmuayenen.space
 aracmuayenenburada.sbs
-aracmuayenerandevu.name
 aracmuayenetdk.sbs
 aracmuayenetuvturk.ink
 aracvemuayenelerilesuperfirsat.com
@@ -925,6 +921,7 @@ arnvdumhrnvu.cfd
 arobinufeh.online
 aroraonlinecomtr.online
 arorayedekparcalarim.com
+artanticaret.com
 artardamhr-s.cfd
 arthicasi.sbs
 artmhmharsamhr.cfd
@@ -1896,7 +1893,6 @@ edosyamaliye.net
 eeslhsalx3jhb5.opik.net
 efilfilo.com
 efsane-kampanya-haberlerl.duckdns.org
-egibavukat.com
 egibsicil.com
 egmgovern.my.id
 egmgovren.web.id
@@ -2865,7 +2861,6 @@ ikinciel-teslimat.com
 ikinciel-urun.com
 ikinciel-urunler.com
 ilan-detay109.com
-ilan-mobil.com
 ilan-servisi.online
 ilan-siparis-servisi.online
 ilan-siparis-tr.online
@@ -4392,7 +4387,6 @@ ptt-urunler-satinalma.sbs
 ptt-urunler-secilenurun.sbs
 ptt-urunler-urun-alisveris.sbs
 ptt.avmalisverislerim.com
-ptt.avmsiparisolustur.com
 ptt.mobilguvenle.sbs
 ptt.mobilservis-34.sbs
 ptt.mobilservis-35.sbs
@@ -4411,7 +4405,6 @@ pttavm.satinal-ilan.com
 pttavm.sepetinize-ekleyin.com.tr
 pttavm.sepette-ekle.com.tr
 pttavm.sepetteguvenli.online
-pttavm.sorunsuzsiparis.online
 pttexpressparcelgov-tr.com.ph
 pttvm.com
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
@@ -4838,7 +4831,6 @@ sepetimizburada.online
 sepetimizburadatopla.online
 sepetinizde-sizin.com.tr
 sepetinize-ekle.com.tr
-sepetlikmagaza.duckdns.org
 sequi-repellat-non.top
 serevantaitalio.pro
 server-dark-raptor.com
@@ -4994,7 +4986,6 @@ sonyilfileskc.giize.com
 sorgu-panel.help
 sorgu.help
 sorgu3156.click
-sorgulamatrafik.blogspot.com
 sorgupaneli.my
 sorgupaneliburada.xyz
 sorkancusna.mywire.org
@@ -5359,10 +5350,8 @@ tr-cepte.my-homeip.de
 tr-cepteteb-emekli.my-homeip.de
 tr-link-forw.my-homeip.de
 tr-param-guvende.link
-tr-servis-onayi.online
 tr-siparisget.online
 tr-t0gg.com
-tr-web-islemler-tr-getalisveris.online
 tr.cepteteb-online.com
 tr01.consequuntur-fugit-sequi.top
 tr1.possimus-deserunt-at.top
@@ -6115,7 +6104,6 @@ ytqkxcrvys5ce29.icu
 yuanlibi.com
 yucemizandanim.pro
 yukionlinestore.com
-yukitr.com
 yumurtcaktv1998.duckdns.org
 yungua.com
 yurng.com
