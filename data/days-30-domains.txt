@@ -720,6 +720,7 @@ akbank.live
 akbank70.info
 akbankkampanya.vercel.app
 akbanknextintpre.vercel.app
+akbnk.win
 akdenizli.online
 akdenora.online
 akeepleiadfavus.top
@@ -1123,7 +1124,6 @@ avsotokiralik.com
 avsotomobil.net
 avsotomobilkirala.com
 avsotomobiltr.com
-avsotomotivkirala.com
 avsotomotivturkiye.com
 avsotorentacar.com
 avsotorentacar.online
@@ -1733,6 +1733,7 @@ dijiitaallbbvaa791102.top
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
 dijiitallbbvvaa2351235.top
+dijiitallgiris43241.sbs
 dijital-borsa.online
 dijital-coin.online
 dijital-coinim.online
@@ -1832,7 +1833,6 @@ dwn2.artemiscloud.lol
 dybcuzdan.com
 dybinves.com
 dybinvest.com
-dyref.com
 dyson.one
 dznunc.info
 e-denizbansync.com
@@ -3834,6 +3834,7 @@ mobiledenlzkayittr.vercel.app
 mobilguvenle.sbs
 mobilonay-teb.my-homeip.de
 mobilservis-34.sbs
+mobilservis-61.sbs
 mobilservisleri-42.sbs
 mobilservisleri-45.sbs
 mobilsube.net
@@ -4837,7 +4838,6 @@ sepetekspres.com
 sepetenize-ekle.com.tr
 sepetimizburada.online
 sepetimizburadatopla.online
-sepetimonline724.duckdns.org
 sepetinizde-sizin.com.tr
 sepetinize-ekle.com.tr
 sepetlikmagaza.duckdns.org
@@ -5587,7 +5587,6 @@ upfiles.top
 upload.rxnsrvrgu.ru
 upywogojymo.world
 urosefif.world
-urunlerdekampanyalar.duckdns.org
 urunleryildizlari.duckdns.org
 urunleryildizpazartesi.duckdns.org
 us.zjy1xt.info
@@ -6048,6 +6047,7 @@ yenipartiyanimda.com
 yenisjdsjjsdjsjdjs.cfd
 yeniuyelereozelkampanya.com
 yenivizyonalani.com
+yenivra.com
 yeniyilaozel.cfd
 yeniyilfirsatlari.biz.tr
 yeniyilfirsatlari.com.tr
@@ -6173,6 +6173,7 @@ zhuangxunbang.com
 zinciretkinlik.online
 zipfiloarackiralama.com
 zir-bankasi-financial.top
+zir360.com
 zir360finans.com
 ziraatbank.abrdns.com
 ziraatbank.mobile-login.org
