@@ -114,6 +114,7 @@
 001000430-333.cloud
 001002.duckdns.org
 00101020102010.duckdns.org
+001012002003000.webredirect.org
 00103n32237g238239.duckdns.org
 00103n329237g238239.mooo.com
 00111000111.duckdns.org
@@ -13853,6 +13854,7 @@
 3ddnrdndcvcmm.net
 3devlet.com
 3dfc97b7.i0joqk.cn
+3dforce.aiv.com.tw
 3dgmt.site
 3dgv10unen34i4adi85.ddns.net
 3dh8894.duckdns.org
@@ -18733,6 +18735,7 @@
 6665656565.duckdns.org
 66658586686.duckdns.org
 6665897456654.cloud
+6666181010101.viewdns.net
 66662021250250666.gleeze.com
 66662523.cloud
 6666253652.cloud
@@ -20613,6 +20616,7 @@
 7987567563453.cloud
 798work.com
 799.cors5.vip
+799g.net.br
 79d339b8ec11h.net
 79deploy.consentesto.ru
 79fedd66c1fd.ngrok.io
@@ -39208,6 +39212,7 @@ aivazidis.gq
 aiwejrpoqt.zapto.org
 aiwriter.expert
 aiwriteronline.pro
+aiwuuw.com
 aixddtevltbz.com
 aixdxatte-dvvlet.space
 aixocwunoy.duckdns.org
@@ -49470,6 +49475,7 @@ anpagros.com
 anpagross.it.com
 anpagross.online
 anpagross.xyz
+anpagrossla.cfd
 anpayilbasi.com
 anpmnmxo.biz
 anpost.com-pay.online
@@ -57373,8 +57379,8 @@ authorized7-login.ddns.net
 authorizedsupporttwitter.onrender.com
 authorizeignite.top
 authorizes.ddns.net
-authorizev.site
 Authorizev.site
+authorizev.site
 authowawebmailgo.com
 authpaypainfo.duckdns.org
 authpaypal.ddns.net
@@ -61417,6 +61423,7 @@ b524f2a45dde8ff1c224c3245f009d9c.org
 b52tg20.me
 b52tg20.space
 b52tg20.website
+b52vn.fun
 b53pvqa3.duckdns.org
 b53x1vc5ll.net
 b54.app
@@ -81289,8 +81296,8 @@ birgunvkf.com.tr
 birgunvkf.site
 birgunyardim.biz
 birgunyardim.com.tr
-birgunyardimvakfi.com.tr
 Birgunyardimvakfi.com.tr
+birgunyardimvakfi.com.tr
 birgunyardimvakfi.org
 birgunyardimvakfi.xyz
 birgunyardmvkf.com.tr
@@ -85089,8 +85096,8 @@ blownmgir.pw
 blowpartisan.top
 blowpencalendar.com
 bloxcraft.ddns.net
-bloxholder.com
 BloxHolder.com
+bloxholder.com
 blpas.click
 blpas.sa.com
 blpes.click
@@ -90090,6 +90097,7 @@ botherego.top
 bothernomination.top
 bothlegitimacy.top
 botibofilgo-solere.lol
+botijaeventos.com.br
 botil.zapto.org
 botitilanme-katore.lol
 botivedonse-katore.lol
@@ -104243,8 +104251,8 @@ cezaicinodeme.sg-host.com
 cezaidari.org
 cezaiislemler.sg-host.com
 cezainceleme.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezaislem.com
 cezaislemi.com
 cezaislemleri.info
@@ -136830,8 +136838,8 @@ downloads-windows-apps.com
 downloads.flashplayerup.com
 downloads.softupdate-online.top
 downloads.trendav.vip
-Downloadsbeta.com
 downloadsbeta.com
+Downloadsbeta.com
 downloadstep.com
 Downloadstep.com
 downloadsvc.publicvm.com
@@ -137543,8 +137551,8 @@ drkdvletedvl.online
 drkdybtkwc.com
 drkernsskincare.com
 drkgarantibasvrularim.info
-Drkgatevservicceoffice.net
 drkgatevservicceoffice.net
+Drkgatevservicceoffice.net
 drkinvadido.ddns.net
 drkkwtrkbsvrur.com
 drkmnedvvlttbsvuru.info
@@ -155078,10 +155086,10 @@ emdlkvrgilerim.net
 emdrk.ddns.net
 emdtr.com
 eme2ci.duckdns.org
-emeditorde.com
 EmEditorde.com
-EmEditorgb.com
+emeditorde.com
 emeditorgb.com
+EmEditorgb.com
 emeditorjp.com
 EmEditorjp.com
 emedoo.ddns.net
@@ -165943,8 +165951,8 @@ ezik-0025912.top
 ezik-0098285.top
 ezik-0098924.top
 ezik.fun
-ezik.live
 Ezik.live
+ezik.live
 ezik.store
 ezik.world
 ezikchecker.xyz
@@ -191586,8 +191594,8 @@ gomezhasereilaclamasi.site
 gomicrosoft.info
 gomimenyye.ddns.net
 gommeyencemeryes.site
-gomnd2873yemnenrc.ddns.net
 Gomnd2873yemnenrc.ddns.net
+gomnd2873yemnenrc.ddns.net
 gomnu.com
 gomobile-tor.net
 gomolatori.cyou
@@ -196909,6 +196917,7 @@ guvenbayim.online
 guvenburada.shop
 guvenccesigorta.com.tr
 guvenccesigorta.xyz
+guvence-mobil.com
 guvenceadresiniz.net
 guvencedehizmetiniz.com
 guvencehgs.xyz
@@ -229488,6 +229497,7 @@ ierasios.xyz
 ierdqmsqlj.duckdns.org
 iersrmissecured.com
 ies.inquirer.com.ph
+iescamp.com.br
 iesconsulting.org
 iesnbwnupqgxquxlj.org
 iestyntronson.com
@@ -229798,6 +229808,7 @@ igofficialsupport.ml
 igor-krutoi.ru
 igor32.herbalbrasil.com.br
 igora.hopto.org
+igorrehbein.com.br
 igoryantest.ru
 igotbots.zapto.org
 igotyoubaby.zapto.org
@@ -271361,6 +271372,7 @@ krimintis.xyz
 krimpsquail.zapto.org
 krinak.hopto.org
 krinzhodom.com
+kripto-borsa.online
 kripto-btc-turkbonus20.com
 kripto-btcturk.com
 kripto-btcturkpro.com
@@ -271681,6 +271693,7 @@ ks7br7.3q03on.com
 ks8arxxyz.duckdns.org
 ks8cb.cc
 ksaabsfkqwsaffasb.site
+ksaco.com.br
 ksadcasklckdaskcads.cfd
 ksadcasklckdaskcads.sbs
 ksadhasgda.click
@@ -279774,6 +279787,7 @@ longitudinaldeducible.top
 longitudinalfuse.top
 longitudinaltactful.top
 longjeopardize.top
+longlake.com.au
 longlakeweb.com
 longlivefreedom.ddns.net
 longlonghair.top
@@ -279976,8 +279990,8 @@ loserrq0j1sha8.com
 losev-bagis.com
 losevbagis.com
 losfloresserver.duckdns.org
-Losh190sup29asp.top
 losh190sup29asp.top
+Losh190sup29asp.top
 losiesca.ddnsgeek.com
 losiluminati.ddns.net
 loskaert.duckdns.org
@@ -280034,6 +280048,7 @@ lotusyardim.store
 lotusyardimm.fun
 lotusyardimm.shop
 lotusyardimm.site
+loucosporculturapop.com.br
 loud2135.xyz
 loudcoyote.top
 loudfm.site
@@ -282008,8 +282023,8 @@ lzmmxrlllm.net
 lzmmxrlllxmmxxm.net
 lzmmxrlllxxxm.net
 lzmmxrmzrmdlllmxr.blogspot.com
-lzmnelemenemndeyklme.net
 Lzmnelemenemndeyklme.net
+lzmnelemenemndeyklme.net
 lzmr-immykle.com
 lzmr-ykklebbkkyy.net
 lzmr-ykleexmtc.net
@@ -283059,8 +283074,8 @@ macos-browser-update-5y.pages.dev
 macos-browser-update-9n.pages.dev
 Macosapp-apple.com
 macostutorial.com
-macosxappstore.com
 Macosxappstore.com
+macosxappstore.com
 macperformancetools.com
 macprograms-pro.com
 macriftan.rf.gd
@@ -302293,6 +302308,7 @@ mundial2026.click
 mundialseguro.duckdns.org
 mundo-felpa.es
 mundoautopro.com
+mundodafisica.com.br
 mundodenoticias.online
 mundoejecutivoperu.com
 muneebclayton53264.xyz
@@ -307383,8 +307399,8 @@ netobe0abc65628e.duckdns.org
 netoftime.com
 netolr.fanclub.rocks
 netorbit.sbs
-netovrema.pw
 Netovrema.pw
+netovrema.pw
 netoyun.org
 netpairbxiardrop.com
 netpapara.com
@@ -315239,8 +315255,8 @@ obn.ddns.net
 obn5zrys.duckdns.org
 obnalinfo.ru
 obnovintfx.help
-Obo.videocenter.org
 obo.videocenter.org
+Obo.videocenter.org
 obodupelabuca.info
 obogtec.quest
 oboh.ddns.net
@@ -325957,8 +325973,8 @@ otokocfilokiralama.com.tr
 otokocfilokiralama.org
 otokocfilokurumsal.com
 otokocfilokurumsal.net
-Otokocfilom.net
 otokocfilom.net
+Otokocfilom.net
 otokocfilomkurumsal.com
 otokocfilomkurumsal.net
 otokocfilomturkey.net
@@ -335730,6 +335746,7 @@ pazargununefsanefirsaltarikacirma.cfd
 pazargununefsanefirsaltarikacirma.sbs
 pazargununeozeli.online
 pazargunuozel.com.tr
+pazarhaftasi.name.tr
 pazarhcm65.com
 pazarhizmetleri62.com
 pazarhizmetleri77.com
@@ -338067,8 +338084,8 @@ pingvinic1998.dynu.net
 pinkboii.ddns.net
 pinkfels.shop
 pinkgoat.com
-pinkipinevazzey.pw
 Pinkipinevazzey.pw
+pinkipinevazzey.pw
 pinkmandos.ddns.net
 pinkmanstore.ddns.net
 pinkorphan.top
@@ -338229,6 +338246,7 @@ pirantech.fun
 pirantech.lol
 pirantech.net
 pirantech.org
+pirantech.sbs
 pirantech.top
 pirantechl.online
 pirantechyaz.online
@@ -364808,6 +364826,7 @@ s6.hizli-kredici.com
 s63hsl5vuvurohs6325.ddns.net
 s64eia.j7es6.ru
 s652lf3o.duckdns.org
+s666dt.com
 s66yupvs9.duckdns.org
 s682ymg.duckdns.org
 s69wi4km9.duckdns.org
@@ -371793,8 +371812,8 @@ sanalavmp-ttmarket.com
 sanalbasvuruolustura.cloud
 sanalbireysel-ziraat.website
 sanalcilar.online
-Sanalcilar.org
 sanalcilar.org
+Sanalcilar.org
 sanalcilarsystem.pro
 sanalcilarsystems2.pro
 sanalclar.site
@@ -374274,8 +374293,8 @@ seahorsemethod.com
 sealake.info
 sealfort.top
 sealightx.com
-seallysl.site
 Seallysl.site
+seallysl.site
 sealmramazzn.com.tr
 sealmramazzn.online
 sealmramazzn.xyz
@@ -375930,6 +375949,7 @@ secureshipworld.xyz
 secureshoprefundppl.ddns.net
 securesitem1.co
 securesodeme.com.tr
+securesoftkeys.com
 securesparkasse.info
 securesprasees.ddns.net
 securesx-gets-guvende.com
@@ -397884,8 +397904,8 @@ streamfasr559.weebly.com
 streamforgeonline.co
 streamingleaksnow.com
 streamingsite.xyz
-streamingsplays.com
 Streamingsplays.com
+streamingsplays.com
 Streamingszone.com
 streamix.tv
 streamknit.online
@@ -401047,8 +401067,8 @@ support.us05web-zoom.forum
 support.us05web-zoom.pro
 support.video-meeting.online
 support.video-meeting.xyz
-Support.vmphere.com
 support.vmphere.com
+Support.vmphere.com
 support.worldupdate.live
 support01beserver.ddns.net
 support0b4.ddns.net
@@ -405117,6 +405137,7 @@ tarimkoopmarketalisverisi.online
 tarimkoopmsfc.blogspot.com
 tarimkoopmsfcfff.blogspot.com
 tarimkoopmsfcfffsvs.blogspot.com
+tarimkooponlnmarks.blogspot.com
 tarimkooptegel.duckdns.org
 tarimkoperatfmarketonlinee.blogspot.com
 tarimkoperatif.lol
@@ -405190,6 +405211,7 @@ tarmkoopacvckurtlarvadi.cechire.com
 tarmkooparatif-market.blogdns.org
 tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
+tarmkoopmarfsk.blogdns.com
 tarmkoopmarhgh.blogdns.com
 tarmkoopmarhghdaakt.blogdns.com
 tarmkoopmarhghdaaktto.blogdns.com
@@ -433483,8 +433505,8 @@ update.flash-installers.com
 update.gdrives.top
 update.githubtestbak.workers.dev
 update.heroisshit.com
-Update.hobiter.com
 update.hobiter.com
+Update.hobiter.com
 update.iap5u1rbety6vifaxsi9vovnc9jjay2l.com
 update.ictdp.com
 update.inet2.org
@@ -444755,6 +444777,7 @@ vitalityoppressive.top
 vitalixy.gifts
 vitalmob.pics
 vitaluse.top
+vitalvitamins.com.br
 vitamin-life.win
 vitaminlifetr.bid
 vitaminlifetr.win
@@ -445259,8 +445282,8 @@ vkfrhbr.cfd
 vkfrtrrrrrrrr.net
 vkfs-islem.online
 vkfsizlerle.duckdns.org
-vkfsonbsvr.hopto.org
 Vkfsonbsvr.hopto.org
+vkfsonbsvr.hopto.org
 vkfspnorp.duckdns.org
 vkfspnrlutntimli.duckdns.org
 vkfsuperfirsatkatilim.com
@@ -449878,6 +449901,7 @@ webcindario.com
 webcmrgecisinfo.icu
 webcodenest.co
 webcodez.com
+webconnectdigital.com.br
 webconsors-anmeldung-portal.com
 webcorreio.pics
 webcrukgmyolgecishgs.duckdns.org
