@@ -163,7 +163,6 @@
 101-extra-mobil-sadece-online-ozel-alisveris-indirimi-tr.online-shoptrx.online
 101-extra-mobil-sadece-online-ozel-indirim-bilgilendirme-tr.albox-tr.online
 101-extra-mobil-sadece-online-ozel-sepet-indirimleri.bilgilendir-sepet.online
-101-extra-mobil-sadece-online-ozel-sepette-indirim-tr.web-sepet.online
 101-extra-mobilde-sadece-online-ozel-urunler-alisveris-sepeti.trendde-tr.online
 101-extra-mobile-ozel-indirim-sadece-bugune-ozel-tr.prime-store-tr.online
 101-extra-mobile-ozel-sadece-online-alisveris-indirimi-tr.sepets.online
@@ -3146,6 +3145,7 @@ avsbireyselkirala.com
 avsbireyselkiralama.com
 avscarfilogom.com
 avscarsfilo.com
+avscarturkey.com
 avscarturkey.net
 avscehwvsvanasb.org
 avscomtr.com
@@ -3195,6 +3195,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupkirala.com
+avsgroupkirala.online
 avsgrouprent.com
 avsgrouprentcar.com
 avsgrouprentcar.net
@@ -5259,6 +5260,7 @@ detsysscanner.com
 detsysscanner.xn--q9jyb4c
 deuedu.ccwu.cc
 deutschebank-ident.com
+deutz-diagnose.de
 dev-tools.cfd
 dev.diyanetisleribakanligi.vercel.app
 dev.soft-png-cdn.com
@@ -5348,14 +5350,12 @@ dijital-coinim.online
 dijital-finans.online
 dijital-internetkampanya.duckdns.org
 dijital-marketplus.duckdns.org
-dijital-onlinesiparis.sbs
 dijital-para.online
 dijital-simdial.sbs
 dijital-sipariskapinda.sbs
 dijital-siparislerkapinda.sbs
 dijital-teb.my-homeip.de
 dijital-turkiye.com
-dijital-urunkapinda.sbs
 dijital-urunlerkapinda.sbs
 dijital-varlik.online
 dijitalbasvuru-kredi.sbs
@@ -5838,6 +5838,7 @@ edevletvatandasgiris.org
 edge-ord.clouds-stacks.com
 edinim.my-homeip.de
 editor.evsahibibasvuru.com
+edm.dievplc.com
 edocusign.cepoffices.com
 edogrulama.online
 edosyabdk.com
@@ -8578,7 +8579,6 @@ hediyelerin-burada.online
 hediyelerinburada.online
 hediyem--burada.online
 hediyem-burada.online
-hediyenburada.online
 heemenisn-sonuc.net
 hegeseodemesi.vercel.app
 hegwgsaagl.giize.com
@@ -10387,6 +10387,7 @@ jufuzc.cloud
 juicysfamousfairdocument.ncclouds.co
 juioprtexi.com
 just-cooperation-production-f159.up.railway.app
+justsendtext.xyz
 juvawai.com
 juzdanileode.com
 jx.xkun.cc
@@ -11425,6 +11426,7 @@ lastikdunyam.com
 lastikkolik.com
 lastiksepet.com
 lastikvitrin.com
+lastpasscompliance.com
 latest-sencury.myonlineportal.ch
 latria.casa
 lattafasturkiye.com
@@ -12955,6 +12957,7 @@ muzeyerlerim.com
 mvnrepo.net
 mxzkvaksapf-samxzkvsap-asfkwqpsaf.sbs
 my-invite.org
+my.lastpass.co.com
 mybooksetup.com
 mycidutodod.company
 mydirect.space
@@ -13008,7 +13011,6 @@ naijapulse.org
 nailproxy.space
 nakilotokiralama.com
 nakletmek-web.garden
-nakliyathizmetlerieniyisiburada.sbs
 namedivo.com
 nameleza.com
 nameluko.com
@@ -14115,6 +14117,7 @@ palmyesultan.com
 palmyesultan.loan
 panel-sms.top
 panel.alwaysdata.net
+panel.uyapportalvatandas.org
 panelabi-52345.top
 panelabi.top
 panelabi.xyz
@@ -15516,7 +15519,6 @@ saglik-rnd.cfd
 sagliklica.site
 sagliklifirma.lol
 sagliklikalalim.click
-sagliklikalalim.xyz
 saglikliolunuz.com
 sagliklisindirumarim.lol
 saglikliyizlanbizzatengot.duckdns.org
@@ -15786,7 +15788,6 @@ sahibinden.id72662.cfd
 sahibinden.ilan-mobilder.com
 sahibinden.ilan-siparishizmetleri.shop
 sahibinden.ilan-siparishzmetleri.sbs
-sahibinden.ilanda-sepetim-1099.com
 sahibinden.ile-isleminiz.com.tr
 sahibinden.ile-islemleriniz.com.tr
 sahibinden.ile-odemeyi-tamamla.com
@@ -16751,7 +16752,6 @@ sorguinfaztc.org
 sorgulaemaliye.com
 sorgulagec.site
 sorgulamatrafik.blogspot.com
-sorgumalitr.org
 sorgupanel.fit
 sorgupanel33.click
 sorgupanelcileri.click
@@ -17501,7 +17501,6 @@ tebarrak.cfd
 tebbireyselsube2018.com.ph
 tebbise.duckdns.org
 tebbreee.duckdns.org
-tebcepte-com.my-homeip.de
 tebcim.space
 tebcom-tr.my-homeip.de
 tebde-basvuru-cep.myonlineportal.ch
