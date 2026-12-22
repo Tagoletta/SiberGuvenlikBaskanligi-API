@@ -661,7 +661,6 @@
 24saatteslimkapina.sbs
 250399.fornex.cloud
 2512512.xyz
-2541639kmpnyaabasvrrrsnfrstlar.online
 256012686228.cloud
 256659166120572.cloud
 257812.xyz
@@ -4361,6 +4360,7 @@ dosyaincele.com
 dosyaincele.net
 dosyakontrol.net
 dosyaportalivatandaslik.site
+dosyasorgula.info
 douwen.me
 downtrendyol.me
 dowynemem.xyz
@@ -6232,7 +6232,6 @@ gosanevemyz.xyz
 goshensorg.securemailencryptit.com
 goshshare.online
 gosilimanyj.pro
-gota.unaux.com
 gotoaf.xyz
 gouling.eu.org
 gov-tr-toplu-konut-idaresi-baskanligi-toki.workers.dev
@@ -8555,7 +8554,6 @@ kmsorgulmatoplnp.duckdns.org
 kmsoxgulamaislemleriniz.web.app
 kmsrgoalamxdm.duckdns.org
 kmsroglamahizmttimiz.web.app
-kmsrogulamahizmetinizz.web.app
 kmzsgsmdiza.web.app
 knockknockdigital.com
 knskjb.info
