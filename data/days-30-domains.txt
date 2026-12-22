@@ -84,8 +84,6 @@
 10facebook-password-update-alert-changepassword.ph
 10klyvox.cyou
 1100110101010101.bounceme.net
-110100firsat.duckdns.org
-110firsatlari.duckdns.org
 11111000000111111.gotdns.ch
 11111111111111221111111.webredirect.org
 111111111111uu11.xyz
@@ -1523,7 +1521,6 @@ cepte-eylul.web.tr
 cepte-internet-sube.my-homeip.de
 cepte-lndirim-firsati.com
 cepte-lndirim-flrsatlari.duckdns.org
-cepte-lndirim-gunleri.com
 cepte-teb-mobil-giris.interinterlink.com
 cepte.e-subemiz.com
 cepteb.mobile-login.org
@@ -2065,7 +2062,6 @@ esorgutr.org
 esou.bond
 esube-cepteteb-com-tr.my-homeip.de
 esube-eyatirimci.org
-esube-teb-online.my-homeip.de
 esube.cepteteb-online.com
 esubereferansinfo.com
 etabportaltkga.digital
@@ -2417,7 +2413,6 @@ frstlabasvrkmnoy4121.online
 frstlarkmpnya42353.online
 frstlarkmpnya53464.online
 frstlarnosprsmyna1543.online
-frstlarrkmpnya43284.online
 fruichickreguli.com
 fruwertrwasq23.top
 ftglxn.info
@@ -2475,7 +2470,6 @@ garentafilorental.net
 garentagroupcar.com
 garentam.com
 garentam.org
-garentamerkez.org
 garentaotorental.net
 garydarov.world
 gate.de.com
@@ -2573,6 +2567,7 @@ gratis.cmogaming.com
 gratis.jayrodrigo.com
 gratlsyilbasi.dpdns.org
 greedycat.oss-cn-hongkong.aliyuncs.com
+greerentacar.online
 greltovis.cloud
 grentacarfilo.net
 grentaotofilo.net
@@ -2628,7 +2623,6 @@ guvenli-siparis-onay-25.sbs
 guvenli-siparis-onay-30.sbs
 guvenli-siparisin-15.sbs
 guvenli-teslim.com
-guvenligiris.mobil-teb.online
 guvenlikaskosigortaodemesi-s.duckdns.org
 guvenlisigortaislemleriniz.duckdns.org
 guvenotoyedekparca.online
@@ -2937,7 +2931,6 @@ ifekomyrole.online
 ifleofaced.giize.com
 ifvfre.info
 ifynetafabaky.company
-igodenoji.world
 igszb.icu
 ihazinegovtrts196.b-cdn.net
 ijejch.info
@@ -3316,7 +3309,6 @@ kolayarackiralama.net
 kolaycasnedlkdmkdlrlr.duckdns.org
 kolayfilokirala.com
 kolayicerikrehberi.online
-kolayotokirala.com
 kolayotokiralama.net
 kolayotorentacar.net
 kolayotorentacar.online
@@ -3946,7 +3938,6 @@ mobile-grs.my-homeip.de
 mobile-sube-cepte.my-homeip.de
 mobiledenlzkayit.vercel.app
 mobiledenlzkayittr.vercel.app
-mobilguvenle.sbs
 mobilonay-teb.my-homeip.de
 mobilservis-34.sbs
 mobilservis-61.sbs
@@ -4004,7 +3995,6 @@ mutluevmutluaile.mobile
 muzebaharim.com
 muzeleritaniyorum.com
 muzelerlegezi.com
-muzemitaniyorum.com
 muzetasarim.com
 my.lastpass.co.com
 mybooksetup.com
@@ -4509,7 +4499,6 @@ promosyon-hazir-cepteteb.my-homeip.de
 promosyon.teb.com.se
 promosyonfirsatlari.com
 promosyonfirsatlarim.sbs
-prosmynkmpnyabsvr3263.online
 prospory.com
 prsmymknpn14543.online
 prsmynbsvrrkm.prmsynnkmpny143.online
@@ -4850,7 +4839,6 @@ sahibinden-get.guvenli-siparis-onay-20.sbs
 sahibinden-get.guvenli-siparis-onay-35.sbs
 sahibinden-get.islem-ticaret-sepet-15.sbs
 sahibinden-get.islem-ticaret-sepet-60.sbs
-sahibinden-get.mobilguvenle.sbs
 sahibinden-get.mobilservis-35.sbs
 sahibinden-get.mobilservis-36.sbs
 sahibinden-get.mobilservis-37.sbs
@@ -4955,7 +4943,6 @@ secure-stm-c0m-tr-login-login.pages.dev
 secure-stm-c0m-tr-login-login2.pages.dev
 secure-stm-com-tr-tr.pages.dev
 secureapi-connect.xyz
-secured-ilan.com
 secured-s.com
 seherhome.com
 sehirbilgikaynagi.online
@@ -5684,6 +5671,7 @@ tv.d9yfpm.info
 tv.nsn9jg.info
 tvs-randvenuz.com
 tvs-randvenuz.net
+tvs-randvenuz.online
 tvs-randvenuz.site
 tvtrkrndvu.co
 tvtrkslerdenrvd.duckdns.org
@@ -6064,7 +6052,6 @@ www-mediacpt-veptn-tblt.myonlineportal.ch
 www-membertb-cepte-weptan.myonlineportal.ch
 www-memorization-cptb-vpay.myonlineportal.ch
 www-memoryweb-organizationtb-cpt.myonlineportal.ch
-www-offper-tbayrica-cpt.myonlineportal.ch
 www-oran-yakintr-webcpt.myonlineportal.ch
 www-organizationtb-cpt-vptn2.myonlineportal.ch
 www-oscpttb-highlight-cepte.myonlineportal.ch
