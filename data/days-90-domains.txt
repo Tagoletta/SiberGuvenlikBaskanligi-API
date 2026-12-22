@@ -298,6 +298,7 @@
 101001310177200.bounceme.net
 10100kampanya.duckdns.org
 101010100101001101001.duckdns.org
+1010101011101011011.webredirect.org
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
 10102929393.duckdns.org
@@ -2388,7 +2389,6 @@ atb-acb-and.myonlineportal.ch
 ateskarakus.com
 athaang.in
 atiiyoruz.space
-atks.group
 atlanticcouncil.co
 atowybepuzip.com
 atrjyc8dh0.communicatingmagic.com
@@ -2445,7 +2445,6 @@ avisfilo-kurumsal.com
 avisfilo-rezervasyon.com
 avisfilo.net
 avishavalimani.com
-aviskiralama365.com
 aviskocrentacar.com
 aviskocturkiye.com
 aviskurumsal.org
@@ -6039,6 +6038,7 @@ get-help.top
 get-info-check.top
 get-kurumsal.online
 get-param-guvende.nl
+get-sahibinden.online
 get-sahibindendestek.com
 get-servis-onay.online
 get-sys-info.top
@@ -6399,7 +6399,6 @@ guzelnettrhosting.ormafrutta.com
 gvncmdjslas.shop
 gvndyc.shop
 gvnfkvnmcjk34903.shop
-gvnliodeme.com
 gvnliodemeniz.com
 gw162.online
 gwslink.cloud
@@ -8196,7 +8195,6 @@ kampanya1o1de.onnumaramalabii.online
 kampanyaarzumindirsim.com
 kampanyafirstlair.sbs
 kampanyalar.teb.com.se
-kampanyalarbasladilar.site
 kampanyaligunlerim.xyz
 kampanyallarkacmaazz.com
 kampanyamarketonline.duckdns.org
@@ -8958,6 +8956,7 @@ leqdger.click
 lerek12.site
 lesoiranlunn.info
 letgo-cuzdanimguvende.online
+letgo-police.com
 letgo-sigorta.co
 letgo-sigorta.com
 letgo.cuzdanimguvende.net
@@ -9676,6 +9675,7 @@ mhrsgovvtrr.org
 mhrsgovvtrr.xyz
 mhrsgovvtrrr.online
 mhrsgovvttrr.lol
+mhrsgovvvtr.org
 mhrsgvtr.lol
 mhrsgvtr.online
 mhrshekimgirisi.duckdns.org
@@ -10590,6 +10590,7 @@ online-alisveris-dunyasi-tr.pc.ci
 online-alisveris-onayin15.sbs
 online-alisveris-onayin19.sbs
 online-alisveris-onayin22.sbs
+online-alisveris-onayin31.sbs
 online-alisveris-sepeti-tr.utlrashop.top
 online-alisveris-tr.alisverisburada.top
 online-alisveris-tr.cebindevar.top
@@ -10619,7 +10620,6 @@ online-sozlesme.e-islem-hizmet.com
 online-sozlesme.odeme-birim-10.sbs
 online-sozlesme.odeme-birimi-15.sbs
 online-sozlesme.r-onayllservishizmeti.com
-online-sozlesme.servisinguvenli-45.sbs
 online-teb-promosyon.my-homeip.de
 online-teb.my-homeip.de
 online-trend.online
@@ -12405,7 +12405,6 @@ servis-islemleri-guvende-37.sbs
 servisepetin-10.sbs
 servisepetin-15.sbs
 servisepetin-20.sbs
-servisinguvenli-45.sbs
 servisinguvenli-68.sbs
 servisinguvenli-75.sbs
 servisinguvenli-80.sbs
@@ -12845,7 +12844,6 @@ sosyalkonut-turkiye.vercel.app
 sosyalyardim.duckdns.org
 sosyalyardimbasvuruhizmeti.com
 sosyalyardimbasvuruhizmeti.xyz
-sosylkiralamabsvr.xyz
 soulpreneur.lat
 sourceuse.cyou
 south-shoulder-tags-construct.trycloudflare.com

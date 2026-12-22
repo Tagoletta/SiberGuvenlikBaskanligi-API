@@ -64,6 +64,7 @@
 101-sadece-bugune-ozel-online-alisveris-tr.mobilde.lol
 10100kampanya.duckdns.org
 101010100101001101001.duckdns.org
+1010101011101011011.webredirect.org
 1010140ileheemen.webredirect.org
 10102929393.duckdns.org
 101fiifirsat.duckdns.org
@@ -1067,7 +1068,6 @@ avsanindakirala.com
 avsarabakirala.online
 avsarabakiralama.net
 avsarabakiralama.online
-avsarackirala.net
 avsarackirala.online
 avsarackiralafilo.net
 avsarackiralama.online
@@ -1088,7 +1088,6 @@ avscarturkey.net
 avseasecsae.opik.net
 avsfiiloarackirala.com
 avsfiiloarackiralama.com
-avsfiilokurumsal.com
 avsfiilorentacar.com
 avsfiilorentc.com
 avsfiilorentcar.com
@@ -1096,11 +1095,9 @@ avsfiloarackiralamakurumsal.com
 avsfilokiralaa.com
 avsfilokiralamarentacar.com
 avsfilokiralarentacar.com
-avsfilokurumsal.net
 avsfilokurumsalrentacar.com
 avsfilomturkiye.com
 avsfilonkirala.com
-avsfilorentacar.net
 avsfilorentacarkurumsal.com
 avsfilorentkirala.com
 avsgoarac.com
@@ -2515,6 +2512,7 @@ gelra-sickr.icu
 gelrasd0fd.icu
 gentell.com.tr
 get-param-guvende.nl
+get-sahibinden.online
 get-sahibindendestek.com
 getmobaxterm.com
 getmremoteng.com
@@ -2833,7 +2831,6 @@ hizliarackiralama.com.tr
 hizlibasvuru.my-homeip.de
 hizlicarfilom.com.tr
 hizlicasiparis-ver.com
-hizlifilokirala.net
 hizlifilokiralama.net
 hizlifilokurumsal.com
 hizligelir.duckdns.org
@@ -2841,7 +2838,6 @@ hizligirisimbbva.top
 hizliislemler.abrdns.com
 hizlikontrolmerkezi.abrdns.com
 hizlikurumsalfilo.com
-hizliotokiralama.net
 hizliotomobil.com
 hizliotomobilkiralama.com
 hizliotomotiv.com
@@ -3545,6 +3541,7 @@ legionofliberty.ru
 legionsliberty.army
 lelebag.com
 lerek12.site
+letgo-police.com
 letgo.mobil-tamamla.com
 letgocuzdanimguvende.xyz
 leventcicekcilik.net
@@ -3883,6 +3880,7 @@ mhrsgovvtrr.org
 mhrsgovvtrr.xyz
 mhrsgovvtrrr.online
 mhrsgovvttrr.lol
+mhrsgovvvtr.org
 mhrsgvtr.lol
 mhrsgvtr.online
 mhrshekimgirisi.duckdns.org
@@ -4279,6 +4277,7 @@ online-alisveris-dunyasi-tr.pc.ci
 online-alisveris-onayin15.sbs
 online-alisveris-onayin19.sbs
 online-alisveris-onayin22.sbs
+online-alisveris-onayin31.sbs
 online-alisveris-sepeti-tr.utlrashop.top
 online-alisveris-tr.alisverisburada.top
 online-alisveris-tr.cebindevar.top
@@ -4379,10 +4378,6 @@ outlook-8.onrender.com
 overlord.milky1337.ru
 overlord2.milky1337.ru
 ovinuncageyo.com
-ovisfilokurumsal.net
-ovisfilorentacar.net
-oviskiralama.com
-oviskurumsal.com
 ovobinu.xyz
 owawupevym.company
 oxlyraibot.com

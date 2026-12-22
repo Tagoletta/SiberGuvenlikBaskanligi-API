@@ -154,6 +154,7 @@
 101-sadece-bugune-ozel-online-alisveris-tr.mobilde.lol
 10100kampanya.duckdns.org
 101010100101001101001.duckdns.org
+1010101011101011011.webredirect.org
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
 10102929393.duckdns.org
@@ -1540,7 +1541,6 @@ ascascascxcaxc.routedisticaret.com
 ascplaspclpasc.karyacicek.shop
 asdasdasdas.online
 asdasdasdasasg.online
-asdasddas.dns.army
 asdasds.online
 asdasdsadsad.online
 asdasdsasadasdsasadasdsad.online
@@ -2142,7 +2142,6 @@ bnadmvec.giize.com
 bnbn-cark.duckdns.org
 bnbrdansnabkcm.beer
 bnbtrdnyabrdaym.online
-bncehbaderve.giize.com
 bndansrnabdadnerodayz.blog
 bneracedvc.flashhub.net
 bnghb5656.click
@@ -4248,6 +4247,7 @@ get-help.top
 get-info-check.top
 get-kurumsal.online
 get-param-guvende.nl
+get-sahibinden.online
 get-sahibindendestek.com
 get-servis-onay.online
 get-sys-info.top
@@ -6169,6 +6169,7 @@ leqdger.click
 lerek12.site
 lesoiranlunn.info
 letgo-cuzdanimguvende.online
+letgo-police.com
 letgo-sigorta.com
 letgo.cuzdanimguvende.net
 letgo.ilan-mobil.com
@@ -6704,6 +6705,7 @@ mhrsgovvtrr.org
 mhrsgovvtrr.xyz
 mhrsgovvtrrr.online
 mhrsgovvttrr.lol
+mhrsgovvvtr.org
 mhrsgvtr.lol
 mhrsgvtr.online
 mhrshekimgirisi.duckdns.org
@@ -7343,6 +7345,7 @@ online-alisveris-dunyasi-tr.pc.ci
 online-alisveris-onayin15.sbs
 online-alisveris-onayin19.sbs
 online-alisveris-onayin22.sbs
+online-alisveris-onayin31.sbs
 online-alisveris-sepeti-tr.utlrashop.top
 online-alisveris-tr.alisverisburada.top
 online-alisveris-tr.cebindevar.top

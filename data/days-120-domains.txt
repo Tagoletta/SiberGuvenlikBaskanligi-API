@@ -395,6 +395,7 @@
 101001310177200.bounceme.net
 10100kampanya.duckdns.org
 101010100101001101001.duckdns.org
+1010101011101011011.webredirect.org
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
 10102929393.duckdns.org
@@ -2173,7 +2174,6 @@ aldinaldin1454.duckdns.org
 aldinaldin1455.duckdns.org
 aldinaldinbugunozeldir.com
 aldinaldinbunlari.duckdns.org
-aldinaldinfirsatkapinagelsin.com
 aldinaldinfirsatkapindaextrabasladi.sbs
 aldinaldinkapinda.sbs
 aldinaldinredmicilergeliyorburdan.cfd
@@ -4646,8 +4646,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5985,7 +5985,6 @@ ehukukuzlasma.com
 eidarikamu.org
 eidarikurum.org
 eidarimaliye.org
-eifffeeeeel.opik.net
 eigencouncil.xyz
 eight-pay.net
 eignecloudhires.xyz
@@ -7453,7 +7452,6 @@ garanti.abrdns.com
 garantiadresfinans.cloud
 garantianindacozum.cloud
 garantianindaonay.cloud
-garantibank-iade-kampanya.ph
 garantibankasi.abrdns.com
 garantibankasikart.vercel.app
 garantibankasiucretsizbasvuruyap.vercel.app
@@ -7713,6 +7711,7 @@ get-info-check.top
 get-kurumsal.online
 get-odeme.online
 get-param-guvende.nl
+get-sahibinden.online
 get-sahibindendestek.com
 get-servis-onay.online
 get-siparis.online
@@ -7853,7 +7852,6 @@ glowpixelinnovations.com
 glowstoryzone.top
 glsgroupvip.cfd
 gm38duxoihbmy5o.icu
-gnbfinansbank-mobilfirsatlari.ph
 gnbmngjk564.click
 gncl-sglk.cfd
 gnclhgsyklmelr.cfd
@@ -10569,7 +10567,6 @@ karacadefa.homes
 karacadesign.shop
 karacadiscount.homes
 karacadovs.shop
-karacaev.shop
 karacafirsat.shop
 karacahappy.shop
 karacahome.online
@@ -10702,7 +10699,6 @@ kentora.online
 kenzzyslay.duckdns.org
 kephepsi-burada.com
 kepim-hepsiburada.com
-kereraasz4n.blogspot.com
 kernelmonitor.cc
 kerosand.net
 keshen.top
@@ -10849,7 +10845,6 @@ kknbabeex.shop
 kkoperatftarmmarket.blogdns.com
 kktcedevlet.console.icont.ai
 kladenslesdwa.duckdns.org
-klardenslenews.duckdns.org
 klarna-garantibbva.com.ph
 klarnagarantibbva.com.ph
 klasmansmcs.click
@@ -11495,6 +11490,7 @@ lerosiku-manutafe.lol
 lesgeltes.duckdns.org
 lesoiranlunn.info
 letgo-cuzdanimguvende.online
+letgo-police.com
 letgo-sigorta.co
 letgo-sigorta.com
 letgo.cuzdanimguvende.net
@@ -12414,6 +12410,7 @@ mhrsgovvtrr.org
 mhrsgovvtrr.xyz
 mhrsgovvtrrr.online
 mhrsgovvttrr.lol
+mhrsgovvvtr.org
 mhrsgvtr.lol
 mhrsgvtr.online
 mhrshekimgirisi.duckdns.org
@@ -13758,6 +13755,7 @@ online-alisveris-dunyasi-tr.pc.ci
 online-alisveris-onayin15.sbs
 online-alisveris-onayin19.sbs
 online-alisveris-onayin22.sbs
+online-alisveris-onayin31.sbs
 online-alisveris-sepeti-tr.utlrashop.top
 online-alisveris-sepetimiz.com
 online-alisveris-tr-mobil.duckdns.org
@@ -19554,7 +19552,6 @@ www-pertb-page-cepte.myonlineportal.ch
 www-pmtb-cepte-door.myonlineportal.ch
 www-pointb-cpttb-gorunum.myonlineportal.ch
 www-processtb-weptan-ayrica.myonlineportal.ch
-www-qnbfinansbank-internetsubesi-com-tr.ph
 www-quicktb-cepte-ayricaweb.myonlineportal.ch
 www-requestwb-tb-cpt.myonlineportal.ch
 www-reviewweb-ayrica-cpttb.myonlineportal.ch
