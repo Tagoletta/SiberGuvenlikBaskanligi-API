@@ -377,6 +377,7 @@
 120219292929388.webredirect.org
 120298573000294.webredirect.org
 1204010259.click
+121212121212912912.webredirect.org
 12127127127217127.webredirect.org
 121277127127217128.webredirect.org
 12128218821821821821.webredirect.org
@@ -4195,7 +4196,6 @@ dijiitalkanal4563231.sbs
 dijiitallbbvvaa2351235.top
 dijiitallbbvvaa78945.top
 dijiitallgiris43241.sbs
-dijital-aldinaldin-siparisver.sbs
 dijital-borsa.online
 dijital-coin.online
 dijital-coinim.online
@@ -4508,7 +4508,6 @@ e9342s4sh6h243ss.mywire.org
 e9fe9el63l55l39s.opik.net
 e9t6r.com
 eadalet.online
-eadaletcezadosya.org
 eadaletsorgu.net
 eadli.org
 eadlisorgu.org
@@ -4944,6 +4943,7 @@ esube.cepteteb-online.com
 esube.osmnlportfoy.com
 esubedunya.com
 esubedunyamportfoy.com
+esubehscb.com
 esubereferansinfo.com
 etabportaltkga.digital
 etabportaltkga.info
@@ -6566,6 +6566,7 @@ haiulo.ai
 hajshakahajjaja.beauty
 hajshakahajjaja.click
 hajuveraje.space
+hak23kolonyasi.com
 hakhaaa.tools
 hakkinda-goruntule.sbs
 haklanmdne.giize.com
@@ -6728,7 +6729,6 @@ hemenhizlikalirizbizantepekibi.duckdns.org
 hemenislemlerm.lol
 hemenislmnktasia.net
 hemenkap.online
-hemenkapinda.duckdns.org
 hemenkirala.astrafilo.net
 hemenkiralafilo.com
 hemenkiralama.com.tr
@@ -6796,7 +6796,6 @@ heryereherkesehaberverin.sbs
 herzamansizlerleyiz.online
 hesapavantaji.cyou
 hesapbizden.net
-hesaplikasabim.site
 hesaplikasabim.world
 hesaprotasi.cyou
 hesapta-tr.online
@@ -8742,8 +8741,10 @@ krevgridora.top
 kripto-borsa.online
 kripto-coin.online
 kripto-cuzdan.online
+kripto-hesap.online
 kripto-merkezi.online
 kripto-token.online
+kripto-varlik.online
 kriptoetkinlik.online
 kriptom.cc
 kriptotakvim.online
@@ -13580,6 +13581,7 @@ tkg-tpuransevdnuz.com
 tkg-tpuransevdnuz.com.tr
 tkg-tpuransevdnuz.online
 tkglobalstoree.com
+tkgm-randevu.lat
 tkgm.ink
 tkgm.quest
 tkgunkoopabsent.duckdns.org
@@ -15094,6 +15096,7 @@ www-kbrysl-ayricalik.myonlineportal.ch
 www-krtbde-cepte-ayrica.myonlineportal.ch
 www-larptb-dateweb-ayrica.myonlineportal.ch
 www-launch-monitiza-cptn.myonlineportal.ch
+www-libraryvp-cpt-pe0cep.myonlineportal.ch
 www-listele-weptan-cpttb.myonlineportal.ch
 www-lytb-cpte-webta.myonlineportal.ch
 www-maptb-cepteyiz-ayrica.myonlineportal.ch

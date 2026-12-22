@@ -93,6 +93,7 @@
 1176340126744.cloud
 11thparade.net
 12.wkm8.eu.org
+121212121212912912.webredirect.org
 12127127127217127.webredirect.org
 121277127127217128.webredirect.org
 12128218821821821821.webredirect.org
@@ -2087,6 +2088,7 @@ esou.bond
 esube-cepteteb-com-tr.my-homeip.de
 esube-eyatirimci.org
 esube.cepteteb-online.com
+esubehscb.com
 esubereferansinfo.com
 etabportaltkga.digital
 etabportaltkga.info
@@ -2718,6 +2720,7 @@ hafysigup.online
 hajshakahajjaja.beauty
 hajshakahajjaja.click
 hajuveraje.space
+hak23kolonyasi.com
 hakkinda-goruntule.sbs
 haldehazir1717nk.ddnsgeek.com
 haleockn.gleeze.com
@@ -3446,8 +3449,10 @@ krevgridora.top
 kripto-borsa.online
 kripto-coin.online
 kripto-cuzdan.online
+kripto-hesap.online
 kripto-merkezi.online
 kripto-token.online
+kripto-varlik.online
 kriptoetkinlik.online
 kriptom.cc
 kriptotakvim.online
@@ -5521,6 +5526,7 @@ tkg-tapvrandunuz.com
 tkg-tapvrandunuz.net
 tkg-tapvrandunuz.online
 tkg-tapvrandunuzs.site
+tkgm-randevu.lat
 tkgunkoopabsent.duckdns.org
 tkgunkoopmartin.duckdns.org
 tkgunkoopmey.duckdns.org
@@ -6162,6 +6168,7 @@ www-karsitb-weby-weptancpt.myonlineportal.ch
 www-katmantb-web-tbcpt.myonlineportal.ch
 www-larptb-dateweb-ayrica.myonlineportal.ch
 www-launch-monitiza-cptn.myonlineportal.ch
+www-libraryvp-cpt-pe0cep.myonlineportal.ch
 www-listele-weptan-cpttb.myonlineportal.ch
 www-mediacpt-veptn-tblt.myonlineportal.ch
 www-membertb-cepte-weptan.myonlineportal.ch
