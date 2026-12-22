@@ -4655,8 +4655,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9657,7 +9657,6 @@ ilan-siparis-servisi.online
 ilan-siparis-tr.online
 ilan-siparishizmetleri.sbs
 ilan-siparishzmetleri.sbs
-ilanda-sepetim-1099.com
 ilanda-sepetim-1101.com
 ilanda-sepetim-1102.com
 ilanda-sepetim-1103.com
@@ -13658,7 +13657,6 @@ odemehizmetleri.live
 odemehizmetleri.online
 odemehizmetleri.rest
 odemehizmetleri.xyz
-odememguvende.online
 odemeni-gerceklestir.com
 odemeonayli-tr.online
 odemsmihgssmid.cfd
@@ -14889,6 +14887,7 @@ qnb-bank-promosyon.my-homeip.com
 qnb-emekli-promosyon.my-homeip.com
 qnb-kampanya-lp.vercel.app
 qnb-kampanya-standardi.vercel.app
+qnb-kart-basvurulari.vercel.app
 qnbfinansbank-cekilis.com.ph
 qnbfinansbank-internetsube-com-tr.ph
 qnbfinansbank-subeweb.vg
@@ -20345,7 +20344,6 @@ ziraatyatirimborsahesabi.pro
 ziralmobilislemlerl.duckdns.org
 ziralmobilonlineislemlerimtr.duckdns.org
 ziraqvmtxkplndwbhsca.sbs
-zirat.sbs
 ziratbank.loan
 ziratkampanya.sbs
 ziratkampanyadan.sbs
