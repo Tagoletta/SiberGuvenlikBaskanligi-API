@@ -750,6 +750,7 @@
 32213212254122455122455224592.xyz
 32213212254122455122455224593.xyz
 32213212254122455122455224594.xyz
+32213212254122455122455224595.xyz
 333.autos
 33italia.ponte33.it
 33vvv444.site
@@ -2214,7 +2215,6 @@ arorayedekparcalarim.com
 arorayedekparcamagaza.com
 arorayedekparcamagazasi.com
 arrachizlirndvual.web.app
-arracicnrndavual.web.app
 arracrndvual.govt.hu
 arracrndvuicn.lozan.com
 arrosna-static.s3.amazonaws.com
@@ -2248,6 +2248,7 @@ arzumindirimkeyfiss.com
 arzumindirimkeyyff.com
 arzumindirimsiznle.store
 arzumindrimszznlex.com
+arzumnasttw.com
 arzumndrtwtma.com
 arzumnstwneinle.com
 arzumnwtwinddr.com
@@ -2651,7 +2652,6 @@ babalarx1-fe6fe.web.app
 babanzgeldbbrqdaaa.duckdns.org
 babapyhujik.online
 babaskfasknw.duckdns.org
-babolatsturkiye.com
 backend-j02u.onrender.com
 backend-production-6d75.up.railway.app
 backend-tg0j.onrender.com
@@ -4009,6 +4009,7 @@ data-sys-seq.top
 data-xbn2bvt.net
 data-zt.newpayapp.com
 datamons.org
+dataquest.gifts
 dataroid.auth-service.info
 datforgehub.world
 datvanton.info
@@ -4438,7 +4439,6 @@ dzone02.site
 dzone3.site
 e-alisveris-kampanyalar.sbs
 e-alisveris.sbs
-e-alisveriskampanya.sbs
 e-alisverissepet.sbs
 e-bayi-hgs.lol
 e-denizbansync.com
@@ -7546,13 +7546,11 @@ ilan-detay106.com
 ilan-detay109.com
 ilan-get-onayi.online
 ilan-getonayi.online
-ilan-islemi.online
 ilan-mobil.com
 ilan-mobilder.com
 ilan-odemen-tr.online
 ilan-odemen.online
 ilan-satin-al.online
-ilan-satisi.online
 ilan-sepetleri-burda.com
 ilan-servisi.online
 ilan-siparis-servisi.online
@@ -10704,7 +10702,6 @@ onlinecaysatisplatform.click
 onlinecep-tr.online
 onlinedenemeleriil.duckdns.org
 onlineetkinlik.online
-onlinegetodeme.com
 onlineislemden.com
 onlineislevtuv.com
 onlinekampanyasi.duckdns.org
@@ -10824,7 +10821,6 @@ otokocavistr.com
 otokocavs.org
 otokockirolama.com
 otokocmerkez.com
-otokofilo.com
 otokofilomkurumsal.com
 otolastik34.com.tr
 otolastikdepo.com.tr
@@ -11497,6 +11493,7 @@ quantumtr.online
 quasi-esse-quos.top
 qubervantelligence.cyou
 quellrendoire-ai.com
+querylab.space
 quia-voluptatibus-magnam.top
 quiboryx.com
 quickfly.online
@@ -13974,9 +13971,14 @@ trendyol.mobilservisler-37.sbs
 trendyol.mobilservisler-77.sbs
 trendyol.mobilservisleri-45.sbs
 trendyol.one
+trendyol.online-alisveris-onayin457.sbs
+trendyol.online-alisveris-onayin89.sbs
+trendyol.s.tr-param-guvende.link
 trendyol.servis-islemleri-guvende-22.sbs
 trendyol.servis-islemleri-guvende-89.sbs
+trendyol.size-ozel-sepet.com.tr
 trendyol.sizin-sepette.com.tr
+trendyol.tr-param-guvende.link
 trendyoldanismanligi.com
 trendyoleda.com
 trendyolexpress.cc
@@ -14094,7 +14096,6 @@ ttkoop.duckdns.org
 tttnnyrsrtyllknklll.com
 tttt22222.duckdns.org
 ttttt.red
-tttuwtukr.govt.hu
 tty8kj.info
 tu.gomqs1.info
 tubitakdergileri.info
