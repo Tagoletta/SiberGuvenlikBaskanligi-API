@@ -1028,7 +1028,6 @@
 412prmsnynkbmp.online
 415591276923.cloud
 41697612596622.cloud
-41865485646468.sbs
 421412421412124.duckdns.org
 42942949256.com
 429472ae25.nxcli.io
@@ -2918,7 +2917,6 @@ asfdcsadfvds.duckdns.org
 asfdsafdsadfasdfads.store
 asfgashjfgahjsfgashjfgashjfasghjasjhasgjh.cfd
 asfirmamslslqs.click
-asfwetsfzsv.blogspot.com
 asgadsgah.art
 asgar7z777ggg.duckdns.org
 asgard-cokie-sg.myonlineportal.ch
@@ -4658,8 +4656,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -6602,6 +6600,7 @@ facebook-login-facebook-web-secure-checkfast.ph
 facebook-login-facebook-web-secure-fast.ph
 facebook-login-facebook-web-urgent.ph
 facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-verify-secure.ph
 facebook-login-facebook-web-win-secure-now.ph
 facebook-login-facebook-web-win-urgent.ph
 facebook-login-facebook-web-win.ph
@@ -6609,6 +6608,7 @@ facebook-login-facebook-win-extrabigcheck.ph
 facebook-login-facebook-win-extrabigfast.ph
 facebook-login-facebook-win-extrabigwinfast.ph
 facebook-login-facebook-win-extrarewardfastbig.ph
+facebook-login-facebook-win-extrarewardfastsecure.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
 facebook-login-facebook-win-websignup.ph
@@ -6635,6 +6635,7 @@ facebook-login-in-tokyo.com.ph
 facebook-login-in-tokyo.net.ph
 facebook-login-in-ve.com.ph
 facebook-login-indonesa-intl.com.ph
+facebook-login-info.ph
 facebook-login-instant-bd.com.ph
 facebook-login-instant-de.com.ph
 facebook-login-instant-de.net.ph
@@ -6651,6 +6652,7 @@ facebook-login-jakarta-kr.net.ph
 facebook-login-jakarta-sa.net.ph
 facebook-login-largo.com.ph
 facebook-login-lisbon.com.ph
+facebook-login-locked-verification-login.ph
 facebook-login-login-nz-asia.com.ph
 facebook-login-login.blogspot.com
 facebook-login-madrid-uk.ph
@@ -6663,14 +6665,20 @@ facebook-login-page-kappa.vercel.app
 facebook-login-page-password-change-now.ph
 facebook-login-page-secure.ph
 facebook-login-page-seven.vercel.app
+facebook-login-page-trusted-confirm.ph
+facebook-login-page-trusted-login.ph
+facebook-login-page-trusted-reset.ph
 facebook-login-paris-lyon.com.ph
 facebook-login-paris41.com.ph
 facebook-login-problem.ph
 facebook-login-secure-page.ph
 facebook-login-team-validate.ph
+facebook-login-tool.ph
 facebook-login-urgent-reset.ph
 facebook-login-usa-ny.com.ph
 facebook-login-verify.ph
+facebook-login-vn-help.ph
+facebook-login-vn.ph
 facebook-login-webinar-za.ph
 facebook-login10deal.com.ph
 facebook-login123bet.com.ph
@@ -6702,6 +6710,7 @@ facebook-update-team-verify.ph
 facebook-update-verify-now.ph
 facebook-uzerinden-basvuru-formu.duckdns.org
 facebook-uzerinden-basvuru-islemi.webredirect.org
+facebook-verification-login.com.ph
 facebook-verification-system-alert.com.ph
 facebook-verification-system-confirm-verify.ph
 facebook-verification-system-safe.ph
@@ -6714,6 +6723,7 @@ facebooklogin-apparel-org.ph
 facebooklogin-bank-xyz.ph
 facebooklogin-distribution.com.ph
 facebooklogin-fashion.com.ph
+facebooklogin-fastwallet.ph
 facebooklogin-government.ph
 facebooklogin-help-beta.ph
 facebooklogin-industrial-info.ph
@@ -6763,6 +6773,7 @@ facebooklogindatabases-login.ph
 facebooklogindatabases-media.ph
 facebooklogineditorbiz.ph
 facebooklogineditordeal.ph
+facebookloginemail-teamtrace.ph
 facebookloginentrada.com.ph
 facebookloginentrance.com.ph
 facebookloginentranceloginpage.ph
@@ -6771,8 +6782,11 @@ facebookloginepsilon.com.ph
 facebookloginextrapage.com.ph
 facebooklogineye.com.ph
 facebookloginf.com.ph
+facebookloginfactoryfairband.ph
+facebookloginfactoryfaith.com.ph
 facebookloginfactoryfaith.ph
 facebookloginfactoryfaithtests.ph
+facebookloginfactorytests.com.ph
 facebookloginfactorytests.ph
 facebookloginfairbandeyewears.ph
 facebookloginfairbandfactory.org.ph
@@ -6800,11 +6814,18 @@ facebookloginfashion-fantasy.ph
 facebookloginfashion-farmers.ph
 facebookloginfashion-finances.ph
 facebookloginfilms.com.ph
+facebookloginfinance-banking2.ph
+facebookloginfinance-banking3.ph
+facebookloginfinance-banking4.ph
+facebookloginfinance-banking5.ph
+facebookloginfinance-banking6.ph
+facebookloginfinance-banking7.ph
 facebookloginfinance-brokers.ph
 facebookloginfinance-loans.ph
 facebookloginfinance-rich.ph
 facebookloginfinanceforum.com.ph
 facebookloginfinancehelp.com.ph
+facebookloginfinancehelpline.com.ph
 facebookloginfitnesspage.com.ph
 facebookloginflight.com.ph
 facebookloginfloristonline.com.ph
@@ -7587,7 +7608,6 @@ garantitr.com
 garantivarlikyonetim.cloud
 garantiwebkredibaassvurum.fun
 garantiyatirim-ai-quiz.vercel.app
-garbinafakini.click
 gardnerimmigrationlaw.securemailencryptit.com
 garefesobaba.ice.mom
 garenta.com-onlinearackirala.info
@@ -8125,7 +8145,6 @@ gunun-aktuel-urunleri.pc.ci
 gunun-firsatlari-bim-aktuel.duckdns.org
 gunun-firsatlari-bim-aktuel.webredirect.org
 gunun-firsatlari-market-bim.duckdns.org
-gununfirsatlarindan.online
 gununhaberleri.online
 gununindirimi.cfd
 guohfbmxpq8shda.icu
@@ -8592,7 +8611,6 @@ hedefon.hedefportfoyfon.com
 hedefportfoyfon.com
 hedefra.com
 hediye--burada.online
-hediye-burada.online
 hediyem--burada.online
 hegeseodemesi.vercel.app
 hegwgsaagl.giize.com
@@ -8788,7 +8806,6 @@ hgsdeodemedeyeridir.vercel.app
 hgsdolumbayniz.art
 hgsfsbakiyyukle.art
 hgsgecisbakyniz.web.app
-hgshahgfakf-sada.shop
 hgshukukbirimi.ph
 hgsodeme.vercel.app
 hgsodndismdi.cfd
@@ -14101,7 +14118,6 @@ ozguven.online
 ozkent.gifts
 ozlemcicekciliik.com
 ozmnlazmrndvu.cfd
-oznelfirsatlar.abrdns.com
 ozon.bsnotespublication.com
 ozons.shop
 p0.r11n53.info
@@ -16430,7 +16446,6 @@ siparscomtryuadepo6481.duckdns.org
 sipsapsop.click
 sirayagirmedenkapiya.sbs
 siritmax.click
-siritmax.sbs
 sirius.surpasstools.com
 sirkipdol.net
 siruvise.ydns.eu
@@ -17414,7 +17429,6 @@ tarmsssyday.net
 tarmyonlf.blogdns.com
 tarmyonmsdddd.blogdns.com
 tarrinessooes.info
-tarzgymsporfitnness.duckdns.org
 tasarix.online
 tasarla-togg.com
 tascredit-pay.com
@@ -17647,7 +17661,6 @@ tempurl.host
 tencbd.com
 tenetur-neque-in.top
 tensealservices.com
-tenteronsa.duckdns.org
 tentrazo.com
 teogevo.site
 tepten-ayricaliklari.my-homeip.de
