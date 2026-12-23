@@ -2074,6 +2074,7 @@ binance-destek.com
 binance-exchanges.cloud
 binance-exchangess.online
 binance-logins.com
+binance-tarama.vercel.app
 binance-team.com
 binance-turkiye.com
 binancebi.com
@@ -7173,6 +7174,7 @@ netfacebookloginassistantphsssssssss.com.ph
 netflix-col.vercel.app
 netflix-orcin-xi.vercel.app
 netflixteamaccount1999.com
+netmotive.pro
 netskwtrk.sbs
 netsudy.site
 netumafysi.world
