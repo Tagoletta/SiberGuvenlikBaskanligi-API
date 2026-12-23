@@ -109,7 +109,6 @@
 101-extra-sadece-online-bugune-ozel-alisveris-sepeti-tr.bizimsepet-tr.site
 101-extra-sadece-online-ozel-alisveris-indirim-bilgi-tr.cebindeki.online
 101-extra-sadece-online-ozel-alisveris-indirim-sepeti-tr.4111z.site
-101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus
 101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus-tr.site
 101-extra-sadece-online-ozel-mobil-tr.shopinger.top
 101-extra-sadece-online-ozel-shop-urun-bilgileri-alisveris.bilgiselshopier.site
@@ -4606,7 +4605,6 @@ haberler123541.sbs
 haberler1236328.sbs
 haberler125423428.sbs
 haberler12628.sbs
-haberler12644.sbs
 haberler1267728.sbs
 haberler1323446342152.sbs
 haberler132562152.sbs
