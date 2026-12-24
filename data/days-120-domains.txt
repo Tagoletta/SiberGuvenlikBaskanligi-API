@@ -618,8 +618,6 @@
 1339500385355.duckdns.org
 13395003853566003.duckdns.org
 13395003853fark.duckdns.org
-1379889898999899096.duckdns.org
-1379889898999899097.duckdns.org
 1379889898999899098.duckdns.org
 1379889898999899099.duckdns.org
 13798898989998990995.duckdns.org
@@ -675,7 +673,6 @@
 182webpp.click
 182websp.com
 182wepps.com
-182weps.com
 182wepst.cfd
 182wepst.click
 182x182.xyz
@@ -2263,7 +2260,6 @@ alisverisepetin-13.sbs
 alisverisepetislem-15.sbs
 alisverisfirsati.com
 alisverisfirsatlari.com
-alisverishizmeti.online
 alisverishizmetin-10.sbs
 alisverishizmetin-20.sbs
 alisverishizmetin-25.sbs
@@ -3208,6 +3204,7 @@ avsgroupfilo.com
 avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
+avsgroupgocar.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
@@ -5023,7 +5020,6 @@ cslt168.com
 csmonestler.duckdns.org
 cspagtssnkmpnya.duckdns.org
 csperagustosayikmpny.duckdns.org
-cspragstsayn.duckdns.org
 ct-a7k2.ekampanya.online
 ct-m9x4.ekampanya.online
 ct-q3w8.ekampanya.online
@@ -6518,7 +6514,6 @@ eylul-burada.net.tr
 eylul-burada.org.tr
 eylul-izeltassepet.dnsup.net
 eylulaylburda.com
-eylulbasiaazkaldi.duckdns.org
 eylulbasindaonlineyiz.duckdns.org
 eylulbittibitiyorsla.duckdns.org
 eylulcskmpnya.duckdns.org
@@ -8087,7 +8082,6 @@ guardiangrowthfunding.com
 gufesu.space
 gufitu.com
 gukycakugapy.pro
-gulercicek.com
 gulizarcicekcilik.com.tr
 gulusunbilebaskadir.xyz
 gumburgumburdom.com
@@ -8643,6 +8637,7 @@ hemenkapinda.duckdns.org
 hemenkirala.astrafilo.net
 hemenkiralafilo.com
 hemenkiralama.com.tr
+hemenkiralaonline.com
 hemenkiralikavs.com
 hemenkontrolsagla.abrdns.com
 hemenltakns.at
@@ -9273,7 +9268,6 @@ hmnbrdafrstkpn.shop
 hmnbsdbsd.art
 hmnbsvranlk.art
 hmndeal.sbs
-hmnislmeonktar.net
 hmnislmeonktasr.net
 hmnislmkntaos.net
 hmnkmpsnde.shop
@@ -9624,7 +9618,6 @@ ilan-siparis-tr.online
 ilan-siparishizmetleri.sbs
 ilan-siparishizmetleri.shop
 ilan-siparishzmetleri.sbs
-ilanda-sepetim-1105.com
 ilangetsiparis.online
 ilanguvende.online
 ilanguvenli.online
@@ -10822,7 +10815,6 @@ kkooop.duckdns.org
 kkoperatftarmmarket.blogdns.com
 kktcedevlet.console.icont.ai
 kladenslesdwa.duckdns.org
-klarnagarantibbva.com.ph
 klasmansmcs.click
 klasmanssld.click
 klaspatikatki1974.duckdns.org
@@ -11672,6 +11664,7 @@ loginfacebook-lockedsecure.ph
 logins-offcevents.icu
 logitechklavye.com.tr
 logithrive.com
+logo-odeme.com
 lohinusafy.company
 lohugufe-polisedere.lol
 lohukugede-suresede.lol
@@ -13675,7 +13668,6 @@ okeyplus1771n.duckdns.org
 okpay.dev
 okpay.saveai.vip
 okreyxsle.top
-oksdtm.com
 okta-garantibbva.com.ph
 oktasession.com
 okul.acildi.ho.sadhjefaksaf.click
@@ -16051,6 +16043,7 @@ seguranca.versionnova.site
 seherhome.com
 sehirbilgikaynagi.online
 sehirbilgirehberi.info
+sehirbuket.com
 sehirlerdengundemler.live
 sehirvedunyaakisi.live
 seibuilders.xyz
@@ -16077,7 +16070,6 @@ selgeresortbeachside.com
 selgesidebeachhotel.com
 selgesideotel.com
 selincicek.com
-sellectum.com
 selnikabal23sal.mywire.org
 selnora.cyou
 selusogrowh.com
@@ -16192,7 +16184,6 @@ setup-assistant.com
 setupmypasskey.com
 setuppdfsoft.com
 sevcactamh-r.click
-sevcactamh-r.sbs
 sevdlyrklrdeebtyz.duckdns.org
 sevmemeyeyeminetmistim.sbs
 sewap426322plus.shop
@@ -20293,7 +20284,6 @@ ziraat-yenilenensubemiz.com.ph
 ziraat.finance
 ziraatbank-bankofamerican.com.ph
 ziraatbank-com-tr.my-homeip.de
-ziraatbank-ssa.com.ph
 ziraatbank-turkey.com
 ziraatbank.abrdns.com
 ziraatbank.mobile-login.org
@@ -20353,6 +20343,7 @@ zokapu-relimon.lol
 zolmeran.com
 zolotoy.club
 zolvena.shop
+zongkun.cc
 zoom-schedule-meeting.click
 zoom.us.sg2.chostore.biz.id
 zoom4usinvite.space

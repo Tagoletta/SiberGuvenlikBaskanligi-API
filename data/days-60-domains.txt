@@ -1760,6 +1760,7 @@ avsgroupfilo.com
 avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
+avsgroupgocar.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
@@ -3667,7 +3668,6 @@ facebook-login-in-ve.com.ph
 facebook-login-indonesa-intl.com.ph
 facebook-login-info.ph
 facebook-login-instant-bd.com.ph
-facebook-login-instant-de.net.ph
 facebook-login-intl-instant.com.ph
 facebook-login-ireland-intl.com.ph
 facebook-login-it-hk.com.ph
@@ -3797,7 +3797,6 @@ facebookloginideas-resourceguidebook.ph
 facebookloginideas-secure.com.ph
 facebookloginlambda.net.ph
 facebookloginleads.com.ph
-facebookloginmysteryk.com.ph
 facebookloginonlineuser.com.ph
 facebookloginphorder.com.ph
 facebookloginsstyle.ph
@@ -4807,6 +4806,7 @@ hemenhizlikalirizbizantepekibi.duckdns.org
 hemenkirala.astrafilo.net
 hemenkiralafilo.com
 hemenkiralama.com.tr
+hemenkiralaonline.com
 hemenkiralikavs.com
 hemenltakns.at
 hemenotokirala.net
@@ -4966,7 +4966,6 @@ hl53s54h462lee3s.ipv64.de
 hl54hl9ll3856533.webredirect.org
 hl859sh4sl5h46e3.giize.com
 hlbike1954.top
-hleknaknr.net
 hlh2e5ew48sx5h2c.ipv64.net
 hlhlnnkar.net
 hlhlrkknanasn.net
@@ -5830,7 +5829,6 @@ kiralikarabanavs.com
 kiralikotoavs.com
 kiralikotonavs.com
 kiredi-bbav-birligi.sbs
-kirlenmekguzeldir.net
 kisalink-teb.my-homeip.de
 kisalt.shop
 kisfirsatlaricebinizdeyuzbir.duckdns.org
@@ -6374,6 +6372,7 @@ login.zh.webhwsapp-whatsapp.com
 logindyb.com
 logins-offcevents.icu
 logitechklavye.com.tr
+logo-odeme.com
 lohinusafy.company
 lolohugudere-sedere.lol
 lomir2.com
@@ -8326,7 +8325,6 @@ robbyxs.duckdns.org
 roblx.codes-team.com
 robot.avbliud.com
 rodecaster.net
-rodgttenskm.cfd
 rodpipe.com
 roduzabopal.live
 roelavsfilo.com
@@ -8730,6 +8728,7 @@ segmentfy.com
 seherhome.com
 sehirbilgikaynagi.online
 sehirbilgirehberi.info
+sehirbuket.com
 sehirlerdengundemler.live
 sehirvedunyaakisi.live
 seibuilders.xyz
@@ -10817,7 +10816,6 @@ www-sourcetb-weptan-ayrica.myonlineportal.ch
 www-spacetb-weptan-cpttb.myonlineportal.ch
 www-spydrwb-prtl-vptan1.myonlineportal.ch
 www-stafcpte-tb-weptan.myonlineportal.ch
-www-sube-cepteteb.my-homeip.de
 www-svtb-cpte-webten.myonlineportal.ch
 www-syncvb-forgettb-vptan1.myonlineportal.ch
 www-sytbw-takeveptan1.myonlineportal.ch
@@ -11290,6 +11288,7 @@ zofodore-lilolisore.lol
 zohupysanosa.info
 zolmeran.com
 zolotoy.club
+zongkun.cc
 zoom-schedule-meeting.click
 zoom.us.sg2.chostore.biz.id
 zotasawe.com
