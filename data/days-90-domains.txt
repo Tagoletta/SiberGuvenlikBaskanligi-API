@@ -314,7 +314,6 @@
 101fiifirsat.duckdns.org
 101firsatlarikacirrma.duckdns.org
 101flrsatdiyari.com
-101flrsatlarlburada1o1.duckdns.org
 101hemenkapinnda.duckdns.org
 101hizlialisverishizmeti.duckdns.org
 101hizlikapinda.com
@@ -1417,7 +1416,6 @@ a101market.netlify.app
 a101marketing.duckdns.org
 a101onlines.com
 a101perekende.duckdns.org
-a101pro.shop
 a101reklam.com
 a101stanleyfirsatlaraktifekimayinda.duckdns.org
 a1024012040.duckdns.org
@@ -2443,6 +2441,7 @@ avisfilo-rezervasyon.com
 avisfilo.net
 avisgokurumsal.com
 avishavalimani.com
+aviskocotomotiv.com
 aviskocrentacar.com
 aviskocturkiye.com
 aviskurumsal.org
@@ -6291,7 +6290,6 @@ gratis.adblickgranos.com
 gratis.blohm.com
 gratis.cmogaming.com
 gratis.fandomhousepress.com
-gratis.gscmec.com
 gratis.ianmaffett.com
 gratis.iynsed.com
 gratis.jayrodrigo.com
@@ -6357,7 +6355,6 @@ guncelgiris2.abrdns.com
 guncelicerigimiz.abrdns.com
 guncellemezamani.abrdns.com
 guncelrehbermerkezi.net
-guncelsayfabilgisi.abrdns.com
 guncelsikayetler-553.sbs
 guncelsikayetler-554.sbs
 guncelsikayetler-557.sbs
@@ -6675,6 +6672,7 @@ hayatbilgimerkezi.info
 hayatimiyiktinbeinsan.sbs
 hayatinizideitirecekprogram.com
 hayatkadiniseviyorum.duckdns.org
+hayatvegundemakisi.live
 hayatveyasamportali.online
 haydarben.sbs
 haydisizdegelinverandevunuzualin.duckdns.org
@@ -7246,8 +7244,6 @@ hizmetelerism.cfd
 hizmetimizaktiftaklaci.myshopify.com
 hizmetimizcalisiyor.com
 hizmetinizdeyiz9.sbs
-hizmetler.sinirsiz.bizde.gokdelenmavisi.click
-hizmetler.sizler.icin.meviyelerimizde.click
 hizmetlerden.2121asdasdqwdsad.click
 hizmetonlinems.duckdns.org
 hjazfioe.surf
@@ -11562,7 +11558,6 @@ rafa12djsfcjsdkkjx123kx1kl3x2.shop
 rafa14caksdcaskckj1k31k23x123x123x12.cfd
 rafa15acdsjkjcakxk12k3x123123c12.cfd
 rafacicek.sbs
-rafaelcnm.ccwu.cc
 rafaelinko.online
 rafaelinyo.cc.cd
 rafaelreklam.sbs
@@ -13332,6 +13327,7 @@ tarmkooponlnvcntr.blogdns.com
 tarmkooponlnvcntraikato.cechire.com
 tarmkooponlnvcntrcanik.blogdns.com
 tarmkooponlnvcntrcanikz.blogdns.com
+tarmkooponlnvctranikzli.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
@@ -15252,7 +15248,6 @@ www-stafcpte-tb-weptan.myonlineportal.ch
 www-sube-cepteteb.my-homeip.de
 www-suptb-extend-ayrica.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
-www-sync-ceptedir.myonlineportal.ch
 www-syncvb-forgettb-vptan1.myonlineportal.ch
 www-sytbw-takeveptan1.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch

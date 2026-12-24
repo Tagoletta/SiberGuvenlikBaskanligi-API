@@ -2068,7 +2068,6 @@ akbank-4us.pages.dev.com
 akbank-aivisibility.lovable.app
 akbank-bireyselli.ph
 akbank-data.pages.dev
-akbank-direkt-firsatkampanyasi-esubetr.ph
 akbank-odeme.online
 akbank-teslim.ph
 akbank-tr.biz
@@ -2086,7 +2085,6 @@ akbankinvesthub.net
 akbankinvestprogram-click.pages.dev
 akbankkampanya.vercel.app
 akbanknextintpre.vercel.app
-akbankonline-giris.ph
 akbankplayablevercel.vercel.app
 akbankumre.org
 akbnk.win
@@ -3100,6 +3098,7 @@ avisfilorezervasyon.net
 avisgokurumsal.com
 avishavalimani.com
 aviskiralama365.com
+aviskocotomotiv.com
 aviskocrentacar.com
 aviskocturkiye.com
 aviskurumsal.org
@@ -3396,7 +3395,6 @@ bank-qnb-finans.my-homeip.com
 banka-akbank.ph
 banka.teb.com.se
 bankaemeklipromosyonu.gen.rip
-bankaguncelle.22web.org
 bankofamerica-maliye.ph
 bankpro-ziraatbank.com.ph
 bannedfromserv.icu
@@ -4071,7 +4069,6 @@ broadcastiy.com
 brockdevelopmentcorp.szfeisi.com
 brodyagup.com
 brolvinta.my
-brotherislem.22web.org
 browser.ydx-stat.ru
 bruxenvaltorika.website
 brylindorcove.com
@@ -4664,8 +4661,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5289,7 +5286,6 @@ dev.soft-png-cdn.com
 dev2.evsahibibasvuru.com
 devafilo.com
 devamet1o1.click
-developer.evsahibibasvuru.com
 development.diyanetisleribakanligi.vercel.app
 devlet.lovestoblog.com
 devletbasvurukapisigovtr.cfd
@@ -7541,7 +7537,6 @@ garantibbva-destek.web.app
 garantibbva-dogrulama.web.app
 garantibbva-giris.vercel.app
 garantibbva-giris.web.app
-garantibbva-gov.ph
 garantibbva-iade.netlify.app
 garantibbva-isbank.ph
 garantibbva-kredi-firsati2.cloud
@@ -7862,7 +7857,6 @@ girisicbc.com
 girisimdb.com
 girislerburdansk.duckdns.org
 girisreferans.pro
-giristurkiyegovtr.vercel.app
 girisyap-hizli.abrdns.com
 girisyap-hizlica.abrdns.com
 girisyap-hizlidan.abrdns.com
@@ -8000,7 +7994,6 @@ gov-tr-traficfine.pdl-wespenverdelging.be
 gov-tr.cam
 gov-tr.cfd
 gov-tr.sbs
-gov-trendyol.com.ph
 gov.online
 gov.zapto.org
 gov12366.com
@@ -8559,6 +8552,7 @@ hayatbilgimerkezi.info
 hayatimiyiktinbeinsan.sbs
 hayatinizideitirecekprogram.com
 hayatkadiniseviyorum.duckdns.org
+hayatvegundemakisi.live
 hayatveyasamportali.online
 haydarben.sbs
 haydisizdegelinverandevunuzualin.duckdns.org
@@ -8760,7 +8754,6 @@ herkesinbereketiustumuze.cfd
 herkesinkendikampanyasi.sbs
 herkessahibiiolsun.sbs
 herkestarafindansahipolunsundiye.sbs
-herseyguzelolacaksendegelyao15.click
 herseyhizlicaveguzelce.com
 hervdcvawer.giize.com
 heryereherkesehaberverin.sbs
@@ -9391,7 +9384,6 @@ honeycombcreativeex3q2zcommercehub.cfd
 honeyybrook.com
 hooiuse.click
 hopyhuhys.live
-horferruhs.duckdns.org
 horizon-frankfurt-pharmacology-charleston.trycloudflare.com
 horizonmindventure.sbs
 hosemejst.duckdns.org
@@ -9923,7 +9915,6 @@ interestinghub.site
 interiumdev.xyz
 internal.diyanetisleribakanligi.vercel.app
 internationalbusinessmaclsihinesibm.vu
-internatsube-akbank.ph
 internet-cepteteb.com
 internet-direktsube.com.ph
 internet-money.xyz
@@ -13787,7 +13778,6 @@ onayli-alisveris-1501901.com
 onayli-alisveris-1501903.com
 onayli-alisveris-1501905.com
 onaymobil-teb.my-homeip.de
-onboarding.evsahibibasvuru.com
 onc145.vip
 one08.vip
 onecloudfilesync.com
@@ -13954,7 +13944,6 @@ orbitzaffunked.org
 orblynxora.info
 orbsync.top
 orbwavenet.com
-orcamento.evsahibibasvuru.com
 orchidmist.gifts
 order.50perfume.ru
 orders-amazon.com.advancedfences.com
@@ -14699,7 +14688,6 @@ ptt-postgov.sbs
 ptt-sepet-alisveris-islem.sbs
 ptt-tc.cc
 ptt-tr.jinsong.shop
-ptt-trendyol.com.ph
 ptt-trgov.eu.cc
 ptt-urunler-alisveris.sbs
 ptt-urunler-magza.sbs
@@ -14737,14 +14725,12 @@ pttavm-siparis.ile-guvenlice-web-tr.com
 pttavm-siparisim.ile-guvenlice-web-tr.com
 pttavm-yedekparca.com
 pttavm.avmsiparis.com
-pttavm.baglanti-tamamlama.com
 pttavm.bireysel-ilan.com
 pttavm.com.siparis-olustur.com
 pttavm.e-guvenli-satinal.com
 pttavm.guvenlisite.online
 pttavm.gvnliodeme.com
 pttavm.hemensiparisver.com
-pttavm.hizli-guvenli-alim.com
 pttavm.hizlicasiparis-ver.com
 pttavm.hizliguvenli.online
 pttavm.ilan-alisverisi-sepeti.com
@@ -15389,7 +15375,6 @@ rsghdh.com
 rsvpconnect-events.com
 rsyradsdresrtrs-rrnrs.com
 rt.p3jg5f.info
-rtf-yukleme.22web.org
 rthvrq.cc
 rtynhest.giize.com
 ru-yenisafak-com.translate.goog
@@ -17047,7 +17032,6 @@ streepinoks.world
 stro7121.blob.core.windows.net
 strong-taiyaki-b6233a.netlify.app
 stryper.info
-studio.evsahibibasvuru.com
 stun.szbboys.com
 stupendousfreedom.com
 stuseamandesilt.org
@@ -17396,6 +17380,7 @@ tarmkooponlnvcntr.blogdns.com
 tarmkooponlnvcntraikato.cechire.com
 tarmkooponlnvcntrcanik.blogdns.com
 tarmkooponlnvcntrcanikz.blogdns.com
+tarmkooponlnvctranikzli.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
@@ -18396,7 +18381,6 @@ turkiye-bankas.sbs
 turkiye-bankasi.net
 turkiye-garantibbva.com.ph
 turkiye-gov.cfd
-turkiye-gov.click
 turkiye-gov.sbs
 turkiye-petrolleri-hisseleri-com.pages.dev
 turkiye-petrolleri-pro.pages.dev
@@ -18571,7 +18555,6 @@ uaiubifas.top
 uasputn.com
 uasputnik.com
 uat.diyanetisleribakanligi.vercel.app
-uat.evsahibibasvuru.com
 ub.tqstk2.info
 ubakafrank8.workers.dev
 ubejekyfekoh.world
