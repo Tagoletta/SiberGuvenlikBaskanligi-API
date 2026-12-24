@@ -57,8 +57,6 @@
 101-extra-mobil-bugune-ozel-indirimli-alisveris-bilgi-cep-tr.birsepet-tr.site
 101-extra-mobil-bugune-ozel-online-tr.alisversinde.top
 101-extra-mobil-online-bugune-ozel-alisveris-sepet-indirim-tr.mobilci.online
-101-extra-mobil-online-ozel-urunler-sh.trendsepeti.online
-101-extra-mobil-online-ozel-urunler-shop-sepet-bilgisinde-tr.trendsepeti.online
 101-extra-mobil-ozel-alisveris-firsatlari-tr.extraburada.online
 101-extra-mobil-sadece-bugune-ozel-alisveris-indirim-tr.n44444s4.site
 101-extra-mobil-sadece-bugune-ozel-alisveris-shop-tr.bzz1114.site
@@ -66,8 +64,6 @@
 101-extra-mobil-sadece-bugune-ozel-indirim-var-tr.verifysepet.online
 101-extra-mobil-sadece-bugune-ozel-online-alisveris-tr.lis00666.site
 101-extra-mobil-sadece-bugune-ozel-online-mobil-sepet-tr.bizz7778.site
-101-extra-mobil-sadece-bugune-ozel-online-shop-alisveris-cep-tr.e-sepets-tr.online
-101-extra-mobil-sadece-bugune-ozel-online-urun-sepeti-tr.indirimsepeti.site
 101-extra-online-alisveris-sadece-bugun-indirim.cepselci.site
 101-extra-online-alisveris-tr.onlinetrde.click
 101-extra-online-bugune-ozel-mobil-indirim-sepeti-tr.trend-burada-tr.online
@@ -88,9 +84,7 @@
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-trend-alisveris-sepeti-tr.bilgimsepette.online
-101-extra-sadece-bugune-ozel-online-alisveris-indirim-sepeti-tr.links36.online
 101-extra-sadece-bugune-ozel-online-alisveris-indirim-sepeti-tr.mea090807.site
-101-extra-sadece-bugune-ozel-online-alisveris-mobil-sepeti-tr.kisalt085.online
 101-extra-sadece-bugune-ozel-online-alisveris-sepeti-tr.bur90807.site
 101-extra-sadece-bugune-ozel-online-cepte-tr.trendboxtr.online
 101-extra-sadece-bugune-ozel-sepette-indirim-var-tr.shopmobilde.online
@@ -99,7 +93,6 @@
 101-extra-sadece-online-ozel-alisveris-indirim-bilgi-tr.cebindeki.online
 101-extra-sadece-online-ozel-alisveris-indirim-sepeti-tr.4111z.site
 101-extra-sadece-online-ozel-mobil-tr.shopinger.top
-101-extra-sadece-online-ozel-shop-urun-bilgileri-alisveris.bilgiselshopier.site
 101-extra-sepette-indirim-sadece-bugune-ozel-tr.getshop-tr.online
 101-harcaa.duckdns.org
 101-kampaanya.duckdns.org
@@ -112,7 +105,6 @@
 101-mobil-bugune-ozel-alisveris-sepeti-indirim-mobilde-tr.sepetimde.online
 101-mobil-bugune-ozel-online-alisveris-indirim-sepet-tr.vibe9958.site
 101-mobil-extra-bugune-ozel-indirim-alisveris-sepeti-tr.zz771718.site
-101-mobil-extra-bugune-ozel-online-alisveris-cep-sepeti-tr.trendbox-tr.online
 101-mobil-extra-sadece-bugune-ozel-alisveris-indirim-sepeti-cep.bilgi-ceptevar.site
 101-mobil-extra-sadece-bugune-ozel-alisveris-sepeti-indirim.vzz4777.site
 101-mobil-extra-sadece-bugune-ozel-alisveris-sepeti-tr.ser99854.site
@@ -120,11 +112,9 @@
 101-mobil-extra-sadece-bugune-ozel-alisveris-tr.trendde.top
 101-mobil-extra-sadece-bugune-ozel-alisverisde-tr.shopnot.online
 101-mobil-extra-sadece-bugune-ozel-asveris-indirimleri-tr.e-shopta-mobils-tr.online
-101-mobil-extra-sadece-bugune-ozel-indirim-online-alisverisde.mix-shop.online
 101-mobil-extra-sadece-bugune-ozel-indirimli-alisveris-sepette.shopinger-tr.online
 101-mobil-extra-sadece-bugune-ozel-online-alisveris-sepeti.links1333.site
 101-mobil-extra-sadece-bugune-ozel-sepet-indirimi-tr.indirimsepeticep.online
-101-mobil-extra-sadece-bugune-ozel-shop-alisveris-cepte-indirim.extremcep.site
 101-mobil-online-alisveris-tr.mobil-alisveris.online
 101-mobil-online-alisverisi-extra.cebinde-giris.online
 101-mobil-online-cepinde-alisveris-tr.cebindesepet.online
@@ -1079,7 +1069,6 @@ ahlprosube.com
 ahlsube.com
 ahmetasdds.blogspot.com
 ahmetastw.blogspot.com
-ahmetredstone.duckdns.org
 ahohozifuzy.site
 ahorranitides.com
 ai-tpao.com
@@ -1998,7 +1987,6 @@ belsis2.world
 belsis3.click
 bementlaw.ncclouds.com
 benaxceace.giize.com
-bendenaldiginiziyerinekoyun.sbs
 benimdedembirnine.duckdns.org
 benimevimbasvuru.com
 benimevimil.com
@@ -2355,7 +2343,6 @@ bussifyra.com
 busykifukek2-8psk.workers.dev
 butarifleriniz.click
 butuncizgileronunmasasinda.cfd
-butunumutlarimibendenaldin.sbs
 buvubuo.com
 buyazbiziz.xyz
 buysoftinstaller.com
@@ -4844,7 +4831,6 @@ her.koeln-gastro.com
 herdammhs.duckdns.org
 heredacigepy.com
 herhangi.feints.cfd
-herkesburdasendebasgelartk81.click
 herkesebilgirehberi.net
 herkesebundan.com
 herkesinbereketiustumuze.cfd
@@ -7549,7 +7535,6 @@ organizeislers.click
 orientation.my-homeip.de
 orkanfasdct.giize.com
 ormic-otp.ftwestseattle.com
-orsenminlra.duckdns.org
 ortakdegerhedefi.com
 ortakdegerrotasi.com
 ortakdogrulama-online-sbm.netlify.app
@@ -9051,7 +9036,6 @@ son.gun.hizli.islemler.firmamslslqs.click
 son.gun.hizli.islemler.osofkdosad23.click
 son.gun.hizli.islemler.realmardinssad23.click
 sonaaericekkyakind141.online
-sonbaharfirsati.abrdns.com
 sonbahrdakasmfrsi.online
 soncucksan.gleeze.com
 sondkkkmnpybsvrr141.online
@@ -10727,7 +10711,6 @@ www-ceptetep-com-kampanyalar.my-homeip.de
 www-chargeweb-cptb-vptan1.myonlineportal.ch
 www-codtbde-extend-list.myonlineportal.ch
 www-controlwebte-cpt-ayrica.myonlineportal.ch
-www-convtb-cepte-ayrica.myonlineportal.ch
 www-cptcentrum-weptan-ayrica.myonlineportal.ch
 www-cpte-mark-tbde.myonlineportal.ch
 www-cpte-porty.myonlineportal.ch
@@ -10813,7 +10796,6 @@ www-spacetb-weptan-cpttb.myonlineportal.ch
 www-spydrwb-prtl-vptan1.myonlineportal.ch
 www-stafcpte-tb-weptan.myonlineportal.ch
 www-sube-cepteteb.my-homeip.de
-www-suptb-extend-ayrica.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
 www-syncvb-forgettb-vptan1.myonlineportal.ch
 www-sytbw-takeveptan1.myonlineportal.ch
@@ -10983,7 +10965,6 @@ yapayzekaanaliz.duckdns.org
 yapayzekayatirimplatformu.digital
 yaph17.info
 yapibasvuru.sbs
-yapikre4disubesigiris.com.ph
 yapikredibireyselmobileorgtr.vercel.app
 yapikredidijitalkampanya.vercel.app
 yapikredifaizsiz.urganltd.com
@@ -11169,7 +11150,6 @@ yukionlinestore.com
 yukitr.com
 yummycello.com
 yumurtcaktv1998.duckdns.org
-yungalamrtii.duckdns.org
 yungua.com
 yurng.com
 yuuzuyuzbr.click

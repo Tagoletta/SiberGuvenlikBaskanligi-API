@@ -30,7 +30,6 @@
 101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-tr.bilcep.online
 101-extra-bugune-ozel-online-alisveris-tr.cepsvar.online
-101-extra-bugune-ozel-online-mobil-indirim.mooo.com
 101-extra-mobil-alisveris-cep.trendburdacep.online
 101-extra-mobil-alisveris-mobil.trendextracep.online
 101-extra-mobil-bugune-ozel-online-tr.alisversinde.top
@@ -1594,7 +1593,6 @@ cikytynoraf.world
 cinupedyra.fun
 citalab.com
 citalab.net
-ciwadz.bigdatafuturedev.buzz
 ckrbymhrdnduv.cfd
 cl-app.beer
 clariven.gifts
@@ -1707,7 +1705,6 @@ dasdasddasdas.site
 dashboards.onl
 dasjdbnasdas.store
 data-xbn2bvt.net
-data-zt.newpayapp.com
 dataquest.gifts
 dataroid.auth-service.info
 datforgehub.world
@@ -1861,7 +1858,6 @@ dosfilo.com
 dosyaportalivatandaslik.site
 dosyasorgula.info
 dovuwu.com
-downtrendyol.me
 dowynemem.xyz
 doxorgame.com
 dpoliticrand.org
@@ -1928,7 +1924,6 @@ e9fe9el63l55l39s.opik.net
 e9t6r.com
 eadalet.online
 eadaletsorgu.net
-eadlisorgu.org
 eadliyebirim.org
 eadliyekurum.org
 eadliyesorgu.org
@@ -2554,7 +2549,6 @@ geldealidngel1o1.duckdns.org
 gelecekdegerleri.com
 gelecekfikirrotasi.com
 geliang.top
-gelisera.gifts
 gelivra.com
 gelra-sickr.icu
 gelrasd0fd.icu
@@ -2931,7 +2925,6 @@ hmbmaliisler.online
 hmbodemeformu.com
 hmbrandevu.com
 hmbrandevuformu.com
-hmbvezne.online
 hmbvezneformu.com
 hmbveznerandevu.com
 hmenlanlat.net
@@ -3033,7 +3026,6 @@ ilan-siparishzmetleri.sbs
 ilanislemleriniz.com
 ildizbirik.world
 ile-sepet-islemleri.info.tr
-ile-sepet-islemleri.net.tr
 ile-sepet-islemleri.org.tr
 ilekargotakibim.com
 ileridegerpusulasi.com
@@ -3278,7 +3270,6 @@ Kapidalastik.com
 kapinda2hemen.opik.net
 kapindahizliteslim.ooguy.com
 kapindateslimal.giize.com
-kapriva.online
 kaquanhao.oss-cn-hongkong.aliyuncs.com
 karaca-online.shop
 karaca-turkiye.com
@@ -4168,7 +4159,6 @@ new.tesoji.com
 new.trucktechinfo.com
 newbooker.com
 newehv.mariehv7.qzz.io
-newpayapp.com
 newpromosyon-cepteteb.my-homeip.de
 newsbandelandersa.duckdns.org
 newsbereandelat.duckdns.org
@@ -4640,7 +4630,6 @@ pttavm.e-guvenli-satinal.com
 pttavm.hemensiparisver.com
 pttavm.hizlicasiparis-ver.com
 pttavm.ilan-detay107.com
-pttavm.ile-sepet-islemleri.net.tr
 pttavm.kargomhizlikapimda.com
 pttavm.mobil-paylasim.com
 pttavm.satinal-ilan.com
@@ -5926,7 +5915,6 @@ upywogojymo.world
 urunleryildizlari.duckdns.org
 urunleryildizpazartesi.duckdns.org
 us.zjy1xt.info
-usdt.aml-confirm.pro
 usdtsacas.my
 userway-static.s3.amazonaws.com
 usludanismanlik.space
