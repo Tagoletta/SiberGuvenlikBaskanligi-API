@@ -1505,6 +1505,7 @@ aroraonlinecomtr.online
 arorayedekparcalarim.com
 arorayedekparcamagaza.com
 arorayedekparcamagazasi.com
+arorayedekparcamerkezi.com
 arrosna-static.s3.amazonaws.com
 artanticaret.com
 artardamhr-s.cfd
@@ -2086,7 +2087,6 @@ bireysel-basvur.my-homeip.de
 bireysel-basvuru.my-homeip.de
 bireysel-basvurum.com
 bireysel-cebte.my-homeip.de
-bireysel-cepte.my-homeip.de
 bireysel-giris-cepteb.my-homeip.de
 bireysel.top
 bireyselbasvurum.blogspot.com

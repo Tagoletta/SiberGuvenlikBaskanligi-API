@@ -2212,6 +2212,7 @@ aroraonlinecomtr.online
 arorayedekparcalarim.com
 arorayedekparcamagaza.com
 arorayedekparcamagazasi.com
+arorayedekparcamerkezi.com
 arrachizlirndvual.web.app
 arracrndvual.govt.hu
 arracrndvuicn.lozan.com
@@ -5773,7 +5774,6 @@ fruichickreguli.com
 fruit9.wiki
 frullam-nemo.com
 fruwertrwasq23.top
-fsputnik.com
 fsrtbrdaaa.shop
 fsrthepsn.shop
 fssjh.com
@@ -8498,7 +8498,6 @@ kltkasadwq.blogspot.com
 klydroza.com
 klysglkrhbri.cfd
 km-sorgbrdaglsnsuz.web.app
-km-sorgulama-islemleriniz.store
 km.8r03l.com
 kmbilgisi-ogrenin.web.app
 kmc2db.info
@@ -11029,7 +11028,6 @@ pazarama.odeme-onay-1290.com
 pazarama.odeme-onay-1293.com
 pazarama.odemeguvende.com
 pazarama.param-guvende.org
-pazarama.sepet-odemeler-2214.com
 pazarama.sepet-odemeler-2216.com
 pazarama.sepetinizde.com.tr
 pazarama.siparis-detaylari.com
@@ -11848,9 +11846,6 @@ rubycraftsmpmc.com
 rufy.executletd.xyz
 ruhsuzbaskanilework.click
 ruhsuzhizmetleri.click
-ruhsuzpanel.ink
-ruhsuzpanel.sbs
-ruhsuzpanel.website
 ruhsuzpanel1.sbs
 ruhsuzpanel1.website
 ruhsuzpanel10.site
@@ -12262,7 +12257,6 @@ sahlbindendestekasko.com
 sahlbindenkaskodestek.com
 sahlbindenkaskomdestek.com
 sahsaninyildizlari.ph
-sahtedom9999.duckdns.org
 sajrtjcd.xyz
 sakreatif.online
 saksula.lol
@@ -12427,7 +12421,6 @@ senideburayacektik.xyz
 sensizolmazsensizolmaz.com
 sentry-34c.workers.dev
 sepet-bilgilendirmesi.online
-sepet-odemeler-2214.com
 sepet-onayi-25.sbs
 sepetbilgisi.online
 sepetdeindirim.loseyourip.com
@@ -14281,7 +14274,6 @@ ua.iuz5kp.info
 uaemissions.com
 uaetoun.org
 uasputn.com
-uasputnik.com
 uat.diyanetisleribakanligi.vercel.app
 ub.tqstk2.info
 ubejekyfekoh.world
