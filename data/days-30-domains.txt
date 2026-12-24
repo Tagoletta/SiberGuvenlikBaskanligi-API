@@ -56,7 +56,6 @@
 101-mobil-online-siparis-sepet.cupon-tr.online
 101-mobil-ozel-alisveris-tr.search-tr.online
 101-mobil-sadece-online-ozel-tr.cebindevar.top
-101-online-alisveris-tr.cebinde-giris.online
 101-online-extra-siparis.mobilservisde.online
 101-online-mobil-ozel-extra-tr.alisverisdemobilde.store
 101-sadece-bugune-ozel-online-alisveris-tr.mobilde.lol
@@ -86,7 +85,6 @@
 112424256.sbs
 112acil112acil112acil.duckdns.org
 115535235.sbs
-1176340126744.cloud
 11thparade.net
 12.wkm8.eu.org
 121212121212912912.webredirect.org
@@ -280,7 +278,6 @@
 415591276923.cloud
 41697612596622.cloud
 42213212254122455122455224590.xyz
-4312211422245222224552245597.xyz
 432btrz.com
 4331166916251623.cloud
 435002.com
@@ -708,7 +705,9 @@ aguguasdoasda9sad.click
 agugugoaasdhashd9.click
 ahadikuhutif.live
 ahbap-tr.pro
+ahlatcapitel.com
 ahlatcionline.com
+ahlatyatirimonline.com
 ahohozifuzy.site
 ahorranitides.com
 ai-vadelenor.com
@@ -916,6 +915,7 @@ aracmuayenenburada.sbs
 aracmuayenerehberiniz.web.app
 aracmuayenetdk.sbs
 aracmuayenetuvturk.ink
+aracrezervasyon.com
 aracvemuayenelerilesuperfirsat.com
 arafandana.34578567565856.sbs
 arafandana.4234324322.sbs
@@ -1171,6 +1171,7 @@ awwx.lol
 axabite.surf
 axiomeltharvonicquantumengineering.cyou
 axs3sl3derc3kolur3.duckdns.org
+aylincicek.com
 ayliscicek.com
 ayliscicekcilik.com
 aylizcicekcilik.com
@@ -1442,7 +1443,6 @@ bursihep.sbs
 bussifyra.com
 butarifleriniz.click
 buvubuo.com
-buza323.site
 bx3i7e.info
 byfedogano.space
 bykelusovok.world
@@ -2096,6 +2096,7 @@ esube-cepteteb-com-tr.my-homeip.de
 esube-eyatirimci.org
 esube.cepteteb-online.com
 esubehscb.com
+esubeimenkuldeger.com
 etabportaltkga.digital
 etabportaltkga.info
 etabportaltkga.sbs
@@ -2138,7 +2139,6 @@ ewqewqew.store
 execcoachdirecpro.click
 executletd.xyz
 expo-flutter-ios-android-swift-dart-animation-figma-macos-gsap.surge.sh
-extra-mobil-online-indirim-sepeti-tr.trendsepet.bar
 eyezh.com
 eyfmd.com
 eylul-burada.com.tr
@@ -2517,6 +2517,7 @@ g8p2n.com
 g9s5w.com
 g9t5w4.com
 gabengpay.com
+gabimaru.live
 gagacapp.workers.dev
 gagareguzuva.live
 gamivora.click
@@ -3318,6 +3319,7 @@ kentora.online
 keshen.top
 kesicitakimmarket.com
 kesvandrel-tr.com
+ketencicek.com
 keywordstatic.com
 kh0ex9rt5jezlkm.icu
 khpdenblnevrkbrda.me
@@ -3381,6 +3383,7 @@ koc-holding-tr.shop
 koc-holding-turk.top
 koc-holding.sbs
 koc-holding.shop
+koccarsfilo.com
 kocfilomcar.net
 kocfinans-ai.com
 kocholding2.elitturk.org
@@ -3447,6 +3450,7 @@ kopetaftr-atifmarket.blogdns.com
 kopetaftr-atifmarketdq.blogdns.com
 kopetaftr-atifmarketdqqg.blogdns.com
 kopfirsatmar.giize.com
+kopmar1.duckdns.org
 kopmarkts.is-leet.com
 kopmarktsss.groks-this.info
 kopmarktssss.leitungsen.de
@@ -3553,6 +3557,7 @@ l9t.xyz
 lababalbaba.com
 labelzyx.com
 labscarredd.org
+lacincicek.com
 lacolpisca.lol
 land.777bingos.xyz
 land.77bingos.com
@@ -4145,6 +4150,7 @@ nds.cool
 near-copper-alligator.myfilebase.com
 nefiserver.info
 nehircicek.net
+nehircicekci.net
 neimra.com
 nemesis-relay.coral-86-2.workers.dev
 nemesis-relay.infraestrutura-dab.workers.dev
@@ -4343,6 +4349,7 @@ online-alisveris-onayin22.sbs
 online-alisveris-onayin31.sbs
 online-alisveris-onayin457.sbs
 online-alisveris-onayin66.sbs
+online-alisveris-onayin89.sbs
 online-alisveris-sepeti-tr.utlrashop.top
 online-alisveris-tr.alisverisburada.top
 online-alisveris-tr.cebindevar.top
@@ -4424,6 +4431,7 @@ ota.aibigdatausa.com
 otoavistr.net
 otokocavis.com
 otokocavistr.com
+otokocfilos.com
 otokocmerkez.com
 otolastik34.com.tr
 otolastikdepo.com.tr
@@ -4596,7 +4604,6 @@ prentovar.sale
 pressoxi.info
 pressvix.info
 prestijfilo.com
-primechecker.store
 primefilonavs.com
 primepanel.shop
 primerecarrent.com
