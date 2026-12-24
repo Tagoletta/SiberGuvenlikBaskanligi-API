@@ -1257,6 +1257,7 @@ bensensiz.sbs
 berff3788.com
 berfincicek.net
 berkdonatci.online
+berkoelektronik.com
 bernacvecv.giize.com
 bervascv.giize.com
 besarysyto.world
@@ -2973,7 +2974,6 @@ hzlirnvdumhicn.cfd
 hzmdosya.com
 hzmportal.com
 hzmtmsamndfmn.duckdns.org
-hzmuzlasma.com
 i-s-bankas.blog
 i-s-bankas.live
 i-s-bankas.top
@@ -3802,6 +3802,7 @@ marlenzo.gifts
 marsak.info
 marshall-turkiye.com
 marshallturkiye-tr.com
+martin-lamb-yacht-scenarios.trycloudflare.com
 marvelous-axolotl-3fe497.netlify.app
 marviko.vu
 masak-info.com
@@ -4922,6 +4923,7 @@ sadece-bugune-ozel-online-alisveris-tr.alisverismobil.store
 sadece-online-bugune-ozel-alisveris-cepte-tr.trendcepte.store
 sadece-online-ozel-mobil-alisveris-tr.sepetimde.store
 sadeconlfsitozelfirsatlardabrdarti.blogspot.com
+sadeconlfsitozelfirsatlardabrdleb.blogspot.com
 sadeconlfsitozelfirsatlardabudaartik.blogspot.com
 sadeconlfsitozelfirsatlardabugn.blogspot.com
 sadhhashdhshdasd01a.click
@@ -5712,6 +5714,7 @@ trendyol.guvenli-siparis-onay-25.sbs
 trendyol.islem-ticaret-sepet-64.sbs
 trendyol.mobilservisleri-45.sbs
 trendyol.online-alisveris-onayin457.sbs
+trendyol.online-alisveris-onayin70.sbs
 trendyol.online-alisveris-onayin89.sbs
 trendyol.s.tr-param-guvende.link
 trendyol.servis-islemleri-guvende-22.sbs
@@ -6526,7 +6529,6 @@ zir360.com
 zir360finans.com
 ziraatbank.mobile-login.org
 ziraatbank.netlify.app
-ziraatbank.onrender.com
 ziraatciftcilerle.xyz
 ziraatsubem.duckdns.org
 ziratbank.loan
