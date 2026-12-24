@@ -15173,7 +15173,6 @@ www-cepte-stor-syn.myonlineportal.ch
 www-cepte-tb-result.myonlineportal.ch
 www-cepte-tb-story.myonlineportal.ch
 www-cepte-tbyour-web.myonlineportal.ch
-www-cepte-teb-work.myonlineportal.ch
 www-cepte-time-tb.myonlineportal.ch
 www-cepte-tool-tb.myonlineportal.ch
 www-cepte-tvb-notes.my-homeip.de
@@ -15744,7 +15743,6 @@ yomeneskters.duckdns.org
 yonelt.site
 yonelttir.live
 yonlen-buradan-sorgu.cyou
-yonlendi.space
 yonlendiriliyor1234.blogspot.com
 yonlendiriliyorsunuz-amp.icu
 yons.ink
