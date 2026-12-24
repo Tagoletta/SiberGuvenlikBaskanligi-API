@@ -60,7 +60,6 @@
 101-online-alisveris-tr.cebinde-giris.online
 101-online-extra-siparis.mobilservisde.online
 101-online-mobil-ozel-extra-tr.alisverisdemobilde.store
-101-online-mobil-sepet-extra-alisveris-tr.strangled.net
 101-sadece-bugune-ozel-online-alisveris-tr.mobilde.lol
 101010100101001101001.duckdns.org
 10101010111.viewdns.net
@@ -3207,7 +3206,6 @@ jiaoyang677.sbs
 jieshuo.taihe.email
 jifupe.com
 jike521.com
-jlns.site
 jm1223a563.a1o1oez.top
 jnheravcec.giize.com
 jnkuangyan.com
@@ -3277,7 +3275,6 @@ kamuarabulucu.org
 kapi.teb.com.se
 kapida.workers.dev
 Kapidalastik.com
-kapinaggeelssn.xyz
 kapinda2hemen.opik.net
 kapindahizliteslim.ooguy.com
 kapindateslimal.giize.com
@@ -4111,7 +4108,6 @@ mzpo30.cam
 n-vx.com
 n0n-cases.net
 n0n.to
-n11havalem.com
 n2dizlvinckupdl.icu
 n2v4p.com
 n4npqjorufw95qc.icu
@@ -4388,9 +4384,7 @@ onlineurunlerim.blog
 onlineurunlerim.duckdns.org
 onlineyapay.duckdns.org
 onllinehub36.com
-onsatissozlesmesi2026sistemiresmin.online
 onsatissozlesmesi2026sistemiresmine.online
-oob.jlns.site
 oogww-itojg.com
 ootpszolmzz.click
 oove7.site
@@ -4432,7 +4426,6 @@ otolastikdepo.com.tr
 otoliva.com
 otoplusaracsatis.com
 otopluskampanyalari.com
-otoplusonlinesatis.com
 otoplusrent.com
 otoplustepebasi.com
 otorentfilo.com
@@ -4875,7 +4868,6 @@ rotacarfilo.com
 rotamavsfilo.com
 rotamiral.com
 rotamix.gifts
-rotavia.gifts
 rotayakirala.com
 rovelaire76minisodeliteris.com
 rovider.net
@@ -5109,7 +5101,6 @@ sentry-34c.workers.dev
 sepet-onayi-25.sbs
 sepetdeindirim.loseyourip.com
 sepetekspres.com
-sepetimizburada.online
 sepetinizde-sizin.com.tr
 sepetinize-ekle.com.tr
 sequi-repellat-non.top
@@ -5322,6 +5313,7 @@ sukorocnaksn2321.ooguy.com
 sultancicek.com
 sultnkoptkmartin.duckdns.org
 summitequities.net
+sunmeadow.gifts
 sunroom6collective.name
 sunt-asperiores-quaerat.top
 supabase-rls-kit.surge.sh
