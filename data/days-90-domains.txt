@@ -797,17 +797,20 @@
 3zentharo.cyou
 3zz844.site
 4.ddns.me
+4.hk35.com
 403-forbidden.icu
 403-forbidden.sbs
 404-found.icu
 404-found.xyz
 412prmsnynkbmp.online
+4150qd68.com
 415591276923.cloud
 41697612596622.cloud
 421412421412124.duckdns.org
 42213212254122455122455224590.xyz
 42213212254122455122455224591.xyz
 42213212254122455122455224592.xyz
+42213212254122455122455224594.xyz
 42942949256.com
 429472ae25.nxcli.io
 4312211422245222224552245590.xyz
@@ -1233,6 +1236,7 @@
 9042314252.sbs
 90f710ea.asdad34ds.top
 90vazaoisnbl.linkpc.net
+910h.com
 9123918273.xyz
 91829172182.duckdns.org
 9191039293.click
@@ -1362,9 +1366,11 @@ a.101can-firstgecekasim.org
 a.168.bot
 a.30kasim-oglenfisrtr.org
 a.360doo.cn
+a.cityitsol.com
 a.wkm8.eu.org
 a01.ai-poolion.cc
 a0sev4.info
+a10.ggacdx.shop
 a10001firstlari.giize.com
 a101-aktuel.netlify.app
 a101-karacumaindirim.xyz
@@ -1464,6 +1470,7 @@ abuceke.world
 aburiciby.top
 abuwohig.world
 abuzbiirharcabitmez.duckdns.org
+ac2.gmum.shop
 acarfilo.site
 acarfilogom.com.tr
 acarfilom.com
@@ -1525,17 +1532,24 @@ adliyemahkeme.org
 adliyemaliye.org
 adm-govuz.com
 admin-create-user.v01design.it
+admin-fa.vincoterra.com
 admin-turkishairlines.ph
 admin.168.bot
 admin.akak.uk
 admin.catcoinglobal.top
+admin.chido77.xyz
 admin.chunhuating.best
 admin.dfxsj.com
 admin.diyanetisleribakanligi.vercel.app
+admin.fvbonk.buzz
 admin.hbwney.com
+admin.lesice.xyz
+admin.qelora.wang
 admin.rabbitmqpro.com
 admin.rathat.live
 admin.rkios.3372.one
+admin1.applego.shop
+admin21.fvbonk.buzz
 admins.xiongmaodaxia.top
 admirals-personal.com
 adnanoktaryedi777.duckdns.org
@@ -1623,6 +1637,7 @@ aiagentmi.com
 aiarmor.website
 aiask0912.com
 aicmlxlcmmlclxmc.kocyapimarket.net
+aigamegent.cc
 ailingk.xyz
 airbnbhk.top
 airbnbvip.top
@@ -1922,7 +1937,6 @@ andalamandddna.25772787687678.sbs
 andalamandddna.453546545434.sbs
 andmenkulkiymetler.com
 anesthesiaschool.com
-aneviirnadvm.online
 anilcicek.com
 animocabuilders.xyz
 animocacouncil.xyz
@@ -1941,6 +1955,7 @@ anndbsvrkrdprmsyn64.online
 annelergunuozll.com
 annuneeciators.info
 anpagros.com
+anpagross-online.dns.army
 anpagross.it.com
 anpagross.online
 anpagross.website
@@ -1967,6 +1982,7 @@ anvbckaslsasdc.shop
 anyevonline.com
 anygg.liquorfight.com
 anyjanyrahin.world
+anzf27.cc
 anzzacoluthic.info
 aomei.storage-data.com
 aomenest.duckdns.org
@@ -1995,6 +2011,7 @@ api.dgjm.online
 api.fallgamsterb.ink
 api.fallgganata.ink
 api.gamsterb.ink
+api.iosbtc.icu
 api.lovegwj.asia
 api.mistrune4-6.net
 api.north-star.vip
@@ -2013,6 +2030,8 @@ apltrrsanc.giize.com
 apoliticrand.org
 apoliticsurvey.com
 app.hedefborsa.com
+app.qoamxa.cam
+app.yaahaoyun.com
 app1.mom
 app123456.cyou
 app12345678.cyou
@@ -2266,6 +2285,7 @@ arzumtwtw63.com
 arzutwsdssntw.com
 arzzumstw.duckdns.org
 arzzuymmav.blogspot.com
+as.eik5.hk
 as23423s3.com
 asadasdfgasdfagtasdgasdg.store
 asaderepilo-cerefere.lol
@@ -2638,6 +2658,7 @@ b-hstarn.cfd
 b.101-kasimgece29w.org
 b.101gardsfirstd.org
 b101burdas452182.click
+b105c68a3e.zm6sck6f967ipth.live
 b2b9999.com
 b2k8v.com
 b2n8w.com
@@ -2646,6 +2667,7 @@ b35tx.com
 b3x7q.com
 b4n3p.com
 b52vn.fun
+b5ido-8qg3j96fsd1.lol
 b5w9q.com
 b6m9k.com
 b6v9d.com
@@ -2660,6 +2682,7 @@ babaskfasknw.duckdns.org
 backend-j02u.onrender.com
 backend-production-6d75.up.railway.app
 backend-tg0j.onrender.com
+backup2.vip
 bademadamnerede.xyz
 bademamcagelsene.lol
 bademamcagelsene.xyz
@@ -2703,6 +2726,7 @@ bannedfromserv.icu
 bannedfromserv.sbs
 baopoapi.icu
 bapowifuc.world
+barber.forgeagency.site
 barclaysmenkul.com.tr
 barenbdatelas.duckdns.org
 basakcicekcilik.com.tr
@@ -3230,6 +3254,7 @@ btrf36.cc
 bubuneeko.workers.dev
 bufirsatikacirmamalisinn.com
 bufirstbirkeregelir.giize.com
+bug.goicu.top
 bugece.cfd
 bugecemisafirinim.duckdns.org
 bugunbildirim.cfd
@@ -3354,6 +3379,7 @@ bywavav.online
 bz6fcc4ucnhqn8s.icu
 bzhrc.com
 c-gatepremiums.com
+c.ctcm.shop
 c.doghodl.com
 c.iweibu.com
 c.xs1.ccwu.cc
@@ -3364,13 +3390,17 @@ c0m21q.info
 c1.8r03l.com
 c1a2.top
 c2.baobeihuijia.cyou
+c2.fvbonk.buzz
 c2.installscenter.com
 c2.ios.catcoinglobal.top
 c2.ios8get.com
 c2.rplix.cc
 c2.shopreviewt.top
 c2.sould.me
+c2.vpnhub.it.com
+c277777.vip
 c288888.vip
+c2abc.yitiaolon.com
 c2k7z.com
 c2kmz.com
 c2uge9o8jb9b8dk1ty84q56.org
@@ -3499,6 +3529,7 @@ ccd47774.site
 ccfdc.com
 cch-travel.com
 cdfavwead.giize.com
+cdn-7b7acac5.asdad34ds.top
 cdn-redhatcom.serveftp.com
 cdn-redhatupdate.serveftp.com
 cdn-syncnode-server.com
@@ -3514,6 +3545,7 @@ cebteteb-subem.my-homeip.de
 cecenrandevu.duckdns.org
 cedarfenatlas.info
 cedarvalenote.info
+cedarvane47.top
 cedarvellum.info
 cedarwave.digital
 ceeompatible.info
@@ -3671,6 +3703,7 @@ cgwin7.vip
 cgwinclub.com
 cgwinplay.com
 cgwinvip.com
+ch8stgoc38.u9018.xyz
 cha.login-rthan.com
 cha.xkun.cc
 chainvex.cam
@@ -3878,6 +3911,7 @@ coramuli.gifts
 cordela-sigorta.pages.dev
 corehost.ddns.net
 corexyfi.com
+corlabstwo.shop
 corlinexa.online
 corovyx.net
 corpaccountbook.link
@@ -3966,6 +4000,7 @@ cvcvdfc3143.click
 cvfgghvccvcv.com
 cvjaerde.giize.com
 cvnsjduclss.shop
+cwconm.com
 cwmk.eu.cc
 cx99wjb.com
 cxmcnmxcmn.com
@@ -4009,6 +4044,7 @@ daltonlar.xyz
 damibygus.online
 dangelokirlin800931-e84.workers.dev
 daoweikeji.com
+dark-sword.click
 darkpc.zapto.org
 darksword.bitbrowserpro.com
 darksword.botiq.site
@@ -4043,6 +4079,7 @@ dbreferansim.com
 dcasdcv2.giize.com
 ddcasdweqwexz12.duckdns.org
 dddd3xx11212.duckdns.org
+ddmn.adstatistics.top
 ddncsoso.com
 dealfindrs.cncsinks.com
 debian-update-system.servehttp.com
@@ -4400,6 +4437,7 @@ dsjfkdsfsf.com
 dsjndfjsdkfsf.com
 dskfndsflks.com
 dsnjfjkvsjvjksdsvd.shop
+dsw.logicloft.website
 dsw.webtest.eu.cc
 dtco.ddns.net
 dtyunbs.giize.com
@@ -5632,6 +5670,7 @@ fk-94e.pages.dev
 fkdocuments.com
 fkjsnsdjfskf.com
 fl4vour.onl
+fl5.xyxy.shop
 flairvale.com
 flareru.live
 flashbasvurugiris11653343.sbs
@@ -5804,6 +5843,7 @@ fuporo.com
 futureme-juri-demo.vercel.app
 fuzulyatirimholding.com
 fuzuryh.online
+fvbonk.buzz
 fwrd-static.s3.amazonaws.com
 fxfdepa2.top
 fybizupejut.online
@@ -6247,6 +6287,7 @@ google.morelessty.com
 google.natrlyi.com
 google.webinar-cloud.com
 googleadshizmeti.gleeze.com
+googledaddy.my
 googlemeet-join.com
 googlemeet.pro
 googlepixel.abrdns.com
@@ -6342,6 +6383,7 @@ gsdgsguasdgwsda83.click
 gskill.cfd
 gsmplaza.22web.org
 gsrarackiralama.com
+gszf53.cc
 gta6ciktigibi.duckdns.org
 gtaiscoming.rest
 guach.net
@@ -6454,6 +6496,7 @@ gyzhu.com
 h-hzlirnv.cfd
 h-rndal.cfd
 h-saglkrhb.cfd
+h.pswz.shop
 h18m4.com
 h23lac.info
 h23lh8236l9h5ll3.opik.net
@@ -7259,6 +7302,7 @@ hl3s426l94246se7.opik.net
 hl53s54h462lee3s.ipv64.de
 hl54hl9ll3856533.webredirect.org
 hl859sh4sl5h46e3.giize.com
+hl8x3kjqj0f9jk6.icu
 hlakolanmalko.cfd
 hlbike1954.top
 hleknaknr.net
@@ -7373,6 +7417,7 @@ hoyadar723.workers.dev
 hpfonborsa.com
 hpnzskytrmmbradagln.duckdns.org
 hrksbrdarndvualr.cfd
+hs.w4z03.com
 hs7253h33e469lh5.api64.de
 hsarkmmmsrglma.duckdns.org
 hsb.menkulcuzdan.com
@@ -7465,6 +7510,7 @@ i.189190.cfd
 i.binaner.com
 i.jiancai008.com
 i.kuaipan.my
+i.suiobt.com
 i.vietnam852.com
 i.zhzy999.net
 i5r4z.com
@@ -7845,8 +7891,10 @@ iosadmin.wanyebao.cn
 iosapi.uutv.fun
 iosc2.aimafu.cn
 ioscx.wanyebao.cn
+iostom.duckdns.org
 iosxq.top
 iot.pansy.pw
+ip291.icu
 ipfly.supbox.xyz
 iphoneal.com
 iphonex.mjdqw.cn
@@ -8141,6 +8189,7 @@ jpslidefin.com
 jqzwex.com
 jrnjfr.info
 jrzcz.xyz
+js.apiforxwork.net
 jsac.site
 jsap.site
 jsar.site
@@ -8577,6 +8626,7 @@ knskjb.info
 kntoerksnconceans.gleeze.com
 koadsfced.giize.com
 koaskocnawokcsads.ooguy.com
+koblp.com
 koc-finans-tr.top
 koc-finans.online
 koc-finans.sbs
@@ -8671,6 +8721,7 @@ koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
 koopremygunlr.duckdns.org
 kooprmarktctvbv.blogdns.org
+kooprmarktrk.blogdns.org
 koopt.cyou
 koopt.tr
 kooptkabsntremy.duckdns.org
@@ -8912,9 +8963,11 @@ lalibation.ncclouds.com
 lalibations.opticaberl.com
 lamba.cepre-soj.shop
 lamyamerica.szfeisi.com
+land.104th.net
 land.195yum1kwg50a2vslav.org
 land.777bingos.xyz
 land.77bingos.com
+land.88fafafa.top
 land.bingo777.now
 land.k8n8.shop
 land21.fvbonk.buzz
@@ -8924,6 +8977,7 @@ lanetleruzerime1881.duckdns.org
 lanhd6549tdhse.top
 laobaba.com
 laoeskmernes.duckdns.org
+laomios.com
 lapyhomagot.world
 larchhollowco.com
 larchvalepoint.info
@@ -9075,6 +9129,7 @@ livingmist.com
 livoranx.com
 lixoraveth.click
 lizlwlanth.sharedmsform.com
+ljnetc0h7.ljnetc0h7eaqawdrv1xnfmk.online
 ljwz.site
 lk-nintynine.com
 lkklaooapaaa.shop
@@ -9124,6 +9179,7 @@ lodofagida.site
 loesvermest.duckdns.org
 lofmsfonest.duckdns.org
 log.bit728.eu.cc
+log.jzyshop.com
 logbox.hopto.org
 login-cep-teb-kredi.my-homeip.de
 login-cep-teb.finansmerkezi.online
@@ -9269,6 +9325,7 @@ m-sglikrhber.cfd
 m-sglkrndrhber.cfd
 m.catcoinglobal.top
 m.cusyn.com
+m.hhrh.shop
 m19da.com
 m1xed.onl
 m62k16ohwj7cviq.icu
@@ -9626,6 +9683,7 @@ merkezi-hekim-randevu-sistemi.xyz
 merkeziadeveyatirim.com
 merkezrent.com
 merkezsistemi.abrdns.com
+merklcx.shop
 merliva.cyou
 meroovano.workers.dev
 merso070401.site
@@ -10297,6 +10355,7 @@ newminersage.com
 newnewnew.gotdns.org
 newpayapp.com
 newpromosyon-cepteteb.my-homeip.de
+news.senydajewels.cc
 newsbandelandersa.duckdns.org
 newsbereandelat.duckdns.org
 newsbox-2026.co.com
@@ -10689,6 +10748,8 @@ online-sozlesme.e-islem-hizmet.com
 online-sozlesme.odeme-birim-10.sbs
 online-sozlesme.odeme-birimi-15.sbs
 online-sozlesme.r-onayllservishizmeti.com
+online-store.one
+online-teb-bsvr.my-homeip.de
 online-teb-promosyon.my-homeip.de
 online-teb.my-homeip.de
 online-trend.online
@@ -10753,6 +10814,7 @@ openai-ads.ai
 openai-advertisers.com
 openaiadsteam.com
 openmagic.net
+openp.net
 openrices.click
 opentraderaica.com
 opera-istanbul.com.tr
@@ -10795,6 +10857,7 @@ oryhaworiva.online
 orylozecan.site
 osahibinden.com.tr
 osakmencatdsv.gleeze.com
+osc901.top
 oscertdegree.com
 oscofneuid.com
 osdksdsndsanmsd.shop
@@ -10984,6 +11047,7 @@ pasmonest.duckdns.org
 pasta34.live
 pastacanavari.duckdns.org
 pastacibul.click
+pastwood.online
 patduggan.com
 paters-vips.mom
 patioline.waitesguide.co
@@ -11437,6 +11501,7 @@ pynomosewer.world
 pyvesurubev.world
 pzm7k2w.com
 q-parkfine.cfd
+q.cityitsol.com
 q.znnk.shop
 q1ls1ho9x7wsxlu.icu
 q2nbfinansbank.vg
@@ -12359,6 +12424,7 @@ sdjsjererkds.shop
 sdlkjfhsdfdskfds.duckdns.org
 sdr3ddedd3.com
 sdvvbebdabc.gleeze.com
+se88.lol
 seacoast5151condominium.sonicweaversinc.com
 searchora.gifts
 sec-check-it.top
@@ -12814,6 +12880,7 @@ soksoksok.com.tr
 solar-cloud-branch.pages.dev
 solaraexecutor.online
 solenntia.com
+solevanta.shop
 solidgatedomain.com
 solidwarranture-ai.uk
 solina.soleadosrl.eu
@@ -13617,6 +13684,7 @@ throwsdieepime.net
 thrygate.com
 thy2023gununde.duckdns.org
 thynovia.blog
+tianxianbaobao007.vip
 ticaret-tr.online
 tictb-webt-cept.myonlineportal.ch
 tid5nkb77919bid.icu
@@ -14416,6 +14484,7 @@ usmszmhbrdars.cfd
 usmszmhrndvus.cfd
 ustadjmagaza.duckdns.org
 ustam.cc
+usto2.icu
 usturkishairlinesphonenumber.blogspot.com
 usumatapir.space
 ut.hdojbt.info
@@ -14893,6 +14962,7 @@ westarackiralama.com
 westlorina.com
 wewjsdjada.shop
 wewrskksd.shop
+wg3ew0kld6ahu3d.icu
 wgarantimwetrebtrtr.ph
 whaleradar.ink
 whatsappidfs.duckdns.org
@@ -14981,6 +15051,7 @@ wrqrasgfqqwr.sbs
 wrtuzhgfzd.sharedmsform.com
 ws-help.help
 wslogzimbra.linkpc.net
+wtjsdwksklgnude.icu
 wufakese.online
 wufanking.com
 wulingturkiye.com
@@ -15150,6 +15221,7 @@ www-debycpte-tb-weptan.myonlineportal.ch
 www-denizbank-at.translate.goog
 www-deployteb-ayricalikli-dunya.myonlineportal.ch
 www-detail-cptb-ayrica.myonlineportal.ch
+www-detailog-cpt0-ay2r0calk.myonlineportal.ch
 www-detailtb-seeweb-cepte.myonlineportal.ch
 www-detaycepte-ayrica.myonlineportal.ch
 www-detaytb-cepte-gir.myonlineportal.ch
@@ -15311,6 +15383,7 @@ wwwww0.sbs
 wxqzav.com
 wyllza.com
 x.appleios.icu
+x.hxvu.shop
 x.trustx.cc
 x1jyxo2t89i6lm4.icu
 x4r7z.com
@@ -15422,6 +15495,7 @@ xsjyt.buzz
 xss.xs1.ccwu.cc
 xtancoskanmsa.gleeze.com
 xtmx.cc
+xtqbbtv.cm
 xu59ur.info
 xwdhwse8ql.route64.de
 xwlink.cloud
@@ -15432,6 +15506,7 @@ xxjij.com
 xxjkxsoenton123nsqa1234nnd.duckdns.org
 xxkren.hkg.bcebos.com
 xxxsc168.top
+xy0vqy7eiqv4rpvcxy.lol
 xyrqaventhryxion.cyou
 xyrqenthavolixium.rest
 xyzglobal.org
@@ -15804,6 +15879,7 @@ zeyil-sbm.com
 zfrj9rqvuu8nvkf.icu
 zgrristt.lxi.be
 zhangnan.com
+zhaocaojinbao.com
 zhcnn.com
 zhifabiao.com
 zhifu.tronide.cc
@@ -15864,6 +15940,7 @@ zmrkcalss.shop
 zmrskdjasfd.shop
 zmxzcnemds.shop
 znav16.info
+znnk.shop
 zodekomog.online
 zofodore-lilolisore.lol
 zohupysanosa.info
