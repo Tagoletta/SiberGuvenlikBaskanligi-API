@@ -618,7 +618,6 @@
 1339500385355.duckdns.org
 13395003853566003.duckdns.org
 13395003853fark.duckdns.org
-1379889898999899098.duckdns.org
 1379889898999899099.duckdns.org
 13798898989998990995.duckdns.org
 13798898989998990996.duckdns.org
@@ -1024,6 +1023,7 @@
 41697612596622.cloud
 421412421412124.duckdns.org
 42213212254122455122455224590.xyz
+42213212254122455122455224591.xyz
 42942949256.com
 429472ae25.nxcli.io
 4312211422245222224552245590.xyz
@@ -2122,7 +2122,6 @@ aktfburda.sbs
 aktflercdnbers.giize.com
 aktifbanklogin.ph
 aktifdyb.com
-aktivasyonlinkibasvurusu.duckdns.org
 aktradeall.com
 aktradeup.com
 aktuel-bim-bim.duckdns.org
@@ -4653,8 +4652,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4960,6 +4959,7 @@ corplegalassistdoc.pro
 corporateitservicellc.onmicrosoft.com
 corralos.beer
 coserflwang.com
+costurkey-tr.com
 cotiellavigia.com
 couplelens.com
 covenya.shop
@@ -5400,7 +5400,6 @@ dijitalonline-kapinda.duckdns.org
 dijitalonline-sepetsiparis.sbs
 dijitalpara.online
 dijitalsepet-online.sbs
-dijitalsiparis-hizlial.sbs
 dijitalsiparis-kampanyasi.sbs
 dijitalsiparis-online.sbs
 dijitalsiparisler-kapinda.duckdns.org
@@ -5695,6 +5694,7 @@ e-hizmetler-40.sbs
 e-imza-filo.com
 e-manuals.net
 e-mobile.my-homeip.de
+e-nabiz-mhrs-randevu.lol
 e-patsturkpatent.org
 e-rndval.cfd
 e-rndval.com
@@ -6173,6 +6173,7 @@ emekrentacar.net
 emezepefoga.company
 emidas.pro
 emiondafe.giize.com
+emiracicekcilik.co
 emittersnitsnides.net
 emkliprmsynnfrstt.online
 emlakatasehirrrssl.duckdns.org
@@ -8388,6 +8389,7 @@ haberlerinizbizden.onlineumrecekilisi.xyz
 habersayfa12361231.sbs
 habersayfalari176234234.sbs
 habersayfalari234754.sbs
+haburadadad.com
 habynujolo.company
 hadfhadfh.xyz
 hadibasvurus.duckdns.org
@@ -8727,7 +8729,6 @@ herzamanburadarandevu.com
 herzamansizlerleyiz.online
 hesapavantaji.cyou
 hesapbizden.net
-hesapli.online
 hesaplikasabim.site
 hesaplikasabim.world
 hesaplikasap.site
@@ -9863,6 +9864,7 @@ intbasvrularimsubweb09.cfd
 intbasvrularimsubwebb02.cfd
 intbasvrularimsubwebb1.cfd
 integratedsso.com
+intelij.cv
 intentionallydurable.site
 intentionallyevaluated.site
 interact-stating-battle-seniors.trycloudflare.com
@@ -12798,6 +12800,7 @@ mooibldeni.duckdns.org
 moonhop.cc
 moonlitapi.cc
 moooooooooooops.cv
+mops.to
 morentina.com
 morgangentleman.com
 morganstbftanley.vu
@@ -12855,6 +12858,7 @@ msenonline.live
 mserehele.duckdns.org
 msfile.online
 mshrhizlislemler.online
+msicenterservice.com
 msidweb.com
 mskgov.com
 mskoanctras.theworkpc.com
@@ -13041,7 +13045,6 @@ ncalb1rzb2rq5-3zdx1.app
 ncclouds.co
 ncclouds.com
 ncfncmd.shop
-ncminvestmenkuldegerler.com
 ncrzun.eu.cc
 nds.cool
 ndsandsajdjsad.shop
@@ -15056,6 +15059,7 @@ referans-infomenkul.pro
 referans-infoyatirim.pro
 referansdunyamportfoy.com
 referansesube.com
+referansesubegiris.com
 referansgiris.pro
 referansicbc.com
 referansin-foyatirim.com
@@ -15630,6 +15634,7 @@ sahibinden-get.mobilservisleri-43.sbs
 sahibinden-get.mobilservisleri-45.sbs
 sahibinden-get.mobilservisleriniz-11.sbs
 sahibinden-get.mobilservisleriniz-3.sbs
+sahibinden-get.online-alisveris-onayin89.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
 sahibinden-get.servis-islemler-15.sbs
@@ -17630,6 +17635,7 @@ tgg-t10.com
 tgg-t10x.com
 tgg-turk.com
 tghehelinesgs.duckdns.org
+tgpldgfbchfjshfbvb.icu
 tgxmessenger.com
 th.mbyc8h.info
 thailisting.net
@@ -18372,6 +18378,7 @@ tuvrand.dnsup.net
 tuvrandanvernede.com
 tuvrandanvernede.online
 tuvrandevus.webredirect.org
+tuvranduvut.lol
 tuvremuayrelerin.com
 tuvsadvebirliklerileburadamuane.com
 tuvsudilearaclarburadasuperr.com

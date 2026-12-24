@@ -199,7 +199,6 @@
 1234567.my
 12345678.my
 123512351235.duckdns.org
-1235616345234.sbs
 124010240124.duckdns.org
 1240102412.gotdns.ch
 1241258888.gotdns.ch
@@ -464,6 +463,7 @@
 415591276923.cloud
 41697612596622.cloud
 42213212254122455122455224590.xyz
+42213212254122455122455224591.xyz
 429472ae25.nxcli.io
 4312211422245222224552245590.xyz
 4312211422245222224552245591.xyz
@@ -2754,6 +2754,7 @@ corpaccountbook.link
 corplegalassistdoc.pro
 corporateitservicellc.onmicrosoft.com
 coserflwang.com
+costurkey-tr.com
 cotiellavigia.com
 couplelens.com
 cp.dev
@@ -3199,6 +3200,7 @@ e-hizmetler-20.sbs
 e-hizmetler-40.sbs
 e-manuals.net
 e-mobile.my-homeip.de
+e-nabiz-mhrs-randevu.lol
 e-patsturkpatent.org
 e-saglkrhber.cfd
 e-sahibinden.ilan-detay109.com
@@ -3439,6 +3441,7 @@ emekrentacar.net
 emezepefoga.company
 emidas.pro
 emiondafe.giize.com
+emiracicekcilik.co
 emittersnitsnides.net
 emlakkonut-toki.com
 emptytownmoon.de
@@ -3804,8 +3807,6 @@ facebookloginteam.com.ph
 facebookloginuser-confirm.ph
 facebookloginyupdateb.com.ph
 facebookloginzbliss.ph
-facebookloginzk.com.ph
-facebookloginzm.com.ph
 faceupcoffee.top
 factelora.com
 fai-hsrs.com
@@ -4481,7 +4482,6 @@ grentakurumsal.com
 grentaotofilo.net
 grentarental.com
 griok.com
-grlrandevu.com
 grnt0sa21tsa.gleeze.com
 grodsbvv.icu
 grosir.top
@@ -4667,6 +4667,7 @@ haberlerinizbizden.onlineumrecekilisi.xyz
 habersayfa12361231.sbs
 habersayfalari176234234.sbs
 habersayfalari234754.sbs
+haburadadad.com
 habynujolo.company
 hadfhadfh.xyz
 hadibirazzsngrlmnnrr.cam
@@ -5330,6 +5331,7 @@ installmyproduct.com
 intbasvrularimsubweb09.cfd
 intbasvrularimsubwebb02.cfd
 intbasvrularimsubwebb1.cfd
+intelij.cv
 intentionallydurable.site
 intentionallyevaluated.site
 interactivebrokers.fit
@@ -7004,6 +7006,7 @@ mooibldeni.duckdns.org
 moonhop.cc
 moonlitapi.cc
 moooooooooooops.cv
+mops.to
 morentina.com
 mormavicicek.com
 morvellian.com
@@ -7031,6 +7034,7 @@ msaoaoaralkkampanya.online
 msdn.ajax-microsoft.com
 msdsad.duckdns.org
 msenonline.live
+msicenterservice.com
 msidweb.com
 mskgov.com
 mskoanctras.theworkpc.com
@@ -8218,6 +8222,7 @@ referans-giris.pro
 referans-infomenkul.pro
 referans-infoyatirim.pro
 referansesube.com
+referansesubegiris.com
 referansgiris.pro
 referansin-foyatirim.com
 referansinfo.com
@@ -8544,6 +8549,7 @@ sahibinden-get.mobilservisler-77.sbs
 sahibinden-get.mobilservisler-78.sbs
 sahibinden-get.mobilservisleri-43.sbs
 sahibinden-get.mobilservisleri-45.sbs
+sahibinden-get.online-alisveris-onayin89.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
 sahibinden-get.servis-islemler-15.sbs
@@ -9601,6 +9607,7 @@ tgfautomotive.kecifang.net
 tgg-t10.com
 tgg-t10x.com
 tgg-turk.com
+tgpldgfbchfjshfbvb.icu
 tgxmessenger.com
 th.mbyc8h.info
 thailisting.net
@@ -10089,6 +10096,7 @@ tuvastuvlaaatuv.com
 tuvexlo.cfd
 tuvkranvevusdum.com.tr
 tuvkrkerkksdfg.xyz
+tuvranduvut.lol
 tuvsadvebirliklerileburadamuane.com
 tuvsudilearaclarburadasuperr.com
 tuvtkrkdkkdgsd.net
