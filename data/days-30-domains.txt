@@ -2336,7 +2336,6 @@ fifozadof.world
 figgarofran.com
 fikstr.ne.olursa.sizde.ffas2dasqw.click
 file-installer.cc
-file-market.com
 file-yeni.duckdns.org
 file.marketbugun.cfd
 filealisveris.teb.com.se
@@ -3289,7 +3288,6 @@ kajkasfnasn.com
 kalimeraaliihsan.duckdns.org
 kalwndkwn.gotdns.ch
 kamexon.com
-kampanya1o1de.onnumaramalabii.online
 kampanyaarzumindirsim.com
 kamuarabulucu.org
 kamudavadosyalari.org
@@ -5665,6 +5663,7 @@ tog.re
 togg-basvuru.org
 togg-kredi-basvurum.netlify.app
 togg-tasit-kredileri.com
+togg.netlify.app
 toggkredibasvurum.netlify.app
 toggsatis.online
 tohotsohtosml.click
@@ -6424,7 +6423,6 @@ yapkredi-tr.com
 yapppi.duckdns.org
 yapppi.webredirect.org
 yasamrehberkutusu.info
-yasamvegundemim.net
 yasemincicek.com.tr
 yatirimfinansman.pro
 yayinlar-tubitak-gov-tr.translate.goog
