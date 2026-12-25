@@ -1,6 +1,7 @@
 000000--3.blogspot.com
 0000000---3.blogspot.com
 0000000--3.blogspot.com
+00000000---3.blogspot.com
 0000000055555.duckdns.org
 000rl.link
 001002.duckdns.org
@@ -1827,6 +1828,7 @@ alisveris-sepetinde-10.sbs
 alisveris-sepetinde-15.sbs
 alisveris-sepetinde-20.sbs
 alisveris-sepetinde-25.sbs
+alisveris.my-homeip.de
 alisveriscebinde.store
 alisverisde.click
 alisverisepet-islem-10.sbs
@@ -2921,6 +2923,7 @@ bementlaw.ncclouds.com
 benaxceace.giize.com
 bendenaldiginiziyerinekoyun.sbs
 bendenynarvdalsn.lol
+benettonshopturkiye.com
 benim-teb-bankam.myonlineportal.at
 benimdedembirnine.duckdns.org
 benimevimbasvuru.com
@@ -3829,6 +3832,7 @@ cl-app.beer
 claira.ink
 claremcfaulltc.szfeisi.com
 clariven.gifts
+clarksturkiyemagaza.com
 clarozenvix.com
 claude-ads-beta.com
 claude-ads-invitations.com
@@ -3901,6 +3905,7 @@ cnybrainandspine.coserflwang.com
 co-binance.com
 coacsaleuk.com
 cobaltgrove.online
+cocacola-turkiye.com
 codeonicinc.com
 codes-team.com
 cognithic.com
@@ -3968,6 +3973,8 @@ corovyx.net
 corpaccountbook.link
 corplegalassistdoc.pro
 corporateitservicellc.onmicrosoft.com
+corteiz-tr.com
+corteizturkiye.com
 coserflwang.com
 costurkey-tr.com
 cotiellavigia.com
@@ -4177,6 +4184,7 @@ denizbank-bireysel.vercel.app
 denizbank-bireysel.web.app
 denizbank-tahsilat-test.freyavoice.workers.dev
 denizbank.bonusbasvur.cfd
+denizbank.kredibasit.com
 denizbank.mobilbasvur.cfd
 denizbank.ozelekran.cfd
 denizbankdestek.com
@@ -5718,6 +5726,7 @@ firstlrdunyasi.duckdns.org
 firstsepeti.sbs
 firuzecicekcilik.com
 fissler-turkiye.com
+fisslerturkiye.com
 fitrecorscs.help
 fixstuanceos.xyz
 fiyatinigorunceinanamayacaksin.xyz
@@ -5788,6 +5797,7 @@ flyer-grades-slight-policies.trycloudflare.com
 flyfun.cc
 flygtrmcs.com
 fmfis-sharepoint-fallsmetal.cncsinks.com
+fmronls.com
 fmvncjdljs.shop
 fn.aerosourceasia.com
 fncymdjsyr.shop
@@ -5827,6 +5837,8 @@ fountaincatering.sbs
 frankyybabasahalaratekrargeld.xyz
 frawlix.com
 frdgdwqdw.duckdns.org
+fredperry-turkiye.com
+fredperryturkiyes.com
 free-turkishairlines.ph
 freebeiye.eu.org
 freedata-giveaway.com
@@ -5989,6 +6001,7 @@ garanti-servis-noktasi.cloud
 garanti-varlik-merkezi.cloud
 garanti-yatirim-destek.cloud
 garanti.abrdns.com
+garanti.kredibasit.com
 garantiadresfinans.cloud
 garantianindacozum.cloud
 garantianindaonay.cloud
@@ -6503,6 +6516,7 @@ gustonmartinez.duckdns.org
 guvence-mobil.com
 guvencicek.com
 guvende-ilans-get.xyz
+guvende-sepetin-online-12.sbs
 guvende-sepetin-online-24.sbs
 guvende-sepetin-online-5.sbs
 guvendesepetimnet.shop
@@ -6923,6 +6937,7 @@ hepsijeti1453nk.duckdns.org
 hepsissaldnrb.com
 her.koeln-gastro.com
 heranheryerde-ekstra.com
+herbalife-turkiye.com
 herdammhs.duckdns.org
 heredacigepy.com
 herhangi.feints.cfd
@@ -8507,6 +8522,7 @@ kfkwrfdd.xyz
 kgm-gom.cfd
 kgm-gov.biz
 kgm-gov.onl
+kgm.gptcg.eu.cc
 kgm.ukyaj.cc
 kgm460.top
 kgmgom.cfd
@@ -9361,6 +9377,7 @@ luodiy.shop
 luomeng.com
 lupinarackiralama.com
 luqiuid91.com
+lutfenbekleyiinyukleniyor399501.blogspot.com
 lutfenbekleyiinyukleniyor39956.blogspot.com
 lutfenbekleyin789.blogspot.com
 lutfenbekleyinyukleniyor306.blogspot.com
@@ -10404,6 +10421,7 @@ nervacvec.opik.net
 nesbebandelarte.duckdns.org
 nescr.online
 neselievler.com
+nespressoturkiye.com
 nesrincicek.com
 nestledawn.org
 neswnsssn.click
@@ -11278,6 +11296,8 @@ pindlewave.com
 pinecrestia.online
 pinekoskim.giize.com
 pinkfels.shop
+pinkpalmpuff-turkiye.com
+pinkpalmpuffturkiye.com
 piranlarrent.online
 pirantech.sbs
 pitanie.top
@@ -11578,7 +11598,10 @@ publish.email
 publishtb-cptayrica1-stin.myonlineportal.ch
 puhomu.com
 pulharc.com
+pullandbearturkiye.com
 pulse.spiritlink.lol
+puma-turkiye.com
+pumaromaturkiye.com
 pumpinlil.top
 puntoinformativo.live
 purlearn.top
@@ -12454,6 +12477,7 @@ saliyildizlariburda.duckdns.org
 salmon-jenna-50.tiiny.site
 saltanatcicek.com
 samoaworshipcentre.shop
+samsoniteturkiye.com
 samsosi.net
 samuraiayikrsnnnz.duckdns.org
 samuraiaykkolnnn.duckdns.org
@@ -12887,6 +12911,7 @@ sk.4n6wgt.info
 sk.7yp9nc.info
 skdijital.com
 skdkasdasda.shop
+skechersturkiyefiyati.com
 skeegulduz.blog
 skibidiproliv.com
 skibidistealer.team
@@ -14306,6 +14331,7 @@ tuhuguferedesedilo.homes
 tuketimhicbukadarkolayolmamisti.cfd
 tun10.bookprecisionguide.sbs
 tupegu.com
+tupperware-turkiye.com
 turbowave45.com
 turbrelaytrx-ai-es.com
 turingbuilders.xyz
@@ -14611,6 +14637,7 @@ usturkishairlinesphonenumber.blogspot.com
 usumatapir.space
 ut.hdojbt.info
 ut.w7ywfw.info
+utanckeosn.gleeze.com
 utosekn24c.giize.com
 uu-whatsapp.com
 uu01webzoom.us
@@ -15671,6 +15698,7 @@ yapidijital.cyou
 yapidijital.top
 yapifinance.fun
 yapikre4disubesigiris.com.ph
+yapikredi.kredibasit.com
 yapikredibireyselmobileorgtr.vercel.app
 yapikredidijitalkampanya.vercel.app
 yapikredifaizsiz.urganltd.com
