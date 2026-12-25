@@ -6344,7 +6344,6 @@ gratis.nexiapy.com
 gratis.ploteando.com
 gratis.poloniacruz.com
 gratis.raspberrydevice.com
-gratis.rataforo.com
 gratis.ruffson.com
 gratis.stevenhickson.com
 gratistebugun.com
@@ -6615,7 +6614,6 @@ haberler4922248.sbs
 haberler4923648.sbs
 haberler531112.sbs
 haberler56311.sbs
-haberler56321.sbs
 haberler6723728.sbs
 haberler73452.sbs
 haberler73534.com
@@ -7325,7 +7323,6 @@ hmb.adspsp.com
 hmb.descripten.site
 hmb.huevo.com.ar
 hmb.xn--nckgh0pyb4cb0662e1q7a8zc.com
-hmbakanlikvezne.com
 hmbdosya.net
 hmbdosya.org
 hmbmaliisler.online
@@ -7754,6 +7751,7 @@ informehoy.live
 infostreamzo.com
 infosuport.com
 infotelegram.org
+infoterix.com
 infotrsk.casa
 infoupdate-it.top
 infoyatirim.51-79-38-248.sslip.io
@@ -10631,6 +10629,7 @@ odemehizmetleri.online
 odemehizmetleri.rest
 odemehizmetleri.xyz
 odemeonayli-tr.online
+odgiris.app
 odgiris.com
 odreferans.com
 odreferansportal.com
@@ -13525,7 +13524,6 @@ teb-ayrica.my-homeip.de
 teb-bank-promosyon-emekli.myonlineportal.ch
 teb-bankas-login.my-homeip.com
 teb-basvuru.mobil-bankacilik.site
-teb-com-tr-emekli-promosyon.myonlineportal.de
 teb-com-tr-promo.internet-subesi.site
 teb-com-tr.internet-subesi.site
 teb-com-tr.mobil-bankacilik.site
@@ -14319,7 +14317,6 @@ tvs-randvenuzs.site
 tvtr-randevu.web.app
 tvtrarcmynb.sbs
 tvtrkkkrdnvvvuu.duckdns.org
-tvtrkmafylari.duckdns.org
 tvtrkmynexx.duckdns.org
 tvtrkogren.org
 tvtrkrndv.duckdns.org
@@ -15142,7 +15139,6 @@ www-cebte-tvb-ony.myonlineportal.ch
 www-cebteteb-promosyonu-com.my-homeip.de
 www-cep-on-btb.myonlineportal.ch
 www-cep-on-tb.myonlineportal.ch
-www-cepdetep-com-tr.my-homeip.de
 www-cepdetep-com.myonlineportal.ch
 www-cepl-tvb-dolu.myonlineportal.ch
 www-cept-b-on.myonlineportal.ch
