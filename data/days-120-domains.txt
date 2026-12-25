@@ -1167,7 +1167,6 @@
 5384328.sbs
 541251765.cloud
 54126694271275.cloud
-5426554265521.duckdns.org
 5430811591840151.sbs
 543543534534.sbs
 5435663434565.sbs
@@ -4744,8 +4743,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -12486,7 +12485,6 @@ mhmhmmrsms.click
 mhmrmermrems.duckdns.org
 mhmrmsenszlerebzm.mywire.org
 mhmrmsrnzlerle.giize.com
-mhmsl.com
 mhnbfsdfgs.sbs
 mhr-sfr.cfd
 mhr-sonlinex.sbs
