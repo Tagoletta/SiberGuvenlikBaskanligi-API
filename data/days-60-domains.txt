@@ -1537,7 +1537,6 @@ arorafabrika.com
 aroraonlinecomtr.online
 arorayedekparcalarim.com
 arorayedekparcamagaza.com
-arorayedekparcamagazasi.com
 arorayedekparcamerkezi.com
 arrosna-static.s3.amazonaws.com
 artanticaret.com
@@ -2993,7 +2992,6 @@ denizfinansman.cfd
 denizgiyimist.store
 denizgiyimmagaza.duckdns.org
 denizmenumglrls.vercel.app
-denizonlinebasvur.duckdns.org
 denizonlinemenum.vercel.app
 denmarkh.shop
 denvor.cyou
@@ -10366,7 +10364,6 @@ umatchai.com
 uml1yy.info
 umndfn89343.click
 umomazowypu.online
-umre-basvurukatilimi.vercel.app
 umttlsche01.cc
 umudimimu.online
 umutcanwuooppinadsde.xyz
