@@ -1035,6 +1035,7 @@
 42213212254122455122455224594.xyz
 42213212254122455122455224595.xyz
 42213212254122455122455224596.xyz
+42213212254122455122455224597.xyz
 42942949256.com
 429472ae25.nxcli.io
 4312211422245222224552245590.xyz
@@ -2123,7 +2124,6 @@ akbanknextintpre.vercel.app
 akbankplayablevercel.vercel.app
 akbankumre.org
 akbnk.win
-akbnkpk.cfd
 akdenizli.online
 akdenora.online
 akeepleiadfavus.top
@@ -3021,7 +3021,6 @@ asncxbyaaasdanala.8796451654165333.sbs
 asncxbyaaasdanala.8889655532144.sbs
 asncxbyaaasdanala.894734547864156.sbs
 asncxbyaaasdanala.9479845619688.sbs
-asncxbyaaasdanala.995444566222.sbs
 asnjfjnwddq.duckdns.org
 aspd-l-arc.myonlineportal.ch
 aspentrekgoods.org
@@ -6566,7 +6565,6 @@ evlerbenimilk.com
 evlerimbasvurubenim.com
 evolutionapi.click
 evrak-dogrulama-uyap.vercel.app
-evraksorgu.com
 evrenapi.xyz
 evrenium.xyz
 evrensorgupaneli.click
@@ -8016,6 +8014,7 @@ goldencarfilo.com
 goldienove.com
 goldpartyminetgy1694.duckdns.org
 goldplusavs.com
+golgearackiralama.com
 gomesnetrelers.duckdns.org
 gomestlerkst.duckdns.org
 gomqs1.info
@@ -9241,7 +9240,6 @@ hizligecsdoldurma.art
 hizligelir.duckdns.org
 hizligirisimbbva.top
 hizliidanismanliik.com
-hizliidanismannliklar.com
 hizliislem.net
 hizliislemler.abrdns.com
 hizliislemlerr.art
@@ -9405,7 +9403,6 @@ hofelkmenst.duckdns.org
 hofesmensetjer.duckdns.org
 hofesnesmtkerk.duckdns.org
 hojesjelretekset.duckdns.org
-hojesnadfetrese.duckdns.org
 hojesterser.duckdns.org
 hoka-turkiye.com
 hokayakabiturkiye.com
@@ -10913,7 +10910,6 @@ kkoopmar2.duckdns.org
 kkoperatftarmmarket.blogdns.com
 kkopmar22.duckdns.org
 kktcedevlet.console.icont.ai
-kladenslesdwa.duckdns.org
 klasmansmcs.click
 klasmanssld.click
 kleenghjah.com
@@ -15545,7 +15541,6 @@ s-guvenlisatisonay.com
 s-okarketlerin.shop
 s-param-guvende.s-onayi-tr.sbs
 s-paramguvende.bilgi-urundetayi.online
-s-paramguvende.urunhizmetleri.online
 s-siparisonaylama.com
 s-sozlesmen.alisverslersepet-1.sbs
 s-sozlesmen.e-islem-hizmet.com
@@ -15743,7 +15738,6 @@ sahibinden-get.mobilguvenle.sbs
 sahibinden-get.mobilhizmetlerim1.sbs
 sahibinden-get.mobiliservis.com
 sahibinden-get.mobilsepetalim-15.online
-sahibinden-get.mobilsepetalim-25.online
 sahibinden-get.mobilsepetalim-35.sbs
 sahibinden-get.mobilsepetalim-40.sbs
 sahibinden-get.mobilsepetlerim1.com
@@ -15886,7 +15880,6 @@ sahibinden-paramguvende.tr-siparisget.online
 sahibinden-paramguvende.tr-urun-detayi.online
 sahibinden-paramguvendec.duckdns.org
 sahibinden-paramguvendesartlar.duckdns.org
-sahibinden-s-paramguvende-getilan.gt.tc
 sahibinden-sepet.guvendesistemnet.shop
 sahibinden-sepet.guvendeticaretnet.store
 sahibinden-sepet.onlinesepetimde.shop
@@ -18545,7 +18538,6 @@ tuvtrkrandvualma.web.app
 tuvtrkrandvubrdan.web.app
 tuvtrukaracmuayne.web.app
 tuvtrurkakdddsa.net
-tuvtukrmuayne.govt.hu
 tuvturk-ad.online
 tuvturk-bra.online
 tuvturk-kd.online
