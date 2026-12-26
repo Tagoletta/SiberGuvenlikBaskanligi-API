@@ -3875,7 +3875,6 @@ birfilo.online
 birgulcicekci.com
 birimmahkeme.org
 birimportal.org
-birimsorgu.org
 birimtc.org
 birisineozeldegilbutunhalkaozel.sbs
 birlik.digital
@@ -12865,7 +12864,6 @@ mobildeniz.trdnz.cfd
 mobildeniz.yeniyilaozel.cfd
 mobile-cep.my-homeip.de
 mobile-cepteb.online
-mobile-digital.shop
 mobile-facebook.com.ph
 mobile-grs.my-homeip.de
 mobile-sube-cepte.my-homeip.de
@@ -19308,7 +19306,6 @@ web-tr-islemlerim-getalisveris.online
 web-tr-islemlerin-getalisveris.online
 web-vodafone.netlify.app
 web.berkad.online
-web.evsahibibasvuru.com
 web.miomio.me
 web.miomioz.xyz
 web.mugmlo.lol
