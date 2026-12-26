@@ -226,7 +226,6 @@
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.extra-cepte-blog.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.marketsepeti.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.sepetra-tr.online
-101-extra-sadece-bugune-ozel-mobil-alisveris-sepet-tr.max-shop-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-firsat-indirimleri-tr.trendceps.online
@@ -3278,6 +3277,7 @@ avshemenkiralama.com
 avshepyaninda.com
 avshizlikirala.com
 avsilecomtr.com
+avskeygo.com
 avskirala.online
 avskiralama.org
 avskiralama724.com
@@ -6431,7 +6431,6 @@ esube-teb-com-tr.my-homeip.de
 esube-teb-com-tr.myonlineportal.de
 esube-teb-online.my-homeip.de
 esube.cepteteb-online.com
-esube.fbreferans.com
 esube.fibvportfoy.com
 esube.misyongroup.com
 esube.osmnlportfoy.com
@@ -9196,6 +9195,7 @@ hizliarabakiralama.net
 hizliarabanikirala.com
 hizliarabanikirala.online
 hizliaracfilom.net
+hizliaracim.net
 hizliarackirala.com
 hizliarackirala.com.tr
 hizliarackiralama.com.tr
@@ -10683,6 +10683,7 @@ karpanel.space
 karparenda.click
 karsamansa.click
 kartalbasvurux12.duckdns.org
+kartalkiralama.com
 kartepara.click
 karteparta.click
 karttbassvr.com
