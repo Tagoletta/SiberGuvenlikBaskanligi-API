@@ -436,7 +436,6 @@
 124215151512.duckdns.org
 1245665444.duckdns.org
 1249124919.duckdns.org
-124992004888522.webredirect.org
 125122151251.duckdns.org
 125125125.duckdns.org
 1251557647511726.net
@@ -1675,6 +1674,7 @@ akraantalyafrontdesk.com
 akrafrontdesk.com
 akrahoteltr.sbs
 akronesthermalspa.com
+aksarackiralama.com
 akszvm-gaedphsd-hredsggdsp.sbs
 aktaring.online
 aktfburd.shop
@@ -2607,6 +2607,7 @@ avsotomobilkirala.com
 avsotomobilmerkezi.com
 avsotomobiltr.com
 avsotomotivkirala.com
+avsotomotivtr.com
 avsotomotivturkiye.com
 avsotorentacar.com
 avsotorentacar.online
@@ -3580,7 +3581,6 @@ cep-101-mobil-sadece-online-ozel-indirimler-tr.online
 cep-internit-sube.my-homeip.de
 cep-te-tebden.my-homeip.de
 cep-teb-login.my-homeip.de
-cep-tebde-emekli.myonlineportal.ch
 cep.my-homeip.de
 cep.teb.com.se
 cepapsdpasd.duckdns.org
@@ -5550,6 +5550,7 @@ fikstr.ne.olursa.sizde.ffas2dasqw.click
 file-alisveris.my-homeip.de
 file-installer.cc
 file-market.com
+file-toptangida.my-homeip.de
 file-yeni.duckdns.org
 file.archat.us
 file.dgjm.online
@@ -7889,7 +7890,6 @@ internet-sube-cepteteb.my-homeip.de
 internet-sube.my-homeip.de
 internet-subesi-cepteteb.my-homeip.de
 internet-subesi.site
-internetsubbbeee.duckdns.org
 internetsube.auth-service.info
 intra.courses
 intranet.diyanetisleribakanligi.vercel.app
@@ -11519,7 +11519,6 @@ ptt.mobilservisler-34.sbs
 ptt.mobilservisler-75.sbs
 ptt.mobilservisleri-42.sbs
 ptt.mobilservisleri-44.sbs
-ptt360avm.com
 pttavm-bireysel-siparis.com
 pttavm-hemen-siparis.com
 pttavm-hemenogrenin.web.app
@@ -12009,6 +12008,7 @@ roleplayyasak.duckdns.org
 rollcyrentacars.online
 rolling-arabic-words-crossing.trycloudflare.com
 romenstlerkest.duckdns.org
+ronskurumsalfilo.com
 rooakcnmanskdasdg.theworkpc.com
 rootechglobal.com
 rootsblowers.co.in
@@ -12328,9 +12328,7 @@ sahibinden-getilan.islemler-webtr-getalisveris.online
 sahibinden-getilan.tr-alisveris-web-getislemler.online
 sahibinden-getilan.tr-alisveris-webislemler-get.online
 sahibinden-getilan.tr-web-alisveris-get-islemler.online
-sahibinden-getilan.tr-webalisveris-tr-getislemler.online
 sahibinden-getilan.tr-webalisverisler-tr-getislemler.online
-sahibinden-getilan.tr-webislemler-tr-getislemler.online
 sahibinden-getilan.web-tr-islemlerim-getalisveris.online
 sahibinden-guvende.info
 sahibinden-guvenli-odeme-ikinci-el-alisveris-ilan22738392.workers.dev
@@ -12507,7 +12505,9 @@ saphindenparaamguvnde1998.duckdns.org
 sapiente-dolores-non.top
 sapir-oi.ftwestseattle.com
 sariyerharbiilili-53757851f232.herokuapp.com
+sarkurumsalfilo.com
 satano.xyz
+satfilo.com
 satnrkw.click
 satrkms.click
 savcilikevrak.org
@@ -14025,6 +14025,7 @@ toplutokikonutlar.com
 topno1.cyou
 topoz.online
 toppersaleclub.shop
+toptan-file.my-homeip.de
 toptancinizburada.sbs
 toptangida-file.my-homeip.de
 toptangida.my-homeip.de
@@ -14102,7 +14103,6 @@ tr-web-islemler-tr-getalisveris.online
 tr-webalisveris-tr-getislemler.online
 tr-webalisverisler-tr-getalisveris.online
 tr-webalisverisler-tr-getislemler.online
-tr-webislemler-tr-getislemler.online
 tr.cepteteb-online.com
 tr01.consequuntur-fugit-sequi.top
 tr1.possimus-deserunt-at.top
@@ -15503,6 +15503,7 @@ www-thattb-remotevp-info01.myonlineportal.ch
 www-thatytb-remotevp-info.myonlineportal.ch
 www-thatytb-remotevp-info21.myonlineportal.ch
 www-this-careervp1-veptany.myonlineportal.ch
+www-thisbt-cptayr-tanveb2.myonlineportal.de
 www-toltb-ceptd-ayrica.myonlineportal.ch
 www-tooltb-accuary-cepte.myonlineportal.ch
 www-toolytb-cepte-extend.myonlineportal.ch
@@ -16018,7 +16019,6 @@ zcz7741.site
 zdf1asacror4xnf.icu
 zeguzysu.online
 zehrasoftdanismanlik.space
-zeloriaquadsok.com
 zeluspanel.online
 zeluspanelveriyoruz.click
 zelussorgupaneli.xyz
