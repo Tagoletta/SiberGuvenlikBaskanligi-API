@@ -1582,7 +1582,6 @@ cepteteb-internit-sube.my-homeip.de
 cepteteb-kredim.my-homeip.de
 cepteteb-mobile.my-homeip.de
 cepteteb-mobilem.my-homeip.de
-cepteteb-mobilim.my-homeip.de
 cepteteb-online.com
 cepteteb-subem.my-homeip.de
 ceptetebli-mobil.my-homeip.de
@@ -2367,7 +2366,6 @@ filealisveris.teb.com.se
 fileaslvgunleri.giize.com
 filebayisindenozeller.giize.com
 filebayssongun.giize.com
-filebinsubesin.sbs
 filecentral2027marketing.sbs
 fileekonomikalisverisplatformumarket.shop
 fileexpress724market.rest
@@ -2375,7 +2373,6 @@ filegenelurunler360market.rest
 filegunsnubizhhizmet.giize.com
 filegunsonuhizmetleri.giize.com
 fileguvenilirticaretmerkezimarket.cfd
-filehingulsubes.sbs
 fileileonlineteslim.com
 filekagisnina3nafismvs.sbs
 filekaignaviafnccrasd.sbs
@@ -3860,7 +3857,6 @@ marketbloom.vip
 marketbugun.cfd
 marketformicheal.com
 marketkapida.cfd
-marketsiparisfile.xyz
 marketspark.top
 marketvoyager.top
 markifyzo.com
@@ -5706,6 +5702,7 @@ toadsql.com
 tog.re
 togg-kredi-basvurum.netlify.app
 togg-tasit-kredileri.com
+togg.geostatix.com
 togg.netlify.app
 toggkredibasvurum.netlify.app
 toggsatis.online

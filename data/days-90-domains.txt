@@ -13950,6 +13950,7 @@ togg-turkiye.com
 togg.bar
 togg.cam
 togg.casa
+togg.geostatix.com
 togg.lat
 togg.life
 togg.netlify.app

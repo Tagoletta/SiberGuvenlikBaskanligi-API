@@ -9951,6 +9951,7 @@ togg-tr.com
 togg-turk.com
 togg-turkiye.com
 togg.cam
+togg.geostatix.com
 togg.netlify.app
 toggbasvuru.com
 toggkampanya.com
