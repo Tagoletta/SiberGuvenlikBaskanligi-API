@@ -2598,7 +2598,6 @@ cepfirsati.cyou
 cepkanyon.com
 ceplesokyanlnda.com
 cepmobil-com.my-homeip.de
-cepmobil-teb.my-homeip.de
 cepmobili-teb.my-homeip.de
 cepoffices.co
 cepoffices.com
@@ -2650,7 +2649,6 @@ ceptetebli-mobil.my-homeip.de
 ceptetebmobil.my-homeip.de
 ceptetebmobili.my-homeip.de
 ceptetebte-tr.my-homeip.de
-cepteteteb-cepteteb.duckdns.org
 ceredefeoligifpolsede.homes
 ceshi.xyxy.shop
 ceshi666.xkun.cc
@@ -4629,7 +4627,6 @@ gunceldenizmobileislem.vercel.app
 guncelgiris1.abrdns.com
 guncelgiris2.abrdns.com
 guncelhaberportali.news
-guncelicerigimiz.abrdns.com
 guncelrehbermerkezi.net
 guncelsikayetler-557.sbs
 guncelteklifimiz.abrdns.com
@@ -8186,6 +8183,7 @@ pttavm.hemensiparisver.com
 pttavm.hizlicasiparis-ver.com
 pttavm.hizliguvenli.online
 pttavm.ilan-detay107.com
+pttavm.ilan-webde.com
 pttavm.ile-sepet-islemleri.net.tr
 pttavm.ile-sepete-islemler.info.tr
 pttavm.ile-sepete-islemler.org.tr
@@ -11255,7 +11253,6 @@ yasamalaniportali.com
 yasamrehberkutusu.info
 yasamvegundemim.net
 yasemincicek.com.tr
-yasinbulutgot.duckdns.org
 yatirim-fonu.com
 yatirim-fonu.live
 yatirimfinansman.pro

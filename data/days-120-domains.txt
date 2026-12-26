@@ -4741,8 +4741,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -7013,7 +7013,6 @@ faxtronics.com
 fb-form.pages.dev
 fb-pro-faz1.muddy-dust-6102.workers.dev
 fb36660.site
-fbareferans.com
 fbfnsdhcn.click
 fbicontact.ru
 fblogin.click
@@ -14838,6 +14837,7 @@ pttavm.hizliguvenli.online
 pttavm.ilan-alisverisi-sepeti.com
 pttavm.ilan-detay107.com
 pttavm.ilan-sepetlerimiz-buradan.com
+pttavm.ilan-webde.com
 pttavm.ilanlar.duckdns.org
 pttavm.ile-guvenli-ilan-web.com
 pttavm.ile-guvenli-web-tr.com
