@@ -235,7 +235,6 @@
 101-extra-sadece-bugune-ozel-mobil-indirim-vakti-tr.bilgisel-cepte.online
 101-extra-sadece-bugune-ozel-mobil-online-indirimleri-sepet-tr.cepsepet-tr.online
 101-extra-sadece-bugune-ozel-mobil-sepet-indirimleri-shop-tr.trendex-tr.online
-101-extra-sadece-bugune-ozel-mobil-sepet-indirimleri-tr.cep-markets.online
 101-extra-sadece-bugune-ozel-mobil-sepet-indirimleri-tr.shop-buy-tr.online
 101-extra-sadece-bugune-ozel-mobil-shop-urunleri-sepette-tr.buys-shop.site
 101-extra-sadece-bugune-ozel-mobil-trend-alisveris-sepeti-tr.bilgimsepette.online
@@ -8727,6 +8726,7 @@ hemenkirala.astrafilo.net
 hemenkiralafilo.com
 hemenkiralama.com.tr
 hemenkiralaonline.com
+hemenkiralayolacik.com
 hemenkiralikavs.com
 hemenkontrolsagla.abrdns.com
 hemenltakns.at
@@ -11270,7 +11270,6 @@ kredddbsvrrprmsynn984587kmpny.online
 kredddbsvrrprmsynn984587kmpny.pro
 kredddbsvrrprmsynnkmpnya745896.online
 kredddbsvrrprmsynnkmpnya745896.pro
-kredi-basvuru-platformu.net
 kredi-online-hizmetleri.site
 kredi-online-hizmetleri.space
 krediaktarimdeniz.com
@@ -16495,7 +16494,6 @@ siparisteslimati.com
 siparscomtryuadepo6481.duckdns.org
 sipsapsop.click
 sirayagirmedenkapiya.sbs
-siritmax.click
 sirius.surpasstools.com
 sirkipdol.net
 siruvise.ydns.eu

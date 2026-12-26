@@ -220,7 +220,6 @@
 101-extra-sadece-online-ozel-alisveris-indirim-bilgi-tr.cebindeki.online
 101-extra-sadece-online-ozel-alisveris-indirim-sepeti-tr.4111z.site
 101-extra-sadece-online-ozel-alisveris-indirimleri-sepette-tr.sepetteyiz.online
-101-extra-sadece-online-ozel-alisveris-indirimleri-sepette-tr.trendextra.online
 101-extra-sadece-online-ozel-alisveris-sepeti-tr.bilgi-sepeti.online
 101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus
 101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus-tr.site
@@ -6893,6 +6892,7 @@ hemenkirala.astrafilo.net
 hemenkiralafilo.com
 hemenkiralama.com.tr
 hemenkiralaonline.com
+hemenkiralayolacik.com
 hemenkiralikavs.com
 hemenkontrolsagla.abrdns.com
 hemenltakns.at
