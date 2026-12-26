@@ -55,6 +55,7 @@
 101010100101001101001.duckdns.org
 10101010111.viewdns.net
 1010101011101011011.webredirect.org
+101011110101.myddns.me
 10102929393.duckdns.org
 101homenst.duckdns.org
 101olayindirimleriyle.duckdns.org
@@ -882,6 +883,7 @@ avellaris.com
 aventino.gifts
 aveskirala.online
 avisarackirala.net
+avisaracmerkezi.com
 avisfilo.net
 avisfilomerkezi.com
 avisgokurumsal.com
@@ -896,6 +898,7 @@ avisotofilo.com
 avisotokiralik.com
 avisotokoc.net
 avisotokoconline.com
+avisotokocresmi.com
 avisotokocrezervasyon.com
 avisotomobil.com
 avisotomotivfilo.com
@@ -2398,7 +2401,6 @@ guncelrehbermerkezi.net
 guncelteklifimiz.abrdns.com
 guncelyasamdosyasi.info
 guncelyasamdunyasi.live
-guncelyasamportali.online
 gundelikbilgilerim.net
 gundemvehayatalani.live
 gunfilessfun.duckdns.org
@@ -3211,6 +3213,7 @@ kurumbildiri.org
 kurumsal-deniz-islemgiris.online
 kurumsal-denizbank-kredi.duckdns.org
 kurumsal-girisdeniz-islemleri.click
+kurumsal-indirimler.pages.dev
 kurumsal-kredi-denizbank.duckdns.org
 kurumsal-ziraaatbank.com
 kurumsal-ziraatbankasi.com
@@ -5829,6 +5832,7 @@ www-thatytb-remotevp-info.myonlineportal.ch
 www-thatytb-remotevp-info21.myonlineportal.ch
 www-this-careervp1-veptany.myonlineportal.ch
 www-thisbt-cptayr-tanveb2.myonlineportal.de
+www-thisbtb-veptan-shtm0.myonlineportal.de
 www-turnvb-cptcareer-1ogin.myonlineportal.ch
 www-valuetb-sourcpt-weptn.myonlineportal.ch
 www-vartb-loomcpte-vptn1.myonlineportal.ch
@@ -5957,6 +5961,7 @@ yenipromosyon-cepteteb.my-homeip.de
 yenisjdsjjsdjsjdjs.cfd
 yeniuyelereozelkampanya.com
 yenivra.com
+yeniyil-cepteteb.my-homeip.de
 yeniyilfirsatlari.biz.tr
 yeniyilfirsatlari.com.tr
 yeniyilfirsatlari.info.tr

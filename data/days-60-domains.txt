@@ -135,6 +135,7 @@
 101010100101001101001.duckdns.org
 10101010111.viewdns.net
 1010101011101011011.webredirect.org
+101011110101.myddns.me
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
 10102929393.duckdns.org
@@ -1736,6 +1737,7 @@ aveskirala.online
 avi.liveoakfarmsllc.net
 avis-otokiralama.my-homeip.com
 avisarackirala.net
+avisaracmerkezi.com
 avisfilo-kurumsal.com
 avisfilo.net
 avisfilomerkezi.com
@@ -1752,6 +1754,7 @@ avisotofilo.com
 avisotokiralik.com
 avisotokoc.net
 avisotokoconline.com
+avisotokocresmi.com
 avisotokocrezervasyon.com
 avisotokocturkey.com
 Avisotokocturkiye.com
@@ -4486,7 +4489,6 @@ gncl-sglk.cfd
 gnclsglkrhber.cfd
 gndembrdac.duckdns.org
 gnotpay.com
-gnvbfhnbs.shop
 gnvmfjfkjfi.shop
 gnvmfjm3434.shop
 gnvmfnv434.click
@@ -6230,6 +6232,7 @@ kurumbildiri.org
 kurumsal-deniz-islemgiris.online
 kurumsal-denizbank-kredi.duckdns.org
 kurumsal-girisdeniz-islemleri.click
+kurumsal-indirimler.pages.dev
 kurumsal-kredi-denizbank.duckdns.org
 kurumsal-ziraaatbank.com
 kurumsal-ziraatbank.com
@@ -11031,6 +11034,7 @@ www-thatytb-remotevp-info.myonlineportal.ch
 www-thatytb-remotevp-info21.myonlineportal.ch
 www-this-careervp1-veptany.myonlineportal.ch
 www-thisbt-cptayr-tanveb2.myonlineportal.de
+www-thisbtb-veptan-shtm0.myonlineportal.de
 www-toltb-ceptd-ayrica.myonlineportal.ch
 www-toolytb-cepte-extend.myonlineportal.ch
 www-turnvb-cptcareer-1ogin.myonlineportal.ch
@@ -11250,6 +11254,7 @@ yenisjdsjjsdjsjdjs.cfd
 yeniuyelereozelkampanya.com
 yenivizyonalani.com
 yenivra.com
+yeniyil-cepteteb.my-homeip.de
 yeniyilaaozellkmpny.9821bsvrkmpnya.online
 yeniyilaaozellkmpnyyy.9821bsvrkmpnya.online
 yeniyilaozel.cfd
