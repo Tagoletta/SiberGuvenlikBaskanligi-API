@@ -949,7 +949,6 @@ avsgroupgocar.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
-avsgrouprentcar.com
 avsgrouprentcar.net
 avsgrouprentcar.online
 avsgrouprentfilo.com
