@@ -4737,8 +4737,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5286,7 +5286,6 @@ deltaclient.xyz
 delvanto.gifts
 delvexan.com
 demartverse.shop
-demirkolturizm.com
 demlemerehberi.online
 demlikkamplanyasi.com
 demo-axxel1.com
@@ -5906,7 +5905,6 @@ ecezasicil.com
 ecezasorgula.com
 ecezasorgulama.com
 ecezatakip.com
-ecezatalimat.com
 echoatt.com
 echoberlin.info
 eco-server-ajj-ia.site
@@ -6008,7 +6006,6 @@ egibsicil.com
 egibsorgu.com
 egibsorgula.com
 egibsorgulama.com
-egibtalimat.com
 egibuyap.org
 egibuzlasma.org
 egirisdava.org
@@ -7422,6 +7419,7 @@ frsatarlnal.com
 frsatlaesbasvrkmnpya8123.online
 frsatlarkmpnyabasv42942.online
 frsatlarkmpnyabsv4123.info
+frslatkmnpyabsvr1546.online
 frsltarkmpya3129.online
 frsltarrkmpnyadsa124.93bdvrkmnpyadpsam.online
 frsmvndjslsk.shop
@@ -7605,7 +7603,6 @@ garantibbva-admin.com.ph
 garantibbva-aidat.vercel.app
 garantibbva-aidat.web.app
 garantibbva-api.ph
-garantibbva-bankofamerican.ph
 garantibbva-bireysel.netlify.app
 garantibbva-boll.com.ph
 garantibbva-citi.ph
@@ -8075,6 +8072,7 @@ gp.bit728.eu.cc
 gpayid.cfd
 gptbot.sytes.net
 gptcg.eu.cc
+gptih.eu.cc
 gqitipysyn.xavofflence.com
 gqocy-216-164-49-117.free.pinggy.net
 granadaluxuribelek.com
@@ -8149,6 +8147,8 @@ grntm.com
 grnttam.com
 grodsbvv.icu
 grosir.top
+gross-anpa-marketler.dns.army
+grossanpmarket.dns.army
 groundvy.space
 groundvy.xyz
 group-live.com
@@ -10869,6 +10869,7 @@ kiro.cheap
 kisalink-teb.my-homeip.de
 kisalt.shop
 kisaltsaniza.space
+kisayinnozllkmpnya34534.online
 kisfirsatlaricebinizdeyuzbir.duckdns.org
 kisfirsatlaricebinizdeyuzbir.xyz
 kisfrstlariikmpya.kmpnyysncerek534.online
@@ -11683,7 +11684,6 @@ lndirim-cepte-flrsatlar-sizinle.duckdns.org
 lndirim-firsatlari-kapinda.com
 lndirim-firsatlari-kapinda.opik.net
 lndirimayieylultt.com
-lndirimi-takipetsene.com
 lndirimieyluldehemen.com
 lndiriminboylesi-sende.com
 lndirimintakipcisiyiz.com
@@ -14674,6 +14674,7 @@ prmsynnkmpnyabsvrrrsnfrstlarr.info
 prmsynnkmpnyabsvrrrsnfrstlarr.pro
 prmsynnkmpnyasnfrstlarii.pro
 prmsynnkmpnyyybasvr254178.pro
+prmsynnkpnybsvr235.online
 prmsynnn.kmpnyaabsvrr9321.pro
 prmsynnnbasvarrrsonfrslarlattt19526874.pro
 prmsynnnkmpnyaaabsvrr874511.online
@@ -17547,7 +17548,6 @@ tbackend-production-39ca.up.railway.app
 tbb-ebasvuruorg.online
 tbdqxq.net
 tbinyo.ccwu.cc
-tbk.ist
 tbpromo.ccwu.cc
 tbtokyo.cc.cd
 tbxkpwqf-asdgkpqwdag-wdqpgdshds.cfd
@@ -18520,7 +18520,6 @@ turnaklceosa.giize.com
 turnatr.com
 turnclass.xyz
 tursabacentasorgulama.com
-tursabsorgula.com
 turtr.org
 turvearacbakim.site
 tutm9tq5dicm7f1.icu
