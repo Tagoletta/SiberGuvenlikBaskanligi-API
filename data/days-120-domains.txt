@@ -359,6 +359,7 @@
 101-mobilde-sadece-bugune-ozel-sepet-indirimleri-tr.mobilsepet-tr.online
 101-mobilde-sadece-online-mobile-ozel-indirim-sepeti-tr.e-extra-tr.online
 101-mobilde-sadece-online-ozel-alisveris-indirimleri-tr.payssepet.site
+101-online-alisveris-mobil-extra-tr.bz4442.site
 101-online-alisveris-tr.cebinde-giris.online
 101-online-bugune-ozel-indirimli-sepet-alisverisi-mobilde-tr.extrasepet.online
 101-online-extra-alisveris-pazar-ozel-store-tr.der034.site
@@ -3810,6 +3811,7 @@ bilgin.gifts
 bilgisel-cepte.online
 bilgisorgu.org
 bilgivermeservisi.bid
+bilgiveyasamrehberi.info
 bilipta.top
 bilyoner.vip
 bim-aktuel.bounceme.net
@@ -8287,6 +8289,7 @@ guvenliodemeget.online
 guvenliportal.online
 guvenlisepetim.site
 guvenlisigortaislemleriniz.duckdns.org
+guvenlisigortavekaskobilgisi.duckdns.org
 guvenotoydkpr.netlify.app
 guvenotoyedekparca.online
 guvenrent.com
@@ -10630,6 +10633,7 @@ kapotrtaotcar.duckdns.org
 kapriva.online
 kapsandalyenimasani.sbs
 kaquanhao.oss-cn-hongkong.aliyuncs.com
+karaca-2027.online
 karaca-defas.homes
 karaca-online.shop
 karaca-turkiye.com

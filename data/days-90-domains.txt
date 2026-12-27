@@ -275,6 +275,7 @@
 101-mobil-sadece-online-ozel-tr.cebindevar.top
 101-mobilde-extra-sadece-bugune-ozel-alisveris-indirimi-tr.extraplus-tr.online
 101-mobilde-sadece-online-ozel-alisveris-indirimleri-tr.payssepet.site
+101-online-alisveris-mobil-extra-tr.bz4442.site
 101-online-alisveris-tr.cebinde-giris.online
 101-online-extra-alisveris-pazar-ozel-store-tr.der034.site
 101-online-extra-siparis.mobilservisde.online
@@ -2995,6 +2996,7 @@ bilgimerkezicepte7852.sbs
 bilgin.gifts
 bilgisel-cepte.online
 bilgivermeservisi.bid
+bilgiveyasamrehberi.info
 bilipta.top
 bilyoner.vip
 bim-aktuel.bounceme.net
@@ -3648,7 +3650,6 @@ cepteindirims-tr.online
 ceptemobil.my-homeip.de
 ceptemobile.my-homeip.de
 cepten-ayricaliklar.my-homeip.de
-ceptes0k.site.je
 ceptesokindirim.gt.tc
 ceptesoklndirimleri.com
 ceptesokmarketim.duckdns.org
@@ -6557,6 +6558,7 @@ guvenliodeme-siparis.online
 guvenliodemeget.online
 guvenliportal.online
 guvenlisigortaislemleriniz.duckdns.org
+guvenlisigortavekaskobilgisi.duckdns.org
 guvenotoydkpr.netlify.app
 guvenotoyedekparca.online
 guvenrent.com
@@ -7841,7 +7843,6 @@ informehoy.live
 infoscope.gifts
 infostreamzo.com
 infosuport.com
-infotelegram.org
 infoterix.com
 infotrsk.casa
 infoupdate-it.top
@@ -8047,7 +8048,6 @@ islemlerinmobil-12.sbs
 islemlerinmobil-14.sbs
 islemlerinmobil-15.sbs
 islemlerinmobil-17.sbs
-islemlerle.com.tr
 islemsepetleri-45.sbs
 islemtalepmobil.online
 islemynmd.net
@@ -8418,6 +8418,7 @@ kaplumbaga-satinal.myshopify.com
 kaplumbagaci.com
 kapriva.online
 kaquanhao.oss-cn-hongkong.aliyuncs.com
+karaca-2027.online
 karaca-online.shop
 karaca-turkiye.com
 karacadovs.shop
@@ -9670,7 +9671,6 @@ masak.tv
 masak.xyz
 masakbilgi.net
 masakdosya.org
-masakegm.com
 masakinceleme.com
 masakmahkeme.net
 masakmahkeme.org
@@ -15372,7 +15372,6 @@ www-cepte-tb-result.myonlineportal.ch
 www-cepte-tbyour-web.myonlineportal.ch
 www-cepte-tool-tb.myonlineportal.ch
 www-cepte-tvb-notes.my-homeip.de
-www-cepte-tvb-right.myonlineportal.ch
 www-cepte-tyb-web.myonlineportal.ch
 www-cepte-tyb-youny.myonlineportal.ch
 www-cepte-tym-tb.myonlineportal.ch
@@ -15766,7 +15765,6 @@ yapskazxp-afsafkasp-safkdasksaf.sbs
 yapskazxp-afsafkasp-safkdasksaf.top
 yapuikredisubesigiris.com.ph
 yaralarapatchgibizehirliduman.lol
-yardimyanimda.com
 yarinabirikim.cyou
 yarkvrdabrdangldnal.lol
 yarrowdepth.org
@@ -16058,7 +16056,6 @@ zazza.22web.org
 zbankasiyatirimfirsati-pro.pages.dev
 zbkpdsji.a-101oniline.shop
 zcv741.site
-zcxcxzasad.duckdns.org
 zcz7741.site
 zdf1asacror4xnf.icu
 zeguzysu.online

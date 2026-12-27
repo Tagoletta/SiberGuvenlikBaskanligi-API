@@ -45,6 +45,7 @@
 101-mobil-online-alisveris-tr.mobil-alisveris.online
 101-mobil-online-siparis-sepet.cupon-tr.online
 101-mobil-sadece-online-ozel-tr.cebindevar.top
+101-online-alisveris-mobil-extra-tr.bz4442.site
 101-online-extra-alisveris-pazar-ozel-store-tr.der034.site
 101-online-extra-siparis.mobilservisde.online
 101-online-mobil-ozel-extra-tr.alisverisdemobilde.store
@@ -1083,6 +1084,7 @@ bilgilendirmebasvurus323423.com
 bilgilendirmebasvurus43534334.sbs
 bilgilendirmeplatformhizmetlerimerkezi.sbs
 bilgimerkezicepte7852.sbs
+bilgiveyasamrehberi.info
 bilyoner.vip
 bim-bim-bim.duckdns.org
 bimaktuel.cfd
@@ -2409,6 +2411,7 @@ guvenli-teslim.com
 guvenlikaskobilgilendirmenoktasi.duckdns.org
 guvenlikaskosigortaodemesi-s.duckdns.org
 guvenlisigortaislemleriniz.duckdns.org
+guvenlisigortavekaskobilgisi.duckdns.org
 guvenotoyedekparca.online
 guvenrent.com
 guzel-turkiye-servis-hosting.thomuel.it
@@ -2942,6 +2945,7 @@ kapinda2hemen.opik.net
 kapindahizliteslim.ooguy.com
 kapindateslimal.giize.com
 kaquanhao.oss-cn-hongkong.aliyuncs.com
+karaca-2027.online
 karaca-turkiye.com
 karanfil436son.duckdns.org
 kargoilesiparisim.com
