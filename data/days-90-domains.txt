@@ -1372,7 +1372,6 @@ a101extra.sbs
 a101harca.store
 a101harcaharcabitmezseri.duckdns.org
 a101harcaharcabitttmez.xyz
-a101heyecanli.xyz
 a101hizmetayinda.duckdns.org
 a101jethiziyla.ct.ws
 a101kapindakasim.com
@@ -1886,7 +1885,6 @@ amplitudecmd.com
 amzapplicationra.com
 amzgw27tlydvptun4a2j8jo.lol
 amzncrew.com
-amznkmps.loseyourip.com
 amzssapplication.com
 anadolu.menkulcuzdanim.com
 anadolubilgimerkezi.net
@@ -6781,7 +6779,6 @@ hastanelersizinle.shop
 hastnmkemell.lol
 hastnmkemnle.lol
 hathathathahta.sbs
-havaistislem.ist
 havaistxbilet.online
 havaklici.shop
 havalimaniarabakiralama.xyz
@@ -11244,7 +11241,6 @@ pazarama.ile-siparisiniz.com.tr
 pazarama.ile-siparisleriniz.com.tr
 pazarama.ilekargotakibim.com
 pazarama.islemkanali.com
-pazarama.islemlerle.com.tr
 pazarama.kargohizi.com
 pazarama.kargoilesiparis.com
 pazarama.kargomhizlikapimda.com
@@ -14152,7 +14148,6 @@ tr-web-islemler-get-alisveris.online
 tr-web-islemler-tr-getalisveris.online
 tr-webalisveris-tr-getislemler.online
 tr-webalisverisler-tr-getalisveris.online
-tr-webalisverisler-tr-getislemler.online
 tr.cepteteb-online.com
 tr01.consequuntur-fugit-sequi.top
 tr1.possimus-deserunt-at.top
