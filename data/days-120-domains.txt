@@ -1239,6 +1239,7 @@
 60.yourhh.com
 6017266923.cloud
 608188.com
+611a.duckdns.org
 6126666.xyz
 612a.duckdns.org
 616121.xyz
@@ -2717,6 +2718,7 @@ aracmuayenepratik.com
 aracmuayenerandevu.name
 aracmuayenerandevumtr.com
 aracmuayenerehberiniz.web.app
+aracmuayenesorgulagovtr.xyz
 aracmuayenetabiki.blogspot.com
 aracmuayenetdk.sbs
 aracmuayenetuvturk.com
@@ -11168,6 +11170,7 @@ koopmarkt.app
 koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
 koopratftmatkrde.blogdns.org
+koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
 kooprmarktctvbv.blogdns.org
 kooprmarktrk.blogdns.org
@@ -17063,7 +17066,6 @@ storage.rxnsrvrgu.ru
 storage2.rxnsrvrgu.ru
 store-ceptr.online
 store.wlzx.space
-storego-tr.online
 storex-tr.online
 storifyra.org
 storymix.info
@@ -18404,7 +18406,6 @@ ttttt.red
 tttuvturkhizlirandvu.web.app
 tttuwtukr.govt.hu
 ttuuvturk.govt.hu
-ttuuvturk.web.app
 tty8kj.info
 tu.gomqs1.info
 tubitakdergileri.info

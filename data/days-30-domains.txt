@@ -129,7 +129,6 @@
 18.sandsm1v5.club
 182onlinealo.sbs
 182x182.xyz
-185256852858596.duckdns.org
 190001-hemenihizmet.servebeer.com
 1919102994543223.webredirect.org
 196135808be492.app.lhr.life
@@ -264,6 +263,7 @@
 5klyvox.cyou
 5ljvjo.info
 608188.com
+611a.duckdns.org
 6126666.xyz
 61726172615.servebeer.com
 6172626262.myftp.org
@@ -707,6 +707,7 @@ aracmuayenemtuvturk.lol
 aracmuayenen.space
 aracmuayenenburada.sbs
 aracmuayenerehberiniz.web.app
+aracmuayenesorgulagovtr.xyz
 aracmuayenetdk.sbs
 aracmuayenetuvturk.ink
 aracrezervasyon.com
@@ -2401,7 +2402,6 @@ guzel-turkiye-servis-hosting.thomuel.it
 guzelnettrhosting.ormafrutta.com
 h.pswz.shop
 h23lac.info
-h2e26939slh9s4e6.webredirect.org
 h2e38s24l3ss494h.theworkpc.com
 h46935eehe64e934.mywire.org
 h4he9e3e66535eh4.v6.army
@@ -3055,6 +3055,7 @@ koopmarket.sbs
 koopmarkt.app
 koopmrktndrlmer.duckdns.org
 koopratftmatkrde.blogdns.org
+koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
 kooprmarktctvbv.blogdns.org
 kooprmarktrk.blogdns.org
@@ -5428,7 +5429,6 @@ urunleryildizpazartesi.duckdns.org
 us.zjy1xt.info
 usdtsacas.my
 userway-static.s3.amazonaws.com
-usludanismanlik.space
 usmszmhbrdars.cfd
 usmszmhrndvus.cfd
 ustam.cc

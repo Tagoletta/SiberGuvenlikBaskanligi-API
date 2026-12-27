@@ -23,7 +23,6 @@
 0lb7ib.info
 0oiwbjaw.win
 0p9ggc.info
-0rl.link
 0slw9u.info
 0tx.bar
 0wo.me
@@ -629,6 +628,7 @@
 60.chezmae.com
 60.yourhh.com
 608188.com
+611a.duckdns.org
 6126666.xyz
 612a.duckdns.org
 61726172615.servebeer.com
@@ -1475,6 +1475,7 @@ aracmuayenen.space
 aracmuayenenburada.sbs
 aracmuayenerandevu.name
 aracmuayenerehberiniz.web.app
+aracmuayenesorgulagovtr.xyz
 aracmuayenetdk.sbs
 aracmuayenetuvturk.com
 aracmuayenetuvturk.ink
@@ -2603,7 +2604,6 @@ ceptebli.my-homeip.de
 cepteindirimlerimiz.com
 cepteindirims-tr.online
 ceptemobil.my-homeip.de
-ceptemobile.my-homeip.de
 ceptesokindirim.gt.tc
 ceptesoklndirimleri.com
 ceptesokmarketim.duckdns.org
@@ -6051,6 +6051,7 @@ koopmarket.sbs
 koopmarkt.app
 koopmrktndrlmer.duckdns.org
 koopratftmatkrde.blogdns.org
+koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
 kooprmarktctvbv.blogdns.org
 kooprmarktrk.blogdns.org
@@ -11087,7 +11088,6 @@ xn--ylsonukampanyalar-cvc.xyz
 xoilacxe.co
 xs-domain45.cfd
 xsadcasyiwaiwai.top
-xsjyt.buzz
 xss.xs1.ccwu.cc
 xtancoskanmsa.gleeze.com
 xtmx.cc

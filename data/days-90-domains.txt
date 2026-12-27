@@ -993,6 +993,7 @@
 60.chezmae.com
 60.yourhh.com
 608188.com
+611a.duckdns.org
 6126666.xyz
 612a.duckdns.org
 616121.xyz
@@ -1063,7 +1064,6 @@
 6yet8r.info
 6z1x5.com
 7.ddns.me
-7126115.xyz
 71266016236.cloud
 7171717171.duckdns.org
 717182728.duckdns.org
@@ -2130,6 +2130,7 @@ aracmuayenenburada.sbs
 aracmuayenerandevu.name
 aracmuayenerandevumtr.com
 aracmuayenerehberiniz.web.app
+aracmuayenesorgulagovtr.xyz
 aracmuayenetdk.sbs
 aracmuayenetuvturk.com
 aracmuayenetuvturk.ink
@@ -5063,7 +5064,6 @@ euro-ruvixa.bond
 eurocharm.gifts
 eurosophia.eu
 euyapevrak.com
-euyaphazine.com
 euyapkurum.com
 euyapsicil.com
 euyapsorgu.com
@@ -8052,7 +8052,6 @@ istanbulbasvurukart.lol
 istanbulbasvurutr.lol
 istanbulbelggimkart.xyz
 istanbulbelggimkartcan.xyz
-istanbulbelggimkartr.xyz
 istanbulbelggm.xyz
 istanbulbelgimbasvur.lol
 istanbulbelgimbasvur.xyz
@@ -8785,6 +8784,7 @@ koopmarkt.app
 koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
 koopratftmatkrde.blogdns.org
+koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
 kooprmarktctvbv.blogdns.org
 kooprmarktrk.blogdns.org
@@ -9724,7 +9724,6 @@ mehasrn.duckdns.org
 mehmetatws.blogspot.com
 meimiao.ltd
 meksamenkulyatirim.pro
-meksatr.com
 melekcicekcilik.com
 mellowbuilding.com
 melvani.sbs
@@ -10929,7 +10928,6 @@ openmagic.net
 openp.net
 openrices.click
 opentraderaica.com
-opera-istanbul.com.tr
 operagohhers.info
 operator.beauty
 opfekrfkererre.shop
@@ -12820,7 +12818,6 @@ siparis-kapinda.com
 siparis-onay-7268.com
 siparis-onayi.online
 siparis-onayi.shop
-siparis-onayla.online
 siparis-teslimat.com
 siparisbilgilendirmeniz.duckdns.org
 siparisbilgilendirmenizvedetaylari.duckdns.org
@@ -15523,7 +15520,6 @@ www.usto2.icu
 www.watch-files.com
 www.zhaocaojinbao.com
 wwwbnq.sannevanommen.nl
-wwwptt-gov-tr.express-online.website
 wwwptt-tr.tracking-online.website
 wwwtr.cfd
 wwww-ayricaliklar-kapisi-com.my-homeip.de
