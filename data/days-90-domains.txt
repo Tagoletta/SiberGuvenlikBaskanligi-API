@@ -73,6 +73,7 @@
 101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
 101-extra-alisveris-online-ozel-tr.alisverisde.me
+101-extra-alisveris-online-tr.mooo.com
 101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-tr.bilcep.online
@@ -913,6 +914,7 @@
 5169426237609.cloud
 518518.asia
 52213212254122455122455224590.xyz
+52213212254122455122455224591.xyz
 522g86.info
 524125213.sbs
 5258232snfrstlarkmpnya.online
@@ -2466,6 +2468,7 @@ avisfilomerkez.com
 avisfilomerkezi.com
 avisgokurumsal.com
 avishavalimani.com
+aviskiralama.com.tr
 aviskocotomotiv.com
 aviskocrentacar.com
 aviskocturkiye.com
@@ -2999,6 +3002,7 @@ bimaktuel.cfd
 bimbimbimbim.com
 bimcellliaarayuklee.com.ph
 bimmrkt.click
+bims-basvuru.web.app
 bimtr.shop
 binance-account-login.vercel.app
 binance-binance.com.ph
@@ -4778,7 +4782,6 @@ ekimayiflrsatlarl.com
 ekimdekacirilmamali.sbs
 ekimfirsatlari.click
 ekimflrsatlariburada.com
-ekimlerhosgeldin.site
 ekimlerhosgeldin.store
 ekincicekcilik.com
 ekknod.com
@@ -6432,6 +6435,7 @@ grnt0sa21tsa.gleeze.com
 grntibsvrhmn.art
 grntm.com
 grodsbvv.icu
+grosindrmmler-com-tr.dns.army
 grosir.top
 gross-anpa-marketler.dns.army
 grossanpmarket.dns.army
@@ -6543,6 +6547,7 @@ guvenlibasvuru.online
 guvenlibbva.ph
 guvenlidogrulama.online
 guvenligiris.mobil-teb.online
+guvenlikaskobilgilendirmenoktasi.duckdns.org
 guvenlikaskosigortaodemesi-s.duckdns.org
 guvenlikontrol.online
 guvenliodeme-61.sbs
@@ -6796,6 +6801,7 @@ hayhyahsnbnsn.duckdns.org
 hayzine.com
 haz.sualtihizleri.shop
 hazepebblepost.info
+hazine-trade.com
 hazinebakanligisonadres.shop
 hazineceza.com
 hazinedava.com
@@ -12502,8 +12508,10 @@ sanaguzelteklif.abrdns.com
 sanal-coin.online
 sanal-cuzdan.online
 sanal-market-gunun-firsatlari-bim.duckdns.org
+sanal-market-gunun-firsatlari-migros.webredirect.org
 sanal-varlik.online
 sanalcoin.online
+sanalmarket-migros.ddns.net
 sanalmarketmigro.duckdns.org
 sanalvarlik.online
 sanaozlindirimsadc101.com
@@ -12632,6 +12640,7 @@ semracicek.com
 semrush-ai.com
 semrushads-ai.com
 semrushback.onrender.com
+semtlertasa.dns.army
 senacicek.net
 senbendengittingdeli.sbs
 senbizlekalirsan.com
@@ -12841,6 +12850,7 @@ siparis-detaylari.com
 siparis-firsatim.com
 siparis-get-ilan.online
 siparis-get-servis.online
+siparis-ikinciel.com
 siparis-ilanda-tr.online
 siparis-ilanda.online
 siparis-ilanin-tr.online

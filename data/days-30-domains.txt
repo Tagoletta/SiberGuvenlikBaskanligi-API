@@ -24,6 +24,7 @@
 101-extra-alisveris-indirim-mobil-online-tr.alisveris.me
 101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-online-ozel-tr.alisverisde.me
+101-extra-alisveris-online-tr.mooo.com
 101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-online-alisveris-tr.cepsvar.online
 101-extra-mobil-bugune-ozel-online-tr.alisversinde.top
@@ -243,6 +244,7 @@
 516867200712.cloud
 518518.asia
 52213212254122455122455224590.xyz
+52213212254122455122455224591.xyz
 522g86.info
 5258232snfrstlarkmpnya.online
 52sfpk.com
@@ -864,6 +866,7 @@ avisfilomerkez.com
 avisfilomerkezi.com
 avisgokurumsal.com
 avishavalimani.com
+aviskiralama.com.tr
 aviskocotomotiv.com
 aviskocrentacar.com
 aviskurumsalarac.com
@@ -1085,6 +1088,7 @@ bim-bim-bim.duckdns.org
 bimaktuel.cfd
 bimcellliaarayuklee.com.ph
 bimmrkt.click
+bims-basvuru.web.app
 binance-binance.com.ph
 binance-tarama.vercel.app
 bingul154saz.mywire.org
@@ -1457,7 +1461,6 @@ davahzmgov.com
 davasicil.com
 davocan.online
 db8j2zrjsjpve.cloudfront.net
-dbnadnerc.flashhub.net
 ddmn.adstatistics.top
 ddncsoso.com
 debubo.com
@@ -2133,7 +2136,6 @@ flashbasvurugiris12352343.sbs
 flashbasvurugiris12363512343.sbs
 flashbasvurugiris1533235bs.sbs
 flashbasvurugiris234633243.sbs
-flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
 flashbasvurular1212356.sbs
 flashbasvurular123413256.sbs
@@ -2345,6 +2347,7 @@ greerentacar.online
 greltovis.cloud
 grentacarfilo.net
 grentaotofilo.net
+grosindrmmler-com-tr.dns.army
 gross-anpa-marketler.dns.army
 grossanpmarket.dns.army
 group-live.com
@@ -2403,6 +2406,7 @@ guvenli-siparis-onay-25.sbs
 guvenli-siparis-onay-30.sbs
 guvenli-siparisin-15.sbs
 guvenli-teslim.com
+guvenlikaskobilgilendirmenoktasi.duckdns.org
 guvenlikaskosigortaodemesi-s.duckdns.org
 guvenlisigortaislemleriniz.duckdns.org
 guvenotoyedekparca.online
@@ -2485,6 +2489,7 @@ hayatvegundemakisi.live
 hayatveyasamportali.online
 haydarben.sbs
 hayhyahsnbnsn.duckdns.org
+hazine-trade.com
 hazinegib.com
 hazinegov.com
 hazineportal.com
@@ -3330,7 +3335,6 @@ lomir2.com
 longlake.com.au
 loopgame.mooo.com
 lorandacicek.com
-loseorwin.cfd
 loskalsmanetes.duckdns.org
 losoamonst.duckdns.org
 lou2.azzzz8.com
@@ -3486,7 +3490,6 @@ mavicep.cfd
 mavikent.digital
 mavikiyi.online
 mavikopru.gifts
-mavirota.gifts
 maxicep.cfd
 maximmobil.com
 maymar.store
@@ -3640,7 +3643,6 @@ mobaxterm.moba-tek.com
 mobil-alisveris-indirimi-tr.sepetimde.store
 mobil-alisveris-sepeti-tr.alisverissepeti.store
 mobil-alisveris-sepetim.pc.ci
-mobil-cepte-onay.my-homeip.de
 mobil-forwarding.my-homeip.de
 mobil-giris-cepteb.my-homeip.de
 mobil-guvencen.com
@@ -4568,8 +4570,10 @@ sanaguzel.abrdns.com
 sanaguzelteklif.abrdns.com
 sanal-coin.online
 sanal-cuzdan.online
+sanal-market-gunun-firsatlari-migros.webredirect.org
 sanal-varlik.online
 sanalcoin.online
+sanalmarket-migros.ddns.net
 sanalvarlik.online
 sancaktanek.gleeze.com
 sanchez.tr
@@ -4595,7 +4599,6 @@ sdfgadsfasidonfiuoasdhnifu.store
 sdhahshdhasd992sad.click
 sdhqrj.com
 sdlkjfhsdfdskfds.duckdns.org
-sdvvbebdabc.gleeze.com
 se88.lol
 searchora.gifts
 sec-journalists-customize-engines.trycloudflare.com
@@ -4618,6 +4621,7 @@ selfilo.com
 selnikabal23sal.mywire.org
 selusogrowh.com
 sembiring.com
+semtlertasa.dns.army
 senacicek.net
 senbizlekalirsan.com
 sende-bize-bak.duckdns.org
@@ -4700,6 +4704,7 @@ simpelpdf.com
 simulapsdk.com
 siparis-detaylari.com
 siparis-firsatim.com
+siparis-ikinciel.com
 siparis-islem.com
 siparis-sepeti-guvende-95.sbs
 siparisbilgilendirmeniz.duckdns.org
@@ -5686,7 +5691,6 @@ www-cptcentrum-weptan-ayrica.myonlineportal.ch
 www-cptweby-vertizy-tptan.myonlineportal.ch
 www-dailytb-cept-wepty.myonlineportal.ch
 www-detailog-cpt0-ay2r0calk.myonlineportal.ch
-www-detailtb-seeweb-cepte.myonlineportal.ch
 www-devicetb-operatveb-ayrca1.myonlineportal.ch
 www-dialogweb-newcepte-tb.myonlineportal.ch
 www-encrytb-weptan-ayricalik.myonlineportal.ch

@@ -90,6 +90,7 @@
 101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
 101-extra-alisveris-online-ozel-tr.alisverisde.me
+101-extra-alisveris-online-tr.mooo.com
 101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-shop-indirimleri-tr.bilgi-cepte-shop.online
@@ -1152,6 +1153,7 @@
 518518.asia
 52165215.sbs
 52213212254122455122455224590.xyz
+52213212254122455122455224591.xyz
 522g86.info
 524125213.sbs
 5258232snfrstlarkmpnya.online
@@ -2320,7 +2322,6 @@ alisverisitesi.co
 alisverislersepet-10.sbs
 alisverislersepet-20.sbs
 alisverisonlinex.duckdns.org
-alisverisptt-avm.ph
 alisveriste-tr.online
 alisverix-tr.online
 alisverix.online
@@ -3148,6 +3149,7 @@ avisfilorezervasyon.com
 avisfilorezervasyon.net
 avisgokurumsal.com
 avishavalimani.com
+aviskiralama.com.tr
 aviskiralama365.com
 aviskocotomotiv.com
 aviskocrentacar.com
@@ -3815,6 +3817,7 @@ bimaktuel.cfd
 bimbimbimbim.com
 bimcellliaarayuklee.com.ph
 bimmrkt.click
+bims-basvuru.web.app
 bimtr.shop
 bin-airdrop.online
 binance-account-login.vercel.app
@@ -4739,8 +4742,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8148,6 +8151,7 @@ grntibsvrhmn.art
 grntm.com
 grnttam.com
 grodsbvv.icu
+grosindrmmler-com-tr.dns.army
 grosir.top
 gross-anpa-marketler.dns.army
 grossanpmarket.dns.army
@@ -8272,6 +8276,7 @@ guvenlidogrulama.online
 guvenligiris.mobil-teb.online
 guvenlihavuzum2026.com
 guvenlihavuzun2026.com
+guvenlikaskobilgilendirmenoktasi.duckdns.org
 guvenlikaskosigortaodemesi-s.duckdns.org
 guvenlikontrol.online
 guvenliodeme-61.sbs
@@ -8626,6 +8631,7 @@ hazallisubesindeyiza.duckdns.org
 hazallisubesindeyz.duckdns.org
 hazallisubesindyiz.duckdns.org
 hazepebblepost.info
+hazine-trade.com
 hazinebakanligisonadres.shop
 hazineceza.com
 hazinedava.com
@@ -10583,7 +10589,6 @@ kamppanyalarikacirmaa.com
 kamppanyalarryuzbirdee.com
 kamuarabulucu.org
 kamuborcbilgisi.org
-kamuceza.org
 kamudavabilgi.org
 kamudavadosyalari.org
 kamudavam.org
@@ -11354,7 +11359,6 @@ kuda-jitu.com
 kuev.top
 kugogogosahdahs99sad.lol
 kugosahdhashd9sdas9sw.click
-kuhugug-redesede.lol
 kukluhguhuderesede.lol
 kuledonengenclik.com
 kulhufudere-sederete.lol
@@ -16015,9 +16019,11 @@ sanaguzelteklif.abrdns.com
 sanal-coin.online
 sanal-cuzdan.online
 sanal-market-gunun-firsatlari-bim.duckdns.org
+sanal-market-gunun-firsatlari-migros.webredirect.org
 sanal-varlik.online
 sanalcoin.online
 sanalkontor.shop
+sanalmarket-migros.ddns.net
 sanalmarketmigro.duckdns.org
 sanalvarlik.online
 sanaozlindirimsadc101.com
@@ -16205,6 +16211,7 @@ semracicek.com
 semrush-ai.com
 semrushads-ai.com
 semrushback.onrender.com
+semtlertasa.dns.army
 senacicek.net
 senbendengittingdeli.sbs
 senbizlekalirsan.com
@@ -16464,6 +16471,7 @@ siparis-get-ilan.online
 siparis-get-servis.online
 siparis-guvende.online
 siparis-guvenli.online
+siparis-ikinciel.com
 siparis-ilan.online
 siparis-ilanda-tr.online
 siparis-ilanda.online
