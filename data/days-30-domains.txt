@@ -35,12 +35,10 @@
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-online-cepte-tr.trendboxtr.online
 101-extra-sadece-online-alisveris-tr.alisverisburada.top
-101-extra-sadece-online-ozel-mobil-tr.shopinger.top
 101-mobil-alisveris-online-extra-siparis-indirim-tr.vzz03331.site
 101-mobil-alisveris-online-tr.kasim-ozel.online
 101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me
 101-mobil-alisvers-online-ozel-tr.sponsorda.online
-101-mobil-extra-sadece-bugune-ozel-alisveris-tr.trendde.top
 101-mobil-online-alisveris-tr.mobil-alisveris.online
 101-mobil-online-siparis-sepet.cupon-tr.online
 101-mobil-sadece-online-ozel-tr.cebindevar.top
@@ -876,6 +874,7 @@ avisotokiralik.com
 avisotokoc.net
 avisotokoc.top
 avisotokockiralama.top
+avisotokocmerkez.com
 avisotokoconline.com
 avisotokocresmi.com
 avisotokocrezervasyon.com
@@ -898,6 +897,7 @@ avsaraclar.com
 avsaracmerkezi.com
 avsaractr.com
 avsaracturkiye.com
+avsbireysel.com
 avsbireyselarac.com
 avsbireyselfilo.com
 avsbireyselkirala.com
@@ -1042,7 +1042,6 @@ befawoponeny.company
 begendiginisepetineat.website
 beiye935.ie.eu.org
 bellacarkiralama.com
-benaxceace.giize.com
 benettonshopturkiye.com
 benmeselazxcaasdx.qpon
 bensensiz.sbs
@@ -1492,6 +1491,7 @@ desktopwin64.oss-eu-central-1.aliyuncs.com
 destekartibasvuru.com
 detuwi.com
 deutz-diagnose.de
+devcicek.com
 devletbasvurukapisigovtr.cfd
 devletkapisi.rf.gd
 devosetup.com
@@ -1770,6 +1770,7 @@ emekliyeozelpromosyon2189551.myonlineportal.de
 emelcicekcilik.com
 emezepefoga.company
 emidas.pro
+emin-evim.sbs
 emiracicekcilik.co
 emittersnitsnides.net
 emlakkonut-toki.com
@@ -2093,6 +2094,7 @@ filkunduzbiz.sbs
 fillegulsubesi.sbs
 filokirala360.com
 filoroom.com
+filorotarentacar.com
 filsindkcmgun.duckdns.org
 filtraize.com
 finansalbasvurular1223414.sbs
@@ -2384,6 +2386,7 @@ guncelgiris2.abrdns.com
 guncelgundemnotlari.news
 guncelhaberportali.news
 guncelrehbermerkezi.net
+guncelsiteyegiriyor.cam
 guncelteklifimiz.abrdns.com
 guncelyasamdosyasi.info
 guncelyasamdunyasi.live
@@ -2483,6 +2486,7 @@ halkfonu-ai.com
 halkkoopmarket.com
 halkonay.cfd
 halkonlline.cfd
+hangikredin.com
 hanhirdavat.com.tr
 hanisa1010szcxza.cfd
 hannahsgpsapp.com
@@ -2959,7 +2963,6 @@ karaca-2027.online
 karaca-turkiye.com
 karanfil436son.duckdns.org
 kargoilesiparisim.com
-kargomhizlikapimda.com
 kargosiparisim.com
 kariyerbasvurumerkezi.online
 kariyeribb.com
@@ -3085,6 +3088,7 @@ koopla.duckdns.org
 koopmarket.sbs
 koopmarkt.app
 koopmrktndrlmer.duckdns.org
+koopratfshop.blogdns.com
 koopratftmatkrde.blogdns.org
 koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
@@ -3549,7 +3553,6 @@ mervchsmn.mywire.org
 mervcvacvde.giize.com
 mervddved.giize.com
 mestruni.digital
-metabingundyiz.cfd
 metaflownet.com
 metfilesgunlr.duckdns.org
 metgunfiles.duckdns.org
@@ -3731,7 +3734,6 @@ muayeneyanindahizmet.loseyourip.com
 muc8.com
 mudigynupuz.pro
 mufytobykus.world
-muhnhakrnsa.theworkpc.com
 muhoresez.lol
 mundodafisica.com.br
 murtaocnesadt.giize.com
@@ -3974,7 +3976,6 @@ online-alisveris-tr.cebindevar.top
 online-basvurular.com
 online-basvurular.online
 online-cebteteb.my-homeip.de
-online-cep-teb-giris.my-homeip.de
 online-cepteb.myvnc.com
 online-cepteteb.my-homeip.de
 online-extra-mobile-ozel-alisveris-sepeti-tr.ccwu.cc
@@ -4046,7 +4047,6 @@ osahibinden.com.tr
 osc901.top
 ose.668ddf.cc
 osegibivy.site
-osinigamiyor.cfd
 osmnamcksnadsaf.gleeze.com
 osmntusocken.gleeze.com
 oss.aibigdatausa.com
@@ -4124,7 +4124,6 @@ pazarama.guvenli-teslim.com
 pazarama.hizli-kargolarim.com
 pazarama.ikinciel-urun.com
 pazarama.ilekargotakibim.com
-pazarama.kargomhizlikapimda.com
 pazarama.siparis-detaylari.com
 pazarama.siparis-islem.com
 pazarama.size-ozel-sepetiniz.com.tr
@@ -4174,7 +4173,6 @@ plorida.com
 pmy8.com
 pnlcikkkkkkkkk.my-homeip.de
 pnlckkckckck.myonlineportal.ch
-poadvewxca.giize.com
 poalefdvead.giize.com
 pobierz-kwote-bonusu.shop
 pocketbench.info
@@ -4962,6 +4960,7 @@ tarmkoopmarkltcv.blogdns.org
 tarmkoopmarkonlcn.blogdns.org
 tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksades.blogdns.org
+tarmkoopmarksadukesreyy.doesntexist.org
 tarmkoopmarksadukesriy.boldlygoingnowhere.org
 tarmkoopmarksadukesruly.readmyblog.org
 tarmkoopmarksadukesruy.doesntexist.org
@@ -5243,6 +5242,7 @@ tr-siparisget.online
 tr-t0gg.com
 tr.cepteteb-online.com
 tr5.basefhe.pics
+trackpttgovtr.toscanacasa.eu
 tradaletbilgi.org
 tradaletkurum.org
 tradaletsorgu.org
