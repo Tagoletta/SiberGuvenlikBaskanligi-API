@@ -22,7 +22,6 @@
 101-alisveris-online-sadece-bugune-ozel-mobilde-tr.bilge343.site
 101-alisveris-online-siparis-tr.alisveristrendly.store
 101-de-sadece-bugune-ozel-online-alisveris-tr.alisverisimmobil.store
-101-extra-alisveris-indirim-mobil-online-tr.alisveris.me
 101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-online-ozel-tr.alisverisde.me
 101-extra-alisveris-online-tr.mooo.com
@@ -379,6 +378,7 @@
 96547kmnybasbrsnn.online
 9654sonfrlstarkmpny.online
 96574125sonfrstlarkmpnya.online
+965bsvrrkmpnyaprmsyn.online
 974yilbasikmpnya.online
 97rich.vip
 980890421.sbs
@@ -829,7 +829,6 @@ asrinprojesi.com
 asrinprojesi.org
 astrafilo.net
 aswederesede-redihikili.lol
-asxcasdcsdacxczvte.com.tr
 at-hic-sunt.top
 atacicekcilik.com.tr
 atarsapo.click
@@ -1024,7 +1023,6 @@ basvurularinakasimdabaslat.cloud
 basvurulistesi.com
 basvurum.cepteteb-online.com
 basvurunceptesimdi12564232.sbs
-basvurunceptesimdi156412.sbs
 baykar-investprogram.pro
 baykardevletprogrami-tr.sbs
 baykarinvestmentplatform.digital
@@ -2129,6 +2127,7 @@ firsatsadakalsenkmnpydn2027.online
 firsatsakmnpyaralikayi2027.online
 firsatsepetlerinlebusefer.sbs
 firsaturunler.click
+firsaturunler.duckdns.org
 firsaturunler.xyz
 firsaturunlerisatis.xyz
 firssatsadahhshad02.click
@@ -2291,6 +2290,7 @@ gh1uq1.info
 ghshl8e6j6.ipv64.de
 gibgovern.biz.id
 gibgovern.my.id
+gibgovernn.biz.id
 gibgovernn.my.id
 gibgovernn.web.id
 gibgovre.web.id
@@ -3042,7 +3042,6 @@ kmsorgulmatoplnp.duckdns.org
 kmsrgoalamxdm.duckdns.org
 knockknockdigital.com
 knskjb.info
-koaskocnawokcsads.ooguy.com
 koblp.com
 koc-finans.online
 koc-holding-tr.sbs
@@ -3994,6 +3993,8 @@ online-sepet-tr.shop
 online-sepetin-siparis-15.sbs
 online-sepetin-siparis-25.sbs
 online-sepetin-siparis-35.sbs
+online-sepetin-siparis-45.sbs
+online-sepetin-siparis-65.sbs
 online-sozlesme.odeme-birim-10.sbs
 online-sozlesme.odeme-birimi-15.sbs
 online-store.one
@@ -4577,6 +4578,7 @@ sahibindenget.ilanislemleri.com
 sahibindenguncel.com
 sahibindenkaskomdestek.com
 sahibindenler.shop
+sahibldendestekkasko.com
 sahiblndendestekaskon.com
 sahiblndendestekparamguvende.com
 sahiblndenkaskodestek.com
@@ -5291,6 +5293,7 @@ trendyol.online-alisveris-onayin89.sbs
 trendyol.online-sepetin-siparis-15.sbs
 trendyol.online-sepetin-siparis-25.sbs
 trendyol.online-sepetin-siparis-35.sbs
+trendyol.order38131.shop
 trendyol.s.tr-param-guvende.link
 trendyol.satis-guvendesahibinden.online
 trendyol.servis-islemleri-guvende-22.sbs
@@ -5299,7 +5302,6 @@ trendyol.size-ozel-sepet.com.tr
 trendyol.sizin-sepette.com.tr
 trendyol.tr-param-guvende.link
 trendyoldanismanligi.com
-trendyolexpress.cc
 trendyolinc.com
 trendyolzh.com
 trendyool.cc
