@@ -1188,6 +1188,7 @@ bugune-ozel-online-tr.alisverisshop.store
 bugunun-alisveris-listesi.new.tg
 bugunungundemakisi.live
 bugunungundemnotu.news
+bugununhaberdunyasi.news
 buhugueresedilogufe.autos
 buhugufe-redesedere.lol
 buhugufere-deresede.lol
@@ -1526,6 +1527,7 @@ dijiitalkanal19235.sbs
 dijiitalkanal202627.sbs
 dijiitalkanal22342344234.sbs
 dijiitalkanal22523124234.sbs
+dijiitalkanal23454631.sbs
 dijiitalkanal23465744234.sbs
 dijiitalkanal2424714.sbs
 dijiitalkanal452344234.sbs
@@ -5877,6 +5879,7 @@ yenipromosyon-cepteteb.my-homeip.de
 yenisjdsjjsdjsjdjs.cfd
 yeniuyelereozelkampanya.com
 yenivra.com
+yeniyasambilgileri.info
 yeniyil-cepteteb.my-homeip.de
 yeniyil-teb.my-homeip.de
 yeniyilfirsatlari.biz.tr
