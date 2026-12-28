@@ -31,7 +31,6 @@
 101-extra-online-alisveris-tr.onlinetrde.click
 101-extra-online-mobil-alisveris-indirimi-tr.boy040563.site
 101-extra-online-ozel-alisveris.bireysel.top
-101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
 101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-online-cepte-tr.trendboxtr.online
 101-extra-sadece-online-alisveris-tr.alisverisburada.top
@@ -56,7 +55,6 @@
 101010111010101101.webredirect.org
 101011110101.myddns.me
 10102929393.duckdns.org
-101homenst.duckdns.org
 101olayindirimleriyle.duckdns.org
 101online-alisveris.com
 1037272828.duckdns.org
@@ -246,6 +244,7 @@
 52213212254122455122455224590.xyz
 52213212254122455122455224591.xyz
 52213212254122455122455224592.xyz
+52213212254122455122455224593.xyz
 522g86.info
 5258232snfrstlarkmpnya.online
 52sfpk.com
@@ -1022,7 +1021,6 @@ basvrkmpbya5343.online
 basvrkmpnya54363.online
 basvrrkmpna465432.online
 basvrrkmpnyaprsmyn5245.online
-basvur.cepteteb-online.com
 basvuru-ssonuc.servehttp.com
 basvuru.dynuddns.com
 basvurubir2.site
@@ -1035,7 +1033,6 @@ basvurular235242324.sbs
 basvurular273413.sbs
 basvurular3457213.sbs
 basvurular675352313.com
-basvurularinakasimdabaslat.cloud
 basvurulistesi.com
 basvurunceptesimdi12564232.sbs
 baykar-investprogram.pro
@@ -2190,7 +2187,6 @@ fk-94e.pages.dev
 fl4vour.onl
 fl5.xyxy.shop
 flashbasvurugiris11653343.sbs
-flashbasvurugiris12352343.sbs
 flashbasvurugiris12363512343.sbs
 flashbasvurugiris1533235bs.sbs
 flashbasvurugiris234633243.sbs
@@ -2216,6 +2212,7 @@ flazio.online
 fle.my-homeip.de
 flelmaslcmlxmc.basbayramohlu.com
 fleokncast.gleeze.com
+flexi.my-homeip.de
 flibberjibby.com
 flknoens.ooguy.com
 floridenz-ch.com
@@ -3146,6 +3143,7 @@ koop-aralktn.duckdns.org
 koop-web.imthebestimthegod.app
 koop.life
 kooparatftarmdmarkde.blogdns.org
+kooparfiftarmmrkel.blogdns.org
 koopera-afmarketlnd.dynathome.net
 kooperfshop.doomdns.org
 koopgunremy.duckdns.org
@@ -3172,6 +3170,7 @@ kooptkgunmartin.duckdns.org
 kooptrmgunbin.giize.com
 kop-tan-al.duckdns.org
 kopaaratfmrkled.blogdns.org
+koparatifmarkdel.blogsite.org
 kope-rftlndkmerleri.dyndns-at-work.com
 kopearf-mrkdet.blogdns.net
 koper-fslreklamlar.at-band-camp.net
@@ -3624,7 +3623,6 @@ merkezcecen.duckdns.org
 merkezcicekcilik.com
 merklcx.shop
 meroovano.workers.dev
-merso070401.site
 mervchsmn.mywire.org
 mervcvacvde.giize.com
 mervddved.giize.com
@@ -4081,6 +4079,7 @@ online-sepetin-siparis-35.sbs
 online-sepetin-siparis-45.sbs
 online-sepetin-siparis-55.sbs
 online-sepetin-siparis-65.sbs
+online-sepetiniz-guvende-15.sbs
 online-sozlesme.odeme-birimi-15.sbs
 online-store.one
 online-teb-bsvr.my-homeip.de
@@ -4792,6 +4791,7 @@ shadcn-tokens-ui.surge.sh
 shadhshadhshadh99sas.click
 shannon-swift.workers.dev
 share.4u.game
+shbguvenlikaskobilgilendirme.duckdns.org
 shdvdd.com
 she-g8f.pages.dev
 shelngroup.com
@@ -5277,6 +5277,7 @@ tkoopkrdmey.duckdns.org
 tkoopmeygun.duckdns.org
 tkoopmrkmartn.duckdns.org
 tkoopngo.com.tr
+tkopgnlermey.duckdns.org
 tkopgunlermey.duckdns.org
 tlaltnlan.net
 tlatlanan.net
