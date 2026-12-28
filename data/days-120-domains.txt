@@ -3142,6 +3142,7 @@ avantajli-firsatim.icu
 avantajrotasi.cyou
 avantajsepet-tr.online
 avantajsepeti.sbs
+avararargtar.678678645645678.sbs
 avararargtar.7895463453.sbs
 avaregtb-thang-ceptetb.myonlineportal.ch
 avazazkirkanka.linkpc.net
@@ -4771,8 +4772,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8543,7 +8544,6 @@ haberler78413289.sbs
 haberler787534.sbs
 haberler78945.sbs
 haberler834756.shop
-haberler8676.shop
 haberler9854.sbs
 haberlerinizbizden.onlineumrecekilisi.xyz
 habersayfa12361231.sbs
@@ -8930,7 +8930,6 @@ hgsbakiyebayim.art
 hgsbakiyeukkleme.web.app
 hgsbakiyeyuklem.art
 hgsbakiykleme.web.app
-hgsbakiyukleme.org
 hgsbayieyukmelmefs.art
 hgsdeodemedeyeridir.vercel.app
 hgsdolumbayniz.art
@@ -9298,7 +9297,6 @@ hizligecis-mobil.web.app
 hizligecisbakiyeyukyn.web.app
 hizligecisbakyrhber.web.app
 hizligecisbakyukyylen.web.app
-hizligecisbayisi.org
 hizligecisdolumunuz.web.app
 hizligeciskontrol.lol
 hizligecismerkzi.art
@@ -10976,6 +10974,7 @@ kkmsorgulamaislemleri.web.app
 kknbabeex.shop
 kkooop.duckdns.org
 kkoopmar2.duckdns.org
+kkooptkmeys.duckdns.org
 kkoperatftarmmarket.blogdns.com
 kkopmar22.duckdns.org
 kkoptkmartin.duckdns.org
@@ -12950,7 +12949,6 @@ mobilpapara.app
 mobils-bilgide.online
 mobils-cep.online
 mobilsde.online
-mobilsepetalim-20.online
 mobilsepetalim-40.sbs
 mobilsepetlerservisintr.online
 mobilsepetllerservisim.online
@@ -18007,7 +18005,6 @@ tkkooponline.vercel.app
 tkkopindrimson.giize.com
 tkkopsongun.giize.com
 tkkpmartnz.duckdns.org
-tkno-sa.info
 tkoiasngfsafs.cfd
 tkoop.com.tr
 tkoop.cyou
@@ -20648,7 +20645,6 @@ ziraattli.sbs
 ziralmobilislemlerl.duckdns.org
 ziralmobilonlineislemlerimtr.duckdns.org
 ziratbank.loan
-ziratkampanya.sbs
 ziratkampanyadan.sbs
 ziratkampanyasi.sbs
 ziratligunler.sbs
