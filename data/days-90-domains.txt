@@ -620,7 +620,6 @@
 226619126422.cloud
 2278795512591263.cloud
 2300000000020349.webredirect.org
-2312059939299112.webredirect.org
 2345762334.lol
 235124125235.duckdns.org
 23626212451235436.giize.com
@@ -1210,6 +1209,7 @@
 8k2m5.com
 8kasmartw.blogspot.com
 8klxfrbp0utcc9h.icu
+8klyvox.cyou
 8ll.im
 8m5f3k.com
 8mc9r.com
@@ -1691,6 +1691,7 @@ aktuel-sana-ozel-bim.duckdns.org
 aktuel-urunler-burada-tr.ccwu.cc
 aktuel-urunler-online-ozel-tr.ccwu.cc
 aktuelceple.biz.tr
+aktuelceple.com.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -1757,6 +1758,7 @@ alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
 alisveris-mobil-sepet-online-siparis.onlinesepet.store
 alisveris-mobil-sepet-tr.cebimde.store
 alisveris-odemesepeti.com
+alisveris-online-ozel-mobil-extra-tr.bil4443.site
 alisveris-online-ozel.cc.cd
 alisveris-sepet-detay-10.sbs
 alisveris-sepet-detay.sbs
@@ -2973,7 +2975,6 @@ bilgi-cepte.online
 bilgi-ilan-tr.online
 bilgi-ilan.online
 bilgi-sepeti.online
-bilgikamu.org
 bilgilendir-sepet.online
 bilgilendir.sbs
 bilgilendirme-sepeti.online
@@ -5622,6 +5623,7 @@ filemarketalisverisrehberi.cfd
 filemarketalisverisrehberi.cyou
 filemarketalisverisrehberimarket.cfd
 filemarketalisverisrehberimarket.sbs
+filemarketalisverisrehberimarket.shop
 filemarketi.com.tr
 filemarketkampanyalarimerkezi.shop
 filemarketrehberi.cfd
@@ -7639,6 +7641,7 @@ iasxa3.info
 iayps.com
 ibbsosyaltesisler.com.tr
 ibigenymo.world
+ibmenkuldegerler.com
 ibotatlisescigkofte1454nk.duckdns.org
 ibrahimtatlisesplak.duckdns.org
 ibrarali565758.site
@@ -9825,6 +9828,7 @@ meravito.com
 merayona.top
 mercancicek.com
 mercortalents.xyz
+merhabakcarkapms.online
 meridavo.gifts
 meridizo.com
 meridya.online
@@ -10105,6 +10109,7 @@ midwifebyte.lol
 mig.realtimefuturedev.bizz
 mig.realtimefuturedev.buzz
 migros-tr.com
+migros.bounceme.net
 migrosanal.github.io
 miinicoluo.sbs
 milliemlak.online
@@ -13582,6 +13587,7 @@ tarimkrediyatirim.com
 tarimmarketgece.blogdns.com
 tarimmrketkoop.giize.com
 tarimsgunlrskmp.duckdns.org
+tarimteslimat.giize.com
 tarkmopmark.is-a-cpa.com
 tarkopmrk.webhop.net
 tarlamagirmek.com
@@ -15437,7 +15443,6 @@ www-cepte-acc-tvb.myonlineportal.ch
 www-cepte-ass-tb.my-homeip.de
 www-cepte-ayricalik-tvb.myonlineportal.ch
 www-cepte-birey-async.myonlineportal.ch
-www-cepte-de-tb.myonlineportal.ch
 www-cepte-down-tb.myonlineportal.ch
 www-cepte-entry-tvb.myonlineportal.ch
 www-cepte-iste-tvb.myonlineportal.ch
@@ -15573,6 +15578,7 @@ www-parttb-cepte-ayrica.myonlineportal.ch
 www-partytb-web-live.myonlineportal.ch
 www-paylasimweb-cpttb-veptn.myonlineportal.ch
 www-pblcvb-vepcept-ayrca2.myonlineportal.ch
+www-performwb-systemcpt-lytmatik.myonlineportal.de
 www-pertb-page-cepte.myonlineportal.ch
 www-pertime-veby-vep0tan00.myonlineportal.ch
 www-pmtb-cepte-door.myonlineportal.ch
