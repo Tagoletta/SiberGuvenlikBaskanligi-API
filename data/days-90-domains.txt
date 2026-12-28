@@ -218,7 +218,6 @@
 101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus
 101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus-tr.site
 101-extra-sadece-online-ozel-indirim-alisveris-sepette.cepindeki-indirim.online
-101-extra-sadece-online-ozel-indirimli-alisveris-sepette-mobil.sepetss-tr.online
 101-extra-sadece-online-ozel-indirimli-alisveris-sepette-tr.mobilcitr.online
 101-extra-sadece-online-ozel-mobil-tr.shopinger.top
 101-extra-sadece-online-ozel-sepet-indirimleri-mobilde-tr.cepteburda.online
@@ -437,7 +436,6 @@
 1241258888.gotdns.ch
 1245665444.duckdns.org
 1249124919.duckdns.org
-125122151251.duckdns.org
 125125125.duckdns.org
 1251557647511726.net
 1256121.xyz
@@ -3468,7 +3466,6 @@ canlisponsor.online
 canpackcom.com
 cans666843.site
 cantrimbaskets.com
-canyonmere.cc
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 capitalglow.vip
@@ -4274,6 +4271,7 @@ dijiitaallbbvaa24562.top
 dijiitaallbbvaa791102.top
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
+dijiitalbbvvaakanali47.top
 dijiitalkanal19115.sbs
 dijiitalkanal19235.sbs
 dijiitalkanal202627.sbs
@@ -5711,6 +5709,7 @@ firsatsepetlerinlebusefer.sbs
 firsattaalkacmasin.shop
 firsaturunler.click
 firsaturunler.xyz
+firsaturunlerisatis.xyz
 firsonlmks.opik.net
 firssatsadahhshad02.click
 firstclasstaste.app
@@ -10838,6 +10837,7 @@ oniontestprodomain.click
 onliine-sbm.org
 online-7d4x-garantibbva.ro-actualizare.com
 online-alisveris-dunyasi-tr.pc.ci
+online-alisveris-mobil-ozel-extra.onlinealisverisim.store
 online-alisveris-onayin15.sbs
 online-alisveris-onayin19.sbs
 online-alisveris-onayin22.sbs
@@ -13869,7 +13869,6 @@ thrygate.com
 thy2023gununde.duckdns.org
 thynovia.blog
 tianxianbaobao007.vip
-ticaret-tr.online
 tictb-webt-cept.myonlineportal.ch
 tid5nkb77919bid.icu
 tidakipyz.company
@@ -14508,7 +14507,6 @@ tvs-randvenuz.online
 tvs-randvenuz.site
 tvs-randvenuzs.com
 tvs-randvenuzs.site
-tvtr-randevu.web.app
 tvtrkkkrdnvvvuu.duckdns.org
 tvtrkogren.org
 tvtrkrndvu.co
@@ -15875,7 +15873,6 @@ yildizlarraftagel.duckdns.org
 yildizlarsscd.cfd
 yildizpazartesiurunleri.duckdns.org
 yildizvarburafta.duckdns.org
-yildora.live
 yildzfirstdunyasi.duckdns.org
 yildzurunlerkampanysi.duckdns.org
 yilishe.com
