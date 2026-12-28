@@ -8718,6 +8718,7 @@ koc-holding-tr.shop
 koc-holding-turk.top
 koc-holding.sbs
 koc-holding.shop
+koc-yat-r-m-platformu.site
 koccarsfilo.com
 kocfilomcar.net
 kocfinanceportal.online
@@ -11384,6 +11385,7 @@ pokerleafierthum.com
 pokkamdces.giize.com
 pol.star-boostmedia.com
 polabghyu56.shop
+poliarackiralama.com
 police-bars-bandwidth-roll.trycloudflare.com
 policeisrael.info
 polihigidere-sederete.lol
@@ -12321,6 +12323,7 @@ sahibinden-get.mobilservisler-82.sbs
 sahibinden-get.mobilservisleri-43.sbs
 sahibinden-get.mobilservisleri-45.sbs
 sahibinden-get.online-alisveris-onayin89.sbs
+sahibinden-get.online-sepetin-siparis-35.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
 sahibinden-get.servis-islemler-15.sbs
@@ -12449,6 +12452,7 @@ sahibindenget.ilan-siparishizmetleri.shop
 sahibindenget.ilan-siparishzmetleri.sbs
 sahibindenget.ilanislemleri.com
 sahibindengets.ileservishizmetleri.com
+sahibindenguncel.com
 sahibindeniletisimdestek.com
 sahibindenin.com.tr
 sahibindenkaskomdestek.com
@@ -13419,6 +13423,7 @@ tablacysexplorer.com
 tabupta.duckdns.org
 tacadi1155.online
 tacadi1155.shop
+tadindatarimim.loseyourip.com
 tagbuz.com
 taggenix.com
 tagilera.com
@@ -15928,6 +15933,7 @@ yolcufilom.com
 yolcum360.com
 yolink.cloud
 yomeneskters.duckdns.org
+yonarackiralama.com
 yonelttir.live
 yonlen-buradan-sorgu.cyou
 yonlendiriliyor1234.blogspot.com

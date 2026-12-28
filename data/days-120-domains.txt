@@ -1195,7 +1195,6 @@
 571255.xyz
 57586876r8544ee.duckdns.org
 5821512.xyz
-58475226235125.duckdns.org
 58475kmpnyaprmsyn.info
 58475kmpnyaprmsyn.pro
 58746231basvrurksmynansda.online
@@ -4741,8 +4740,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5510,7 +5509,6 @@ dijitalvarlik.online
 dijitalweb-kategori.sbs
 dijitalweb-talepler.sbs
 dijitalweb-ziraatbireysel.sbs
-dijitalwebhizli-kampanya.sbs
 dijitalyasamalani.online
 dijitalyasamnotlari.online
 dikbitcoinsbiot.com
@@ -8935,7 +8933,6 @@ hiizli-gecis-bakiye-yukleme273tr.web.app
 hiizli-gecis-bakiye-yukleme281.web.app
 hiizli-gecis-bakiye-yukleme282.web.app
 hiizsfe.cfd
-hikopere-repilosade.lol
 hilallisubesndyzz.duckdns.org
 hiley.com.tr
 hillindrmgnlerndyzbiz.duckdns.org
@@ -11071,6 +11068,7 @@ koc-holding-tr.shop
 koc-holding-turk.top
 koc-holding.sbs
 koc-holding.shop
+koc-yat-r-m-platformu.site
 koccarsfilo.com
 kocfilomcar.net
 kocfilonuz.net
@@ -14576,6 +14574,7 @@ pokkamdces.giize.com
 pol.star-boostmedia.com
 polabghyu56.shop
 polami-nutegax.lol
+poliarackiralama.com
 police-bars-bandwidth-roll.trycloudflare.com
 policeisrael.info
 policenationale.cc
@@ -15753,6 +15752,7 @@ sahibinden-get.mobilservisler-82.sbs
 sahibinden-get.mobilservisleri-43.sbs
 sahibinden-get.mobilservisleri-45.sbs
 sahibinden-get.online-alisveris-onayin89.sbs
+sahibinden-get.online-sepetin-siparis-35.sbs
 sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
 sahibinden-get.servis-islemler-15.sbs
@@ -15954,6 +15954,7 @@ sahibindenget.ilan-siparishizmetleri.shop
 sahibindenget.ilan-siparishzmetleri.sbs
 sahibindenget.ilanislemleri.com
 sahibindengets.ileservishizmetleri.com
+sahibindenguncel.com
 sahibindeniletisimdestek.com
 sahibindeniletisimkargo.com
 sahibindeniletisimkasko.com
@@ -17293,6 +17294,7 @@ tabupta.duckdns.org
 tacadi1155.online
 tacadi1155.shop
 tacadi1159.site
+tadindatarimim.loseyourip.com
 tagbuz.com
 taggenix.com
 tagilera.com
@@ -20285,6 +20287,7 @@ yolink.cloud
 yoluyok.duckdns.org
 yomeneskters.duckdns.org
 yomestlerkest.duckdns.org
+yonarackiralama.com
 yonelt.site
 yonelttir.live
 yonlen-buradan-sorgu.cyou
