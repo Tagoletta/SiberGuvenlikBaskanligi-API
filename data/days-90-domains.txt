@@ -287,7 +287,6 @@
 101-sadece-bugune-ozel-indirim-kampanyasi-sepette-extra-tr.cepte-bilgisel.online
 101-sadece-bugune-ozel-online-alisveris-tr.mobilde.lol
 101-sadece-bugune-ozel-online-bilgi-tr.strangled.net
-101-sadece-bugune-ozel-online-indirim-alisveris-sepeti-tr.bilgishop.online
 101-sadece-online-ozel-sepete-ekle.online-mobil-cep-tr.com
 10100kampanya.duckdns.org
 101010100101001101001.duckdns.org
@@ -336,7 +335,6 @@
 11111000000111111.gotdns.ch
 1111111110.sbs
 11111111111100993.webredirect.org
-111111111111111332.webredirect.org
 11111111111111221111111.webredirect.org
 111111111111uu11.xyz
 111111125.sbs
@@ -686,6 +684,7 @@
 2z8c5.com
 2za4d.com
 2zzc2as42d.duckdns.org
+3-shared-ai.theworkpc.com
 30292020020202.webredirect.org
 308-forward.xyz
 30ekim2026.com
@@ -812,6 +811,9 @@
 434gssg.giize.com
 435002.com
 4410686281275.cloud
+442.bot-ports.com
+442.fast-ports.com
+442.open-fast-ports.com
 4441110441662592.cloud
 45.145.12.163.sslip.io
 453546545434.sbs
@@ -1388,7 +1390,6 @@ a1o1indirim.vercel.app
 a1o1kasmkampanyalar.shop
 a1o1oez.top
 a1o1onlinefirsatlari.duckdns.org
-a1o1sarkuterifirsatlarinizburadaa.com
 a1o1z.top
 a2.liaotiang.cn
 a2.xlopz.cn
@@ -1510,7 +1511,6 @@ admin21.fvbonk.buzz
 admins.xiongmaodaxia.top
 admirals-personal.com
 adnanoktaryedi777.duckdns.org
-adobe-document-file-project-view.blogspot.com
 adrescicek.com
 ads-claude-beta.com
 ads-edge.com
@@ -3468,6 +3468,7 @@ calik-yedas-yesilirmak-elektrik-dagitim-a-s.pages.dev
 callmylove.cyou
 caltmkatokl.top
 caltsatap.top
+cambaba.com
 campaignboost.lol
 campreklamim.sbs
 camsilpittiksu1451.duckdns.org
@@ -3988,6 +3989,7 @@ cpcontacts.101-mobil-bugune-ozel-indirimler-tr-cep.duckdns.org
 cpoliticrand.org
 cpoliticsurvey.com
 cptb-per-sync.myonlineportal.ch
+cpuz.online
 crabserver.top
 crash.reporting.t.ya-user-experience.ru
 crash.reporting.u.ya-user-experience.ru
@@ -4008,6 +4010,7 @@ crypto-nsw-app-au.com
 cryptofxpro.cyou
 cryptopassive-swiss-switzerland.org
 cryptovantix.cyou
+crystal-diskinfo.net
 crystalbrook.online
 cryvlentlab.world
 cryvnovanix.world
@@ -4401,7 +4404,9 @@ dkkkdkdkdkdk.duckdns.org
 dksfsdfsd.shop
 dksjfjkdsjfksdjkf.com
 dktrgeldi.duckdns.org
+dl.ddu.software
 dl.quorvim.com
+dl.services-manager.org
 dlsdksdl.click
 dmca-claim.info
 dnerobrdansndenbnden.beer
@@ -4478,6 +4483,9 @@ dosyasorgula.info
 dosyasorgupanel.info
 douwen.me
 dovuwu.com
+download-putty.org
+downloadputty.io
+downloadputty.net
 downtrendyol.me
 dowynemem.xyz
 doxorgame.com
@@ -4982,6 +4990,8 @@ enparamcekilis.ph
 enparamobilkampanyalari.ph
 enracve.giize.com
 ensar-mehmet-yoldas-wsynx.duckdns.org
+enter.fast-ports.com
+enter.open-fast-ports.com
 enterkaitaelleme.sbs
 entrelynk.com
 enulytud.online
@@ -5878,6 +5888,7 @@ forncasoanc.ooguy.com
 forpeople.space
 forpickerpuck.org
 forti.access.ly
+forticlient.io
 forv.ink
 forward.my-homeip.de
 forwarding-mobil.my-homeip.de
@@ -7027,7 +7038,6 @@ heyhru.com
 hfgjjkrewjk.com
 hflx64mniw165hv3s1.com
 hfnvmfvkjmv38292.click
-hftanin101firsati.duckdns.org
 hftaninyldiz.shop
 hftaninyldzi.online
 hftbrdasmd.click
@@ -7091,6 +7101,7 @@ hhtagg.cn
 hhuy544d5up2zl2.icu
 hibedestekmerkezii.cfd
 hibiscusproxy.lol
+hibit-uninstaller.com
 hicetnihil.top
 hicretkuruyemis.cfd
 hicretkuruyemismagaza.com
@@ -7360,6 +7371,7 @@ hizli-giris-basvuru-bbvva.sbs
 hizli-girisgrnti523.sbs
 hizli-girisim-cepte34523.sbs
 hizli-kargolar.com
+hizli-pos.com
 hizlianlikserilkampanyalarimburada.xyz
 hizliarabakirala.com.tr
 hizliarabakirala.net
@@ -8444,7 +8456,6 @@ kamudavadosyalari.org
 kamudavasorgu.net
 kamudavasorgu.org
 kamuhazine.com
-kamumali.org
 kamusorgulama.com
 kamve.cyou
 kapamyanalar1o1.duckdns.org
@@ -10451,6 +10462,7 @@ n9z3k.com
 nab.mail-verify-center.com
 nabsbahala-ladnwnaha-dhgdf.sbs
 nadidebuket.com
+nadidebuket.net
 nadircicek.com
 nadirva.info
 nadirva.space
@@ -10844,6 +10856,7 @@ obilet.biz
 obodupelabuca.info
 obrgee.duckdns.org
 obveinymock.org
+occt.dev
 ocipolyhusup.pro
 oconlrol.help
 ocsiberanayinaminakoyim.blogspot.com
@@ -10852,7 +10865,6 @@ odeme-aktif-8911.com
 odeme-birim-10.sbs
 odeme-ilan-tr.online
 odeme-ilantr.online
-odeme-onay-1281.com
 odeme-onay-1292.com
 odeme-onay-1293.com
 odeme-onayli-tr.online
@@ -11054,6 +11066,8 @@ oove7.site
 opaektne23.giize.com
 opc.isoho.pro
 opelotepog.world
+open.open-port-online.xyz
+open2.trusts-vpns.top
 openai-ads.ai
 openai-advertisers.com
 openaiadsteam.com
@@ -11344,7 +11358,6 @@ pazarama.islemkanali.com
 pazarama.kargohizi.com
 pazarama.kargoilesiparis.com
 pazarama.kargomhizlikapimda.com
-pazarama.odeme-onay-1281.com
 pazarama.odeme-onay-1282.com
 pazarama.odeme-onay-1283.com
 pazarama.odeme-onay-1284.com
@@ -11730,6 +11743,8 @@ pttwamwmsorglama.com
 pttyukleme.vercel.app
 ptullam-sed-deserunt.com
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
+pub-6a90252f6d70443d960d6ac029dbd446.r2.dev
+pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 pub-e3fe7db48d6c471d97997e022528a52f.r2.dev
 pub-e99c2f4ff28442a4bc61ebc4df8d0723.r2.dev
@@ -12337,6 +12352,7 @@ sadsfadsfa.store
 safakbirikac-tr.com
 safaknet.com
 safcdzxg.art
+safe.trusts-vpns.top
 safety-mcc.com
 safezmnhmn.net
 safirpasta.com
@@ -13433,6 +13449,8 @@ suport-sosim.com
 support-center-freeexchange.ddns.net
 support-center.serveexchange.com
 support-service-update.serveftp.com
+support.open-port-online.xyz
+support.open-port-vpn.top
 support.serevantaitalio.pro
 supportagentonline.onmicrosoft.com
 supportedge33.onmicrosoft.com
@@ -13597,7 +13615,6 @@ tarasapan.click
 taremkofshop.dyndns.org
 tarim-kredi.com
 tarim-tr.info
-tarimbirlikmarket.com
 tarimkapinda.com
 tarimko.duckdns.org
 tarimkoop.app
@@ -13969,6 +13986,7 @@ terraverro.info
 terraverro.space
 tesiren.cyou
 tesla-careerapplication.com
+teslimattarim2.giize.com
 teslimmakinatarim.giize.com
 tesoji.com
 test.diyanetisleribakanligi.vercel.app
@@ -14634,6 +14652,7 @@ tuvturk-rt.app
 tuvturk.adblickgranos.com
 tuvturk.click
 tuvturk.co
+tuvturk.lat
 tuvturk.sendreward.com
 tuvturkaracmuaynehzmtlermi.web.app
 tuvturkerklakskfg.xyz
@@ -14783,6 +14802,9 @@ update-software.top
 update-yandexbrowser.ru
 update-your-data.com
 update.customerlop.top
+update.tap-vpns.top
+updateblocker.io
+updateblocker.org
 updated-hr-policy.cncsinks.com
 updates.howclens.com
 updates.onl
@@ -15006,6 +15028,7 @@ vemka.cyou
 venacicek.com
 venbeymenkul.com.tr
 venom5555-39989.portmap.host
+ventoy.io
 venum-tr.com.tr
 venumsturkey.com
 venumturkiye.com
@@ -15336,6 +15359,7 @@ windows22.help
 windowsupdate-microsoft-com.servehttp.com
 windowsupdates.us
 winhgf.buzz
+winmerge.io
 winnerzo.com
 winpayyatirim.net
 winsync.cloud
@@ -15507,7 +15531,6 @@ www-cepte-off-tvb.myonlineportal.ch
 www-cepte-off-tvby.myonlineportal.ch
 www-cepte-on-tb.my-homeip.de
 www-cepte-on-tb.myonlineportal.ch
-www-cepte-right-tb.myonlineportal.ch
 www-cepte-tb-result.myonlineportal.ch
 www-cepte-tool-tb.myonlineportal.ch
 www-cepte-tvb-notes.my-homeip.de
