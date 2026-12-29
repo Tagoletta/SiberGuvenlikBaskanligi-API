@@ -154,6 +154,7 @@
 22213212254122455122455224599.xyz
 222333.love
 226619126422.cloud
+2277127456212.net
 2278795512591263.cloud
 23626212451235436.giize.com
 2451415225.sbs
@@ -1372,6 +1373,7 @@ ciagov.ltd
 ciagovform.ru
 ciarucontacts.com
 Cicekkenti.com
+cicekriza.b-cdn.net
 ciceksepetin.net
 cigifugeredese-piloaisada.lol
 cikcikpnlcikkkkkkkkkkkk.myonlineportal.ch
@@ -2094,6 +2096,7 @@ filegenelurunler360market.rest
 filegunsnubizhhizmet.giize.com
 filegunsonuhizmetleri.giize.com
 fileguvenilirticaretmerkezimarket.cfd
+filehizliteslimat.cfd
 fileileonlineteslim.com
 filekagisnina3nafismvs.sbs
 filekaignaviafnccrasd.sbs
@@ -2470,7 +2473,6 @@ guvenli-siparis-onay-20.sbs
 guvenli-siparis-onay-25.sbs
 guvenli-siparis-onay-30.sbs
 guvenli-siparisin-15.sbs
-guvenli-teslim.com
 guvenlikaskobilgilendirmenoktaniz.duckdns.org
 guvenlikaskobilgilendirmenoktasi.duckdns.org
 guvenlikaskosigortaodemesi-s.duckdns.org
@@ -2580,7 +2582,6 @@ hemenarabakirala.net.tr
 hemenarabakiralama.com.tr
 hemenaracfilo.com
 hemenarackirala.com.tr
-hemenarackirala.net
 hemenarackirala.net.tr
 hemenarackiralama.com.tr
 hemenaracmerkezi.com
@@ -2646,7 +2647,6 @@ hizli-girisgrnti523.sbs
 hizli-girisim-cepte34523.sbs
 hizli-kargolar.com
 hizliarabakirala.com.tr
-hizliarabakiralama.com
 hizliarabakiralama.com.tr
 hizliarabanikirala.com
 hizliarabanikirala.online
@@ -4057,7 +4057,6 @@ online-alisveris-onayin66.sbs
 online-alisveris-onayin89.sbs
 online-alisveris-onayin92.sbs
 online-alisveris-sepeti-tr.utlrashop.top
-online-alisveris-tr.alisverisburada.top
 online-alisveris-tr.cebindevar.top
 online-basvurular.com
 online-basvurular.online
@@ -4236,6 +4235,7 @@ penns-static.s3.amazonaws.com
 pers19akladyator.duckdns.org
 persempeyildizlari.duckdns.org
 persfile.giize.com
+pervizcicek.com
 petalux.gifts
 petrasulin.casa
 pevogyjizuhi.pro
@@ -5233,6 +5233,7 @@ terixa.online
 termozi.com
 terralume.gifts
 tesiren.cyou
+teslimmakinatarim.giize.com
 tesoji.com
 testacc-firebase-leno-pad-default-rtdb.firebaseio.com
 testermasak.xyz

@@ -289,7 +289,6 @@
 101-sadece-bugune-ozel-online-bilgi-tr.strangled.net
 101-sadece-bugune-ozel-online-indirim-alisveris-sepeti-tr.bilgishop.online
 101-sadece-online-ozel-sepete-ekle.online-mobil-cep-tr.com
-1010010000020045.webredirect.org
 10100kampanya.duckdns.org
 101010100101001101001.duckdns.org
 10101010111.viewdns.net
@@ -438,7 +437,6 @@
 1256121.xyz
 125954373405.cloud
 1264341236234.sbs
-1267125.xyz
 12712712712728821.duckdns.org
 1271772882038.duckdns.org
 127199292020199.servehttp.com
@@ -613,6 +611,7 @@
 22245112245542224554254598.xyz
 22245112245542224554254599.xyz
 226619126422.cloud
+2277127456212.net
 2278795512591263.cloud
 2300000000020349.webredirect.org
 2345762334.lol
@@ -832,7 +831,6 @@
 48921492132.sbs
 489658656165.sbs
 4945176468564184486.duckdns.org
-49492914912.com
 49864516513.duckdns.org
 4ad.pw
 4axiomeltharvonicquantumengineering.cyou
@@ -1391,7 +1389,6 @@ a1o1kasmkampanyalar.shop
 a1o1oez.top
 a1o1onlinefirsatlari.duckdns.org
 a1o1sarkuterifirsatlarinizburadaa.com
-a1o1sarkuterifirsatlarinizburadaa.site
 a1o1z.top
 a2.liaotiang.cn
 a2.xlopz.cn
@@ -1670,8 +1667,6 @@ akronesthermalspa.com
 aksarackiralama.com
 akszvm-gaedphsd-hredsggdsp.sbs
 aktaring.online
-aktfburd.shop
-aktfburda.sbs
 aktflercdnbers.giize.com
 aktifbanklogin.ph
 aktifdyb.com
@@ -1913,7 +1908,6 @@ anayasamahkemesi.pro
 andalamandddna.25772787687678.sbs
 andalamandddna.453546545434.sbs
 andmenkulkiymetler.com
-anesthesiaschool.com
 anilcicek.com
 animocabuilders.xyz
 animocacouncil.xyz
@@ -3811,6 +3805,7 @@ cicekciniz.com.tr
 cicekcirafa33.sbs
 Cicekkenti.com
 cicekrebalitee.sbs
+cicekriza.b-cdn.net
 ciceksepeti.store
 ciceksepetin.net
 cigifugeredese-piloaisada.lol
@@ -4760,8 +4755,6 @@ egm.govern.my.id
 egmgovem.web.id
 egmgovemn.my.id
 egmgovern.my.id
-egmgovn.my.id
-egmgovn.web.id
 egmgovre.biz.id
 egmgovre.my.id
 egmgovren.my.id
@@ -5058,7 +5051,6 @@ esomofirid.company
 esora.top
 esorguadaletgov.com
 esorgudava.com
-esorguhazine.com
 esorgukamu.com
 esorgulagib.com
 esorgumaliye.com
@@ -5630,6 +5622,7 @@ filegunsonuhizmetleri.giize.com
 filegust.sbs
 fileguvenilirticaretmerkezimarket.cfd
 filehingulsubes.sbs
+filehizliteslimat.cfd
 fileileonlineteslim.com
 filekagisnina3nafismvs.sbs
 filekaignaviafnccrasd.sbs
@@ -7858,7 +7851,6 @@ indirim-sepeti-tr.hizligiris-tr.online
 indirim.ninja
 indirimde-biz-tr.online
 indirimfirsatlariturkiye.pages.dev
-indirimindirdim.gt.tc
 indirimindirimyz.duckdns.org
 indirimkapinda.info.tr
 indirimkapinda.online
@@ -8139,7 +8131,6 @@ istanbulbasvuru.lol
 istanbulbasvurubelgimkart.xyz
 istanbulbasvurukart.lol
 istanbulbasvurutr.lol
-istanbulbelggm.xyz
 istanbulbelgimbasvur.lol
 istanbulbelgimbasvur.xyz
 istanbulcicekci.net
@@ -10700,7 +10691,6 @@ nltakmkasm.net
 nltalnalsn.net
 nltalnkamsa.net
 nltankana.net
-nltkamkas.net
 nltkamtnas.net
 nltkanasnart.net
 nltkkamats.net
@@ -11418,6 +11408,7 @@ pers19akladyator.duckdns.org
 persempeyildizlari.duckdns.org
 persenkdide.site
 persfile.giize.com
+pervizcicek.com
 petalux.gifts
 petlunax.com
 petrasulin.casa
@@ -12571,7 +12562,6 @@ sahibinden.sizin-sepetinizde.com.tr
 sahibinden.ulak.pp.ua
 sahibindenadres.com
 sahibindenarap.com
-sahibindencom.ileservishizmetleri.com
 sahibindendestekkasko.com
 sahibindenekstra.com
 sahibindenget.ilan-siparishizmetleri.shop
@@ -13979,6 +13969,7 @@ terraverro.info
 terraverro.space
 tesiren.cyou
 tesla-careerapplication.com
+teslimmakinatarim.giize.com
 tesoji.com
 test.diyanetisleribakanligi.vercel.app
 test.ipqqq.com
@@ -15942,7 +15933,6 @@ yatirimfinansman.pro
 yawrohta3ti.shareyourhtml.com
 yayinlar-tubitak-gov-tr.translate.goog
 ycka.my
-ydkdmnasdasdsadasds.duckdns.org
 ydmla.live
 ydmuzmanli.site
 ydmydm.online
