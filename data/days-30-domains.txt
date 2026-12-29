@@ -2138,6 +2138,7 @@ filemarketalisverisrehberimarket.shop
 filemarketkampanyalarimerkezi.shop
 filemarketrehberi.cfd
 filemarketrehberi.shop
+filemarketurunbilgilendirmeplatformu.rest
 filemarketyoreselurunlerrehberi.rest
 filemarketyoreselurunlerrehberi.shop
 filemarkt.duckdns.org
@@ -2809,6 +2810,7 @@ ikinciel-urun.com
 ikinciel-urunler.com
 ikramtarimda.theworkpc.com
 ilan-detay109.com
+ilan-satishizmetleri.sbs
 ilan-servishizmetleri.shop
 ilan-servisi.online
 ilan-siparis-servisi.online
@@ -4075,6 +4077,7 @@ onaylarbasvurular.xyz
 oniontestprodomain.click
 online-alisveris-dunyasi-tr.pc.ci
 online-alisveris-mobil-ozel-extra.onlinealisverisim.store
+online-alisveris-mobil-ozel-tr.101serc.site
 online-alisveris-onayin15.sbs
 online-alisveris-onayin19.sbs
 online-alisveris-onayin22.sbs
@@ -4084,7 +4087,6 @@ online-alisveris-onayin66.sbs
 online-alisveris-onayin89.sbs
 online-alisveris-onayin92.sbs
 online-alisveris-sepeti-tr.utlrashop.top
-online-alisveris-tr.cebindevar.top
 online-basvurular.com
 online-basvurular.online
 online-cebteteb.my-homeip.de
@@ -4128,6 +4130,7 @@ onlinealisverisblog.duckdns.org
 onlinebayiotoplus.com
 onlinebilett.com
 onlinecalr.top
+onlineguvendeal.xyz
 onlineqnbfinansbank.ph
 onlinerizecaysatisi.click
 onlinesepet.store
@@ -4566,6 +4569,7 @@ rooakcnmanskdasdg.theworkpc.com
 rosehavens.com
 rotamavsfilo.com
 rotamiral.com
+rotarentacarfilo.online
 rotayakirala.com
 rovelaire76minisodeliteris.com
 rovider.net
@@ -4758,6 +4762,8 @@ saygincicek.com
 sb-it-support.com
 sberbank.wtf
 sbm-police.com
+sbosodemesistemi.org
+sbosodemesistemim.org
 sbshsdgshsbwws8.click
 schubert-kamphausen.de
 schule.surf
@@ -4870,7 +4876,6 @@ silubo.com
 silvacheck.net
 silventon.com
 simaycicekcilik.online
-simdiotokirala.com
 simpelpdf.com
 simulapsdk.com
 siparis-detaylari.com
@@ -5766,7 +5771,6 @@ vionakurumsalfilo.com
 vip.ethanlogin.com
 visapaytr.com
 visituae.events
-vistacarfilo.com.tr
 visualaxy.com
 vitalvitamins.com.br
 vitmass.com
@@ -6168,6 +6172,7 @@ yolcum360.com
 yomvul.com
 yonarackiralama.com
 yonlendiriliyorsunuz-amp.icu
+yonlendiriliyorsunuz.art
 yoyonarii.workers.dev
 ypufowytusu.world
 ysukerenagi.company
