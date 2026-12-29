@@ -1085,7 +1085,6 @@
 486456841589.sbs
 488pdj.com
 48921492132.sbs
-48941536532132.sbs
 489658656165.sbs
 491464798648774.duckdns.org
 4945176468564184486.duckdns.org
@@ -4781,8 +4780,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -8659,7 +8658,6 @@ harca-harca-bittmez.duckdns.org
 harcaharcabiteremezsin.duckdns.org
 harcaharcabitmeza10.store
 harcaharcabitmezfirsat.blogspot.com
-harcanan-tutar.my-homeip.de
 harcbilgilendirme.com
 harcpluodme.com
 harcportal.com
@@ -10897,7 +10895,6 @@ kifulidicac.online
 kiilometresorguhesap.web.app
 kiingxross.com
 kikmmdkdlrmaz.sbs
-kilabeyt-org.my-homeip.de
 kiling.ai
 kilissubesndyzbizlerr.duckdns.org
 kilometre-kontrol-pttavm.web.app
