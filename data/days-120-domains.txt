@@ -3846,6 +3846,7 @@ bimaktuel.cfd
 bimbimbimbim.com
 bimcellliaarayuklee.com.ph
 bimmrkt.click
+bims-basvuru.web.app
 bimtr.shop
 bin-airdrop.online
 binance-account-login.vercel.app
@@ -4777,8 +4778,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -7621,7 +7622,6 @@ gabengpay.com
 gabimaru.live
 gagacapp.workers.dev
 gagareguzuva.live
-galevino-torusemi.lol
 gamemer.online
 gamgambomgam.shop
 gaminjet.com
@@ -9962,6 +9962,7 @@ infazuzlasma.org
 infect.online
 infectonline.store
 inference.cyberdefforge.com
+info.portfoy.info
 info4pdf.com
 infobasedomain.click
 infobaseprimeweb.com
@@ -14734,6 +14735,7 @@ portalhemen.lol
 portalmaliye.net
 portalmasak.org
 portalreferansod.com
+portfoy.info
 portfoymenkul.com
 portfoyum.org
 portfoyvmenkul.com
@@ -15921,7 +15923,6 @@ sahibinden-get.urundetay-sepet-35.sbs
 sahibinden-get.x-mobil-islem-guvenceli.com
 sahibinden-getilan.islemler-web-tr-getalisveris.online
 sahibinden-getilan.islemler-webtr-getalisveris.online
-sahibinden-getilan.tr-alisveris-e-islemlerim.online
 sahibinden-getilan.tr-alisveris-islemlerim.online
 sahibinden-getilan.tr-alisveris-tr-webislemler.online
 sahibinden-getilan.tr-alisveris-web-getislemler.online
@@ -18243,7 +18244,6 @@ tqstk2.info
 tqw020.com
 tr-a-101-sadece-online-ozel-tr.indirim-mobil.online
 tr-akyatirim.com
-tr-alisveris-e-islemlerim.online
 tr-alisveris-getislem.online
 tr-alisveris-getislemler.online
 tr-alisveris-islemlerim.online
