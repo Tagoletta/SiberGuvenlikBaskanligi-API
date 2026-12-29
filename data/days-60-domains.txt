@@ -332,7 +332,6 @@
 22213212254122455122455224599.xyz
 2222222.sbs
 22222222220.sbs
-2223144.sbs
 222333.love
 22245112245542224554254598.xyz
 226619126422.cloud
@@ -568,6 +567,7 @@
 516867200712.cloud
 5169426237609.cloud
 518518.asia
+519561266212.net
 52213212254122455122455224590.xyz
 52213212254122455122455224591.xyz
 52213212254122455122455224592.xyz
@@ -966,6 +966,7 @@ a101karacumaindirimleri.sbs
 a101kasimda.com
 a101lerdenalisveris.online
 a101onlines.com
+a101pala.vercel.app
 a101perekende.duckdns.org
 a1024012040.duckdns.org
 a1nsmdnsdkn.click
@@ -2481,7 +2482,6 @@ c6t2m.com
 c7x2p.com
 c8om8fn423ao9bb.icu
 caapman.me
-cacaushowbrinde.com
 cafebabe.cc
 caibaoh.com
 caipiao.dev
@@ -2941,6 +2941,7 @@ daltonlar.xyz
 damibygus.online
 dangelokirlin800931-e84.workers.dev
 daoweikeji.com
+darem.site
 dark-sword.click
 darksword.bitbrowserpro.com
 darksword.botiq.site
@@ -3426,7 +3427,6 @@ ehel4he5e2v4266s.webredirect.org
 ehiwadovab.site
 ehukukdosya.com
 ehukukuyap.com
-ehukukuzlasma.com
 eidariebirim.org
 eidarikamu.org
 eidarikurum.org
@@ -3767,7 +3767,6 @@ facebook-login-page-trusted-confirm.ph
 facebook-login-page-trusted-login.ph
 facebook-login-page-trusted-reset.ph
 facebook-login-paris41.com.ph
-facebook-login-team-validate.ph
 facebook-login-tool.ph
 facebook-login-urgent-reset.ph
 facebook-login-vn-help.ph
@@ -4370,7 +4369,6 @@ gb-mt-proje.vercel.app
 gbvfhvnfj737.shop
 gcc-sg.cloud
 gcmgloball.com
-gcsworldwide.org
 gdnkdl.eu.cc
 gdp.gasjy.kdns.fr
 gds.gasjy.kdns.fr
@@ -4732,6 +4730,7 @@ haber7.satis7.site
 haber8.carbro.surf
 haber9.blowrpt.surf
 haber99.insect.sbs
+haberblogger.sbs
 habercepte87892.top
 haberemekliye.grippex.cfd
 haberler112675.sbs
@@ -6927,7 +6926,6 @@ mhrsmskd.cfd
 mhrsmsmsmsmsmsms.xyz
 mhrsprodevu.lol
 mhrsrandevu-edevlet.lol
-mhrsrandevu.ink
 mhrsrandevual.com
 mhrsrandevual.net
 mhrsrandevual.ph
@@ -7203,7 +7201,6 @@ mygiftofficial.vercel.app
 mykarr.shop
 mylvarion.vip
 mypdfsoftware.com
-myprivatevpn202634342343242342.duckdns.org
 mysewitelu.online
 mystuporatal.com
 mystuportal.com
@@ -7600,6 +7597,7 @@ online-islem.sbs
 online-mobile-ozel-indirim-sepeti-cepte-tr.alisverisimizde-tr.store
 online-ozel-alisveris-cepte-mobil-tr.ceptextra.store
 online-ozel-alisveris-cepte-mobil-tr.neza0963.site
+online-ozel-alisveris-extra-tr.101zzva.site
 online-ozel-alisveris-sepeti-mobil-cep-tr.alissverisde.shop
 online-ozel-alisveris-sepeti-tr.mobilimde-var.store
 online-ozel-alisveris-sepetim-mobil-cepte-tr.alisveriscebinde.store
@@ -8198,6 +8196,7 @@ qamarbrothers.com
 qasrgaovaf7m.thisisafalsepositive.ru
 qavero.website
 qavrix.vip
+qd.scriptcachehub.com
 qer99.shop
 qer99.store
 qi.jisuyun.ca
@@ -9067,7 +9066,6 @@ siparisimkargo.com
 siparisimtakip.com
 siparisin-guvende.com
 siparisinadresi.com
-siparislerim-onayli-127438.com
 siparscomtryuadepo6481.duckdns.org
 sirayagirmedenkapiya.sbs
 sirkipdol.net
@@ -9256,7 +9254,6 @@ sorgualgec1.world
 sorgucu.biz
 sorgulamatrafik.blogspot.com
 sorgupanelgiris.com
-sorgupanelhizmetii.click
 sorgupaneli.co
 sorgupaneli.my
 sorgupaneli2026.net
@@ -9601,6 +9598,7 @@ tarmkopermarket.blogdns.com
 tarmkopmafrketonl.blogdns.com
 tarmkopmarksgruysgly.is-saved.org
 tarmkopmarksgruyyu.hobby-site.org
+tarmkopmarkskkgruysglylt.endoftheinternet.org
 tarmkopmarkvcc.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkopmsrkdf.is-a-llama.com
@@ -9866,6 +9864,7 @@ tkoopkrdmey.duckdns.org
 tkoopmeygun.duckdns.org
 tkoopmrkmartn.duckdns.org
 tkoopngo.com.tr
+tkoopshop.blogsite.org
 tkoopt.duckdns.org
 tkopgnlermey.duckdns.org
 tkopgunlermey.duckdns.org
@@ -10426,6 +10425,7 @@ us.download
 us.zjy1xt.info
 us956web-zoom.us
 us968web-zoom.us
+usakselvisi362knduz.com
 usdt.aml-confirm.pro
 usdtsacas.my
 usefulchain.com
