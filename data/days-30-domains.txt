@@ -1096,6 +1096,7 @@ bip-39.top
 bip-39.xyz
 bir074.site
 biradetcalim.com
+biralsanavm.com
 birances.shop
 bireysel-giris-cepteb.my-homeip.de
 bireysel.top
@@ -1142,7 +1143,6 @@ bonsflashgiris.sbs
 bonsflshcepte4568.sbs
 bonuconsulting.com
 boostforteo-ark.com
-borcodmeislemleriniz.duckdns.org
 botijaeventos.com.br
 boundmerit.digital
 boxmanaappp.xyz
@@ -1708,6 +1708,7 @@ eadliyesorgu.org
 eadliyetr.org
 eaveac.giize.com
 eazysets.com
+eba-auth.pages.dev
 ebagiris.com
 ebagiris.net
 ebamebi.com
@@ -4335,7 +4336,6 @@ ptkorperafmrked.endofinternet.net
 ptshu.cloudns.be
 ptshu.cloudns.ch
 ptt-avm-alisveris-islemleri.info
-ptt-avm-sepet-alisveris.com
 ptt-sepet-alisveris-islem.sbs
 ptt-urunler-alisveris.sbs
 ptt-urunler-magza.sbs
@@ -4978,7 +4978,6 @@ sube-meksayatirim.com
 sube.internet-cepteteb.com
 subem-mobilde-cepteteb.my-homeip.de
 subem-teb.my-homeip.de
-subem.cepteteb-online.com
 submarinergold777.duckdns.org
 suedacicek.com
 sugage.com
