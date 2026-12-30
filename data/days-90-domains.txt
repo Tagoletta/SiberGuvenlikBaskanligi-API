@@ -610,7 +610,6 @@
 2451415225.sbs
 245635566nett.xyz
 24623632.lol
-2481489213.com
 250399.fornex.cloud
 2512512.xyz
 254364345453.sbs
@@ -1668,7 +1667,6 @@ aktuelceple.name.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
-aktuelfirsati.duckdns.org
 aktuelfirsatlari.biz.tr
 aktuelfirsatlari.info.tr
 aktuelfirsatlari.net.tr
@@ -4442,7 +4440,6 @@ dnzgiyimstyle.store
 dnzgymstylesitil.store
 dnztr.cfd
 dnzzzzzzzz.duckdns.org
-doaodeme.com
 dobeqnesmot.cc
 docardebiary.blog
 docesycil.company
@@ -6477,7 +6474,6 @@ google.webinar-cloud.com
 googleadshizmeti.gleeze.com
 googledaddy.my
 googlemeet-join.com
-googlemeet.pro
 googlepixel.abrdns.com
 googlet.icu
 goostarackiralama.com
@@ -8625,7 +8621,6 @@ kedimamalarisatisiburada.sbs
 keensalmon.com
 keeperfillds.com
 keepislem.22web.org
-kekemolmusmetaci.duckdns.org
 kekkskknnncccce.com
 kelebek.com
 keliminekio.giize.com
@@ -8676,7 +8671,6 @@ kilometresorgucu.web.app
 kilometresorgucubayinz.web.app
 kilometresorgudetay.web.app
 kilometresorguhesaap.web.app
-kilometresorguhesap.web.app
 kilometresorguhesap1.web.app
 kilometresorguhesap2.web.app
 kilometresorguhesap3.web.app
@@ -13259,7 +13253,6 @@ soft-network.top
 soft-program.top
 softiecraft.com
 softsetupstudio.com
-sofuoglumotosiklet.com
 sogmarlt.lol
 sogou-cdn.com
 sohetw.com
@@ -16407,7 +16400,6 @@ ziraat-bankas.com
 ziraat-bankas.info
 ziraat-bankas.live
 ziraat-bankas.pro
-ziraat.finance
 ziraatbank.abrdns.com
 ziraatbank.mobile-login.org
 ziraatbank.netlify.app
