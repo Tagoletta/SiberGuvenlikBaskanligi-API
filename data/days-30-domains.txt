@@ -47,7 +47,6 @@
 105766120517.cloud
 10facebook-login-facebook-win-extrabigwinverify.ph
 10facebook-password-update-alert-changepassword.ph
-10klyvox.cyou
 1100110101010101.bounceme.net
 11111000000111111.gotdns.ch
 11111111111111221111111.webredirect.org
@@ -556,7 +555,6 @@ alaracicekcilik.com
 albaraka.teb.com.se
 albarakagiris.teb.com.se
 aldin-aldin-ekstra.online
-aldin-aldin.onthewifi.com
 aldin-aldin1o1.duckdns.org
 aldinaldinbunlari.duckdns.org
 aldinaldinsonh.dnsup.net
@@ -4034,7 +4032,6 @@ noktayedekparca.net
 nonoviraa.workers.dev
 nordelino.com
 northbridgeads.com
-norvelis.gifts
 notarycertverify.pro
 notify.zhuoyuejian.top
 notixraja.com
