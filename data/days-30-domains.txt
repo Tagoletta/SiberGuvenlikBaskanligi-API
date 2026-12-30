@@ -582,17 +582,6 @@ alisveris-online-ozel-sadece-mobilde-tr.101estras.site
 alisveris-online-ozel.cc.cd
 alisveris-sepet-detay.sbs
 alisveris-sepeti-aktuel.cc.cd
-alisveris-sepetin-guvende-10.sbs
-alisveris-sepetin-guvende-20.sbs
-alisveris-sepetin-guvende-30.sbs
-alisveris-sepetin-guvende-35.sbs
-alisveris-sepetin-guvende-40.sbs
-alisveris-sepetin-guvende-45.sbs
-alisveris-sepetin-guvende-50.sbs
-alisveris-sepetin-guvende-55.sbs
-alisveris-sepetin-guvende-60.sbs
-alisveris-sepetin-guvende-65.sbs
-alisveris-sepetin-guvende-70.sbs
 alisveris-tr.com
 alisveris.my-homeip.de
 alisveriscebinde.store
@@ -854,6 +843,7 @@ avantaj-rehberi.icu
 avantajkaplda.com
 avararargtar.3453345345.sbs
 avararargtar.678678645645678.sbs
+avararargtar.78664563785634.sbs
 avararargtar.7895463453.sbs
 avbbaervc.giize.com
 aveliwili.online
@@ -1031,7 +1021,6 @@ basvurular273413.sbs
 basvurular3457213.sbs
 basvurular675352313.com
 basvurulistesi.com
-basvurunceptesimdi12564232.sbs
 baykar-investprogram.pro
 baykardevletprogrami-tr.sbs
 baykarinvestmentplatform.digital
@@ -1581,6 +1570,7 @@ dijiitalkanal2316512.sbs
 dijiitalkanal23454631.sbs
 dijiitalkanal23465744234.sbs
 dijiitalkanal2347654.sbs
+dijiitalkanal237523.sbs
 dijiitalkanal2424714.sbs
 dijiitalkanal452344234.sbs
 dijiitalkanal453426542631.sbs
@@ -2330,6 +2320,7 @@ fyjusebage.world
 fyketaperaf.site
 fzskrd.cfd
 g.northlab.cn
+g1ha.lol
 g1imcf.info
 g1pk2x.info
 g5k.xyz
@@ -3077,6 +3068,7 @@ katkatfrsat.duckdns.org
 katkatfrst.sbs
 katkatla.duckdns.org
 katkatscnd.duckdns.org
+katkatt.duckdns.org
 kaurnaserver.lol
 kayitdyb.com
 kbs.autos
@@ -3488,6 +3480,7 @@ logo-odeme.com
 lohinusafy.company
 lokocvbeb.giize.com
 lomir2.com
+londrix.co.uk
 longlake.com.au
 loopgame.mooo.com
 lorandacicek.com
@@ -3899,6 +3892,7 @@ mybooksetup.com
 mycidutodod.company
 mygiftofficial.vercel.app
 mykarr.shop
+mynsfrrbzzantpmvkntayksmm.duckdns.org
 mystuporatal.com
 mystuportal.com
 mzpo30.cam
@@ -4038,7 +4032,6 @@ noktayedekparca.net
 nonoviraa.workers.dev
 northbridgeads.com
 norvelis.gifts
-norvella.gifts
 notarycertverify.pro
 notify.zhuoyuejian.top
 notixraja.com
@@ -4263,7 +4256,6 @@ oyunstock.com
 oz.2b6o79.info
 oz25ssuqdu.inseteadii.pics
 ozakyatirim.net
-ozbakis.gifts
 ozel-coin.online
 ozelekran4.abrdns.com
 ozelekran6.abrdns.com
@@ -4420,11 +4412,9 @@ ptkorperafmrked.endofinternet.net
 ptshu.cloudns.be
 ptshu.cloudns.ch
 ptt-sepet-alisveris-islem.sbs
-ptt-urunler-alisveris.sbs
 ptt-urunler-magza.sbs
 ptt-urunler-satinalma.sbs
 ptt-urunler-secilenurun.sbs
-ptt-urunler-urun-alisveris.sbs
 ptt.avmguvenliodeme.com
 ptt.gunsg.eu.cc
 ptt.mobilservis-34.sbs
@@ -6261,6 +6251,7 @@ zasederte-redetereye.lol
 zasedertesedeligofese.homes
 zbkpdsji.a-101oniline.shop
 zdf1asacror4xnf.icu
+zdjz.pages.dev
 zebranomatrix.lol
 zelussorgupaneli.xyz
 zenvarion.website
