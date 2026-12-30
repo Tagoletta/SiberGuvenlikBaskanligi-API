@@ -2330,7 +2330,6 @@ alisverisepetin-13.sbs
 alisverisepetislem-15.sbs
 alisverisfirsati.com
 alisverisfirsatlari.com
-alisverishizmetin-10.sbs
 alisverishizmetin-20.sbs
 alisverishizmetin-25.sbs
 alisverishizmetin-30.sbs
@@ -4776,8 +4775,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5982,7 +5981,6 @@ ed-vhlkrnd.cfd
 ed748.site
 edavaavukat.com
 edavabilgi.org
-edavacbs.org
 edavadosyalarim.org
 edavadosyam.org
 edavahukuk.com
@@ -5991,7 +5989,6 @@ edavakontrol.com
 edavakurum.com
 edavamasak.com
 edetaysorgu.com
-edevlet-ai.com
 edevlet.buzz
 edevlet.netlify.app
 edevlet.tcvatandas.org
@@ -6009,7 +6006,6 @@ edm.dievplc.com
 edocusign.cepoffices.com
 edogrulama.online
 edosyabdk.com
-edosyacbs.org
 edosyaceza.com
 edosyadava.com
 edosyainfaz.org
@@ -6279,7 +6275,6 @@ emaliyebilgi.org
 emaliyebirim.org
 emaliyebtk.com
 emaliyecbs.com
-emaliyecbs.org
 emaliyedava.com
 emaliyedosya.com
 emaliyegib.org
@@ -6522,7 +6517,6 @@ etckdava.org
 etckinfaz.org
 etckuyap.org
 etebligatasliye.com
-etebligatbildirim.org
 etebligatceza.com
 etebligatdava.com
 etebligatdosya.com
@@ -9041,7 +9035,6 @@ hiwifu.com
 hizdiziler.fils.ler.sizler.bizler.ywapilsewekasd.click
 hizl-gecisekt-yklebakieac.web.app
 hizl-gecisleriniz-kolay.web.app
-hizladirsiparislerinden27agus.cloud
 hizlcayklemesgla-hgc.netlify.app
 hizlcayklemesgla-hge.netlify.app
 hizlcayklemesgla-hgf.netlify.app
@@ -9945,9 +9938,7 @@ inf.menkulcuzdanim.trade
 infazcbs.org
 infazceza.com
 infazdava.com
-infazdava.org
 infazdavam.org
-infazevrak.org
 infazhukuk.org
 infaztakip.com
 infaztakip.org
@@ -11466,7 +11457,6 @@ kurtlsnkc.mywire.org
 kurtoclar.com
 kurumadalet.net
 kurumbildiri.org
-kurumhukuk.org
 kurumkamu.org
 kurummahkeme.org
 kurumportal.org
@@ -14873,10 +14863,7 @@ ptt-avm.alisverisinsepet-19.sbs
 ptt-avm.islemlerinmobil-13.sbs
 ptt-avm.servisinguvenli-15.sbs.com
 ptt-gov-tr.account-ac.online
-ptt-gov-tr.ru
-ptt-gov.life
 ptt-govv.cc
-ptt-govz.life
 ptt-kargotakip.space
 ptt-postgov.sbs
 ptt-sepet-alisveris-islem.sbs
@@ -16994,7 +16981,6 @@ sorgupanelimm.click
 sorgupanelimvarbe.click
 sorgupanelinegirmeyenpic.click
 sorgupanelinizyoksagel.click
-sorgutc.org
 sorkancusna.mywire.org
 sormsnf23.loseyourip.com
 sorunsuzsiparis.online
@@ -20237,7 +20223,6 @@ yapuikredisubesigiris.com.ph
 yapuresi-lodanome.lol
 yaralarapatchgibizehirliduman.lol
 yardimetmeyiseviyoruz.com
-yardimevim.net
 yardimevim.org
 yardimlardandirizbiz.online
 yardimyanimda.com
