@@ -9949,7 +9949,6 @@ togg.cam
 togg.geostatix.com
 togg.netlify.app
 toggbasvuru.com
-toggkampanya.com
 toggkredibasvurum.netlify.app
 toggmobilite.autos
 toggreserve.com
@@ -11479,7 +11478,6 @@ zasederete-tuyerese.homes
 zasederte-redetereye.lol
 zasedertesedeligofese.homes
 zayro.lol
-zazza.22web.org
 zbankasiyatirimfirsati-pro.pages.dev
 zbkpdsji.a-101oniline.shop
 zcv741.site
