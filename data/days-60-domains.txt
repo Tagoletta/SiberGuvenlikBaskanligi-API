@@ -1199,6 +1199,7 @@ aktuel-urunler-burada-tr.ccwu.cc
 aktuel-urunler-online-ozel-tr.ccwu.cc
 aktuelceple.biz.tr
 aktuelceple.com.tr
+aktuelceple.info.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -1845,6 +1846,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupgocar.online
+avsgrouphemenkirala.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
@@ -10648,6 +10650,7 @@ verneok.duckdns.org
 verunaro.club
 verzenta.com
 vesorskansca23.theworkpc.com
+vewatys.opik.net
 vexoralis.vip
 vexoritha.vip
 vez6174.site

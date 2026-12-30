@@ -554,6 +554,7 @@ aktuel-urunler-burada-tr.ccwu.cc
 aktuel-urunler-online-ozel-tr.ccwu.cc
 aktuelceple.biz.tr
 aktuelceple.com.tr
+aktuelceple.info.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -938,6 +939,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupgocar.online
+avsgrouphemenkirala.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
@@ -946,7 +948,6 @@ avsgrouprentcar.online
 avsgrouprentfilo.com
 avsgrouprentgo.online
 avsgroupturkey.online
-avsguncelkirala.com
 avshemen.com
 avshemenfilo.com
 avshemenkiralama.com
@@ -3725,7 +3726,6 @@ mhrsislem-giirs.vercel.app
 mhrsrandevu-edevlet.lol
 mhrsrandevual.ph
 mhrsrandevumalo188.online
-mhrsrandevumgovtr.lol
 mhrsrandevumgovtr.online
 mhrsrandevumgovtr.site
 mhrsrandevuonline.net
@@ -3733,7 +3733,6 @@ mhrsrndvum.lol
 mhrssgovtr.online
 mhrssrandevumm.online
 mhrsvcxbaf.sbs
-mhsdfxzas.art
 mhsmsmsmsmmm.xyz
 mhsstra1.fit
 mi6contact.ru
@@ -5775,6 +5774,7 @@ veriz0631.site
 verneok.duckdns.org
 verunaro.club
 vesorskansca23.theworkpc.com
+vewatys.opik.net
 vez6174.site
 vezyjusewisu.online
 vf.ukzjcj.info
