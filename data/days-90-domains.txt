@@ -50,7 +50,6 @@
 1001firsatlarkacmaz.duckdns.org
 1001gunduzfirstlari.giize.com
 1001kampanyakcmz.duckdns.org
-1002000302003040.webredirect.org
 10020003020077.webredirect.org
 100sc1xc2s1d.duckdns.org
 101-29kasimdaonir.org
@@ -154,7 +153,6 @@
 101-extra-sadece-bugune-ozel-alisveris-indirimi-online-tr.e-mails-tr.com
 101-extra-sadece-bugune-ozel-alisveris-indirimleri-cepte-tr.hemenalio.online
 101-extra-sadece-bugune-ozel-alisveris-indirimleri-cepte-tr.spons-tr.online
-101-extra-sadece-bugune-ozel-alisveris-indirimleri-mobilde-tr.cepte-sepeti.online
 101-extra-sadece-bugune-ozel-alisveris-mobil-cep-indirimi-tr.storex-tr.online
 101-extra-sadece-bugune-ozel-alisveris-online-urun-bilgileri-tr.indirimsel-tr.online
 101-extra-sadece-bugune-ozel-alisveris-sepeti-indirim-tr.cepsatis-tr.online
@@ -298,7 +296,6 @@
 101hizlialisverishizmeti.duckdns.org
 101hizlikapinda.com
 101homenst.duckdns.org
-101kapndasmdi.duckdns.org
 101kariyerim.com
 101ligiris.xyz
 101olayindirimleriyle.duckdns.org
@@ -772,7 +769,6 @@
 42213212254122455122455224597.xyz
 42213212254122455122455224598.xyz
 42213212254122455122455224599.xyz
-42942949256.com
 429472ae25.nxcli.io
 4312211422245222224552245590.xyz
 4312211422245222224552245591.xyz
@@ -920,7 +916,6 @@
 564923597550182.cloud
 56535434111.sbs
 565677676.sbs
-571255.xyz
 5821512.xyz
 58475kmpnyaprmsyn.info
 58475kmpnyaprmsyn.pro
@@ -2131,7 +2126,6 @@ aracn360.netlify.app
 aracrandevuhizmeti.com
 aracrandevuolusturun.govt.hu
 aracrezervasyon.com
-aracsozlesmeportali.com
 aracvemuayenelerilesuperfirsat.com
 aradigindanbilefazlasi.xyz
 aradiginherseyibirarada.sbs
@@ -2278,6 +2272,7 @@ asc-yukleme.22web.org
 asc40yukleme.22web.org
 ascadgadg.art
 ascascascxcaxc.routedisticaret.com
+ascevvbe.giize.com
 ascplaspclpasc.karyacicek.shop
 ascsadv.duckdns.org
 asdasdasd.dpdns.org
@@ -6835,6 +6830,7 @@ haberlerinizbizden.onlineumrecekilisi.xyz
 habersayfa12361231.sbs
 habersayfalari176234234.sbs
 habersayfalari234754.sbs
+haberveyasamportali.news
 haburadadad.com
 habynujolo.company
 hacikadinnerde.com
@@ -9090,6 +9086,7 @@ kriptotoken.online
 kritik.siaaem.yisonu.baslar.korkskelsc.click
 krogergift.com
 krowbaba.b-cdn.net
+krtebafve.giize.com
 krydox.com
 ksaco.com.br
 ksalnkcrfsagnlerim.cfd
@@ -10680,7 +10677,6 @@ networkadmin797.onmicrosoft.com
 networkadmin916.onmicrosoft.com
 netzeroqld.com
 neurophysiolmmogicaldour.info
-nevadacoffee.life
 nevavm.com
 nevincicek.com
 nevoracicek.com
@@ -11327,7 +11323,6 @@ oyakmenkuldegerler.net
 oyakmobil.com
 oyakmobilyatirim.com
 oyakportfoytrader.com
-oyakyatirimmenkul.com
 oyakyatirimmobil.com
 oylebirurunbulduk.xyz
 oylecebakmabana.sbs
@@ -11742,6 +11737,7 @@ promosyonfirsatlari.com
 promosyonfirsatlarim.sbs
 promotion.storage-data.com
 promsynbasvrusayfasi.click
+propanel.site
 prormsynbasvr1.xyz
 prosmynkmpnyabsvr3263.online
 prospory.com
@@ -12191,6 +12187,7 @@ revoquix.com
 revoult.pro
 revoxel.com
 rexalix.com
+rez-cahidepalazoo.com
 rezervasyon.loan
 rezervasyonchide.com
 rezivazylor.company
@@ -15669,7 +15666,6 @@ www-cepte-katil-tb.myonlineportal.ch
 www-cepte-mikro-tb.myonlineportal.ch
 www-cepte-mobile.my-homeip.de
 www-cepte-off-tvby.myonlineportal.ch
-www-cepte-on-tb.my-homeip.de
 www-cepte-tool-tb.myonlineportal.ch
 www-ceptede-tb-ayricalik.myonlineportal.ch
 www-ceptentry-tb-extend.myonlineportal.ch
@@ -15679,7 +15675,6 @@ www-cepteteb.my-homeip.de
 www-ceptetebmobil-com-tr.my-homeip.de
 www-ceptetep-com-kampanya.my-homeip.de
 www-ceptetep-com-kampanyalar.my-homeip.de
-www-ceptetepden-emekliye.my-homeip.de
 www-chargeweb-cptb-vptan1.myonlineportal.ch
 www-codtbde-extend-list.myonlineportal.ch
 www-comment-tb-ayrica.myonlineportal.ch
