@@ -158,7 +158,6 @@
 101-extra-sadece-bugune-ozel-alisveris-mobil-cep-indirimi-tr.storex-tr.online
 101-extra-sadece-bugune-ozel-alisveris-online-urun-bilgileri-tr.indirimsel-tr.online
 101-extra-sadece-bugune-ozel-alisveris-sepeti-indirim-tr.cepsatis-tr.online
-101-extra-sadece-bugune-ozel-alisveris-sepeti-indirimi-mobil.ceptakip-tr.online
 101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.360-mobil-pro.com
 101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.cde7444.site
 101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.cepteindirims-tr.online
@@ -2576,6 +2575,7 @@ avsgroupfilom.online
 avsgroupgo.com
 avsgroupgo.online
 avsgroupgocar.online
+avsgroupgokirala.com
 avsgrouphemenkirala.online
 avsgroupkirala.com
 avsgroupkirala.online
@@ -3118,7 +3118,6 @@ bleufeu.cdn-etix.shop
 blgalbrdan.duckdns.org
 blgirnd.cfd
 blgjemysl0lhq.com
-blkantasn.net
 blnance.click
 blockstermediacoin.live
 blog-tecnet-microsoft.serveftp.com
@@ -3577,7 +3576,6 @@ cbsuyap.com
 cbznsbkazxc.shop
 cc5034.com
 ccacaca31.myvnc.com
-ccd47774.site
 ccfdc.com
 cch-travel.com
 cdfavwead.giize.com
@@ -3659,6 +3657,7 @@ cepte-lndirim-firsati.com
 cepte-lndirim-flrsatlari.duckdns.org
 cepte-lndirim-gunleri.com
 cepte-lndirimlerin.com
+cepte-migros.myddns.me
 cepte-teb-den.my-homeip.de
 cepte-teb-mobil-giris.interinterlink.com
 cepte-teb-mobile.my-homeip.de
@@ -4531,6 +4530,7 @@ dressergym.com
 driftshare.co
 drive-mofa-account-download-folder-production.up.railway.app
 drivecarsfilo.com
+driveew.com
 drivegoogel.cam
 drivers-microsoft-catalog.serveirc.com
 drivers-windows-update.serveirc.com
@@ -5990,7 +5990,6 @@ frsltarrkmpnyadsa124.93bdvrkmnpyadpsam.online
 frsmvndjslsk.shop
 frstalrkmpnyabasvr63467.online
 frstalrsondkmkmpnya42141.online
-frstbradasmdi.duckdns.org
 frstbrdaaa.shop
 frsthemngelsn.shop
 frsthemnykla.shop
@@ -6219,7 +6218,6 @@ garantivarlikyonetim.cloud
 garantiwebkredibaassvurum.fun
 garantiyatirim-ai-quiz.vercel.app
 gardnerimmigrationlaw.securemailencryptit.com
-garenta.com-onlinearackirala.info
 garentabayim.com
 garentabayimrent.com
 garentacarkiralama.net
@@ -8202,6 +8200,7 @@ islmtlaknsan.net
 ismlktnan.net
 isozel.cfd
 isparkborcode.govt.hu
+isrbnksiite.pro
 isslemmerkezleriniz.com
 istanbul-portfoydanismanlik.com
 istanbuladlisorgu.net
@@ -8215,7 +8214,6 @@ istanbulasli.org
 istanbulasliye.net
 istanbulasliye.org
 istanbulbaskart.online
-istanbulbasvuru.lol
 istanbulbasvurubelgimkart.xyz
 istanbulbasvurutr.lol
 istanbulbelgimbasvur.lol
@@ -8876,6 +8874,7 @@ kocholdng-turkishairlines.info
 kocholdng-turkishairlines.live
 kocotomonlineodeme.com
 kocotorent.com
+kocotorent.net
 kocotorentcars.com
 kocrentfilo.net
 koctas-lndirim-kampanyasi.opik.net
@@ -9754,6 +9753,7 @@ mapleshore.space
 maralcicek.com
 marbasmenkuldegerler.com
 marbasmenkulyatirim.com
+marckbikes.com
 mardinkiziltepe1002.duckdns.org
 marenozeus.pro
 marentio.com
@@ -11820,7 +11820,6 @@ pttavm.islem-siparisver.com
 pttavm.kargomhizlikapimda.com
 pttavm.mobil-odemesepeti777.com
 pttavm.mobil-paylasim.com
-pttavm.odeme-onay-1282.com
 pttavm.odeme-onay-1286.com
 pttavm.odeme-onay-1291.com
 pttavm.odeme-sepet-1920.com
@@ -12692,7 +12691,6 @@ sahibinden.secured-s.com
 sahibinden.sepetim-onayli-147426.com
 sahibinden.sepetimdeonline.shop
 sahibinden.servisepetin-30.sbs
-sahibinden.servisinguvenli-58.sbs
 sahibinden.servislermobil-12.sbs
 sahibinden.sizin-sepetiniz.com.tr
 sahibinden.sizin-sepetinizde.com.tr
@@ -14255,7 +14253,6 @@ tlatlanan.net
 tldye.vip
 tlkker.web.app
 tllanalnktam.net
-tllkanktam.net
 tlschssl22read.cc
 tltlankan.net
 tm9q2x7v3.lol
@@ -14276,7 +14273,6 @@ togg-arac-kredileri.com
 togg-basvuru-siparis.com
 togg-basvuru.org
 togg-e.com
-togg-faizsizlimitlerim.com
 togg-finansman.com
 togg-kredi-basvurum.netlify.app
 togg-tasit-kredileri.com
@@ -14562,7 +14558,6 @@ trendyolkv.com
 trendyoll.my
 trendyoll.xin
 trendyolsa.com
-trendyolshop.net
 trendyolzh.com
 trendyool.cc
 trendyooll.cc
@@ -14671,6 +14666,7 @@ ttkoopklylrysnhlyesle.homeftp.org
 ttkoopklylrysnhlyeslekrt.dontexist.com
 ttkoopklylrysnhlyl.selfip.org
 ttkopdanyilsonu.insect.sbs
+ttkoppsongunler.is-found.org
 ttkpson.belgasuplock.cfd
 tttnnyrsrtyllknklll.com
 tttt22222.duckdns.org
@@ -15290,7 +15286,6 @@ vmkgame3.xyz
 vmobqlunsw.localto.net
 vmtunlocker-rh.top
 vn.grxfrp.info
-vnbkg9489.shop
 vncmslsds.click
 vnxhanxzas.shop
 vnxmcndmx.com
@@ -15676,7 +15671,6 @@ www-cepte-mobile.my-homeip.de
 www-cepte-off-tvby.myonlineportal.ch
 www-cepte-on-tb.my-homeip.de
 www-cepte-tool-tb.myonlineportal.ch
-www-cepte-tvb-notes.my-homeip.de
 www-ceptede-tb-ayricalik.myonlineportal.ch
 www-ceptentry-tb-extend.myonlineportal.ch
 www-cepteteb-ayricalik.my-homeip.de
