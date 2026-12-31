@@ -128,7 +128,6 @@
 250399.fornex.cloud
 2512512.xyz
 254364345453.sbs
-256012686228.cloud
 256659166120572.cloud
 25825122.xyz
 26126981262298.cloud
@@ -2229,7 +2228,6 @@ girisyap.teb.com.se
 git.rxnsrvrgu.ru
 gitcopies.com
 github-actions-commit-architecture-documentation-dotnet-readme.surge.sh
-githublabs.com
 gizade.com
 gjksyno.com
 gl-inet.top
@@ -2699,8 +2697,6 @@ irs-gov.click
 irujykybi.site
 is-bankasi.live
 is-bankasi.pro
-isahibinden.com.tr
-isahibinden.tr
 isbankas.blog
 isbankas.cloud
 isbankas.club
@@ -3980,7 +3976,6 @@ pazarhaftasi.name.tr
 pazarhaftasi.net.tr
 pazarhaftasi.web.tr
 pazartesiyildizlariburda.duckdns.org
-pclnmkraver.giize.com
 pdcore01.com
 pdj81tawqu0qxrw.icu
 pearlwood.gifts
@@ -4386,7 +4381,6 @@ sahibindenler.shop
 sahibldendestekkasko.com
 sahiblndendestekaskon.com
 sahiblndendestekparamguvende.com
-sahiblndenkaskodestek.com
 sahlbindendestekasko.com
 sahlbindenkaskodestek.com
 sahlbindenkaskomdestek.com

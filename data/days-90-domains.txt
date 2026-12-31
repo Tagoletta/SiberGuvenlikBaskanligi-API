@@ -12691,7 +12691,6 @@ sahibinden.secured-ilan.com
 sahibinden.secured-s.com
 sahibinden.sepetim-onayli-147426.com
 sahibinden.sepetimdeonline.shop
-sahibinden.sepetinizde.com.tr
 sahibinden.servisepetin-30.sbs
 sahibinden.servisinguvenli-58.sbs
 sahibinden.servislermobil-12.sbs
@@ -12942,7 +12941,6 @@ sepetimonline724.duckdns.org
 sepetindeonline.shop
 sepetindevar-tr.online
 sepetinizde-sizin.com.tr
-sepetinizde.com.tr
 sepetinize-ekle.com.tr
 sepetleriniz-sizin.com.tr
 sepetlikmagaza.duckdns.org
@@ -13315,7 +13313,6 @@ solevanta.shop
 solidgatedomain.com
 solidwarranture-ai.uk
 solina.soleadosrl.eu
-solixup.com
 solkemarketk.com
 solkmalrkeler.sualtihizleri.shop
 solkmce-pte.lol
@@ -14252,7 +14249,6 @@ tkopgunlermey.duckdns.org
 tkrbkupasionline.com
 tkrbonline.com
 tkshop.la
-tlaknasan.net
 tlaknasma.net
 tlaltnlan.net
 tlatlanan.net
