@@ -105,7 +105,6 @@
 14515121.xyz
 14561556012767344.cloud
 15151266.xyz
-158606715236.cloud
 166bank.com
 167-114-187-145.sslip.io
 170180.com
@@ -1329,7 +1328,6 @@ cepteteb-kredim.my-homeip.de
 cepteteb-mobile.my-homeip.de
 cepteteb-mobilem.my-homeip.de
 cepteteb-subem.my-homeip.de
-ceptetebmobil.my-homeip.de
 ceptetebmobili.my-homeip.de
 ceredefeoligifpolsede.homes
 ceshi.xyxy.shop
@@ -1479,7 +1477,6 @@ dashboards.onl
 dasjdbnasdas.store
 dataquest.gifts
 dataroid.auth-service.info
-datforgehub.world
 davaciuzlasma.org
 davahzmgov.com
 davasicil.com
@@ -4549,7 +4546,6 @@ release-whatsapp.icu
 remotedeskmanager.com
 renklicicek.net
 rensoratravelturizm.com
-rentgom.com
 rentivafilo.com
 reparaptorgrimes.org
 repenpuntegoof.com
