@@ -4469,6 +4469,7 @@ sahibinden-get.mobilservis-67.sbs
 sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
 sahibinden-get.mobilservis-94.sbs
+sahibinden-get.mobilservisi-61.sbs
 sahibinden-get.online-alisveris-onayin89.sbs
 sahibinden-get.online-sepetin-siparis-35.sbs
 sahibinden-get.sepet-onayi-15.sbs
