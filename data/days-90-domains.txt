@@ -2977,6 +2977,7 @@ bildiriidari.org
 bildirimcepte.com
 bileto.com.tr
 biletsitenizallma.site
+biletsorgulama.web.app
 bilge-shop.online
 bilgenta.online
 bilgi-ilan-tr.online
@@ -11522,6 +11523,7 @@ panelabi.xyz
 panelabi1.xyz
 panelabi2.top
 panelciler-1.xyz
+panelciler-2.xyz
 panelciler.xyz
 panelsorgu.online
 panelsorgu1.world
@@ -15212,6 +15214,7 @@ uyapbdk.com
 uyapborcbilgisi.org
 uyapborcsorgu.org
 uyapcoktumu.com.tr
+uyapdavalarim.xyz
 uyapgov.app
 uyapgovtr.com
 uyaphazine.com

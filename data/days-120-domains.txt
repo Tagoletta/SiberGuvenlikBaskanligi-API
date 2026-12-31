@@ -3829,6 +3829,7 @@ bildiriidari.org
 bildirimcepte.com
 bileto.com.tr
 biletsitenizallma.site
+biletsorgulama.web.app
 bilge-shop.online
 bilgenta.online
 bilgi-cepte.online
@@ -4761,7 +4762,6 @@ cepteteb-com-tr-emekli-kampanya.myonlineportal.ch
 cepteteb-com-tr-emekli-ozel.my-homeip.de
 cepteteb-com-tr-emekliler.myonlineportal.ch
 cepteteb-com-tr-emekliye-ozell.my-homeip.de
-cepteteb-com-tr.my-homeip.de
 cepteteb-den.my-homeip.de
 cepteteb-emekli-kampanyaniz.my-homeip.de
 cepteteb-emekli-sube.my-homeip.de
@@ -4826,8 +4826,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -10621,7 +10621,6 @@ jp26y4jg2.mydomain2026.xyz
 jp26y4jg2.youdao.space
 jp26y4jp.youdao.space
 jp26y4jp1.mydomain2026.xyz
-jpbankgarantibbva.ph
 jpkh2026.mydomain2026.xyz
 jpkh2026.yydshell.lat
 jpslidefin.com
@@ -13319,7 +13318,6 @@ mykarr.shop
 mylvarion.vip
 mynearczamni.cfd
 mynsfrrbzzantpmvkntayksmm.duckdns.org
-myntra-yurticikargo.com.ph
 mypdfsoftware.com
 myprivatevpn202634342343242342.duckdns.org
 mypublicshare.com
@@ -14547,6 +14545,7 @@ panelabi.xyz
 panelabi1.xyz
 panelabi2.top
 panelciler-1.xyz
+panelciler-2.xyz
 panelciler.xyz
 panelsorgu.buzz
 panelsorgu.online
@@ -19230,6 +19229,7 @@ uyapbilisim.com
 uyapborcbilgisi.org
 uyapborcsorgu.org
 uyapcoktumu.com.tr
+uyapdavalarim.xyz
 uyapgov.app
 uyapgovtr.com
 uyaphazine.com
