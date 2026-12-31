@@ -287,8 +287,6 @@
 7485sonfrstlarkmnpy.online
 7521485248525.duckdns.org
 75511.site
-757575.online
-757575.shop
 766722963512.net
 7754745747457.sbs
 775962sonfrsltarkmobya.online
@@ -299,7 +297,6 @@
 799g.net.br
 7a96a90ba7c9.emanuals24.com
 7axiomeltharvonicquantumengineering.cyou
-7axiontheravexultronicengineering.cyou
 7dwi4q.info
 7feffc3d6d4b50.app.lhr.life
 7klyvox.cyou
@@ -309,7 +306,6 @@
 7rmc9xg1yc294z6.icu
 7s20sng9p45bx6o.icu
 7yp9nc.info
-800126682376.cloud
 818192828.duckdns.org
 8209654125012.cloud
 8312211422245222224552245590.biz
@@ -578,7 +574,6 @@ almadinalmadin.buzz
 almadinalmadin.cfd
 almadinalmadin.cyou
 almhrnvduvlarimhle.cfd
-alo182-nerdesin.sbs
 alobarmak.sbs
 alsenbncrfsagfrsat.cfd
 alternatifbank-maliye.ph
@@ -799,6 +794,7 @@ asrinproje.com
 asrinprojeleri.com
 asrinprojesi.com
 asrinprojesi.org
+assure.trocloud.store
 astrafilo.net
 aswederesede-redihikili.lol
 at-hic-sunt.top
@@ -1071,6 +1067,7 @@ bingul154saz.mywire.org
 bip-39.top
 bip-39.xyz
 biradetcalim.com
+biralsanaavm.com
 biralsanavm.com
 birances.shop
 birevimyilbasi.click
@@ -1231,7 +1228,6 @@ c8om8fn423ao9bb.icu
 caibaoh.com
 calderis.gifts
 caldrivet.com
-calik-yedas-yesilirmak-elektrik-dagitim-a-s.pages.dev
 caltmkatokl.top
 caltsatap.top
 cambaba.com
@@ -1295,6 +1291,7 @@ cep-internit-sube.my-homeip.de
 cep.teb.com.se
 cepdeteb-emekliye.my-homeip.de
 cepdeteb-internet-sube.my-homeip.de
+cepgram.com
 ceplesokyanlnda.com
 cepshop24.online
 cepte-eylul.biz.tr
@@ -1607,7 +1604,6 @@ dkbcm.com
 dl.ddu.software
 dl.quorvim.com
 dl.services-manager.org
-dnyakdrsylerleugrsyz.blog
 dnz5rkgn713eapu0.infosuport.com
 dnzgiyimstyle.store
 dnzgymstylesitil.store
@@ -1710,6 +1706,7 @@ ebagiris.net
 ebamebi.com
 ebasvurtoki.com
 ebebek.deepee.com
+ebebek.marckbikes.com
 ebebek.piglr.com
 ebylydyzydypu.company
 ec2-34-199-72-122.compute-1.amazonaws.com
@@ -4088,7 +4085,6 @@ online-alisveris-onayin92.sbs
 online-alisveris-sadece-extra-mobil-tr.101bzza.site
 online-alisveris-sadece-extra-mobil-tr.101ok54.site
 online-alisveris-sepeti-tr.utlrashop.top
-online-basvurular.com
 online-basvurular.online
 online-cepteteb.my-homeip.de
 online-extra-mobile-ozel-alisveris-sepeti-tr.ccwu.cc
@@ -4335,7 +4331,6 @@ prmsnynkmpnybsvr45.online
 prmsnynkmpnybsvr46245.online
 prmsnynnkmpybbsv543.online
 prmsynnbasvr4252.online
-prmsynnkmpnyabsv217543.online
 prmsynnkpnybsvr235.online
 procarrotsequally.com
 projesponsoru.online
@@ -5665,10 +5660,15 @@ uyapcoktumu.com.tr
 uyapindirici.org
 uyapportalvatandas.org
 uygunarabakirala.xyz
+uygunarabakiralama.xyz
 uygunaracfilo.com.tr
 uygunarackirala.xyz
+uygunfilokirala.com.tr
 uygunfilokirala.online
+uygunfilokiralama.com.tr
 uygunfiyatlihamburger.com
+uygunkiralama.com.tr
+uygunkiralama.xyz
 uygunotocar.com
 uygunotokiralama.net
 uyynrealized.info
@@ -6058,6 +6058,7 @@ yegeca.com
 yemeksepetibilethediyesi.com
 yen-iyil-cepteteb.my-homeip.de
 yenfdgevce.giize.com
+yeni-cepteteb.my-homeip.de
 yeni-token.online
 yeni-yil-cepteteb.my-homeip.de
 yeniakim.abrdns.com
