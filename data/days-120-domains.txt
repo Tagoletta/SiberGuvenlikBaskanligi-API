@@ -1824,6 +1824,7 @@ a1o1devamet.click
 a1o1dunyasi.vercel.app
 a1o1haftanlnfrstlari.duckdns.org
 a1o1halftaninflrsatlari.duckdns.org
+a1o1hftninfrsltriyldizlari.duckdns.org
 a1o1indirim.com.tr
 a1o1indirim.vercel.app
 a1o1kasmkampanyalar.shop
@@ -2235,6 +2236,7 @@ akucalypa.xyz
 akyatirim-tr.cfd
 akyatirim.info
 akyatirim.online
+akyatirim.sol.site
 akyquiz.site
 al-g.myonlineportal.ch
 al01harcaharcabirmez.duckdns.org
@@ -3048,7 +3050,6 @@ ashlarfen.com
 asics-indirim.com
 asikkkkbucocuk.xyz
 asilbuket.com
-asimple-lear-gorl.myonlineportal.ch
 asis-asc-awr.myonlineportal.ch
 asiscontact.ru
 asisgov.ru
@@ -3756,7 +3757,6 @@ bementlaw.ncclouds.com
 benaxceace.giize.com
 bencalsyrmhrsrndvlrdan.online
 bencalsyrmhrsrndvlrdan.sbs
-bencalsyrmhrsrndvlrdan.xyz
 bendenaldiginiziyerinekoyun.sbs
 bendenynarvdalsn.lol
 benettonshopturkiye.com
@@ -4830,8 +4830,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -5945,6 +5945,7 @@ e-sahibinden.ilan-detay109.com
 e-sahibinden.ile-sepet-islemleri.info.tr
 e-sahibinden.ile-sepetten-islem.com
 e-sahibindenn.ile-sepet-islemleri.org.tr
+e-sbm.online
 e-sbm.org
 e-sepetalisveris.sbs
 e-servisler10.sbs
@@ -13133,6 +13134,7 @@ mobilsepetlerservisintr.online
 mobilsepetllerservisim.online
 mobilsepetllerservislerim.online
 mobilservis-34.sbs
+mobilservis-38.sbs
 mobilservis-61.sbs
 mobilservis-62.sbs
 mobilservis-65.sbs
@@ -15085,6 +15087,7 @@ ptt.avmguvenliodeme.com
 ptt.avmilansepetim.com
 ptt.avmonlinesiparisim.com
 ptt.avmsiparisolustur.com
+ptt.gptch.eu.cc
 ptt.gptoc.eu.cc
 ptt.gunsg.eu.cc
 ptt.guvenle-ode.sbs
@@ -16840,7 +16843,6 @@ sistemer.sbs
 sistemlerdenol.duckdns.org
 sistemqnbiades.duckdns.org
 sit-nulla-dicta.top
-sitch-glory-web.myonlineportal.ch
 site-kelthra.life
 site-novnew18.com
 site-velnora.cyou
@@ -18449,6 +18451,7 @@ tpk-rndv-tkkg.online
 tpkcosbs.info
 tpklekrk.web.app
 tpklsmer.web.app
+tpksvbdsg.art
 tpkulesrglm.click
 tplllerks.click
 tpssler.click
@@ -18497,6 +18500,7 @@ tr-param-guvende.link
 tr-profit-aiapp.com
 tr-safak-birikac.com
 tr-sahibinden.com.tr
+tr-satisi.online
 tr-sepettex.online
 tr-servis-onay.online
 tr-servis-onayi.online
@@ -20671,6 +20675,7 @@ yieldup.ch
 yigebaciko.shorts.gy
 yil-promosyonlari-cepteteb.my-homeip.de
 yilandaginakaryagmisbabus.com
+yilbasi-migros.myddns.me
 yilbasi.hizmetleri.basvuru.faswqvafkd53.click
 yilbasi.hizmetleri.basvuru.hhasfkfkd53.click
 yilbasi.hizmetleri.basvuru.jjhsdofkfkd51.click
