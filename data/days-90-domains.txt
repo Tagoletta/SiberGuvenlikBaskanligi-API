@@ -337,7 +337,6 @@
 11x2335451.duckdns.org
 12.wkm8.eu.org
 1201828182181.webredirect.org
-120219292929388.webredirect.org
 1204010259.click
 121212121212912912.webredirect.org
 12127127127217127.webredirect.org
@@ -354,7 +353,6 @@
 12213212254122455122455224596.sbs
 12213212254122455122455224597.sbs
 12213212254122455122455224598.sbs
-1222222222994949388.webredirect.org
 1222233122455666512255990.xyz
 1222233122455666512255994.xyz
 1222233122455666512255995.xyz
@@ -1295,6 +1293,7 @@ a0sev4.info
 a10.ggacdx.shop
 a10001firstlari.giize.com
 a101-aktuel.netlify.app
+a101-aldinaldin.shop
 a101-karacumaindirim.xyz
 a101-kasim-firsatlari.com
 a101-lndirim-flrsatlari.gleeze.com
@@ -3715,7 +3714,6 @@ cepteteb-pro.my-homeip.de
 cepteteb-sube.my-homeip.de
 cepteteb-subem.my-homeip.de
 cepteteb-tr.my-homeip.de
-ceptetebdeniz.my-homeip.de
 ceptetebli-mobil.my-homeip.de
 ceptetebmobil.my-homeip.de
 ceptetebmobili.my-homeip.de
@@ -10336,6 +10334,7 @@ mig.realtimefuturedev.bizz
 mig.realtimefuturedev.buzz
 migros-online.myftp.biz
 migros-tr.com
+migros-yilbasi.ddns.net
 migros.bounceme.net
 migros.myddns.me
 migrosanal.github.io
@@ -10404,6 +10403,7 @@ mobaxterm.dev
 mobaxterm.moba-tek.com
 mobil-alisveris-indirimi-tr.sepetimde.store
 mobil-alisveris-online-extra-tr.101onlines.site
+mobil-alisveris-online-tr.s101cs.site
 mobil-alisveris-sepeti-tr.alisverissepeti.store
 mobil-alisveris-sepetim.pc.ci
 mobil-banka.teb.com.se
@@ -10706,6 +10706,7 @@ nationalpaversystem.ncclouds.com
 navbvbwercx.giize.com
 navelo.cyou
 naverumi.com
+navi.ly
 navikry.com
 nawntawt.blogspot.com
 nazenincicek.com
@@ -11260,6 +11261,7 @@ onlinecaysatisplatform.click
 onlinedenemeleriil.duckdns.org
 onlineetkinlik.online
 onlineguvendeal.xyz
+onlineinsightpro.com
 onlineislemden.com
 onlineislevtuv.com
 onlinekampanyasi.duckdns.org
@@ -11970,6 +11972,7 @@ pttavmhgsyukle.store
 pttavmkmsorgulamamiz.com
 pttavmsepet.com
 pttbakiye.vercel.app
+pttbilet.store
 ptteimza.com
 pttexpressparcelgov-tr.com.ph
 ptthizligecisbakiym.art
@@ -12265,7 +12268,6 @@ rehost.page
 rejected.click
 reklamgorilcan.sbs
 reklamimgeldi.sbs
-reklamkristel.sbs
 rekokekosserrt.sbs
 relay-sync-oxc.surge.sh
 relay.168.bot
@@ -13058,6 +13060,7 @@ sensizolmazsensizolmaz.com
 sentry-34c.workers.dev
 sepet-bilgilendirmesi.online
 sepet-onayi-25.sbs
+sepet-sizin.com.tr
 sepetbilgisi.online
 sepetdeindirim.loseyourip.com
 sepetekspres.com
@@ -15605,7 +15608,6 @@ web-haberler-sayaclar.sbs
 web-hemensipariskapinda.sbs
 web-isiticisiparislerim.duckdns.org
 web-odemekapisi.duckdns.org
-web-online-alisveris.sbs
 web-signal.org
 web-simdisipariskapinda.sbs
 web-siparisisiticilari.duckdns.org
@@ -15795,7 +15797,6 @@ wwptt-tr-express.andangatesautomation.com
 wwptturkey.osterholzergoldstube.de
 wwstifsteel.com
 wwvietdeliver.cleanpol.de
-www-abc-tb-cpte.myonlineportal.ch
 www-ac-ptetb-looms.myonlineportal.ch
 www-ac-tb-cpte.myonlineportal.ch
 www-acep-only-tvb.myonlineportal.ch

@@ -294,6 +294,7 @@ a.168.bot
 a.cityitsol.com
 a.openbi.us
 a10.ggacdx.shop
+a101-aldinaldin.shop
 a101-service.ru
 a101.aralikayinineniyilerisiyiz.com
 a101.buayinsonfirsatlqri.com
@@ -2734,7 +2735,6 @@ instagram-reset-team-verify.ph
 instagram-sign-in-page.vercel.app
 instagram-verifysecure.com.ph
 insulariscache.lol
-intbasvrularimsubweb09.cfd
 intelij.cv
 interaktifvergadres.com
 internet-cepteteb.com
@@ -3070,7 +3070,6 @@ kopertfdelndmrler.does-it.net
 kopertfdelndmrlerr.dyndns-ip.com
 kopertfdelndmrlerrdev.dyndns-office.com
 koperyonlendrme.servebbs.com
-kopetaftr-atifmarket.blogdns.com
 kopetaftr-atifmarketdq.blogdns.com
 kopetaftr-atifmarketdqqg.blogdns.com
 kopfirsatmar.giize.com
@@ -3578,6 +3577,7 @@ midastrade.site
 midastrade.website
 midwifebyte.lol
 migros-online.myftp.biz
+migros-yilbasi.ddns.net
 migros.bounceme.net
 migros.myddns.me
 migrosmarket.bounceme.net
@@ -3611,6 +3611,7 @@ mobaxterm.dev
 mobaxterm.moba-tek.com
 mobil-alisveris-indirimi-tr.sepetimde.store
 mobil-alisveris-online-extra-tr.101onlines.site
+mobil-alisveris-online-tr.s101cs.site
 mobil-alisveris-sepeti-tr.alisverissepeti.store
 mobil-alisveris-sepetim.pc.ci
 mobil-forwarding.my-homeip.de
@@ -3729,6 +3730,7 @@ nasturtiumnode.lol
 natarzmnscom.com
 navbvbwercx.giize.com
 naverumi.com
+navi.ly
 nazenincicek.com
 nbceg.cc
 nberavcvr.giize.com
@@ -3978,6 +3980,7 @@ onlinebayiotoplus.com
 onlinebilett.com
 onlinecalr.top
 onlineguvendeal.xyz
+onlineinsightpro.com
 onlinemigros.bounceme.net
 onlineqnbfinansbank.ph
 onlinerizecaysatisi.click
@@ -4207,6 +4210,7 @@ pttavm.hizlicasiparis-ver.com
 pttavm.ilan-webde.com
 pttavm.satinal-ilan.com
 pttavm.sepetteguvenli.online
+pttbilet.store
 pttvm.com
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-6a90252f6d70443d960d6ac029dbd446.r2.dev
@@ -4598,6 +4602,7 @@ sendeburadabizimlle.online
 sendeburadanuzagagitme.com
 sentry-34c.workers.dev
 sepet-onayi-25.sbs
+sepet-sizin.com.tr
 sepetdeindirim.loseyourip.com
 sepetekspres.com
 sepetinizde-sizin.com.tr
@@ -5573,7 +5578,6 @@ web-odemekapisi.duckdns.org
 web-signal.org
 web-simdisipariskapinda.sbs
 web-siparisisiticilari.duckdns.org
-web-sipariskapindahemen.duckdns.org
 web-siparisodemeleri.duckdns.org
 web-sonbaharhaftaninenleri.duckdns.org
 web.berkad.online
