@@ -4418,7 +4418,6 @@ ptkorperafmrked.endofinternet.net
 ptshu.cloudns.be
 ptshu.cloudns.ch
 ptt-sepet-alisveris-islem.sbs
-ptt-urunler-magza.sbs
 ptt-urunler-satinalma.sbs
 ptt-urunler-secilenurun.sbs
 ptt.avmguvenliodeme.com
@@ -5744,6 +5743,7 @@ uyabtapservis.sbs
 uyapcoktumu.com.tr
 uyapindirici.org
 uyapportalvatandas.org
+uygunarabakirala.xyz
 uygunaracfilo.com.tr
 uygunarackirala.xyz
 uygunfilokirala.online
