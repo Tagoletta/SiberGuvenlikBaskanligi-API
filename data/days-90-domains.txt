@@ -355,7 +355,6 @@
 122241224551222455590.duckdns.org
 1222412541225452255890.duckdns.org
 1222412541225452255891.duckdns.org
-12229828189122.duckdns.org
 12239928837727.servecounterstrike.com
 12245112245542224554254591.xyz
 12245112245542224554254592.xyz
@@ -2334,7 +2333,6 @@ aslan13nigdem.mywire.org
 asliyearabuluculuk.org
 asliyecezasorgu.com
 asliyeistanbul.org
-asnc-tebde-ayricalikli.myonlineportal.ch
 asncxbyaaasdanala.86456816843568.sbs
 asnjfjnwddq.duckdns.org
 asrin500projesi.com
@@ -2978,7 +2976,6 @@ bilgilendirmeportali2.web.app
 bilgilendirmesayfam.org
 bilgilendirmesler.date
 bilgilendirmetakgu-516ff.web.app
-bilgilendirmezamani.abrdns.com
 bilgimahkeme.org
 bilgimerkezicepte7852.sbs
 bilgin.gifts
@@ -3245,6 +3242,7 @@ brightlinden.gifts
 brilliancefragment.shop
 brintaxo.com
 brivontra.quest
+brksanausombzi.blogspot.com
 broadcastiy.com
 brockdevelopmentcorp.szfeisi.com
 brodyagup.com
@@ -3820,6 +3818,7 @@ cifcidenhalka.theworkpc.com
 cifciproal.loseyourip.com
 ciftcialinyudum.kozow.com
 ciftcifirsatlariyudumda.loseyourip.com
+ciftetarimyudumlu.loseyourip.com
 cifteyudum.loseyourip.com
 cigifugeredese-piloaisada.lol
 cikcikpnlcikkkkkkkkkkkk.myonlineportal.ch
@@ -6803,7 +6802,6 @@ haberler124114.sbs
 haberler124221.sbs
 haberler12531.sbs
 haberler125323.sbs
-haberler125423.sbs
 haberler125423428.sbs
 haberler12628.sbs
 haberler12644.sbs
@@ -9448,6 +9446,7 @@ lklkopratafmarleldl.groks-the.info
 lkooperatftlarim.blogsite.org
 lkoopm.duckdns.org
 lkoparatifmarlkeld.blogdns.com
+lkoparmarkalt.blogdns.org
 lkopearatmfked.from-la.net
 lkoppratafyonledrm.cechire.com
 lkopratfarmarketlndrm.dyndns-blog.com
@@ -11125,6 +11124,7 @@ online-alisveris-mobil-extra-tr-cebinde.101bilgisi.site
 online-alisveris-mobil-ozel-extra-tr.101estra.site
 online-alisveris-mobil-ozel-extra.onlinealisverisim.store
 online-alisveris-mobil-ozel-tr.101serc.site
+online-alisveris-mobil-tr.biza101.site
 online-alisveris-mobilde-tr.101dese.site
 online-alisveris-onayin15.sbs
 online-alisveris-onayin19.sbs
@@ -16332,6 +16332,7 @@ yilbasikampnyasi.bsvrprmsyn4353.online
 yilbasikuruyemiscisi.com
 yilbasinaozelkmpya.9821bsvrkmpnya.online
 yilbasindabunlarkacmaz.online
+yilbasindabunlarkacmaz.site
 yilbasiozelfirsatlar.biz.tr
 yilbasiozelfirsatlar.com.tr
 yilbasiozelfirsatlar.info.tr
@@ -16439,7 +16440,6 @@ yuce-mizandanm.com
 yucemizandanim.pro
 yudumdayudum.kozow.com
 yudumlayudum.loseyourip.com
-yudumyudum.online
 yuhujukulu-dereteye.lol
 yukifabrikasatisi.com
 yukimora.live
@@ -16635,6 +16635,8 @@ zt171.eu.cc
 ztagrlsesse.duckdns.org
 ztrrest.giize.com
 ztrrestes.giize.com
+zuccaciyeas.dns.army
+zuccaciyekaraca.dns.army
 zuccaciyekarca.store
 zulalcicekcilik.com
 zunelp.vip
