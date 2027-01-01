@@ -38,17 +38,14 @@
 10facebook-login-facebook-win-extrabigwinverify.ph
 10facebook-password-update-alert-changepassword.ph
 1100110101010101.bounceme.net
-11111000000111111.gotdns.ch
 11111111111111221111111.webredirect.org
 111111125.sbs
-11210101010101101.duckdns.org
 112424256.sbs
 115535235.sbs
 11thparade.net
 121212121212912912.webredirect.org
 12127127127217127.webredirect.org
 121277127127217128.webredirect.org
-12128218821821821821.webredirect.org
 1218818128127177.webredirect.org
 122026.quest
 12213212254122455122455224590.sbs
@@ -198,7 +195,6 @@
 59353prmsykmpnyabsvr.online
 5996615525122719.cloud
 5g5llil.cloud
-5klyvox.cyou
 611a.duckdns.org
 6126666.xyz
 61726172615.servebeer.com
@@ -744,7 +740,6 @@ avisotokocresmi.top
 avisotokocrezervasyon.com
 avisotokocturkiye.top
 avisotomobil.com
-avisotomotivfilo.com
 avisrentacartr.com
 avisturkiyekirala.com
 avnrentacar.com
@@ -938,7 +933,6 @@ bilgilendirmeplatformhizmetlerimerkezi.sbs
 bilgimerkezicepte7852.sbs
 bilgiveyasamrehberi.info
 bilyoner.vip
-bim-bim-bim.duckdns.org
 bimaktuel.cfd
 bimcellliaarayuklee.com.ph
 bims-basvuru.web.app
@@ -2124,7 +2118,6 @@ garantiden-emekli-promosyonlari.cloud
 garantiden-emekli-promosyonu.cloud
 garantiden-emeklilere-firsatlar-online.cloud
 garantiden-emeklilere-mujde.cloud
-garantiimobiill.duckdns.org
 garentagroupcar.com
 garentaotorental.net
 garntbbva.gnpdsb.xyz
@@ -2140,7 +2133,6 @@ gedikinveoyatirimtr.com
 gehedo.com
 gelalyildizlarda.duckdns.org
 geld-brizks.icu
-gelecekdegerleri.com
 gelistirmemerkezi.abrdns.com
 gelistirmemerkezim.abrdns.com
 gelivra.com
@@ -2384,7 +2376,6 @@ hemenfilo.com.tr
 hemenfilokirala.com.tr
 hemenfilokiralama.com.tr
 hemenkirala.astrafilo.net
-hemenkiralafilo.com
 hemenkiralama.com.tr
 hemenkiralaonline.com
 hemenkiralayolacik.com
@@ -2689,7 +2680,6 @@ jaguar-context-inclusive-montgomery.trycloudflare.com
 jakeve.com
 jamajiwelu.info
 jasminecloud.lol
-jatyhigopas.company
 javascript.skin
 javascriptt.com
 jbnggovh06njlfv.icu
@@ -3893,7 +3883,6 @@ paparaborsa.com
 parailediploma.com
 parallel2026.space
 parfumversacekokarafrodizyak.xyz
-parlak.digital
 parsanak.click
 parsleymedia.com
 pasamotors.com
@@ -4070,7 +4059,6 @@ qvwkg.shop
 qvzxen.com
 qwwweeeqq.oss-ap-southeast-3.aliyuncs.com
 qwxjol.com
-qxaventhori.cyou
 qzmxui.com
 rabbitmqpro.com
 raccoonproxy.lol
@@ -4775,7 +4763,6 @@ tarmsk.from-oh.com
 tarmsssyday.net
 tarskopmad.from-ca.com
 taruke.com
-tasarix.online
 tasebe.com
 tasore.com
 tasrsadsad.flashhub.net
