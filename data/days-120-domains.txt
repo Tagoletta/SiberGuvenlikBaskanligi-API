@@ -2312,6 +2312,7 @@ alisveris-online-ozel-mobil-extra-tr.bil4443.site
 alisveris-online-ozel-mobil-extra-tr.ozks443.site
 alisveris-online-ozel-sadece-mobilde-tr.101estras.site
 alisveris-online-ozel.cc.cd
+alisveris-sadece-online-tr.mobildes101.site
 alisveris-sepet-detay-10.sbs
 alisveris-sepet-detay.sbs
 alisveris-sepet-guvende-10.sbs
@@ -4359,7 +4360,6 @@ buzzarix.com
 buzzlancing.com
 bv3.fiveice.shop
 bva-customer.sbs
-bva-mobile.shop
 bva-online.click
 bva-promotion.sbs
 bva-request.shop
@@ -4711,7 +4711,6 @@ cepte-lndirimlerin.com
 cepte-migros.myddns.me
 cepte-shop-tr.online
 cepte-t-e-b-com-tr.my-homeip.de
-cepte-teb-com-tr.my-homeip.de
 cepte-teb-com.my-homeip.de
 cepte-teb-den.my-homeip.de
 cepte-teb-mobil-giris.interinterlink.com
@@ -4810,8 +4809,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -4920,6 +4919,7 @@ ciceksepetin.org
 cifcidenhalka.theworkpc.com
 cifciproal.loseyourip.com
 ciftcialinyudum.kozow.com
+ciftcifirsatlariyudumda.loseyourip.com
 cifteyudum.loseyourip.com
 cigifugeredese-piloaisada.lol
 cikcikpnlcikkkkkkkkkkkk.myonlineportal.ch
@@ -5648,7 +5648,6 @@ divekickspolic.org
 dividario.info
 divpre.top
 djgmll323scd.shop
-djitalfast-simdikampanya.duckdns.org
 djr7.com
 dk3ch3ncjskru8.cfd
 dkak-olience-bsvr.myonlineportal.ch
@@ -8700,7 +8699,6 @@ halkonay.tech
 halkonlline.cfd
 halkooperatif.app
 halkrafaelo.online
-halkrafaelo.space
 halksglkrhbr.cfd
 halkyatirim-tr.info
 hamhamhamhamhamh.online
@@ -10424,9 +10422,7 @@ iyiyatirim.org
 iymkjuzymkapovrntoxy.supabase.co
 iyzico-docs.pages.dev
 izaksoqwer.blogspot.com
-izaorw0f.blogspot.com
 izellltasseylul.blogspot.com
-izeltas-onlinex.dnsup.net
 izeltascxy.dnsup.net
 izeltasssiparsnnoktasi3548.duckdns.org
 izlts-online.dnsup.net
@@ -10778,7 +10774,6 @@ karacacarsafs.homes
 karacadefa.homes
 karacadefas.homes
 karacadesign.shop
-karacadiscount.homes
 karacadovs.shop
 karacafirsat.shop
 karacahappy.shop
@@ -11269,6 +11264,7 @@ kolaykrdburdasendekatl81.ink
 kolayotokirala.com
 kolayotokiralama.net
 kolayotomotivfilo.com
+kolayotomotivkiralama.com.tr
 kolayotorentacar.net
 kolayotorentacar.online
 kolihigideferesede.lol
@@ -13045,7 +13041,6 @@ mobilguvenle.sbs
 mobili-cepteteb.my-homeip.de
 mobilim-cepte-teb.my-homeip.de
 mobilim-cepteteb.my-homeip.de
-mobilite-pr-g.myonlineportal.ch
 mobilite.online
 mobilnoz.com
 mobilonay-teb.my-homeip.de
@@ -16081,7 +16076,6 @@ sahibinden-param-guvende.ilan-servisi-tr.online
 sahibinden-param-guvende.ilan-servisi.online
 sahibinden-param-guvende.ilan-siparis-servisi.online
 sahibinden-param-guvende.ilan-siparis-tr.online
-sahibinden-param-guvende.ilan-siparis.online
 sahibinden-param-guvende.ilan-siparishzmetleri.sbs
 sahibinden-param-guvende.ilan-siparisim.online
 sahibinden-param-guvende.ilanguvenli.online
@@ -16453,7 +16447,6 @@ senbunuhaketmistin.xyz
 senburdaheprahatta.com
 sende-bize-bak.duckdns.org
 sende-bundan-aliran-ol.com
-sende-katil.online
 sende-kkop-bak.duckdns.org
 sendebrdnyenidenal.com
 sendeburadabizimlle.com
@@ -19398,7 +19391,6 @@ vihhy.buzz
 vihylece.online
 vilhoyzw9m.jaxongadget.com
 vilialobos.lol
-viogarxnti.ice.fo
 vionakurumsalfilo.com
 vip-etkinlik.online
 vip-shop-tr.online
@@ -20906,7 +20898,6 @@ ziravest.biz
 zirgames.site
 ziroyun.site
 zirtanfirsatlar.sbs
-zirtmobilonlineislemlerimtrx.duckdns.org
 zirvia.finance
 ziyoucao.com
 ziywtuen.a-101-c-om-t-r.sbs
@@ -20935,7 +20926,6 @@ zoizagricultureciva.com
 zokapu-relimon.lol
 zolmeran.com
 zolotoy.club
-zolvena.shop
 zongkun.cc
 zoom-schedule-meeting.click
 zoom.us.sg2.chostore.biz.id
