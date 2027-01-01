@@ -218,7 +218,6 @@
 1272374371273777177.webredirect.org
 12791952780055.webredirect.org
 127919552781.webredirect.org
-127985698545789555899855990.xyz
 127985698545789555899855992.xyz
 127985698545789555899855993.xyz
 127985698545789555899855994.xyz
@@ -1843,6 +1842,7 @@ avsaraclar.com
 avsaracmerkezi.com
 avsaractr.com
 avsaracturkiye.com
+avsautoonline.com
 avsbaerd.giize.com
 avsbireysel.com
 avsbireyselarac.com
@@ -4234,6 +4234,7 @@ firsaturunler.click
 firsaturunler.duckdns.org
 firsaturunler.xyz
 firsaturunlerisatis.xyz
+firsatyudumdaciftciler.gleeze.com
 firsonlmks.opik.net
 firssatsadahhshad02.click
 firstclasstaste.app
@@ -6099,7 +6100,6 @@ klil.top
 klimalilar.click
 klkopraparfmrked.blogsite.org
 klmlesorgla.com
-klmnbnndansnrasn.beer
 klookku.top
 klooprtiftarimarkt.blogsite.org
 klortex.site
@@ -6886,6 +6886,7 @@ mariotrswitch.com
 markanizinpesindeyiz.com
 market-migros.bounceme.net
 market-migros.ddns.net
+market-migros.duckdns.org
 market386.com
 marketai.tr
 marketbloom.vip
@@ -7150,7 +7151,6 @@ mhrsrandevumalo188.online
 mhrsrandevumgovtr.lol
 mhrsrandevumgovtr.online
 mhrsrandevumgovtr.site
-mhrsrandevuolustur.lol
 mhrsrandevuonline.net
 mhrsrandevuonline.vip
 mhrsrandevxs.ink
@@ -8595,6 +8595,7 @@ randuvuturturk.lol
 randvvuhzmtlerrim.com
 ranunculuscloud.lol
 ranvsunuztvk.net
+ranvsunuztvks.site
 raponto.xyz
 rarer.top
 rasncbfncnm.com
@@ -8651,7 +8652,6 @@ rehinlesim.live
 rehinlesim.site
 rehost.page
 rejected.click
-reklamimgeldi.sbs
 relay-sync-oxc.surge.sh
 relay.168.bot
 relay.advicksy.com
@@ -8666,6 +8666,7 @@ renavora.gifts
 rencararackiralama.com
 rendeburg.com
 renfilo.com
+renfilo.online
 renkc.boyala.shop
 renklicicek.net
 renooffliva.com
@@ -9050,6 +9051,7 @@ sahibindenget.ilan-siparishzmetleri.sbs
 sahibindenget.ilanislemleri.com
 sahibindenguncel.com
 sahibindeniletisimdestek.com
+sahibindenkaskoiletisim.com
 sahibindenkaskomdestek.com
 sahibindenler.shop
 sahibindenonlinedestek.com
@@ -9553,6 +9555,7 @@ sorgucu.biz
 sorgulamatrafik.blogspot.com
 sorgupaneli.co
 sorgupaneli.my
+sorgupaneli.space
 sorgupaneliburada.xyz
 sorkancusna.mywire.org
 sormsnf23.loseyourip.com
@@ -10455,7 +10458,6 @@ trezorstart.net
 trgarantix.win
 trgirisacikdenizkayit.vercel.app
 trguncel.vip
-trhisseborsalari.com
 tridaribilgi.org
 tridarikamu.org
 trident-solutions.org
@@ -10620,6 +10622,7 @@ tuvsadvebirliklerileburadamuane.com
 tuvsudilearaclarburadasuperr.com
 tuvtkrkdkkdgsd.net
 tuvtrkrandvubrdan.web.app
+tuvtrksefiritekkalem.xyz
 tuvtrukaracmuayne.web.app
 tuvturk-ad.online
 tuvturk-bra.online
@@ -11786,7 +11789,6 @@ yucemizandanim.pro
 yudumdayudum.kozow.com
 yudumlayudum.loseyourip.com
 yukifabrikasatisi.com
-yukimora.live
 yukionlinestore.com
 yukitr.com
 yuklac.com
