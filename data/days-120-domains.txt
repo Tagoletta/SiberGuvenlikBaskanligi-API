@@ -3925,7 +3925,6 @@ bireyselekranlarformlar.duckdns.org
 bireyselformekrani.duckdns.org
 bireyselgarantifirsatlari.ph
 bireyselonlineservisler.com
-bireyselsiparisin.online
 bireyselsube-akbankasi.ph
 bireyselsube-enpara.ph
 bireyselsudeniz.com
@@ -16195,7 +16194,6 @@ sahibinden-tr-paramguvende.siparis-onayi.shop
 sahibinden-tr.guvenli-alisveris-hizmet.com
 sahibinden.alisveris-islemsepet-15.sbs
 sahibinden.alisveris-sepet-detay.sbs
-sahibinden.bireyselsiparisin.online
 sahibinden.detay-siparis-15.sbs
 sahibinden.get-guvenliodeme.online
 sahibinden.guvende-ilans-get.xyz
