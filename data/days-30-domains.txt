@@ -1680,7 +1680,6 @@ esomofirid.company
 esorguadaletgov.com
 esorgumaliye.net
 estrellastar.org
-esube-cepteteb-com-tr.my-homeip.de
 esube-eyatirimci.org
 esubehscb.com
 esubeimenkuldeger.com
@@ -2569,7 +2568,6 @@ ilan-servishizmetleri.shop
 ilan-servisi.online
 ilan-siparishizmetleri.sbs
 ilan-siparishizmetleri.shop
-ilan-siparishzmetleri.sbs
 ilan-webden.com
 ilanislemleriniz.com
 ile-sepet-islemleri.org.tr
@@ -3833,10 +3831,8 @@ orchidmist.gifts
 order3194.shop
 orfinkredi.com
 orfinkredi.net
-orientation.my-homeip.de
 osahibinden.com.tr
 osc901.top
-osegibivy.site
 osmntusocken.gleeze.com
 oss-nodejs.site
 oto-plus.com.tr
@@ -4308,7 +4304,6 @@ sahibinden.s-onayi-tr.sbs
 sahibinden.secured-s.com
 sahibindenadres.com
 sahibindenget.ilan-siparishizmetleri.shop
-sahibindenget.ilan-siparishzmetleri.sbs
 sahibindenget.ilanislemleri.com
 sahibindenguncel.com
 sahibindenkaskoiletisim.com
@@ -5653,7 +5648,6 @@ yilbasiozelfirsatlar.com.tr
 yilbasiozelfirsatlar.info.tr
 yilbasiozelfirsatlar.org.tr
 yilbasiozelfirsatlar.web.tr
-yildizhaftasiburda.duckdns.org
 yildizlardabuhafta.duckdns.org
 yildizlarraftagel.duckdns.org
 yildizpazartesiurunleri.duckdns.org
