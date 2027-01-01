@@ -5628,7 +5628,6 @@ feedbuzzly.com
 feelsprizz.net
 feints.cfd
 feiyang.my
-fekolakki.co
 felfelikolen.sbs
 fenimoraxu.com
 fenvatru.cfd
@@ -8924,6 +8923,7 @@ kocholdng-turkishairlines.live
 kocotomonlineodeme.com
 kocotorent.com
 kocotorent.net
+kocotorentcar.com
 kocotorentcars.com
 kocrentfilo.net
 koctas-lndirim-kampanyasi.opik.net
@@ -8945,6 +8945,7 @@ kolayarabakiralama.net
 kolayarackirala.com.tr
 kolayarackirala.net
 kolayarackiralama.net
+kolaycarskirala.com.tr
 kolaycasnedlkdmkdlrlr.duckdns.org
 kolayfilokirala.com
 kolayicerikrehberi.online
@@ -11424,6 +11425,7 @@ ozelekran4.abrdns.com
 ozelekran6.abrdns.com
 ozelekran9.abrdns.com
 ozelsiplerinizkapinizakadar.sbs
+ozfilo.com
 ozguven.online
 ozkent.gifts
 ozmnlazmrndvu.cfd

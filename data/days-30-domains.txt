@@ -2654,7 +2654,6 @@ intelij.cv
 interaktifvergadres.com
 internetsube.auth-service.info
 intra.courses
-inveomenkulonline.com
 invest-check.vip
 investingdyb.com
 invos-pdf.com
@@ -2905,6 +2904,7 @@ kocfinans-ai.com
 kocholding2.elitturk.org
 kocotorent.com
 kocotorent.net
+kocotorentcar.com
 kocotorentcars.com
 koctas-lndirim-kampanyasi.opik.net
 koctedariikler.com
@@ -2913,6 +2913,7 @@ kokinacicekcilik.com
 kolayarabakirala.com.tr
 kolayarabakiralama.com.tr
 kolayarackirala.com.tr
+kolaycarskirala.com.tr
 kolayfilokirala.com
 kolayicerikrehberi.online
 kolayotomotivfilo.com
@@ -3401,7 +3402,6 @@ mhilrndvulrim.cfd
 mhlernduvlrlamhd.cfd
 mhlestvamhle.cfd
 mhmrmsenszlerebzm.mywire.org
-mhmrmsrnzlerle.giize.com
 mhnbfsdfgs.sbs
 mhr-sfr.cfd
 mhr4g0vtr.xyz
@@ -3900,6 +3900,7 @@ ozel-coin.online
 ozelekran4.abrdns.com
 ozelekran6.abrdns.com
 ozelekran9.abrdns.com
+ozfilo.com
 ozguven.online
 p.facebookes.com
 p001.pw
@@ -3939,7 +3940,6 @@ paylasimnoktasi.online
 pazarama.alisveris-detayi.com
 pazarama.hizli-kargolarim.com
 pazarama.ikinciel-urun.com
-pazarama.siparis-detaylari.com
 pazarama.siparis-islem.com
 pazargeceyildizlari.duckdns.org
 pazarhaftasi.biz.tr
@@ -5202,7 +5202,6 @@ tw26y4jxb2.mydomain2026.xyz
 tylotfacinalpinist.net
 typescripthub.com
 tzqrmubxuluyccmiialf.supabase.co
-u119491196.ct.sendgrid.net
 uaemissions.com
 uaetoun.org
 ubejekyfekoh.world
