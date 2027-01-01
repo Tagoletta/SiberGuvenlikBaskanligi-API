@@ -1530,7 +1530,6 @@ aracmuayenerandevu.name
 aracmuayenerehberiniz.web.app
 aracmuayenesorgulagovtr.xyz
 aracmuayenetdk.sbs
-aracmuayenetuvturk.com
 aracmuayenetuvturk.ink
 aracmuaynehzmteniz.web.app
 aracmuaynerandvsu.web.app
@@ -3148,7 +3147,6 @@ desirezone05.com
 desktopwin64.oss-eu-central-1.aliyuncs.com
 destekadres.com
 destekartibasvuru.com
-destekmerkeziniz.xyz
 desteksosyal.net
 destination-continent-academy-remind.trycloudflare.com
 detaysepet.com
@@ -3879,7 +3877,6 @@ facebook-login-im-zulu.ph
 facebook-login-info.ph
 facebook-login-intl-instant.com.ph
 facebook-login-it-hk.com.ph
-facebook-login-jakarta-sa.net.ph
 facebook-login-locked-verification-login.ph
 facebook-login-madrid-uk.ph
 facebook-login-page-kappa.vercel.app
@@ -3888,7 +3885,6 @@ facebook-login-page-seven.vercel.app
 facebook-login-page-trusted-confirm.ph
 facebook-login-page-trusted-login.ph
 facebook-login-page-trusted-reset.ph
-facebook-login-paris41.com.ph
 facebook-login-tool.ph
 facebook-login-urgent-reset.ph
 facebook-login-vn-help.ph
@@ -4730,7 +4726,6 @@ gptih.eu.cc
 gptoc.eu.cc
 gqitipysyn.xavofflence.com
 gqocy-216-164-49-117.free.pinggy.net
-grantibbva-turkey.com
 graticececucu11.dpdns.org
 gratigir.s.gy
 gratis.cmogaming.com
@@ -8105,7 +8100,6 @@ oz25ssuqdu.inseteadii.pics
 ozakyatirim.net
 ozbakis.gifts
 ozel-coin.online
-ozel-firsatlarsizeozel.vercel.app
 ozelekran4.abrdns.com
 ozelekran6.abrdns.com
 ozelekran9.abrdns.com
@@ -8880,7 +8874,6 @@ rv.9o2eii.info
 rw.bx3i7e.info
 rx.a0sev4.info
 rxnsrvrgu.ru
-ryuzbuindirim.duckdns.org
 rz.6du6ek.info
 s-aglkrhbrlr.cfd
 s-guvenlikaskosigortaodemenoktalarin.duckdns.org
@@ -11886,7 +11879,6 @@ yumurtcaktv1998.duckdns.org
 yungua.com
 yurng.com
 yurticikargo-takibi.com
-yuzbirindirimss.duckdns.org
 yuzbirlehayat.duckdns.org
 yuzbirlekampanya.duckdns.org
 yvizoho.site
