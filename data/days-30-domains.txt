@@ -1751,6 +1751,7 @@ facebook-login-facebook-win-webwinearnfast.ph
 facebook-login-facebook-win-webwinearnnew.ph
 facebook-login-facebook-win-webwingift.ph
 facebook-login-fast-facebook-webcash.ph
+facebook-login-fast.org.ph
 facebook-login-info.ph
 facebook-login-locked-verification-login.ph
 facebook-login-page-kappa.vercel.app
@@ -1839,6 +1840,7 @@ facebookloginfinance-rich.ph
 facebookloginfinancehelpline.com.ph
 facebookloginflight.com.ph
 facebookloginideas-secure.com.ph
+facebookloginlambdax.com.ph
 facebookloginonlineuser.com.ph
 facebookloginteam.com.ph
 facebookloginuser-confirm.ph
@@ -2753,6 +2755,7 @@ kaquanhao.oss-cn-hongkong.aliyuncs.com
 karaca-2027.online
 karaca-turkiye.com
 karacadefas.homes
+karacaseppete.dns.army
 karakooptkmey.duckdns.org
 karanfil436son.duckdns.org
 kargoilesiparisim.com
@@ -2783,6 +2786,7 @@ kentora.online
 kervcvea.giize.com
 kesicitakimmarket.com
 kesvandrel-tr.com
+ketasola.dns.army
 ketatolaras.dns.army
 ketencicek.com
 keywordstatic.com
@@ -3999,6 +4003,7 @@ pt.macosboost.pro
 ptkorperafmrked.endofinternet.net
 ptt.avmguvenliodeme.com
 ptt.gptch.eu.cc
+ptt.gptmb.eu.cc
 ptt.gptoc.eu.cc
 ptt.gunsg.eu.cc
 ptt.mobilservis-34.sbs
