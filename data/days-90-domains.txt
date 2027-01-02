@@ -13147,7 +13147,6 @@ shopifynotice1209.duckdns.org
 shopinger-tr.online
 shopinvite.org
 shopkooperattif.webhop.net
-shopping-online.online
 shopping-tr.online
 shoppingmall.la
 shoppingmall.one
@@ -14063,7 +14062,6 @@ tcadlimahkeme.org
 tcarackiralama.com
 tcbmtrcumhurbaskanligiuygulama7.com.ph
 tcbsvr.com
-tcdogrula.com
 tcdosyasorgu.net
 tchazinedava.com
 tckurum.net
@@ -14323,6 +14321,7 @@ tkgm.quest
 tkgunkoopabsent.duckdns.org
 tkgunkoopmartin.duckdns.org
 tkgunkoopmey.duckdns.org
+tkinter.22web.org
 tkkkoop.sbs
 tkkoop-online.app
 tkkoop.duckdns.org
@@ -14447,7 +14446,6 @@ toplukonut0054975248.vercel.app
 toplukonut12.verceljs.com
 toplukonut81.verceljs.com
 toplukonutaptdetayli.vercelapi.com
-toplukonutdavetli.vercelapi.com
 toplukonutdetayli.verceljs.com
 toplukonutdetayli.vercelsh.com
 toplukonutevdetaylari.vercelhost.com
@@ -15758,7 +15756,6 @@ www-altb-cpt-ayricalik.myonlineportal.ch
 www-amoutb-spent-cepte.myonlineportal.ch
 www-andytb-ceptedir-ayrclk.myonlineportal.ch
 www-art-cpte-ekonomi.myonlineportal.ch
-www-as-cepte-ontb.myonlineportal.ch
 www-as-cepteyiz-ontb.myonlineportal.ch
 www-as-cptb-on.myonlineportal.ch
 www-as-cptb-ont.myonlineportal.ch
