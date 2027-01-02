@@ -1700,6 +1700,7 @@ alisveris-guvende-10.sbs
 alisveris-guvende-20.sbs
 alisveris-guvende-25.sbs
 alisveris-islemsepetiniz.sbs
+alisveris-migros.myddns.me
 alisveris-mobil-extra-tr.101geze.site
 alisveris-mobil-extra-tr.mobilalisveristr.top
 alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
@@ -1844,6 +1845,7 @@ amzapplicationra.com
 amzgw27tlydvptun4a2j8jo.lol
 amzncrew.com
 amzssapplication.com
+anabayiotoplus.com
 anadolu.menkulcuzdanim.com
 anadolubilgimerkezi.net
 anadoludijitalim.online
@@ -12837,6 +12839,7 @@ sanaozlindirimsadc101.com
 sancak2.cfd
 sancaktanek.gleeze.com
 sanchez.tr
+sanchezz.online
 sandbox.diyanetisleribakanligi.vercel.app
 sanemcicekcilik.com
 sanorapo.online
@@ -14364,6 +14367,7 @@ togg-basvuru-siparis.com
 togg-basvuru.org
 togg-e.com
 togg-finansman.com
+togg-kampanya.com
 togg-kredi-basvurum.netlify.app
 togg-tasit-kredileri.com
 togg-tr.com
@@ -15231,6 +15235,7 @@ vakifssank-ai.com
 vakifssank-tr.com
 vakiifbankonline.org.ph
 vakiifbnk.com
+vakiiifbn.com
 vakko.hesapkapama.com
 vakkof1.vercel.app
 valenoraxs.com
