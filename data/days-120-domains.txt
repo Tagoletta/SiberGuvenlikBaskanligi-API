@@ -4795,8 +4795,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -9368,6 +9368,7 @@ hizliotokiralama.net
 hizliotomobil.com
 hizliotomobilkiralama.com
 hizliotomotiv.com
+hizliotomotiv.com.tr
 hizliotomotivfilo.com
 hizliotomotivkirala.net
 hizliotomotivkiralama.net
@@ -14958,6 +14959,7 @@ ptt.avmilansepetim.com
 ptt.avmonlinesiparisim.com
 ptt.avmsiparisolustur.com
 ptt.gptch.eu.cc
+ptt.gptll.eu.cc
 ptt.gptmb.eu.cc
 ptt.gptoc.eu.cc
 ptt.gunsg.eu.cc
@@ -18449,6 +18451,7 @@ trcxwedaxm.sharedmsform.com
 trdenizkayitmenum.vercel.app
 trdenizmobilekayit.vercel.app
 trdigitaldenizbasvuru.vercel.app
+treendyol.shop
 trelvasko.agency
 trend-burada-tr.online
 trend-gunvenligiris.vip
@@ -20767,7 +20770,6 @@ zeguzysu.online
 zehrasoftdanismanlik.space
 zekoma-rupilo.lol
 zeloriaquadsok.com
-zeluspanel.art
 zeluspanel.online
 zeluspanelveriyoruz.click
 zelussorgupaneli.xyz

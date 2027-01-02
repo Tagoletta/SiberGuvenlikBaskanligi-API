@@ -713,7 +713,6 @@
 706cf36c4eceb6de-79-169-220-221.serveousercontent.com
 71266016236.cloud
 7171717171.duckdns.org
-717182728.duckdns.org
 719271927382.click
 723851671068.cloud
 73001652845.cloud
@@ -2401,7 +2400,6 @@ btcturk.teknoloji.cc
 btcturk.vip
 btparibu-girisnoktasi.site
 bubuneeko.workers.dev
-bufirsatikacirmamalisinn.com
 bug.goicu.top
 bugece.cfd
 bugunbildirim.cfd
@@ -5149,6 +5147,7 @@ hizliotokiralama.net
 hizliotomobil.com
 hizliotomobilkiralama.com
 hizliotomotiv.com
+hizliotomotiv.com.tr
 hizliotomotivfilo.com
 hizliotomotivkirala.net
 hizliotomotivkiralama.net
@@ -5502,7 +5501,6 @@ ingbankmail.ph
 ingbanksubeislem.ph
 ingest.zki.lol
 ingmobil.click
-ingonlinekredihizmeti.net
 inhlgaz3x59p6ak.icu
 inidirmlergeldi1o1.duckdns.org
 initiatalents.xyz
@@ -7220,7 +7218,6 @@ mobil-alisveris-online-extra-tr.101onlines.site
 mobil-alisveris-online-tr.s101cs.site
 mobil-alisveris-sepeti-tr.alisverissepeti.store
 mobil-alisveris-sepetim.pc.ci
-mobil-banka.teb.com.se
 mobil-bireysel-cep.my-homeip.de
 mobil-c-e-p-t-e-t-e-b-kampanya.my-homeip.de
 mobil-cepte-onay.my-homeip.de
@@ -8353,6 +8350,7 @@ ptt.avmalisverislerim.com
 ptt.avmguvenliodeme.com
 ptt.avmsiparisolustur.com
 ptt.gptch.eu.cc
+ptt.gptll.eu.cc
 ptt.gptmb.eu.cc
 ptt.gptoc.eu.cc
 ptt.gunsg.eu.cc
@@ -10352,6 +10350,7 @@ trc006.com
 trdenizkayitmenum.vercel.app
 trdenizmobilekayit.vercel.app
 trdigitaldenizbasvuru.vercel.app
+treendyol.shop
 trelvasko.agency
 trend-burada-tr.online
 trend-gunvenligiris.vip
