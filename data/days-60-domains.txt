@@ -5482,7 +5482,6 @@ indirimkapinda.org.tr
 indirimkapinda.tr
 indirimkapinda.web.tr
 indirimsepeticep.online
-indirimyuzbirzs.duckdns.org
 indrmafisleri.dns.army
 inernetsubesi-ingbankk.ph
 ineroz.com
@@ -8062,7 +8061,6 @@ panel-sms.top
 panel.goicu.top
 panel.uyapportalvatandas.org
 panelabi-52345.top
-panelabi.top
 panelabi.xyz
 panelabi1.xyz
 panelabi2.top
