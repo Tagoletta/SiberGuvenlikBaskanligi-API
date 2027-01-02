@@ -3218,6 +3218,7 @@ avistrkurumsal.com
 avisturkiyekirala.com
 avmalisveris.com
 avmalisverislerim.com
+avmonlinesiparislerim.com
 avmsiparisolustur.com
 avnarabakiralama.com
 avndsalpokjbv.duckdns.org
@@ -4706,7 +4707,6 @@ cepte-teb-mobil-giris.interinterlink.com
 cepte-teb-mobile.my-homeip.de
 cepte-teb-mobilim.my-homeip.de
 cepte-teb-pro.my-homeip.de
-cepte-tep-den.my-homeip.de
 cepte.e-subemiz.com
 cepte.teb.com.se
 cepteb.mobile-login.org
@@ -4796,8 +4796,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-cezainfaz.org
 Cezainfaz.org
+cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -11211,6 +11211,7 @@ koeln-gastro.com
 koenig-usa.com
 kofinans.pro
 kojacuxubuse.shorts.gy
+kokinacicek.com
 kokinacicekcilik.com
 kolay-merkez-hekim.lol
 kolayarabakirala.com.tr
