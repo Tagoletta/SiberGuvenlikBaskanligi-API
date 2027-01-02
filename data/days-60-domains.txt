@@ -1275,6 +1275,7 @@ alisveris-online-ozel-mobil-extra-store-tr.meraz441.site
 alisveris-online-ozel-mobil-extra-tr.101lerce.site
 alisveris-online-ozel-mobil-extra-tr.bil4443.site
 alisveris-online-ozel-mobil-extra-tr.ozks443.site
+alisveris-online-ozel-mobil-tr.keellca1.site
 alisveris-online-ozel-sadece-mobilde-tr.101estras.site
 alisveris-online-ozel.cc.cd
 alisveris-sadece-online-tr.mobildes101.site
@@ -10332,7 +10333,6 @@ trendyol.guvenli-siparis-onay-20.sbs
 trendyol.guvenli-siparis-onay-25.sbs
 trendyol.ilan-servishizmetleri.shop
 trendyol.islem-ticaret-sepet-64.sbs
-trendyol.luxe
 trendyol.mobilservisleri-45.sbs
 trendyol.online-alisveris-onayin457.sbs
 trendyol.online-alisveris-onayin70.sbs

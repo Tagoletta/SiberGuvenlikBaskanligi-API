@@ -57,7 +57,6 @@
 12213212254122455122455224598.sbs
 12344asn1.click
 124010240124.duckdns.org
-1240102412.gotdns.ch
 1241258888.gotdns.ch
 1245665444.duckdns.org
 1251557647511726.net
@@ -458,6 +457,7 @@ alisveris-online-ozel-mobil-extra-store-tr.meraz441.site
 alisveris-online-ozel-mobil-extra-tr.101lerce.site
 alisveris-online-ozel-mobil-extra-tr.bil4443.site
 alisveris-online-ozel-mobil-extra-tr.ozks443.site
+alisveris-online-ozel-mobil-tr.keellca1.site
 alisveris-online-ozel-sadece-mobilde-tr.101estras.site
 alisveris-online-ozel.cc.cd
 alisveris-sadece-online-tr.mobildes101.site
@@ -652,7 +652,6 @@ asddsadsadsadsatwea.store
 asdfasdfasdfasdfasd.store
 asdfasdfsadfasdfasdfa.store
 asdhashdhashdasd0.click
-asdhmasdh.art
 aselaolaka.278634534563.sbs
 aselaolaka.432422343242.sbs
 aselaolaka.54454564534.sbs
@@ -1352,7 +1351,6 @@ diacontact.ru
 diagov.ru
 diaochaxxxx.top
 digi-cepteteb.my-homeip.de
-digital-cepteteb.my-homeip.de
 digitaleid.ae
 digitall-pagee.com
 digitallguideway.com
@@ -2047,7 +2045,6 @@ formlartokievleri.org
 forncasoanc.ooguy.com
 forticlient.io
 forwarding-mobil.my-homeip.de
-forwed.my-homeip.de
 franknews.imline.cc
 fredperry-turkiye.com
 fredperryturkiyes.com
@@ -2756,7 +2753,6 @@ ketatolaras.dns.army
 ketencicek.com
 keywordstatic.com
 kgm.gptcg.eu.cc
-khpdenblnevrkbrda.me
 kiduram.top
 kidytymew.online
 kifulidicac.online
@@ -3615,7 +3611,6 @@ novelharbors.com
 novessa.gifts
 novfilocar.com
 novsparkup.top
-nowsatap.top
 npm.jpartifacts.com
 ntidahaberoria-aibot.com
 ntm-bd.elagonte.info
@@ -4715,7 +4710,6 @@ tarmkortff.lebtimnetz.de
 tarmkosgmark.shacknet.biz
 tarmkpmarkonlinsgg.dyndns-pics.com
 tarmkpmarkonlinsggq.dnsdojo.com
-tarmkpmarkonlinsggq.dyndns-remote.com
 tarmkpmarksf.from-nh.com
 tarmkposdg.is-found.org
 tarmkposdgagakto.hobby-site.com
@@ -4868,7 +4862,6 @@ toggsatis.online
 tohotsohtosml.click
 tok0kasimi.icu
 token-merkezi.online
-tokenmerkezi.online
 tokilermuracatlar.com
 toksigirdxiyeri.icu
 toonworks.surf
@@ -5299,7 +5292,6 @@ waysmakeyourlifebetter.com
 weavetoday.pro
 web-isiticisiparislerim.duckdns.org
 web-signal.org
-web-simdisipariskapinda.sbs
 web-siparisisiticilari.duckdns.org
 web-sonbaharhaftaninenleri.duckdns.org
 web.berkad.online
@@ -5567,7 +5559,6 @@ yeniyilfirsatlari.com.tr
 yeniyilfirsatlari.info.tr
 yeniyilfirsatlari.org.tr
 yeniyilfirsatlari.tr
-yeniyol.digital
 yerli-oto.com
 yerli-otomobil.com
 yerli-teknoloji.com
@@ -5592,7 +5583,6 @@ yilbasiozelfirsatlar.com.tr
 yilbasiozelfirsatlar.info.tr
 yilbasiozelfirsatlar.org.tr
 yilbasiozelfirsatlar.web.tr
-yildizlardabuhafta.duckdns.org
 yildizlarraftagel.duckdns.org
 yildizpazartesiurunleri.duckdns.org
 yildizvarburafta.duckdns.org
