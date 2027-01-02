@@ -39,7 +39,6 @@
 10facebook-password-update-alert-changepassword.ph
 1100110101010101.bounceme.net
 11111111111111221111111.webredirect.org
-111111125.sbs
 112424256.sbs
 115535235.sbs
 11thparade.net
@@ -2052,7 +2051,6 @@ forwed.my-homeip.de
 franknews.imline.cc
 fredperry-turkiye.com
 fredperryturkiyes.com
-frjmzbjbhwvtdnsuodmu.supabase.co
 frkmetzcccaffttmeezz.online
 frkmetzcccaffttmeezz.sbs
 frkmetzcccaffttmeezz.xyz
@@ -2449,7 +2447,6 @@ hmb.adspsp.com
 hmb.descripten.site
 hmb.huevo.com.ar
 hmb.xn--nckgh0pyb4cb0662e1q7a8zc.com
-hmbodemeformu.com
 hmbrandevuformu.com
 hmbvezneformu.com
 hmbveznerandevu.com
@@ -2654,6 +2651,7 @@ javascript.skin
 javascriptt.com
 jbnggovh06njlfv.icu
 jehowo.com
+jetarabakirala.com.tr
 jetarackirala.com.tr
 jettcar.com
 jhashdhsahdas.click
@@ -3220,7 +3218,6 @@ maplenook.pro
 mapleshore.space
 maralcicek.com
 marbasmenkuldegerler.com
-marbasmenkulyatirim.com
 marckbikes.com
 mardinkiziltepe1002.duckdns.org
 marenozeus.pro
@@ -3277,7 +3274,6 @@ masak.shop
 masak.tv
 masak.xyz
 masakmahkeme.net
-masakmahkeme.org
 masaksorgusu.com
 matrixpanel.store
 mavicep.cfd
@@ -3340,7 +3336,6 @@ mhrs.adsgodkrissnow.workers.dev
 mhrs.mom
 mhrs.one
 mhrs.rest
-mhrsaghas.art
 mhrsandevu-enabizin.lol
 mhrsbabasweqnmagni.xyz
 mhrscxzfas.sbs
@@ -3361,9 +3356,7 @@ mhrsgovvvtrrr.online
 mhrsgvtr.online
 mhrsrandevu-edevlet.lol
 mhrsrndvum.lol
-mhrssgovtr.online
 mhrsvcxbaf.sbs
-mhsmsmsmsmmm.xyz
 mhsstra1.fit
 mi6contact.ru
 mi6gov.ru
@@ -3536,7 +3529,6 @@ nedavecs.giize.com
 neembyte.lol
 nehircicek.net
 nehircicekci.net
-neimra.com
 nemesis-relay.coral-86-2.workers.dev
 nemesis-relay.infraestrutura-dab.workers.dev
 neofilo.com
@@ -3692,6 +3684,7 @@ onaylarbasvurular.rest
 onaylarbasvurular.sbs
 onaylarbasvurular.xyz
 oniontestprodomain.click
+onlime-alisveris-mobil-ozel-tr.mrtsa12.site
 online-alisveris-bugune-ozel-mobil.bilgilendirme101.site
 online-alisveris-cep-ozel-tr.101estra.site
 online-alisveris-cepte-mobil-tr.stores101.site
@@ -3745,6 +3738,7 @@ online-sepetiniz-guvende-25.sbs
 online-sepetiniz-guvende-35.sbs
 online-sepetiniz-guvende-40.sbs
 online-sepetiniz-guvende-55.sbs
+online-sepetiniz-guvende-60.sbs
 online-sozlesme.odeme-birimi-15.sbs
 online-store.one
 online-teb-bsvr.my-homeip.de
@@ -4367,7 +4361,6 @@ sepetekspres.com
 sepetinizde-sizin.com.tr
 sepetleriniz-sizin.com.tr
 sepettesistemnet.site
-sequi-repellat-non.top
 serevantaitalio.pro
 server-37-27-241-248.da.direct
 serverlane.pro
@@ -4425,7 +4418,6 @@ siparis-sepeti-guvende-105.sbs
 siparis-sepeti-guvende-95.sbs
 siparisbilgilendirmeniz.duckdns.org
 siparisbilgilendirmenizvedetaylari.duckdns.org
-siparisimkargo.com
 sipdbuuhs.sbs
 sirayagirmedenkapiya.sbs
 sisipe.com
@@ -4868,6 +4860,7 @@ toadsql.com
 todolistk.click
 tog.re
 togg-kampanya.com
+togg-kampanya.org
 togg-kredi-basvurum.netlify.app
 togg.geostatix.com
 togg.netlify.app
@@ -5113,7 +5106,6 @@ tw26y4jxb.mydomain2026.xyz
 tw26y4jxb2.mydomain2026.xyz
 tylotfacinalpinist.net
 typescripthub.com
-tzqrmubxuluyccmiialf.supabase.co
 uaemissions.com
 uaetoun.org
 ubejekyfekoh.world
