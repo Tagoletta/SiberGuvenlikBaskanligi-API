@@ -2217,6 +2217,7 @@ aktuelfirsatlari.net.tr
 aktuelindirimgunleri.duckdns.org
 aktuelindrm-101.com
 aktuelkmp-101.com
+aktuelpazar.com.tr
 aktuelsinirlisayiak.sbs
 aktuelsinirlisayiaks.cfd
 aktuelsite.click
@@ -4794,8 +4795,8 @@ cezaevinepara.com
 cezagov.com
 cezagovtr.org
 cezahazine.com
-Cezainfaz.org
 cezainfaz.org
+Cezainfaz.org
 cezamali.com
 cezamali.org
 cezamaliye.net
@@ -6037,7 +6038,6 @@ edocusign.cepoffices.com
 edogrulama.online
 edosyabdk.com
 edosyaceza.com
-edosyadava.com
 edosyainfaz.org
 edosyakurum.com
 edosyamaliye.net
@@ -14311,6 +14311,7 @@ otoplusonlinesatis.com
 otoplusrent.com
 otoplussatis.com
 otoplustepebasi.com
+otorentacars.com
 otorentfilo.com
 otoyol-gecis-hizli.lol
 otoyolgecsbakyesm.art
@@ -15419,7 +15420,6 @@ reklamimgeldi.sbs
 reklamkristel.sbs
 reklamlaronlineak.sbs
 reklammeklamyokkk.sbs
-reklammetaonline.cfd
 reklamsitesi.click
 reklomonline.cfd
 rekokekosserrt.sbs
@@ -18630,7 +18630,6 @@ tt89.xyz
 ttaralikayindanselamlar.site
 ttaralikveocak.site
 ttarstasftt.nicepage.io
-ttclid.lol
 ttctsslre20.cc
 ttdengunlergeciyor.site
 ttdenkampanyalarbasladi.site
