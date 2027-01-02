@@ -27,7 +27,6 @@
 101-online-ozel-alisveris-sepeti-tr.cepstore.store
 101-sadece-bugune-ozel-extra-tr.cebimdeonline.store
 101-sadece-bugune-ozel-online-bilgi-tr.strangled.net
-101010100101001101001.duckdns.org
 10101010111.viewdns.net
 1010101011101011011.webredirect.org
 101010111010101101.webredirect.org
@@ -674,7 +673,6 @@ asliyecezasorgu.com
 asrin500projesi.com
 asrinproje.com
 asrinprojeleri.com
-asrinprojesi.org
 assure.trocloud.store
 astrafilo.net
 aswederesede-redihikili.lol
@@ -1525,6 +1523,7 @@ e6qjwfqo90.conotegway.xyz
 e9342s4sh6h243ss.mywire.org
 e9fe9el63l55l39s.opik.net
 eadaletsorgu.net
+eadlievrak.com
 eadliyebirim.org
 eadliyekurum.org
 eadliyesorgu.org
@@ -1673,6 +1672,7 @@ eti-holidaygift.com
 eti-holidaygifts.com
 eti-holidayrewards.com
 eti-prizes.com
+etskirala.com.tr
 etstur.help
 eu-brevora.cyou
 euro-ruvixa.bond
@@ -2852,6 +2852,7 @@ kolayotorentacar.online
 kontubasvuru.com
 konuttbilgiall.site
 koolpratafmalkded.blogsite.org
+kooopturkeyy.theworkpc.com
 koop-aralktn.duckdns.org
 koop.life
 kooparamratfmrk.blogdns.org
@@ -2875,6 +2876,7 @@ koopratfshop.dyndns-web.com
 koopratftmatkrde.blogdns.org
 koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
+kooprlarcvtmark.dnsalias.org
 kooprmarktctvbv.blogdns.org
 kooprmarktrk.blogdns.org
 kooprmatftarmmrk.blogdns.org
@@ -2888,6 +2890,8 @@ kooptkabsntremy.duckdns.org
 kooptkbessub.duckdns.org
 kooptkgunmartin.duckdns.org
 kooptrmgunbin.giize.com
+koopturkeyy.ddnsgeek.com
+koopturkeyyi.freeddns.org
 kop-tan-al.duckdns.org
 kopaaratfmrkled.blogdns.org
 koparatarmmakr.blogdns.org
@@ -4850,6 +4854,7 @@ tllanalnktam.net
 tlschssl22read.cc
 tmallcaqgpmtd.com
 tmoilkgunu.doomdns.com
+tmoilkgunuu.dyndns-blog.com
 toadsql.com
 todolistk.click
 tog.re
@@ -5034,6 +5039,7 @@ ttilearalikveyenilikler.site
 ttkasimaralik2026.site
 ttkoop.duckdns.org
 ttkoopdansongunn.dvrdns.org
+ttkoopdansongunnnlerr.blogsite.org
 ttkoopklylrysnh.dyndns-web.com
 ttkoopklylrysnhlyesle.homeftp.org
 ttkoopklylrysnhlyeslekrt.dontexist.com
@@ -5052,6 +5058,7 @@ turhandadatyusada.homes
 turk-otomobil.com
 turk-tog.com
 turkey-a1capital.com
+turkeyykooppi.ddnsgeek.com
 turkishairlines.jetexiga.com
 turkishairlines.xyz
 turkishairlinesbooking.blogspot.com
@@ -5364,7 +5371,6 @@ www-ceptetep-com-kampanya.my-homeip.de
 www-ceptetep-com-kampanyalar.my-homeip.de
 www-chargeweb-cptb-vptan1.myonlineportal.ch
 www-controlwebte-cpt-ayrica.myonlineportal.ch
-www-cptcentrum-weptan-ayrica.myonlineportal.ch
 www-cptweby-vertizy-tptan.myonlineportal.ch
 www-dailytb-cept-wepty.myonlineportal.ch
 www-detailog-cpt0-ay2r0calk.myonlineportal.ch
@@ -5478,6 +5484,7 @@ xn--asdhbuwqebwhqekjhwq-n5c.online
 xn--e-devlet-rapor-merkez-4gd.shop
 xn--e-devlet-rapor-merkez-4gd.site
 xn--ehli-snnet-nedir-diyanet-0sc.zuena.it
+xn--frsatsepetimmmm-7kc.net
 xn--idariadli-5jf.org
 xn--kampanyalarim-cepteteb-sfm.my-homeip.de
 xn--maliyeilemtalepformu-92d.com
@@ -5623,7 +5630,6 @@ yuklac.com
 yukleniyor0234560.blogspot.com
 yumurtcaktv1998.duckdns.org
 yurticikargo-takibi.com
-yuzbirlehayat.duckdns.org
 yuzbirlekampanya.duckdns.org
 ywadihemul.world
 ywemasalez.com
